@@ -39,7 +39,7 @@ export function characterPage(p: Profile, favorites: Set<string>, back: { href: 
         <h2 data-read="Powers and skills.">Powers &amp; skills</h2>
         ${p.powers.map(([symbol, name, explanation, refs]) => `<div class="skill">
           <i>${icon(symbol, 21)}</i><div><h3 data-read>${name}</h3><p data-read>${explanation}</p>
-          ${refs?.map(key => `<button class="skill-source" data-lore="chapter-${key}">${icon('BookOpenText', 15)} ${key === 'II4' ? 'Tunnel light · ' : ''}${sources.get(key)!.title}</button>`).join('') ?? ''}</div>
+          ${refs?.map(({ key, label }) => `<button class="skill-source" data-lore="chapter-${key}">${icon('BookOpenText', 15)} ${label ? label + ' · ' : ''}${sources.get(key)!.title}</button>`).join('') ?? ''}</div>
         </div>`).join('')}
       </div>
       <section class="profile-story">

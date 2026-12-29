@@ -1,6 +1,6 @@
 import type { Icon } from './icons'
 
-type Talent = [icon: Icon, name: string, explanation: string, sources?: string[]]
+type Talent = [icon: Icon, name: string, explanation: string, sources?: { key: string; label?: string }[]]
 type Connection = [id: string, bond: string]
 export interface Profile {
   id: string
@@ -49,9 +49,9 @@ export const profiles: Profile[] = [
     aliases: 'Mithrandir Olórin Gandalf the White fireworks',
     story: 'A pointy hat appears over the hill. An adventure is about to begin! Gandalf travels from town to town, looking for people brave enough to stand up to the Dark Lord.',
     powers: [
-      ['Flame', 'Fire magic', 'He can light a fire in a snowstorm and make fireworks shaped like a dragon.', ['II3', 'I1']],
-      ['WandSparkles', 'Staff of light', 'He lights the way through black tunnels and can dazzle enemies.', ['II4']],
-      ['Sword', 'Glamdring', 'His Elven sword glows when enemies such as goblins come near.', ['H4']],
+      ['Flame', 'Fire magic', 'He can light a fire in a snowstorm and make fireworks shaped like a dragon.', [{ key: 'II3' }, { key: 'I1' }]],
+      ['WandSparkles', 'Staff of light', 'He lights the way through black tunnels and can dazzle enemies.', [{ key: 'II4', label: 'Tunnel light' }]],
+      ['Sword', 'Glamdring', 'His Elven sword glows when enemies such as goblins come near.', [{ key: 'H4' }]],
     ],
     snag: 'A burst of magic can give away his hiding place. Sometimes he has to solve a problem without it.',
     secret: 'Gandalf wears a secret ring called Narya. Its job is to kindle courage in tired hearts.',

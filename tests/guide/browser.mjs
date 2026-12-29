@@ -128,6 +128,7 @@ try {
   assert.ok(await el('.profile-story .lr-cite').count() > 0)
   assert.ok(await el('.profile-story').evaluate(story =>
     story.getBoundingClientRect().bottom <= document.querySelector('.bio .actions').getBoundingClientRect().top))
+  assert.match(await el('.skill-source[data-lore="chapter-II4"]').textContent(), /Tunnel light · /)
   const fire = el('.skill-source[data-lore="chapter-II3"]')
   await fire.evaluate(el => el.scrollIntoView({ block: 'center' }))
   const fireY = (await fire.boundingBox()).y

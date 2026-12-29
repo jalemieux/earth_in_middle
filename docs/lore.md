@@ -2,7 +2,7 @@
 
 [Open the library](http://127.0.0.1:4731/#lore=library) · [Atlas](../README.md) · [Character guide](character-guide.md) · [Sources and credits](credits.md)
 
-**The readings include spoilers.** They follow characters beyond the end of their best-known adventures. Start the local atlas with [Open Middle-earth.command](../Open%20Middle-earth.command), then choose **Lore** by the search box or press **O**. On a map location, choose **Read the lore**. In the character guide, select **Read the full story** on an illustrated profile or **All 467 biographies** in the gallery.
+**The readings include spoilers.** They follow characters beyond the end of their best-known adventures. Start the local atlas with [Open Middle-earth.command](../Open%20Middle-earth.command), then choose **Lore** by the search box or press **O**. On a map location, choose **Read the lore**. Illustrated profiles also contain spoilers. The full story appears below **Powers & skills**. Select **Open in Lore** beneath the story to open the reader, or choose **All 467 biographies** in the gallery.
 
 ## A few ways in
 
