@@ -50,7 +50,7 @@ export const profiles: Profile[] = [
     story: 'A pointy hat appears over the hill. An adventure is about to begin! Gandalf travels from town to town, looking for people brave enough to stand up to the Dark Lord.',
     powers: [
       ['Flame', 'Fire magic', 'He can light a fire in a snowstorm and make fireworks shaped like a dragon.', [{ key: 'II3' }, { key: 'I1' }]],
-      ['WandSparkles', 'Staff of light', 'He lights the way through black tunnels and can dazzle enemies.', [{ key: 'II4', label: 'Tunnel light' }]],
+      ['WandSparkles', 'Staff of light', 'He lights the way through black tunnels.', [{ key: 'II4', label: 'Tunnel light' }]],
       ['Sword', 'Glamdring', 'His Elven sword glows when enemies such as goblins come near.', [{ key: 'H4' }]],
     ],
     snag: 'A burst of magic can give away his hiding place. Sometimes he has to solve a problem without it.',
