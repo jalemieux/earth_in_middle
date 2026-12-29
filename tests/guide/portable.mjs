@@ -34,6 +34,7 @@ try {
   await fits()
   assert.equal(await el('.join-code, #guide-music').count(), 0)
   assert.equal(await el('.open-atlas').getAttribute('href'), '#atlas')
+  assert.equal(await page.getByRole('link', { name: 'Enter Bag End' }).count(), 0)
   assert.equal(await el('.atlas-link').getAttribute('href'), '#atlas')
   await tap('.paths a:last-child')
   await el('.stop').waitFor()

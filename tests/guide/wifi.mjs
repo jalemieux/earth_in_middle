@@ -99,6 +99,7 @@ try {
   await el('.join-code img').waitFor()
   assert.match(await el('h1').innerText(), /Welcome to\s+Middle-earth/)
   assert.equal(await el('.open-atlas').getAttribute('href'), '/atlas/')
+  assert.equal(await page.getByRole('link', { name: 'Enter Bag End' }).getAttribute('href'), '/atlas/#place=hobbiton&mode=inside')
   assert.equal(await el('.atlas-link').getAttribute('href'), '/atlas/')
   assert.equal(await el('.map-link[href]').getAttribute('href'), '#atlas')
   assert.equal(await page.evaluate(() => JSON.parse(document.querySelector('#guide-art').textContent)['/join.png']),
