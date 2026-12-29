@@ -35,7 +35,7 @@ The first discovery walkthrough **failed** on 2026-12-29 ([39845][thread], messa
 | A reader wants to understand a place | Lore library | The reader finds the place’s history and follows a link to someone who lived there. | Unverified |
 | A reader wants to understand a faction | Welcome | The reader finds the faction, learns its purpose and identifies a member. | Unverified |
 | A reader wants to put an event in context | Lore library | The reader locates the event on a timeline and opens its source chapter. | Unverified |
-| A reader wants to resume reading after a visit | Bag End article with 3D available | The reader steps inside Bag End, then returns to the same article without searching for it again. Check the guide’s return control and browser Back separately. | Unverified |
+| A reader wants to resume reading after a visit | Bag End article with 3D available | The reader steps inside Bag End, then returns to the same article without searching for it again. | Fails · 2026-12-29 · [40044](http://minipc-1.taild87368.ts.net:8080/t/40044). On `a2a4a23`, both [browser Back](https://github.com/jalemieux/earth_in_middle/issues/18) and the [guide link](https://github.com/jalemieux/earth_in_middle/issues/19) opened Welcome with the article closed. Local and shared Chromium runs at 390 × 800 lost the reading position. |
 
 ## Explore the world
 
