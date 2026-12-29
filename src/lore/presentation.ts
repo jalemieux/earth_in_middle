@@ -165,6 +165,16 @@ export function timeRow(e:Entry,links?:ViewLinks){
 }
 const compactEvent=(e:Entry)=>timeRow(e)
 
+export function storyText(a:Entry, readInProfile = false){
+  return a.text.map((p,i)=>{
+    const heading = p.heading ? `<h3${readInProfile ? ' data-read' : ''}>${esc(p.heading)}</h3>` : ''
+    // Speak the linked prose without turning footnote buttons into numbers.
+    const reading = readInProfile ? ` data-read="${esc(plain(p.body))}"` : ''
+    return `${heading}<p class="${i===0?'lr-lead':'lr-copy'}"${reading}>${stitch(p.body)}
+      <sup>${p.sources.map(key=>footnote(key,a.refs.indexOf(key)+1)).join('')}</sup></p>`
+  }).join('')
+}
+
 export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
   const image=picture(a.id)
   const relatedNames=a.place||(a.setting&&a.shelf!=='Characters')
@@ -193,8 +203,6 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
   const items=[...groups].sort(([a],[b])=>Number(b==='Landmarks')-Number(a==='Landmarks')).map(([label,list])=>`<section class="lr-related"><h3>${label}</h3>
     <div class="lr-grid">${list.slice(0,6).map(e=>card(e)).join('')}</div>
     ${list.length>6?`<details><summary>${list.length-6} more</summary><div class="lr-grid">${list.slice(6).map(e=>card(e)).join('')}</div></details>`:''}</section>`).join('')
-  const body=a.text.map((p,i)=>`${p.heading?'<h3>'+esc(p.heading)+'</h3>':''}<p class="${i===0?'lr-lead':'lr-copy'}">${stitch(p.body)}
-    <sup>${p.sources.map(key=>footnote(key,a.refs.indexOf(key)+1)).join('')}</sup></p>`).join('')
   const note=a.note?`<aside class="lr-note"><b>${a.place?'About this map':'A note on the accounts'}</b>${stitch(a.note)}</aside>`:''
   const places=[...groups.get('On the map')??[]]
   const location=anchor??(a.shelf==='Characters'?undefined:places.find(c=>picture(c.id)))
@@ -215,10 +223,10 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
     </header>
     <aside class="lr-rail${a.shelf==='Characters'?' lr-person':''}">
       ${image?`<img class="lr-hero ${a.profile?'lr-face':''}" src="${image}" alt="${esc(a.name)}"/>`:a.place||storyRoute?mapFor(a,storyRoute):relatedImage||(anchor?mapFor(anchor):'')}
+      ${records(a)}
       ${walk}
       ${a.when?`<button class="lr-travel lr-branch" data-lore="timeline">${icon('Clock',17)}Browse the timeline${icon('ChevronRight',16)}</button>`:''}
       ${kin(a.id).length?`<button class="lr-travel lr-branch" data-lore="family-${a.id}">${icon('Network',17)}Family tree${icon('ChevronRight',16)}</button>`:''}
-      ${records(a)}
       ${nav}
       ${a.place&&image?mapFor(a):''}
       ${a.place?areaGuide(a,links):''}
@@ -229,7 +237,7 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
       ${journeys(a,links)}
     </aside>
     <div class="lr-story">
-      ${body}${note}
+      ${storyText(a)}${note}
       ${sameDay.length?`<section class="lr-chronicle"><h3>On the same day</h3>${sameDay.map(compactEvent).join('')}</section>`:''}
       ${timeline.length?`<section class="lr-chronicle"><h3>In the timeline</h3>${timeline.slice(0,4).map(compactEvent).join('')}
         ${timeline.length>4?`<details><summary>${timeline.length-4} more events</summary>${timeline.slice(4).map(compactEvent).join('')}</details>`:''}</section>`:''}

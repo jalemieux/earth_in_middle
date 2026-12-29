@@ -38,6 +38,7 @@ export class LoreReader {
   private title=''
   private opener?:HTMLElement
   private parentHash=''
+  private parentScroll=0
   private baseTitle=''
   private ownState=false
   private handlingBack=false
@@ -172,6 +173,8 @@ export class LoreReader {
       if(this.open&&this.parentHash===location.hash){
         this.handlingBack=true
         this.finish()
+        // A fragment traversal can scroll the guide after popstate.
+        requestAnimationFrame(()=>window.scrollTo(0,this.parentScroll))
         e.stopImmediatePropagation()
       }else if(idFromHash()&&history.state?.loreOpen){
         e.stopImmediatePropagation()
@@ -248,6 +251,7 @@ export class LoreReader {
     this.baseTitle=document.title
     this.ownState=internal
     this.parentHash=withoutReader(location.hash)
+    this.parentScroll=scrollY
     this.root.showModal()
     this.input.value=''
     document.documentElement.classList.add('reading-lore')
@@ -300,6 +304,7 @@ export class LoreReader {
     if(action==='close')return this.close()
     if(action==='back'){
       const target=this.stack.pop()
+      if(!target&&this.opener?.closest('.profile'))return this.close()
       if(!target)this.active=fresh('library')
       else this.active=target
       this.writeUrl(false)

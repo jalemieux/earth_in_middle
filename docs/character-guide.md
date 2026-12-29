@@ -2,7 +2,9 @@
 
 Start with 36 illustrated profiles from *The Hobbit* and *The Lord of the Rings*. The welcome page lets you open the 3D atlas, meet Gandalf, compare Legolas with Gimli or follow Bilbo from Bag End to the Lonely Mountain. Tap the mountains at the top to come home.
 
-Choose **Explore lore** on Welcome to read about Bag End, the Hobbits or the Battle of Five Armies. You can also open **Lore** at the top of the guide. The [lore library](lore.md) includes family trees, a timeline, places, objects and a chapter index. It gives away plot details through the end of the stories. The short illustrated profiles and challenges are still available separately.
+Choose **Explore lore** on Welcome to read about Bag End, the Hobbits or the Battle of Five Armies. You can also choose **Lore** at the top of the guide or **All 467 biographies** in the gallery. The [lore library](lore.md) includes family trees, a timeline, places, objects and a chapter index.
+
+**Profiles and Lore include spoilers.** On a profile, the full story follows **Powers & skills**. Choose **Open in Lore** below the story to open the reader.
 
 ## Join on an iPad
 
@@ -34,7 +36,7 @@ Tap **Music** or the musical note, then **Done** to keep listening while you exp
 
 Tap **Read to me** on a character, challenge, place or journey stop. **The Archivist** reads the page and the [music](authoring.md#soundtrack) quiets until you pause or stop. The reader follows the spoken passage. Scroll away to look around and tap the caption to catch up. In **Lore library**, the four gold play buttons start [featured stories](lore.md#listen-to-the-archivist) in one tap.
 
-The Mac uses [Kokoro](authoring.md#the-archivist) for the voice, including on the shared Wi-Fi guide. The offline file carries six readings in the same voice. Those are the welcome, the short Gandalf profile and the library stories for Gandalf, Rivendell, Bag End and Galadriel. Other offline readings use an English voice installed on the device. The soundtrack stays on the Mac.
+The Mac uses [Kokoro](authoring.md#the-archivist) for the voice, including on the shared Wi-Fi guide. The offline file carries six readings in the same voice. Those are the welcome, Gandalf’s full character profile and the library stories for Gandalf, Rivendell, Bag End and Galadriel. Other offline readings use an English voice installed on the device. The soundtrack stays on the Mac.
 
 ## On this Mac or offline
 

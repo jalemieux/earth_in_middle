@@ -5,15 +5,19 @@ import { chapterNotes, sources } from './books'
 
 // The local narrator resolves the same text without a document. The browser
 // also associates each passage with its actual place in the page.
-export function articleReading(a: Entry, root?: HTMLElement): Passage[] {
+export function storyReading(a: Entry, root?: HTMLElement): Passage[] {
   const paragraphs=root?.querySelectorAll<HTMLElement>('.lr-story > p')
+  return a.text.flatMap((p,i)=>[
+    {text:p.heading??'',target:paragraphs?.[i]?.previousElementSibling as HTMLElement | undefined},
+    {text:plain(p.body),target:paragraphs?.[i]},
+  ])
+}
+
+export function articleReading(a: Entry, root?: HTMLElement): Passage[] {
   const facts=root?.querySelectorAll<HTMLElement>('.lr-facts > div')
   return [
     { text:a.name, target:root?.querySelector<HTMLElement>('h2')??undefined },
-    ...a.text.flatMap((p,i)=>[
-      {text:p.heading??'',target:paragraphs?.[i]?.previousElementSibling as HTMLElement | undefined},
-      {text:plain(p.body),target:paragraphs?.[i]},
-    ]),
+    ...storyReading(a, root),
     {text:plain(a.note??''),target:root?.querySelector<HTMLElement>('.lr-note')??undefined},
     ...a.facts?.map((f,i)=>({text:f.label+', '+plain(f.value),target:facts?.[i]}))??[],
   ]

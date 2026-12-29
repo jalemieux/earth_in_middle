@@ -9,6 +9,16 @@ const recordings = JSON.parse(readFileSync(new URL('../../data/narration.json', 
 // Compare the whole reading, including the end of the page where a changed
 // or missing paragraph could otherwise cause a late switch to device speech.
 export async function checkReading(page, id) {
+  if (id.startsWith('guide-')) {
+    const story = await page.locator('.profile-story').evaluate(section =>
+      [...section.querySelectorAll('h2, h3, p, .lr-bio-link')].map(node => {
+        const prose = node.cloneNode(true)
+        prose.querySelectorAll('sup, svg').forEach(item => item.remove())
+        return [node.hasAttribute('data-read'), (node.dataset.read || node.textContent).trim(), prose.textContent.trim()]
+      }))
+    assert.ok(story.length >= 3 && story.every(([read, text, shown]) => read && text === shown),
+      id + ' full story without citation numbers')
+  }
   const parts = await page.locator('main [data-read]').evaluateAll(nodes =>
     nodes.map(node => node.dataset.read || node.textContent))
   const lines = phrases(parts).map(line => line.text)

@@ -1,7 +1,7 @@
 import { profiles } from '../../src/guide/profiles'
 import { compare, scenes, twists } from '../../src/guide/comparisons'
 import { articles } from '../../src/lore/library'
-import { articleReading, chapterReading, familyReading } from '../../src/lore/spoken'
+import { articleReading, chapterReading, familyReading, storyReading } from '../../src/lore/spoken'
 import { kin, pathsFrom } from '../../src/lore/kinship'
 import { getPlace } from '../../src/world/catalog'
 import { routeIndex } from '../../src/world/routes'
@@ -33,6 +33,7 @@ export function passages(id: string): (Passage | string)[] {
     return [
       p.heading + '. ' + p.kind + '.', p.story, 'Powers and skills.',
       ...p.powers.flatMap(([, title, detail]) => [title, detail]),
+      'The full story', ...storyReading(articles.get(p.id)!), 'Open in Lore',
       'A weak spot', p.snag, 'Did you know?', p.secret,
       getPlace(p.place).name, p.landmark, 'Friends and foes.',
       ...p.links.flatMap(([who, note]) => [people.get(who)!.name, note]),
