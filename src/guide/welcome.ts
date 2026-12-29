@@ -65,15 +65,15 @@ export function welcomePage() {
             ${listenButton()}
           </div>
           <h1 data-read>Welcome to <span>Middle-earth</span></h1>
-          <p data-read>Meet the heroes and villains of J. R. R. Tolkien’s <em>The Hobbit</em> and <em>The Lord of the Rings</em>. ${hasFullAtlas
-            ? 'Discover their powers, imagine a duel or step inside Bag End in 3D.'
-            : 'Discover their powers, then pick two for a make-believe challenge.'}</p>
+          <p data-read>Meet the heroes and villains of J. R. R. Tolkien’s <em>The Hobbit</em> and <em>The Lord of the Rings</em>. Discover their powers, then pick two for a make-believe challenge.</p>
           <div class="actions">
             <a class="gold" href="#characters" data-read><span><span class="explore-verb">Explore </span>${profiles.length} characters</span> ${icon('ArrowRight', 19)}</a>
-            <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${hasFullAtlas ? 'Open 3D Atlas' : 'Open atlas'}</a>
-            ${hasFullAtlas ? `
-              <a class="outline" href="${fullAtlasLink('directions')}">${icon('Route', 19)} Plan your own journey</a>
-              <a class="outline" href="${fullAtlasLink('place=hobbiton&mode=inside')}">${icon('KeyRound', 19)} Enter Bag End</a>` : ''}
+            <button class="gold" data-lore="library" aria-describedby="lore-examples">${icon('BookOpen', 19)} Explore lore</button>
+          </div>
+          <p id="lore-examples">Read about Bag End, the Hobbits and the Battle of Five Armies.</p>
+          <div class="actions">
+            <a class="outline open-atlas" href="${fullAtlasLink()}" data-read="Open atlas">${icon('Map', 21)} ${hasFullAtlas ? 'Open 3D Atlas' : 'Open atlas'}</a>
+            ${hasFullAtlas ? `<a class="outline" href="${fullAtlasLink('directions')}">${icon('Route', 19)} Plan your own journey</a>` : ''}
           </div>
         </div>
         ${wifi ? joinCode(art('/join.png'), new URL(location.href)) : ''}
