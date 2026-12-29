@@ -7,7 +7,7 @@ import { chromium, webkit } from 'playwright'
 const port=Number(process.env.ATLAS_LORE_TEST_PORT??4985)
 const origin='http://127.0.0.1:'+port+'/'
 const guide=new URL('../exports/Middle-earth-Character-Guide.html',import.meta.url).href
-const server=spawn(process.execPath,['tools/serve.mjs'],{env:{...process.env,ATLAS_PORT:String(port),ATLAS_VOICE:'off'},stdio:['ignore','pipe','inherit']})
+const server=spawn(process.execPath,['tools/serve.mjs'],{env:{...process.env,ATLAS_PORT:String(port),ATLAS_VOICE:'off',ATLAS_NARRATION_DIR:'.cache/guide-no-library'},stdio:['ignore','pipe','inherit']})
 const errors=[]
 async function check(browser,offline){
   const page=await browser.newPage({
@@ -117,8 +117,9 @@ async function check(browser,offline){
       await pick('output:not([hidden])').waitFor()
       assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),origin+'#lore=aragorn')
     }
-    await click('[data-lr="listen"]')
-    assert.ok(await page.evaluate(()=>window.said.length>5&&window.said.every(s=>!s.includes('['))))
+    await pick('[data-lr="listen"][aria-disabled=true]').waitFor()
+    assert.match(await pick('[data-lr=listen]').textContent(), /Text only/)
+    assert.deepEqual(await page.evaluate(()=>window.said),[])
     await click('.lr-lead .lr-cite[data-lore="chapter-A5"]')
     assert.deepEqual(await page.evaluate(()=>window.said),[])
     await title('The Tale of Aragorn and Arwen')

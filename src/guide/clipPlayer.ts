@@ -1,16 +1,5 @@
-import { lineRevision, type Phrase } from '../audio/narrator'
+import type { ClipSheet } from './recordings'
 import { speechTempo } from '../audio/tempo'
-
-// Portable files never contact a server. In the two hosted editions ask for
-// capabilities only. A click is required to download or synthesize any audio.
-let available = false
-if (typeof window !== 'undefined' && import.meta.env.MODE !== 'portable' && window.AudioContext) {
-  available = true
-  void fetch('/api/narration').then(async r => {
-    available = r.ok && (await r.json()).kokoro === true
-  }).catch(() => { available = false }) // A static host can use recordings and system voices.
-}
-export const hasLocalVoice = () => available
 
 interface Events {
   line: (index: number) => void
@@ -21,7 +10,7 @@ interface Events {
 
 // Decode into a dedicated context, so stopping the voice never pauses the
 // soundtrack. Load one sentence at a time and stay two sentences ahead.
-export class LocalVoice {
+export class ClipPlayer {
   private context = new AudioContext()
   private source?: { node: AudioBufferSourceNode, gain: GainNode, start: number }
   private request?: AbortController
@@ -31,7 +20,7 @@ export class LocalVoice {
   private paused = false
   private closed = false
 
-  constructor(private page: string, private lines: Phrase[], private events: Events) {}
+  constructor(private sheet: Promise<ClipSheet | undefined>, private size: number, private events: Events) {}
 
   start(speed: number) {
     this.speed = speed
@@ -50,8 +39,9 @@ export class LocalVoice {
     const request = this.request = new AbortController()
     const timeout = window.setTimeout(() => request.abort(), 16000)
     try {
-      const rev = lineRevision(this.lines[index].text)
-      const response = await fetch(`/api/narration/${this.page}/${index}-${rev}.mp3`, {
+      const page = await this.sheet
+      if (!page || this.closed || request.signal.aborted) throw Error('Recording unavailable')
+      const response = await fetch('/api/narration/clips/' + page.cues[index].key + '.mp3', {
         signal: request.signal, headers: { 'X-Atlas-Reader': '1' },
       })
       if (response.status !== 200 || !response.headers.get('content-type')?.startsWith('audio/'))
@@ -77,7 +67,7 @@ export class LocalVoice {
       if (buffer) this.play(buffer, this.speed)
     }
     if (this.request) return
-    for (let i = this.index; i <= this.index + 2 && i < this.lines.length; i++) {
+    for (let i = this.index; i <= this.index + 2 && i < this.size; i++) {
       if (!this.parts.has(i)) return void this.load(i)
     }
   }
@@ -114,7 +104,7 @@ export class LocalVoice {
       if (this.closed || this.source?.node !== node) return
       this.source = undefined
       this.parts.delete(this.index - 1)
-      if (this.index + 1 === this.lines.length) return this.events.done()
+      if (this.index + 1 === this.size) return this.events.done()
       this.events.line(++this.index)
       this.fill()
     }

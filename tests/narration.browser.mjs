@@ -18,9 +18,7 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     viewport: file ? { width: 375, height: 815 } : { width: 1200, height: 820 },
   })
   page.setDefaultTimeout(10000)
-  // Exercise the voice paths for a host without a model. The companion
-  // kokoro.browser suite uses the actual model and unmodified endpoints.
-  if (!file) await page.route('**/api/narration', route=>route.fulfill({ json:{kokoro:false} }))
+  if (!file) await page.route('**/narration/status.json', route=>route.fulfill({ json:{library:false} }))
   page.on('pageerror', e => errors.push(e.message))
   const loads = []
   page.on('request', req => {
@@ -37,24 +35,8 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
       return play.call(this)
     }
     window.pending = []
-    window.cancelled = []
-    const voice = { name: 'Daniel', localService: true, lang: 'en-GB' }
-    // Native utterances require native SpeechSynthesisVoice objects.
-    Object.defineProperty(window, 'SpeechSynthesisUtterance', { value: class {
-      constructor(text) { this.text = text }
-    } })
     Object.defineProperty(window, 'speechSynthesis', { value: noSpeech ? undefined : {
-      getVoices: () => [{ ...voice, name: 'Samantha', lang: 'en-US', default: true }, voice],
-      speak(item) {
-        window.pending.push(item)
-        if (window.pending.length === 1) item.onstart?.()
-      },
-      paused: false, pause() { this.paused = true }, resume() { this.paused = false },
-      cancel() {
-        window.cancelled.push(...window.pending)
-        window.pending = []
-        window.cancelled.at(-1)?.onerror?.()
-      },
+      speak(item) { window.pending.push(item) },
     } })
   }, { noSpeech, fallback })
   const el = s => page.locator(s).first()
@@ -65,7 +47,7 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
   const caption = () => el('.narrator-line').textContent()
   const source = async () => {
     const name = await el('.voice-source').textContent()
-    assert.equal(await el('.narrator-heading strong').textContent(), name === 'Device' ? 'Read aloud' : 'The Archivist')
+    assert.equal(await el('.narrator-heading strong').textContent(), 'The Archivist')
     return name
   }
   const seek = part => slider.evaluate((input, n) => {
@@ -86,15 +68,13 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     assert.equal(loads.length, 0)
     assert.equal(await bar.count(), 0)
     await reader.click()
-    await bar.waitFor()
     if (fallback) {
-      await page.waitForFunction(() => window.pending.length)
-      assert.equal(await source(), 'Device')
-      assert.equal(await page.evaluate(() => window.pending[0].text), 'Gandalf')
-      await control('stop').click()
+      await el('[data-lr=listen][aria-disabled=true]').waitFor()
+      assert.match(await reader.textContent(), /Text only/)
       await checkClosed()
       return
     }
+    await bar.waitFor()
     await page.waitForFunction(() => window.track?.currentTime > .12)
     assert.equal(await source(), 'Recorded')
     assert.equal(await caption(), 'Gandalf')
@@ -153,51 +133,13 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     await checkClosed()
     if (noSpeech) return
 
-    const map = !file && !url.includes('characters.html')
-    if (map) {
-      await page.goto(url + '#place=bree')
-      await el('#panel [data-read-lore=bree]').click()
-    } else {
-      await page.goto(url + '#lore=bree')
-      await reader.click()
+    for (const id of ['bree','family-bilbo&kin=frodo','chapter-A5']) {
+      await page.goto(url + '#lore=' + id)
+      await el('[data-lr=listen][aria-disabled=true]').waitFor()
+      assert.match(await reader.textContent(), /Text only/)
+      await reader.evaluate(b => b.click())
+      await checkClosed()
     }
-    await bar.waitFor()
-    assert.equal(await source(), 'Device')
-    assert.equal(await caption(), 'Bree')
-    assert.ok(await page.evaluate(() => window.pending.length > 5 &&
-      window.pending.every(x => x.voice.name === 'Daniel' && x.lang === 'en-GB' &&
-      x.pitch < 1 && Math.abs(x.rate - .87 * 1.25) < .001)))
-    await page.evaluate(() => window.pending[3].onstart())
-    await control('pause').click()
-    assert.ok(await page.evaluate(() => window.speechSynthesis.paused))
-    await control('prev').click()
-    assert.equal(await slider.inputValue(), '3')
-    assert.equal(await page.evaluate(() => window.pending.length), 0)
-    await control('pause').click()
-    await bar.locator('select').selectOption('0.9')
-    await page.evaluate(() => {
-      window.cancelled[0].onstart?.()
-      window.cancelled.at(-1).onend?.()
-      window.cancelled.at(-1).onerror?.()
-    })
-    assert.equal(await slider.inputValue(), '3')
-    assert.equal(await page.evaluate(() => window.pending[0].rate), .87 * .9)
-    await el('[data-lr=close]').click()
-    await checkClosed()
-    await page.goto(url + '#lore=family-bilbo&kin=frodo')
-    await reader.click()
-    assert.ok(await page.evaluate(() => /cousin/i.test(window.pending.map(p => p.text).join(' '))))
-    await page.evaluate(() => window.pending[1].onstart())
-    assert.match(await el('.lr-descent.speaking-now').innerText(), /first cousins/i)
-    await page.evaluate(() => window.pending[2].onstart())
-    assert.match(await el('.lr-descent.speaking-now').innerText(), /second cousins/i)
-    await page.evaluate(() => window.pending.at(-1).onend())
-    await checkClosed()
-    await page.goto(url + '#lore=chapter-A5')
-    await reader.click()
-    assert.match(await caption(), /Aragorn and Arwen/)
-    await control('stop').click()
-    await checkClosed()
     await page.goto(url + '#lore=library')
     const cover = el('.lr-covers [data-read-lore=bag-end]')
     await cover.click()
@@ -240,7 +182,7 @@ try {
       await exercise(browser, base + 'characters.html', { noSpeech: true })
       await exercise(browser, base + 'characters.html', { fallback: true })
       if (!remote) await exercise(browser, offline, { file: true })
-      console.log(engine.name(), 'guide narration, speech fallback and synchronized controls passed')
+      console.log(engine.name(), 'saved narration, unavailable states and synchronized controls passed')
     } finally { await browser.close() }
   }
 } finally { server?.kill() }

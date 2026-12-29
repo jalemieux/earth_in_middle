@@ -11,7 +11,7 @@ const port = Number(process.env.GUIDE_TEST_PORT ?? 4982)
 const root = 'http://127.0.0.1:' + port + '/'
 const guide = root + 'characters.html'
 const server = spawn(process.execPath, ['tools/serve.mjs'], {
-  env: { ...process.env, ATLAS_PORT: String(port), ATLAS_VOICE: 'off' }, stdio: ['ignore', 'pipe', 'inherit'],
+  env: { ...process.env, ATLAS_PORT: String(port), ATLAS_VOICE: 'off', ATLAS_NARRATION_DIR: '.cache/guide-no-library' }, stdio: ['ignore', 'pipe', 'inherit'],
 })
 const errors = []
 let browser, page
@@ -172,9 +172,10 @@ try {
   await click('filter:0')
   await el('.feature .outline').click()
   assert.match(page.url(), /compare=gandalf,smaug/)
-  await click('listen')
-  assert.ok(await page.evaluate(() => window.phrases.join(' ').includes('Gandalf versus Smaug')))
-  await click('listen')
+  await el('.listen[aria-disabled=true]').waitFor()
+  assert.match(await el('.listen').textContent(), /Text only/)
+  await el('.listen').evaluate(e => e.click())
+  assert.equal(await el('.narrator').count(), 0)
   assert.equal(await page.evaluate(() => window.phrases.length), 0)
   await click('change:right')
   await page.keyboard.press('Escape')

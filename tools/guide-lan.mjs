@@ -60,7 +60,7 @@ const server = createServer((req, res) => {
   res.setHeader('Cross-Origin-Resource-Policy', 'same-origin')
   res.setHeader('X-Guide-Server', 'Middle-earth')
   res.setHeader('X-Atlas-Viewer', '1')
-  if (path === '/api/narration' || path.startsWith('/api/narration/')) return narration(req,res,path)
+  if (path === '/narration/status.json' || path === '/api/narration' || path.startsWith('/api/narration/')) return narration(req,res,path)
   if (path === '/api/soundtrack') {
     let tracks = []
     try {

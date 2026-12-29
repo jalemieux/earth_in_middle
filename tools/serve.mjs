@@ -64,7 +64,7 @@ const server = createServer(async (req,res)=>{
       return respond(res,200,result)
     }
     if(req.method!=='HEAD' && req.method!=='GET') return respond(res,405,{error:'Unsupported method'})
-    if(path==='/api/narration'||path.startsWith('/api/narration/'))return await narration(req,res,path)
+    if(path==='/narration/status.json'||path==='/api/narration'||path.startsWith('/api/narration/'))return await narration(req,res,path)
     // Only the local soundtrack importer can populate this directory. Do not
     // expose the source movies or include private recordings in web builds.
     if(path==='/api/soundtrack'){
@@ -121,7 +121,7 @@ const server = createServer(async (req,res)=>{
   }
 })
 const vite = dev ? await (await import('vite')).createServer({
-  root, server:{middlewareMode:true,hmr:{server},watch:{ignored:['**/generated/**','**/.cache/**','**/.venv/**']}},
+  root, server:{middlewareMode:true,hmr:{server},watch:{ignored:['**/generated/**','**/recordings/archivist/**','**/.cache/**','**/.venv/**']}},
   appType:'spa'
 }) : undefined
 server.listen(port,'127.0.0.1',()=>{

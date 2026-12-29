@@ -1,5 +1,4 @@
-"""Kokoro inference for the atlas. Called on a private pipe, never a network listener."""
-import base64
+"""The Archivist voice recipe. Imported only by offline authoring tools."""
 import json
 from pathlib import Path
 import re
@@ -124,23 +123,7 @@ def mp3(x):
     return bytes(encoder.encode(x.tobytes()) + encoder.flush())
 
 
-def serve():
-    wizard = Wizard()
-    for line in sys.stdin:
-        try:
-            text = json.loads(line)
-            if not isinstance(text, str) or not 0 < len(text) <= 320:
-                raise ValueError('Unexpected passage')
-            print(base64.b64encode(mp3(wizard.pcm(text))).decode('ascii'), flush=True)
-        except Exception as e:
-            print('Narration failed:', type(e).__name__, file=sys.stderr, flush=True)
-            print('-', flush=True)
-
-
-if __name__ == '__main__':
-    if '--check' in sys.argv:
-        start = time.monotonic()
-        assert mp3(Wizard().pcm('Welcome to Middle-earth.'))
-        print(f'Kokoro verified in {time.monotonic() - start:.2f}s')
-    else:
-        serve()
+if __name__ == '__main__' and '--check' in sys.argv:
+    start = time.monotonic()
+    assert mp3(Wizard().pcm('Welcome to Middle-earth.'))
+    print(f'Kokoro verified in {time.monotonic() - start:.2f}s')

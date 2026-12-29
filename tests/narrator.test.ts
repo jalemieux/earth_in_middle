@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { statSync } from 'node:fs'
-import { phrases, readingText, recordingFor, recordingTime, spokenForm, wizardVoice } from '../src/audio/narrator'
+import { phrases, readingText, recordingFor, recordingTime, matchesPage } from '../src/audio/narrator'
 import { profiles } from '../src/guide/profiles'
 import { scenes } from '../src/guide/comparisons'
 import { library } from '../src/lore/library'
@@ -28,30 +28,17 @@ test('local speech tempo changes duration while preserving a low fundamental fre
   }
 })
 
-test('select a local English voice, preferring a British male narrator to the default',()=>{
-  const daniel = { name:'Daniel', lang:'en-GB', default:false, localService:true }
-  const samantha = { ...daniel, name:'Samantha', default:true, lang:'en-US' }
-  const voices = [{...daniel,name:'Daniel (Premium)',localService:false},samantha,{...daniel,name:'Bells'},daniel]
-  assert.equal(wizardVoice(voices),daniel)
-  assert.equal(wizardVoice(voices.slice(1,3)),samantha)
-  assert.equal(wizardVoice([voices[0], {...daniel,lang:'fr-FR'}]),undefined)
-  assert.equal(wizardVoice([]),undefined)
-  assert.equal(wizardVoice([daniel,{...daniel,name:'Daniel (Enhanced)'}])?.name,'Daniel (Enhanced)')
-})
-
 test('pronunciations stay separate from captions, initials, dates and book labels',()=>{
   const part = 'J. R. R. Tolkien. Aragorn II met Éomer. Círdan’s ship.'
   const lines = phrases(['  ',part])
   assert.equal(lines.map(l=>l.text).join(' '),part)
-  assert.deepEqual(lines.map(l=>l.spoken),['J R R Tolkien.', 'Aragorn the second met Ayomer.', 'Keerdan’s ship.'])
-  assert.equal(readingText('Éomer met Círdan.'),'Éomer met Círdan.')
-  assert.equal(spokenForm('Book IV, Chapter II. 3018–3019.'),'Book IV, Chapter II. 3018 to 3019.')
-  assert.equal(spokenForm('T.A. 3021, Durin VI and Théoden'),'Third Age, year 3021, Durin the sixth and Thayoden')
-  assert.equal(spokenForm('Celduin, Circle, Cirith Ungol and Khazad-dûm.'),'Kelduin, Circle, Kirith Ungol and Khazad doom.')
+  assert.deepEqual(lines.map(l=>readingText(l.text)),['J R R Tolkien.', 'Aragorn the second met Éomer.', 'Círdan’s ship.'])
+  assert.equal(readingText('Book IV, Chapter II. 3018–3019.'),'Book IV, Chapter II. 3018 to 3019.')
+  assert.equal(readingText('T.A. 3021, Durin VI and Théoden'),'Third Age, year 3021, Durin the sixth and Théoden')
   assert.equal(phrases(['Long '.repeat(144)+'door.']).map(a=>a.text).join(' '),'Long '.repeat(144)+'door.')
 })
 
-test('the local speech service resolves every article, chapter, family, profile, route stop and comparison',()=>{
+test('the authoring catalog resolves every article, chapter, family, profile, route stop and comparison',()=>{
   const ids = [...library.map(a=>a.id), ...Array.from(sources.keys(),k=>'chapter-'+k),
     ...familyList().map(a=>'family-'+a.id),...profiles.map(p=>'guide-'+p.id),
     ...locations.map(p=>'visit-'+p.id),...routes.flatMap(r=>r.stops.map((_,i)=>'stop-'+r.id+'.'+i)),
@@ -60,8 +47,8 @@ test('the local speech service resolves every article, chapter, family, profile,
     assert.match(id,/^[a-zA-Z0-9.-]{1,115}$/)
     const lines = script(id)
     assert.ok(lines.length > 0 && lines.length < 1000,id)
-    for (const {text,spoken} of lines) {
-      assert.ok(text.length <= 176 && spoken.length > 0 && spoken.length <= 320,id+' '+text)
+    for (const {text} of lines) {
+      assert.ok(text.length <= 176 && readingText(text).length > 0 && readingText(text).length <= 320,id+' '+text)
       assert.doesNotMatch(text,/\[|\]|<[^>]+>/,id)
     }
   }
@@ -101,4 +88,13 @@ test('each recorded script matches the page exactly, with ordered seek points an
   }
   assert.equal(recordingFor('toString',[]),undefined)
   assert.equal(recordingTime('toString'),undefined)
+})
+
+test('a cue sheet must match the entire visible page and have ordered timings', () => {
+  const lines = phrases(['A long road. A quiet door.'])
+  const good = {duration: 4, cues: [{text:lines[0].text,at:0},{text:lines[1].text,at:2}]}
+  assert.ok(matchesPage(good,lines))
+  assert.ok(!matchesPage({...good,duration:2},lines))
+  assert.ok(!matchesPage({...good,cues:good.cues.map(c=>({...c,at:0}))},lines))
+  assert.ok(!matchesPage(good,phrases(['A long road. A new door.'])))
 })

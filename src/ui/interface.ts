@@ -485,6 +485,7 @@ export class Interface {
       case 'refine':content=refinePanel(this.draft!,this.busy,this.exporting,this.world,this.before,this.storedVersion,this.shots,this.shot,this.previewSince,this.buildingPass);break
     }
     this.panel.innerHTML=content
+    if(v==='place')this.reader.preparePlace(this.panel)
     this.panel.scrollTop=before
     if(v==='refine'&&this.exporting)this.panel.querySelector('details')?.setAttribute('open','')
     qButton(action('earth'),v==='earth')

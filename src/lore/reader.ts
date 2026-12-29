@@ -1,8 +1,9 @@
 import { articleReading, chapterReading, familyReading } from './spoken'
 import './reader.css'
 import { icon,escapeHTML as esc } from '../ui/icons'
-import { readAloud, stopReading } from '../guide/read'
-import { recordingTime } from '../audio/narrator'
+import { prepareReading, readAloud, stopReading } from '../guide/read'
+import { phrases, recordingFor, recordingTime } from '../audio/narrator'
+import { findRecording, labelRecording } from '../guide/recordings'
 import { articles, books, byShelf, count, entries, initial, library, lookup, searchCaption, shelves, type Shelf } from './library'
 import { chaptersMatching, sources } from './books'
 import { kin } from './kinship'
@@ -111,6 +112,7 @@ export class LoreReader {
         this.writeUrl(false)
         const result=this.el('.lr-kin-result')
         result.innerHTML=kinPath(this.active.id.slice(7),dest.value)
+        this.prepareAudio()
         if(dest.value)dest.scrollIntoView({block:'start'})
       }
     })
@@ -347,13 +349,7 @@ export class LoreReader {
       void this.copy(u.href,el)
       return
     }
-    if(action==='listen'){
-      const {id,relative}=this.active
-      const lines=a?articleReading(a,this.area)
-        :id.startsWith('family-')?familyReading(id.slice(7),relative,this.area)
-        :chapterReading(id.slice(8),this.area)
-      return readAloud(el as HTMLButtonElement,lines,t=>this.notice(t),relative?id+'.'+relative:id)
-    }
+    if(action==='listen')return readAloud(el as HTMLButtonElement,t=>this.notice(t))
     if(!a)return
     if(action==='mark'){
       if(this.saved.has(a.id))this.saved.delete(a.id)
@@ -382,6 +378,42 @@ export class LoreReader {
       this.notice('Select and copy this address')
     }
   }
+  preparePlace(panel: HTMLElement) {
+    const play=panel.querySelector<HTMLButtonElement>('[data-read-lore]')
+    const article=articles.get(play?.dataset.readLore??'')
+    if(!play||!article)return
+    void Promise.resolve(findRecording(article.id,phrases(articleReading(article)))).then(track=>{
+      if(!track){
+        play.innerHTML=icon('BookOpen',18)+' Text only'
+        play.title='No recording for this page'
+        play.setAttribute('aria-label',play.title)
+        play.setAttribute('aria-disabled','true')
+        play.removeAttribute('data-read-lore')
+      }
+    })
+  }
+  private prepareAudio(){
+    const button=this.area.querySelector<HTMLButtonElement>('[data-lr=listen]')
+    if(button){
+      const {id,relative}=this.active
+      const a=articles.get(id)
+      const lines=a?articleReading(a,this.area)
+        :id.startsWith('family-')?familyReading(id.slice(7),relative,this.area)
+        :chapterReading(id.slice(8),this.area)
+      prepareReading(button,lines,relative?id+'.'+relative:id)
+      return
+    }
+    // Resolve the same captions as the article. Text-only results remain
+    // fully browsable, and their status is visible before opening them.
+    const cards=this.area.querySelectorAll<HTMLElement>('.lr-grid .lr-card,.lr-directory .lr-event,.lr-book .lr-source')
+    for(const card of cards){
+      const id=card.dataset.lore!
+      const a=articles.get(id)
+      const lines=a?articleReading(a):chapterReading(id.slice(8))
+      const caption=card.querySelector('span')
+      if(caption)labelRecording(caption,id,lines)
+    }
+  }
   private render(focus=true){
     stopReading()
     this.el('output').hidden=true
@@ -406,6 +438,7 @@ export class LoreReader {
     else html=this.missing()
     document.title=this.title+' · Middle-earth'
     this.area.innerHTML=html
+    this.prepareAudio()
     const opened=this.active.expanded
     if(opened)this.area.querySelectorAll('details').forEach((d,i)=>d.open=opened.includes(i))
     else if(matchMedia('(min-width:711px)').matches){
@@ -464,7 +497,7 @@ export class LoreReader {
     const list=result.slice(0,limit)
     const chapters=id==='library'&&filter==='All'&&query.trim().length>=3?chaptersMatching(query):[]
     const features=!query&&!saved&&!time&&!letter&&filter==='All'
-    const intro=features?illustrations.filter(id=>articles.has(id)&&picture(id)).slice(0,4):[]
+    const intro=features?illustrations.filter(id=>articles.has(id)&&picture(id)&&recordingFor(id,phrases(articleReading(articles.get(id)!)))).slice(0,4):[]
     const tabs=['All',...shelves.filter(s=>byShelf(s).length)]
     return `<div class="lr-directory">
       <div class="lr-overline">Middle-earth · ${library.length.toLocaleString('en')} entries</div>
@@ -478,15 +511,15 @@ export class LoreReader {
       ${intro.length?`<div class="lr-voice-title">${icon('Volume2',16)} Listen with the Archivist</div>
       <div class="lr-covers">${intro.map(id=>{
         const e=articles.get(id)!
-        const duration=recordingTime(id)
-        const play=`Listen to ${esc(e.name)} · ${duration?'Recorded reading, '+duration:'Device voice'}`
+        const duration=recordingTime(id)!
+        const play=`Listen to ${esc(e.name)} · Recorded reading, ${duration}`
         return `<div><button data-lore="${id}"><img alt="" src="${picture(id)}"><span>${esc(e.name)}</span></button>
-          <button data-read-lore="${id}" class="lr-cover-play" title="${play}" aria-label="${play}">${icon('Play',13)}${duration??'Listen'}</button></div>`
+          <button data-read-lore="${id}" class="lr-cover-play" title="${play}" aria-label="${play}">${icon('Play',13)}${duration}</button></div>`
       }).join('')}</div>`:''}
       ${saved||id==='timeline'?'':`<div class="lr-tabs" role="group" aria-label="Type of entry">${tabs.map(s=>`<button data-lr="filter" data-filter="${s}" aria-pressed="${filter===s}">${s==='All'?'':icon(symbol[s as Shelf],15)}${s}</button>`).join('')}</div>`}
       ${time?`<div class="lr-ages" role="group" aria-label="Period">${ages.map(([code,name])=>`<button class="lr-chip" data-lr="period" data-period="${code}" aria-pressed="${period===code}">${name}</button>`).join('')}</div>
         ${!period||['0','1'].includes(period)?'<p class="lr-dating">Early events are in narrative order. The first sunrise separates the two earliest sections of the timeline.</p>':''}`:''}
-      <div class="lr-tally">${browse}<span role="status">${saved&&!result.length?'Select Save on a reading to keep it here.':count(result.length,time?'event':'reading')+(query?' matching “'+esc(query)+'”':'')}</span>
+      <div class="lr-tally">${browse}<span role="status">${saved&&!result.length?'Select Save on a reading to keep it here.':count(result.length,time?'event':'result')+(query?' matching “'+esc(query)+'”':'')}</span>
         ${!saved&&!features?' <button data-lr="copy">'+icon('Share2',15)+' Copy link</button>':''}</div>
       ${chapters.length?`<button class="lr-chip lr-match" data-lore="${chapters.length===1?'chapter-'+chapters[0].key:'books'}" data-lore-query="${chapters.length===1?'':esc(query)}">${icon('BookOpen',16)}${chapters.length===1?esc(chapters[0].title):chapters.length+' matches in the books'}${icon('ChevronRight',16)}</button>`:''}
       ${time?list.map((e,i)=>`${i&&e.when![0]===list[i-1].when![0]?'':'<h3>'+periods.find(([p])=>p===e.when![0])?.[1]+'</h3>'}${timeRow(e,this.links)}`).join(''):'<div class="lr-grid">'+list.map(e=>card(e,query?searchCaption(e,query):undefined)).join('')+'</div>'}

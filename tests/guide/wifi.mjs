@@ -141,15 +141,10 @@ try {
     assert.equal(await el('[data-cue]').count(), titles.length)
     await tap('[data-song=close]')
     await tap('.welcome .listen')
-    const local = (await (await request('api/narration')).json()).kokoro
-    if (local) {
-      await page.waitForFunction(() => document.querySelector('.voice-source')?.textContent === 'Kokoro')
-      await page.waitForFunction(() => window.speechSignal?.() > .005 && window.signal() < .000001)
-      assert.ok(requests.some(path=>path.startsWith('/api/narration/welcome/0-')))
-    } else {
-      await page.waitForFunction(() => window.narration?.currentTime > 0)
-      assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome\.m4a$/)
-    }
+    await page.waitForFunction(() => window.narration?.currentTime > 0)
+    assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome\.m4a$/)
+    assert.equal(await el('.voice-source').textContent(), 'Recorded')
+    assert.deepEqual(await page.evaluate(() => window.spoken), [])
     await tap('.narrator [data-voice=next]')
     assert.match(await el('.narrator-line').textContent(), /Tolkien/)
     assert.match(await el('#guide-music').getAttribute('title'), /Reading aloud/)

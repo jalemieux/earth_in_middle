@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "node tools/serve.mjs --dev",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && node tools/narrator/prepare.mjs --refresh && vite build",
     "start": "node tools/serve.mjs",
     "prepare:roads": "uv run tools/align_roads.py",
     "prepare:earth": "uv run tools/boundaries.py",
@@ -26,7 +26,7 @@
     "test:terrain": "tsx tests/terrain.verify.ts",
     "soundtrack": "node tools/soundtrack.mjs",
     "narrator:install": "node tools/narrator/install.mjs",
-    "narrator:warm": "tsx tools/narrator/warm.ts",
+    "narrator:prepare": "node tools/narrator/prepare.mjs",
     "narrator:record": "tsx tools/narrator/scripts.ts",
     "test:kokoro": "node tests/kokoro.browser.mjs",
     "test:music": "node tests/music.browser.mjs",

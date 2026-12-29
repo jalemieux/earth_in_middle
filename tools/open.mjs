@@ -46,7 +46,7 @@ async function open(){
     if(!ready())throw Error('Missing terrain files. Please check the terrain build log.')
   }
   const built=existsSync('dist/index.html')?statSync('dist/index.html').mtimeMs:0
-  if(!built||!existsSync('dist/characters.html')||['index.html','characters.html','vite.config.ts','data','public','src','package-lock.json'].some(p=>stale(p,built)))
+  if(!built||!existsSync('dist/characters.html')||['index.html','characters.html','vite.config.ts','data','public','src','tools/narrator','package-lock.json'].some(p=>stale(p,built)))
     run(npm,'run','build')
   if(!await running()){
     const log=openSync('.cache/production.log','a')

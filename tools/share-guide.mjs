@@ -78,6 +78,7 @@ async function start() {
   mkdirSync(directory, { recursive: true })
   mkdirSync('exports', { recursive: true })
   if (!existsSync('node_modules/vite/package.json')) run('npm', 'ci')
+  run(process.execPath, 'tools/narrator/prepare.mjs', '--refresh')
   prepareViewer()
   const temp = directory + '/new-' + process.pid + '.png'
   try {

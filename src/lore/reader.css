@@ -270,3 +270,12 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #interface .search-field:has(input[aria-expanded=true]) #open-lore{display:none}
 #interface .search-field kbd{display:none}
 @media (max-width:1000px) and (min-width:761px){#open-lore span{display:none}}
+
+#lore-reader .lr-directory .lr-audio {
+  display: block;
+  min-height: 16px;
+  margin-top: 4px;
+  color: #afbbb4;
+  font: 455 12px/1.4 Inter,sans-serif;
+}
+#lore-reader .lr-directory .lr-audio[data-available=true] {color:var(--gilt);font-weight:600}

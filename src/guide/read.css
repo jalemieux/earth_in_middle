@@ -113,3 +113,10 @@ html.narrating-guide {scroll-padding-bottom: 128px}
   .narrator {grid-template-columns: 1fr; grid-template-rows: 40px 17px; padding-block: 5px}
   .narrator-buttons {grid-row: 1; margin: auto}
 }
+
+.listen[aria-disabled=true],#lore-reader button[data-lr=listen][aria-disabled=true] {
+  cursor: help;
+  background: transparent;
+  color: #c7cdc5;
+  border-color: #a4afa65e;
+}

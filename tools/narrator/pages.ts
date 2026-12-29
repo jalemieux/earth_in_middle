@@ -1,18 +1,37 @@
+import { profileReading } from '../../src/guide/profileReading'
 import { profiles } from '../../src/guide/profiles'
 import { compare, scenes, twists } from '../../src/guide/comparisons'
-import { articles } from '../../src/lore/library'
-import { articleReading, chapterReading, familyReading, storyReading } from '../../src/lore/spoken'
-import { kin, pathsFrom } from '../../src/lore/kinship'
-import { getPlace } from '../../src/world/catalog'
-import { routeIndex } from '../../src/world/routes'
+import { articles, library } from '../../src/lore/library'
+import { articleReading, chapterReading, familyReading } from '../../src/lore/spoken'
+import { familyList, kin, pathsFrom } from '../../src/lore/kinship'
+import { locations } from '../../src/world/catalog'
+import { routes, routeIndex } from '../../src/world/routes'
 import { phrases, type Passage } from '../../src/audio/narrator'
+import { sources } from '../../src/lore/books'
 import { welcomeCopy } from '../../src/guide/welcomeCopy'
-export { lineRevision, readingText } from '../../src/audio/narrator'
+export { readingText } from '../../src/audio/narrator'
 
 const people = new Map(profiles.map(p=>[p.id,p]))
 
-// Resolve only pages that can actually be read. The browser submits IDs and
-// line numbers. Neither private text nor an arbitrary speech API is exposed.
+// Enumerate every reader state up front, including the reverse direction of
+// a family connection or matchup. Shared sentences are recorded only once.
+export function* readingIds() {
+  yield 'welcome'
+  yield 'welcome-offline'
+  for (const p of profiles) yield 'guide-' + p.id
+  for (const a of library) yield a.id
+  for (const key of sources.keys()) yield 'chapter-' + key
+  for (const p of locations) yield 'visit-' + p.id
+  for (const r of routes) for (const i of r.stops.keys()) yield 'stop-' + r.id + '.' + i
+  for (const l of profiles) for (const r of profiles) if (l !== r) {
+    for (const s of scenes) yield 'compare-' + l.id + '.' + r.id + '.' + s.id
+  }
+  for (const a of familyList()) {
+    yield 'family-' + a.id
+    for (const other of pathsFrom(a.id).keys()) yield 'family-' + a.id + '.' + other
+  }
+}
+
 export function passages(id: string): (Passage | string)[] {
   const a = articles.get(id)
   if (a) return articleReading(a)
@@ -29,15 +48,7 @@ export function passages(id: string): (Passage | string)[] {
   }
   if (id.startsWith('guide-')) {
     const p = people.get(id.slice(6))
-    if (!p) return []
-    return [
-      p.heading + '. ' + p.kind + '.', p.story, 'Powers and skills.',
-      ...p.powers.flatMap(([, title, detail]) => [title, detail]),
-      'The full story', ...storyReading(articles.get(p.id)!), 'Open in Lore',
-      'A weak spot', p.snag, 'Did you know?', p.secret,
-      getPlace(p.place).name, p.landmark, 'Friends and foes.',
-      ...p.links.flatMap(([who, note]) => [people.get(who)!.name, note]),
-    ]
+    return p ? profileReading(p) : []
   }
   if (id.startsWith('compare-')) {
     const [one, two, kind, ...rest] = id.slice(8).split('.')
