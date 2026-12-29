@@ -101,9 +101,16 @@ export class Interface {
     this.modeChanged(nav.state.mode)
     if(!sharedAtlas)fetch('/api/status').then(r=>r.json()).then(r=>this.ai=!!r.ai).catch(()=>{})
     this.loadHash()
+    const reading=window.navigation?.activation?.from
+    if(reading?.getState()?.visitingBagEnd&&location.hash==='#place=bag-end&mode=inside'&&nav.state.mode==='walk'){
+      const resume=$('#resume-reading')
+      resume.hidden=false
+      resume.onclick=()=>window.navigation.traverseTo(reading.key)
+    }
     window.addEventListener('hashchange',()=>this.loadHash())
   }
   private loadHash(){
+    $('#resume-reading').hidden=true
     this.directions.cancelPending()
     const query=new URLSearchParams(location.hash.slice(1))
     if(query.has('preview')){
@@ -285,6 +292,7 @@ export class Interface {
     }
   }
   private modeChanged(mode:Mode) {
+    $('#resume-reading').hidden=true
     for (const m of ['map','fly','walk']) qButton(action(m),m===mode)
     $('#atlas').dataset.mode=mode
     $('#crosshair').hidden=mode==='map'
