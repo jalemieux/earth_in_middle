@@ -67,6 +67,12 @@ async function check(browser,offline){
       await page.evaluate(()=>document.fonts.ready)
       assert.ok(await pick('.lr-scroll').evaluate(el=>Math.abs(el.scrollTop-100)<12))
       assert.equal(await pick('.lr-record').evaluate(el=>el.open),false)
+      await click('a[href*="mode=inside"]')
+      const resume=page.getByRole('button',{name:'Resume reading Bag End'})
+      await resume.click({timeout:60000})
+      await title('Bag End')
+      assert.ok(await pick('.lr-scroll').evaluate(el=>Math.abs(el.scrollTop-100)<12))
+      assert.equal(await pick('.lr-record').evaluate(el=>el.open),false)
       await close()
       assert.equal(page.url(),origin+'characters.html')
 
@@ -78,6 +84,9 @@ async function check(browser,offline){
       assert.equal(await pick('.lr-scroll').evaluate(el=>el.scrollTop),0)
       await close()
 
+      await page.goto(origin+'#place=bag-end&mode=inside')
+      await page.locator('#atlas[data-mode=walk]').waitFor({timeout:60000})
+      assert.equal(await resume.count(),0)
       await page.goto(origin+'#place=rivendell')
       const panel=page.locator('#panel .lr-panel-link')
       await panel.click()

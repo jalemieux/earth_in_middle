@@ -226,6 +226,9 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   #lore-reader .lr-story>*{order:2}
   #lore-reader .lr-story>section{order:5}
   #lore-reader .lr-rail :is(.lr-travel,.lr-itinerary,.lr-local,.lr-map:not(:first-child)){order:3;margin-top:12px}
+  /* Keep the room visit beside the opening passage on narrow screens. */
+  #lore-reader .lr-article:has(a[href$="#place=bag-end&mode=inside"]) :is(.lr-record,.lr-lead){order:1}
+  #lore-reader .lr-rail a.lr-travel[href$="#place=bag-end&mode=inside"]{order:2}
   #lore-reader .lr-bonds,#lore-reader .lr-passages{order:4;width:100%}
   #lore-reader .lr-rail .lr-bonds{margin-top:22px}
   #lore-reader .lr-overline{font-size:10px}

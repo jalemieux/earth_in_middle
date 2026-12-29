@@ -129,6 +129,10 @@ export class LoreReader {
           this.remember()
           const {id,offset,expanded,stopsScroll}=this.active
           history.replaceState({...history.state,lorePosition:{id,offset,expanded,stopsScroll}},'')
+          // Only this tab's visit gets a return address. Keep shared links unchanged.
+          if(id==='bag-end'&&travel.hash==='#place=bag-end&mode=inside'&&window.navigation?.currentEntry){
+            window.navigation.updateCurrentEntry({state:{visitingBagEnd:true}})
+          }
         }
         return
       }
@@ -187,6 +191,10 @@ export class LoreReader {
       if(idFromHash())this.restore()
     },true)
     window.addEventListener('pagehide',stopReading)
+    // Returning to the guide ends the visit, even after a back/forward cache restore.
+    window.addEventListener('pageshow',()=>{
+      if(window.navigation?.currentEntry?.getState()?.visitingBagEnd)window.navigation.updateCurrentEntry({state:null})
+    })
     window.addEventListener('storage',e=>{
       if(e.key!==key&&e.key!==null)return
       this.saved=loads()
