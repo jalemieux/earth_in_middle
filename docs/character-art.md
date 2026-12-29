@@ -186,6 +186,16 @@ MIDDLE panorama: a huge gray boulder blocks a medieval arched gateway in the mas
 BOTTOM panorama: a magical firework display of twinkling golden and pale blue stars over the cozy grassy hills at night of Hobbiton. Most of the fireworks in the center of the sky. Warm little windows and round doored hobbit-holes in the mounds of earth. A few trees in silhouette. Rich midnight blues and gold.
 ```
 
+## Bag End, inside the gate
+
+[Bag End](../public/guide/places/bag-end.webp) brings the viewer through the gate in [A Walk Home to Hobbiton](#welcome-landscape). The geraniums, brick arch and bean poles connect the two paintings. The same close view appears on Bilbo’s itinerary, Bilbo’s and Frodo’s profiles, lore thumbnails and the cover of *Morning by the Hearth*. The centred brass knob stays visible even when the narrowest phone frame trims both edges of the door.
+
+The built-in OpenAI image generation tool used the original Welcome PNG as its sole reference. It produced one opaque 1902 × 827 PNG in a single pass. Sharp resized it to 760 × 331 and encoded it as WebP at quality 84 and effort 6.
+
+```text
+Paint a new full-bleed horizontal book illustration in exactly the attached painting's ink and watercolour hand, aspect 2.30:1, wide. We have walked through the gate to the doorstep of Bag End, the same green door seen on the right of the reference. Close frontal view from just inside the garden, at hobbit eye level. The doorway is the clear focus, its shiny brass knob located EXACTLY at centre of the whole image, 50% across and 50% down. Perfectly circular bottle green vertical plank door with tiny nail heads and subtle woodgrain, a simple dark wood jamb, single ring of radial weathered burnt sienna bricks set in old cream plaster, overhanging turf on top with a few exposed timber ends. Door diameter about 55% of canvas HEIGHT, no more, to preserve full circle in tight mobile and desktop crops. The twin small round mullioned windows with red geraniums in terracotta pots on brick sills flank the door. Keep the reference details: slender runner bean poles left, two willow baskets left of the threshold, a wooden water butt on the right and tall pale pink hollyhocks at right, sage cabbages. New discoveries: one basket holds freshly picked scarlet apples with a leaf, a little russet robin perched on the rim of the barrel. A worn shallow step and irregular pale flagstones lead out of frame to us between twisting low white garden flowers. Asymmetric natural growth, warm September afternoon. Fine broken dark umber nib lines with hand hatching, clean transparent washes on warm ivory rag paper, restrained moss, straw, sage and ochre, small bright accents. Preserve quiet broad shapes and legibility at thumbnail size. Only the house and kitchen garden fill the frame. No vista, no gate obscuring doorway, no figures, no letters or marks on door, no signs, no text, no borders, no graphic elements or digital shine.
+```
+
 ## Landscape postcards
 
 Each sheet has three rows of two pictures, listed in reading order.
@@ -196,7 +206,9 @@ Use case: illustration-story. Paint a single sheet of SIX landscape postcards of
 
 ### Landscape plate 1
 
-[bag-end.webp](../public/guide/places/bag-end.webp) · [elvenkings-halls.webp](../public/guide/places/elvenkings-halls.webp) · [rivendell.webp](../public/guide/places/rivendell.webp) · [erebor.webp](../public/guide/places/erebor.webp) · [edoras.webp](../public/guide/places/edoras.webp) · [goblin-town.webp](../public/guide/places/goblin-town.webp)
+The original Bag End panel at top left has been replaced by [Bag End, inside the gate](#bag-end-inside-the-gate). The other five panels are still in use.
+
+[elvenkings-halls.webp](../public/guide/places/elvenkings-halls.webp) · [rivendell.webp](../public/guide/places/rivendell.webp) · [erebor.webp](../public/guide/places/erebor.webp) · [edoras.webp](../public/guide/places/edoras.webp) · [goblin-town.webp](../public/guide/places/goblin-town.webp)
 
 ```text
 Row 1 left: Bag End. Very inviting close face-on view of the circular forest green round front door set into the grass of a bright green English hill, round brass knob in the exact middle of door, two round lattice windows, brick path, flowers, little gate, morning sun. 
