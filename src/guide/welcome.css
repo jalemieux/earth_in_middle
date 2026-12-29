@@ -16,12 +16,12 @@
 .welcome h1 span { display: block; margin-top: 3px; font-size: clamp(4.3rem, 6.85vw, 7rem); letter-spacing: -.04em; white-space: nowrap }
 .welcome-copy p { max-width: 30em; color: #fff7e6; font-size: clamp(1.02rem, 1.3vw, 1.19rem); line-height: 1.55 }
 .welcome-copy em { color: #ffe1a0; font-style: normal; font-weight: 550 }
-.welcome-copy .actions { margin-top: 25px; text-shadow: none }
+.welcome-copy .actions { flex-wrap: wrap; margin-top: 25px; text-shadow: none }
 .welcome-overline { display: flex; align-items: center; gap: 5px; margin-block: -8px }
 .welcome-overline .kicker i { width: clamp(36px, 4.2vw, 74px) }
 .welcome .listen { color: var(--ivory); background: #0c1b1ea6; min-height: 44px; padding-inline: 12px; border-radius: 9px; gap: 7px; font-size: .89rem }
-.welcome .open-atlas { background: #0c1d20eb; border-color: #f1cc82bc; color: var(--highlight) }
-.welcome .open-atlas:hover { background: #203d39; border-color: var(--highlight) }
+.welcome-copy .outline { background: #0c1d20eb; border-color: #f1cc82bc; color: var(--highlight) }
+.welcome-copy .outline:hover { background: #203d39; border-color: var(--highlight) }
 .welcome .listen:hover, .welcome .listen[aria-pressed=true] { color: var(--highlight); background: #283633; border-color: var(--gold) }
 .beginnings { padding: clamp(24px, 2vw, 35px) 0 42px }
 .paths-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; align-items: center; margin-bottom: 19px }

@@ -52,6 +52,7 @@ try {
   await visit('')
   assert.match(await el('h1').textContent(), /Welcome to Middle-earth/)
   assert.equal(await el('.open-atlas').getAttribute('href'), '/')
+  assert.equal(await page.getByRole('link', { name: 'Enter Bag End' }).getAttribute('href'), '/#place=hobbiton&mode=inside')
   assert.equal(await el('.atlas-link').getAttribute('href'), '/')
   assert.equal(await el('.paths a').count(), 3)
   await click('listen')

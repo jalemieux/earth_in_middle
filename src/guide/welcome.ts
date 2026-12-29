@@ -71,6 +71,7 @@ export function welcomePage() {
           <div class="actions">
             <a class="gold" href="#characters" data-read><span><span class="explore-verb">Explore </span>${profiles.length} characters</span> ${icon('ArrowRight', 19)}</a>
             <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${hasFullAtlas ? 'Open 3D Atlas' : 'Open atlas'}</a>
+            ${hasFullAtlas ? `<a class="outline" href="${fullAtlasLink('place=hobbiton&mode=inside')}">${icon('KeyRound', 19)} Enter Bag End</a>` : ''}
           </div>
         </div>
         ${wifi ? joinCode(art('/join.png'), new URL(location.href)) : ''}
