@@ -575,6 +575,7 @@
   },
   {
     "id": "orcs",
+    "illustrationAlt": "An Orc holds a torch while miners dig and smiths hammer a glowing blade in Goblin-town.",
     "name": "Orcs",
     "gateway": "Orcs",
     "aliases": ["Goblins", "Orc", "Yrch", "Snaga"],
