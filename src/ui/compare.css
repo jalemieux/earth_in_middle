@@ -84,14 +84,12 @@
   #earth-results{max-height:23vh}
 }
 @media(max-height:610px){
-  #scale-tools{top:auto;bottom:12px}
   #scale-tools>button:first-child{width:var(--control);padding:0}
   #scale-tools span{display:none}
   #panel[data-type=earth]{max-height:none}
 }
-@media(max-width:740px) and (max-height:610px) {
-  #scale-tools{right:calc(var(--edge) + 48px)}
-  #interface .search-wrap{margin-left:0;max-width:44vw}
+@media(min-width:741px) and (max-height:610px){
+  #scale-tools{bottom:12px}
 }
 .earth-sliders input[type=range]{width:auto;accent-color:var(--earth);margin-block:0;height:14px;min-width:0}
 .earth-sliders label:first-child input[type=range]{margin-left:21px}

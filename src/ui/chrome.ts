@@ -86,7 +86,7 @@ export const chrome = `
       ${icon('BookOpen',20)}<span>Explore</span>${icon('ChevronUp',15)}
     </button>
     <button class="glass" id="book-toggle" data-action="books" aria-label="Book routes" title="Book routes (J)">
-      ${icon('Route',19)}<span>Book routes</span><b hidden></b>
+      ${icon('BookBookmark',19)}<span>Book routes</span><b hidden></b>
     </button>
     <nav id="modes" class="glass" aria-label="Travel mode">
       ${button('map','Map','Map mode','Map')}

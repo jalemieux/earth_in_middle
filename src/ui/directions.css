@@ -91,7 +91,7 @@
   #planned-route button{height:34px;gap:8px;font-size:12px}
   #planned-route b{font-size:11px}
 }
-@media(max-height:610px){#planned-route{top:65px}}
+@media(min-width:741px) and (max-height:610px){#planned-route{top:65px}}
 .dir-walk{display:flex;gap:12px;align-items:center;justify-content:space-between}
 .dir-walk button{font-size:12px;color:var(--sky);padding:7px 0 7px 5px;gap:6px;flex-shrink:0}
 .dir-walk button:hover{color:var(--gold)}
