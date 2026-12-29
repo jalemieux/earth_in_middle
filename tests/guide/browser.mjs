@@ -1,4 +1,5 @@
 import { spawn } from 'node:child_process'
+import { checkWelcomeLore } from './welcome.mjs'
 import { once } from 'node:events'
 import { mkdir } from 'node:fs/promises'
 import assert from 'node:assert/strict'
@@ -53,12 +54,12 @@ try {
   assert.match(await el('h1').textContent(), /Welcome to Middle-earth/)
   assert.equal(await el('.open-atlas').getAttribute('href'), '/')
   assert.equal(await page.getByRole('link', { name: 'Plan your own journey' }).getAttribute('href'), '/#directions')
-  assert.equal(await page.getByRole('link', { name: 'Enter Bag End' }).getAttribute('href'), '/#place=hobbiton&mode=inside')
+  await checkWelcomeLore(page, '/')
   assert.equal(await el('.atlas-link').getAttribute('href'), '/')
   assert.equal(await el('.paths a').count(), 3)
   await click('listen')
   await page.waitForFunction(() => window.narration?.currentTime > 0)
-  assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome\.m4a$/)
+  assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome-offline\.m4a$/)
   await el('.narrator [data-voice=next]').click()
   assert.match(await el('.narrator-line').textContent(), /Tolkien/)
   await el('.paths a').first().click()
@@ -66,7 +67,7 @@ try {
   assert.ok(await page.evaluate(() => window.narration.paused && !window.narration.getAttribute('src')))
   assert.equal(await page.evaluate(() => window.phrases.length), 0)
   await el('.back').click()
-  await el('.welcome .gold').click()
+  await el('.welcome a.gold').click()
   const links = await el('.card a').evaluateAll(items => items.map(a => a.hash))
   assert.equal(links.length, 36)
   assert.equal(new Set(links).size, links.length)
@@ -208,7 +209,7 @@ try {
   await click('discover')
   await el('.character-guide').click()
   await el('.welcome').waitFor()
-  await el('.welcome .gold').click()
+  await el('.welcome a.gold').click()
   await el('.spotlight').waitFor()
   assert.deepEqual(errors, [])
   console.log('Verified Bag End, Bilbo’s route and the atlas Explore link. No browser errors.')
