@@ -91,7 +91,7 @@ export function results(pool: Profile[], filters: Filters, favorites: Set<string
       <span>${esc(a.name)}<small>${esc(a.kind)}</small></span>${icon('ChevronRight', 17)}</button>`).join('')}</div>
     ${more.length > 9 ? `<button class="outline" data-lore="library" data-lore-shelf="Characters" data-lore-query="${esc(filters.query)}">See all matches ${icon('ArrowRight', 16)}</button>` : ''}
   </div>` : ''
-  return `<span class="sr-only" role="status">${label}</span>` + (people.length ? `<div class="portraits">
+  return `<span class="sr-only" role="status">${label}</span>` + (people.length ? `<div class="portraits${!choosing && filters.query.trim() ? ' matches' : ''}">
     ${people.map((p, i) => {
       const content = `${portrait(p, i < 6)}<span class="name">${p.name}<small>${p.kind}</small></span>`
       return choosing
