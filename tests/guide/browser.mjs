@@ -79,6 +79,21 @@ try {
   assert.equal(await el('.card').count(), 9)
   await click('filter:0')
   const search = el('main input')
+  for (const [width, height] of [[1280, 800], [390, 800], [390, 400]]) {
+    await page.setViewportSize({ width, height })
+    for (const [query, id] of [['Gan', 'gandalf'], ['Lego', 'legolas']]) {
+      await search.fill(query)
+      const result = el('.card a[href="#character=' + id + '"]')
+      assert.ok(await result.locator('.name').evaluate(name => name.getBoundingClientRect().bottom <= innerHeight))
+      assert.ok(await search.evaluate(input => input === document.activeElement && input.getBoundingClientRect().top >= document.querySelector('#header').getBoundingClientRect().bottom))
+      await result.click()
+      await el('.bio').waitFor()
+      assert.equal(new URL(page.url()).hash, '#character=' + id)
+      await el('nav [href="#characters"]').click()
+      await click('clear')
+    }
+  }
+  await page.setViewportSize({ width: 1366, height: 840 })
   await search.fill('Eowyn')
   assert.equal(await el('.card').count(), 1)
   await click('favorite:eowyn')

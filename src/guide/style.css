@@ -208,6 +208,11 @@ html { scroll-padding-top: 83px }
   display: block; margin-top: 4px; color: var(--gold); font: 580 .75rem/1.25 Inter, sans-serif;
   letter-spacing: .115em; text-transform: uppercase;
 }
+.portraits.matches { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)) }
+.matches .portrait { display: flex; align-items: center; gap: 12px; aspect-ratio: auto; padding-right: 56px; min-height: 68px }
+.matches .portrait img { position: static; width: 54px; height: auto; z-index: auto }
+.matches .portrait::before { content: none }
+.matches .name { position: static; text-align: left; font-size: 1.3rem; overflow-wrap: anywhere }
 .heart {
   position: absolute; right: 10px; top: 10px; border-radius: 50%;
   width: 36px; height: 36px; color: #fff7e6;
