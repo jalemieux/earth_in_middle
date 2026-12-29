@@ -89,3 +89,6 @@ button.glass:hover{border-color:rgba(236,208,151,.52)}
 #crosshair{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:7px;height:7px;border:1px solid #eee6ce;border-radius:50%;box-shadow:0 1px 4px #0007}
 #dialog{width:485px;max-width:calc(100% - 32px);max-height:85%;overflow:auto;color:inherit;padding:0}
 #dialog::backdrop{background:#09151677;backdrop-filter:blur(4px)}
+
+#resume-reading{position:absolute;top:calc(100% + 9px);left:50%;translate:-50%;white-space:nowrap;min-height:44px;padding:0 16px;color:var(--gold)}
+.search-wrap:has(#results:not([hidden])) #resume-reading,#interface:has(#panel:not([hidden])) #resume-reading{display:none}

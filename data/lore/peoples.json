@@ -338,10 +338,28 @@
     "aliases": ["People of Beorn"],
     "kind": "Northmen of the Anduin",
     "text": [
-      {"sources": ["H18", "II1"], "body": "After the Battle of Five Armies, people settled round [beorn] and he became a chief. A capacity for changing shape survived in parts of his family. Bilbo’s account distinguishes the sometimes dangerous descendants from those who were strong protectors of the district."},
-      {"sources": ["II1", "BW"], "heading": "The price of a safe road", "body": "Under [grimbeorn] they guard the High Pass and the ford. The Dwarves dislike the tolls and depend on the service. After the war Beornings and Woodmen receive the central part of the restored forest."}
+      {"sources": ["H18", "II1"], "body": "The Beornings were people of the Anduin valley who gathered around [beorn]. In his son’s day, travellers depended on them to get across a great river and over the Misty Mountains."},
+      {"sources": ["H18"], "heading": "A bear on the battlefield", "body": "At the [battle-five-armies/Battle of Five Armies], a huge bear broke through the fighting. He lifted the wounded [thorin/Thorin] and carried him clear. Then he came back and killed [bolg/Bolg], the leader of the goblins. The bear was Beorn."},
+      {"sources": ["H18"], "heading": "Who could change shape?", "body": "On his way home, Bilbo spent the winter at [beorns-hall/Beorn’s house]. People gathered around Beorn. He became their chief and ruled the country between the mountains and the forest. The story says that men in his family could become bears for generations. It leaves open whether anyone outside that family could do it."},
+      {"sources": ["II1"], "heading": "The price of a safe road", "body": "Imagine taking goods from [dale/Dale] to [rivendell/Rivendell]. First you need a shallow place to cross the Anduin. Then you need a way over the mountains. Beorn’s son [grimbeorn/Grimbeorn the Old] led the people who kept both crossings open, the Ford of [the-carrock/Carrock] and the [high-pass/High Pass]."},
+      {"sources": ["II1"], "body": "When [gloin/Glóin] met Frodo at Rivendell, he grumbled about the tolls the Beornings charged. Yet he thought the road would have become impassable without them. Even Orcs and wolves kept out of their country."},
+      {"sources": ["II8"], "heading": "A taste of home on the road", "body": "Glóin’s son [gimli/Gimli] remembered the Beornings for their baking. When the Elves gave him [lembas/waybread], he paid it the highest compliment he could think of. It tasted even better than the Beornings’ honey-cakes. He wished they were more willing to share those cakes with travellers."},
+      {"sources": ["BW"], "heading": "A share of the forest", "body": "After the War of the Ring, [thranduil/Thranduil] and [celeborn/Celeborn] met in [region-mirkwood/Mirkwood]. They gave the forest a new name, Eryn Lasgalen, the Wood of Greenleaves. Thranduil took the north and Celeborn the south. The Beornings and the [woodmen/Woodmen] shared the broad stretch between them. The people who had guarded the road west now had a home in the forest to the east."}
     ],
     "links": ["beorns-hall", "high-pass", "the-carrock", "region-mirkwood"]
+  },
+  {
+    "id": "woodmen",
+    "name": "Woodmen of Mirkwood",
+    "gateway": "Woodmen",
+    "aliases": ["Woodmen"],
+    "kind": "People of the forest",
+    "text": [
+      {"sources": ["BW"], "body": "When the War of the Ring ended, the Woodmen and the [beornings/Beornings] received a great stretch of [region-mirkwood/Mirkwood]. To find their land, look between the mountains inside the forest and the narrow waist of the wood farther south."},
+      {"sources": ["H6"], "heading": "Why the wolves waited for night", "body": "Years earlier, on Bilbo’s journey, [gandalf/Gandalf] heard the wolves making plans below his tree. Woodmen had come from the south to build homes along rivers and in wooded valleys. By day the wolves kept away. Even in the dark they feared a large group of armed woodmen. So they were waiting for [orcs/goblins] to help them attack the villages nearest the mountains that night."},
+      {"sources": ["H6", "BW"], "heading": "Who shared the forest?", "body": "The story leaves open whether those village families were among the Woodmen who later shared the forest. What we know is who their neighbours were. When [thranduil/Thranduil] and [celeborn/Celeborn] renamed Mirkwood the Wood of Greenleaves, Thranduil kept the north. Celeborn called his share in the south East Lórien. Between the two Elven realms lay the land of the Woodmen and the Beornings."}
+    ],
+    "links": ["beornings", "region-mirkwood"]
   },
   {
     "id": "dunlendings",
@@ -549,8 +567,12 @@
     "aliases": ["Goblins", "Orc", "Yrch", "Snaga"],
     "kind": "Peoples of the dark strongholds",
     "text": [
-      {"sources": ["H4", "III3", "F"], "body": "The [goblin-town/goblins] of [bilbo/Bilbo]’s adventure and the Orcs of the later war belong to the same broad people. Their groups have different speech, commanders and interests. Prisoners in Rohan can understand much of their captors’ argument because Orcs from distant strongholds have to use the Common Speech together."},
-      {"sources": ["IV10", "VI1"], "heading": "Inside the garrison", "body": "Two captains, [gorbag] and [shagrat], imagine life far from the scrutiny of their superiors and the threat of war. Give them the possessions of one captured hobbit to divide and the alliance collapses in a fight that destroys most of the garrison."},
+      {"sources": ["H4", "III3", "F"], "body": "The goblins in [bilbo/Bilbo]’s adventure are Orcs. Some live in mountain tunnels. Others march in armies. A group travelling together might speak several languages and take orders from rival masters."},
+      {"sources": ["H4"], "heading": "What lay behind the cave wall", "body": "Bilbo and the Dwarves took shelter from a storm. A crack opened in the cave and goblins dragged them down into [goblin-town/Goblin-town]. The goblins were skilled at digging tunnels and making weapons. One weapon they knew on sight was [orcrist/Orcrist]. When the [great-goblin/Great Goblin] saw that old enemy blade among the prisoners’ belongings, he flew into a rage."},
+      {"sources": ["III3", "F"], "heading": "An argument the prisoners could understand", "body": "When Orcs carried [merry/Merry] and [pippin/Pippin] across [region-rohan/Rohan], Pippin lay still and listened. He could follow much of the argument. The Orcs came from different tribes and had to use the Common Speech to understand one another."},
+      {"sources": ["III3"], "body": "[ugluk/Uglúk] and his [uruk-hai/Uruk-hai] meant to take the hobbits alive to [isengard/Isengard] for Saruman. [grishnakh/Grishnákh] served Mordor. He had orders against searching the prisoners. Yet when he got the hobbits to himself, he felt around for something hidden under their clothes."},
+      {"sources": ["IV10"], "heading": "A plan to escape the bosses", "body": "At [cirith-ungol/Cirith Ungol], [sam/Sam] overheard two Orc captains. [gorbag/Gorbag] suggested that he and [shagrat/Shagrat] could slip away with a few companions and live by plundering on their own. For a moment the two sounded like friends."},
+      {"sources": ["VI1"], "body": "By the time Sam reached the [tower-cirith-ungol/tower], the two companies had fought over Frodo’s belongings. Shagrat blamed Gorbag for trying to take Frodo’s precious mail shirt. The fighting left so few guards that Sam could make his way inside to look for Frodo."},
       {"sources": ["S3", "Letters153"], "heading": "The problem of origins", "body": "The published Silmarillion reports an Elvish belief that the first Orcs were made by corrupting captives. Tolkien continued to wrestle with the question of creatures that speak and choose, and with the limits of a tyrant’s ability to create life."}
     ],
     "links": ["great-goblin", "goblin-town", "uruk-hai", "gorbag", "shagrat"]
@@ -586,8 +608,12 @@
     "aliases": ["Stone-trolls", "Olog-hai", "Hill-trolls", "Cave-trolls"],
     "kind": "Creatures of stone and darkness",
     "text": [
-      {"sources": ["H2", "I12"], "body": "[three-trolls/Three argumentative trolls] with a taste for roast mutton turn to stone when [gandalf] keeps them talking until sunrise. Their hoard supplies weapons of extraordinary age. Many years later the hobbits meet them again, now quite safe to sit beside."},
-      {"sources": ["II5", "V10", "F"], "heading": "Different adversaries", "body": "A great foot through a door in [moria/Moria] is enough to make Frodo discover what his little blade can do. At the [black-gate/Black Gate] [pippin/Pippin] faces a hill-troll. The appendices distinguish a terrible later kind, the Olog-hai, able to endure daylight while Sauron directs them."}
+      {"sources": ["H2", "F"], "body": "Trolls are huge and strong, but they do not all share the same weakness. Daylight turned the three trolls Bilbo met to stone. Some trolls in [sauron/Sauron]’s service could fight in the sun."},
+      {"sources": ["H2"], "heading": "Three trolls and a fourth voice", "body": "At a fire in the [troll-clearing/Trollshaws], [three-trolls/William, Tom and Bert] had mutton for supper. Then they caught a company of Dwarves. As they argued over how to cook them, each new idea met a loud objection. The trolls knew one another’s voices. What they didn’t know was that [gandalf/Gandalf] could copy them."},
+      {"sources": ["H2", "H3", "I12"], "body": "The argument lasted until the sun rose. The trolls stood frozen in stone, and the prisoners went free. In the trolls’ cave the travellers found three blades. Gandalf took Glamdring, Thorin took Orcrist and [bilbo/Bilbo] took the small blade he would call [sting/Sting]. Years later, Frodo and his friends found the three stone figures still standing."},
+      {"sources": ["II5"], "heading": "What could pierce a troll’s hide?", "body": "In [moria/Moria], a troll forced an arm and a great bare foot through a doorway. [boromir/Boromir] struck the arm so hard that his sword flew out of his hand. The blade had glanced off. Frodo tried a different blow. He drove Sting into the foot, and the troll pulled it back."},
+      {"sources": ["V10"], "heading": "A hobbit at the Black Gate", "body": "During the [battle-morannon/battle] at the [black-gate/Black Gate], a hill-troll knocked [beregond/Beregond] down. When the troll bent over him, [pippin/Pippin] stabbed upwards. His sword pierced the troll’s hide, but the falling troll buried Pippin beneath it."},
+      {"sources": ["F"], "heading": "Why sunrise was no longer safe", "body": "Near the end of the Third Age a kind of troll called the Olog-hai appeared. They could endure daylight while Sauron’s will controlled them. Waiting for dawn, the trick that had saved Bilbo’s friends, would have been a dangerous plan against them."}
     ],
     "links": ["troll-clearing", "arador", "sting", "pippin"]
   },

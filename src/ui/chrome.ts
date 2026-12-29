@@ -38,6 +38,7 @@ export const chrome = `
         <button type="button" id="open-lore" data-lore="library" aria-label="Lore library" title="Lore library (O)">${icon('BookOpen',16)}<span>Lore</span></button>
         ${button('close-search','X','Clear search')}
       </div>
+      <button id="resume-reading" class="glass" hidden>${icon('BookOpen',17)} Resume reading Bag End</button>
       <div class="glass" id="results" role="listbox" hidden></div>
     </div>
     <nav class="top-actions">

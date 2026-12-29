@@ -19,6 +19,8 @@ Use a trusted home network. Other devices on the same subnet can also open the g
 
 To step inside from the guide, choose **Explore lore**, open **Bag End** and select **Enter Bag End**. To start on the map, tap **Open 3D Atlas** on Welcome. The **3D Atlas** shortcut at the top of the guide opens the same view. Search for **Bag End**, choose **Enter Bag End**, then use the arrows to walk around.
 
+If you entered from the Bag End story, choose **Resume reading Bag End** below search to return to your passage. Browser Back also returns to the story. A direct link to the room opens without a reading shortcut.
+
 To return to the illustrated Welcome page, use the top-left link on the map.
 
 - **Local atlas on the Mac** — choose **Explore the guide** for characters, places, lore and challenges.
