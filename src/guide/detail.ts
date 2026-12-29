@@ -81,6 +81,15 @@ export function characterPage(p: Profile, favorites: Set<string>, back: { href: 
   </section>`
 }
 
+const traitChapters: Record<string, [string, string]> = {
+  balrog: ['II5', 'Flaming sword, whip and leap'],
+  boromir: ['II3', 'Shield and strength in deep snow'],
+  legolas: ['II3', 'Bow and light feet'],
+  gimli: ['II3', 'Axe and armour'],
+  smaug: ['H12', 'Fire and sense of smell'],
+  bilbo: ['H12', 'Hiding and talking to Smaug'],
+}
+
 function subject(p: Profile, side: 'left' | 'right') {
   return `<div class="subject ${side}">
     <button class="change" data-action="change:${side}" aria-label="Change ${p.name}" aria-haspopup="dialog">
@@ -122,7 +131,7 @@ function relatedStories(pair: Pair) {
 
 export function comparisonPage(pair: Pair) {
   const { left, right, scene } = pair
-  const { title, reasons, alternative, rows } = compare(left, right, scene)
+  const { title, reasons, ratings, turningPoint, alternative, rows } = compare(left, right, scene)
   return `<section class="wrap match">
     <div class="match-title">
       <h1 data-read="${left.name} versus ${right.name}.">Who would win?</h1>
@@ -145,9 +154,18 @@ export function comparisonPage(pair: Pair) {
     <div class="answer" aria-live="polite" aria-atomic="true">
       <div class="kicker" data-read>Our guess</div>
       <h2 data-read>${title}</h2>
+      ${turningPoint ? `<div class="turning-point" data-read>${turningPoint}</div>` : ''}
       <div class="reasons">
-        ${[left, right].map((p, i) => `<a href="#character=${p.id}">${portrait(p)}<p data-read>${reasons[i]}</p></a>`).join('')}
+        ${[left, right].map((p, i) => `<a href="#character=${p.id}">${portrait(p)}<p><strong>${p.name} · ${ratings[i]}/10</strong><span data-read>${reasons[i]}</span></p></a>`).join('')}
       </div>
+      ${turningPoint ? `<div class="trait-books">In the books
+        ${[left, right].map(p => {
+          const citation = traitChapters[p.id]
+          if (!citation) return ''
+          const [key, trait] = citation
+          return `<button class="skill-source" data-lore="chapter-${key}">${p.name} · ${trait} · ${sources.get(key)!.title}</button>`
+        }).join('')}
+      </div>` : ''}
     </div>
     <div class="pair-tools">
       <p data-read>${twists[alternative.id]}</p>

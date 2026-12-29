@@ -165,6 +165,9 @@ document.addEventListener('input', event => {
   if (!(input instanceof HTMLInputElement) || !input.matches('.library .find input[type="search"]')) return
   list().filter.query = input.value
   filterResults()
+  if (!dialog.open && input.value.trim()) {
+    main.querySelector('.results .portrait, .results .lr-extra-people div button')?.scrollIntoView({ block: 'nearest' })
+  }
 })
 
 document.addEventListener('keydown', event => {

@@ -44,9 +44,9 @@ export function passages(id: string): (Passage | string)[] {
     const left = people.get(one), right = people.get(two)
     const scene = scenes.find(s => s.id === kind)
     if (!left || !right || left === right || !scene || rest.length) return []
-    const { title, reasons, alternative } = compare(left, right, scene)
+    const { title, reasons, turningPoint, alternative } = compare(left, right, scene)
     return [left.name + ' versus ' + right.name + '.', scene.title, scene.question,
-      'Our guess', title, ...reasons, twists[alternative.id]]
+      'Our guess', title, ...(turningPoint ? [turningPoint] : []), ...reasons, twists[alternative.id]]
   }
   if (id.startsWith('visit-')) {
     const place = articles.get(id.slice(6))?.place

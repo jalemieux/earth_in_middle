@@ -80,6 +80,21 @@ try {
   assert.equal(await el('.card').count(), 9)
   await click('filter:0')
   const search = el('main input')
+  for (const [width, height] of [[1280, 800], [390, 800], [390, 400]]) {
+    await page.setViewportSize({ width, height })
+    for (const [query, id] of [['Gan', 'gandalf'], ['Lego', 'legolas']]) {
+      await search.fill(query)
+      const result = el('.card a[href="#character=' + id + '"]')
+      assert.ok(await result.locator('.name').evaluate(name => name.getBoundingClientRect().bottom <= innerHeight))
+      assert.ok(await search.evaluate(input => input === document.activeElement && input.getBoundingClientRect().top >= document.querySelector('#header').getBoundingClientRect().bottom))
+      await result.click()
+      await el('.bio').waitFor()
+      assert.equal(new URL(page.url()).hash, '#character=' + id)
+      await el('nav [href="#characters"]').click()
+      await click('clear')
+    }
+  }
+  await page.setViewportSize({ width: 1366, height: 840 })
   await search.fill('Eowyn')
   assert.equal(await el('.card').count(), 1)
   await click('favorite:eowyn')
@@ -167,6 +182,17 @@ try {
 
   for (const width of [1280, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 844 })
+    await visit('#compare=boromir,balrog&scene=duel')
+    assert.match(await el('.answer h2').innerText(), /Balrog wins decisively/)
+    await checkReading(page, 'compare-boromir.balrog.duel')
+    assert.ok(await el('.turning-point').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight))
+    await el('.trait-books [data-lore="chapter-II5"]').click()
+    await el('#lore-reader[open] h2').waitFor()
+    await el('[data-lr=back]').click()
+    await el('#lore-reader').waitFor({ state: 'hidden' })
+    await el('.topic[data-scene=speed]').click()
+    assert.match(await el('.answer h2').innerText(), /Boromir wins narrowly/)
+    await checkReading(page, 'compare-boromir.balrog.speed')
     await visit('#compare=gandalf,smaug')
     for (const [side, id] of [['left', 'legolas'], ['right', 'gimli']]) {
       await click('change:' + side)
@@ -176,8 +202,12 @@ try {
       await overflow()
     }
     assert.match(await el('.answer h2').innerText(), /Gimli/)
+    assert.equal(await el('.turning-point').count(), 1)
+    await checkReading(page, 'compare-legolas.gimli.duel')
     await el('.topic[data-scene="speed"]').click()
     assert.match(await el('.answer h2').innerText(), /Legolas/)
+    assert.equal(await el('.turning-point').count(), 0)
+    await checkReading(page, 'compare-legolas.gimli.speed')
     await el('.next-idea').click()
     assert.match(await el('.answer h2').innerText(), /Gimli/)
     for (const row of await el('.skill-row').all()) {
