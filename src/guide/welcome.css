@@ -105,7 +105,6 @@
   .path-copy { padding: 14px 12px }
   .path-copy p { font-size: .9rem }
   .paths a:first-child img { object-position: 75% 50% }
-  .paths a:last-child img { object-position: 45% 50% }
   .crossed { width: 32px; height: 32px; font-size: .86rem }
 }
 @media (max-width: 370px) {
