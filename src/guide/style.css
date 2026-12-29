@@ -368,6 +368,10 @@ html { scroll-padding-top: 83px }
 .answer { margin-top: 31px; text-align: center }
 .answer .kicker { justify-content: center }
 .answer h2 { margin: 6px 0 20px; font-size: clamp(2.2rem, 3.1vw, 3rem) }
+.turning-point { max-width: 52ch; margin: 0 auto 20px; line-height: 1.5 }
+.reasons strong { display: block; color: var(--gold) }
+.trait-books { margin-top: 18px; display: grid; justify-items: center }
+.trait-books button { padding: 6px; line-height: 1.4 }
 .reasons { text-align: left; gap: 0 }
 .reasons a { display: flex; gap: 16px; align-items: center; padding: 3px 6% 3px 3% }
 .reasons a + a { border-left: 1px solid var(--line); padding: 3px 3% 3px 6% }

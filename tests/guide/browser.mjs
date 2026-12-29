@@ -177,6 +177,15 @@ try {
 
   for (const width of [1280, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 844 })
+    await visit('#compare=boromir,balrog&scene=duel')
+    assert.match(await el('.answer h2').innerText(), /Balrog wins decisively/)
+    assert.ok(await el('.turning-point').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight))
+    await el('.trait-books [data-lore="chapter-II5"]').click()
+    await el('#lore-reader[open] h2').waitFor()
+    await el('[data-lr=back]').click()
+    await el('#lore-reader').waitFor({ state: 'hidden' })
+    await el('.topic[data-scene=speed]').click()
+    assert.match(await el('.answer h2').innerText(), /Boromir wins narrowly/)
     await visit('#compare=gandalf,smaug')
     for (const [side, id] of [['left', 'legolas'], ['right', 'gimli']]) {
       await click('change:' + side)

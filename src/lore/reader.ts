@@ -303,7 +303,7 @@ export class LoreReader {
     if(action==='close')return this.close()
     if(action==='back'){
       const target=this.stack.pop()
-      if(!target&&this.opener?.closest('.profile'))return this.close()
+      if(!target&&this.opener?.closest('.profile, .trait-books'))return this.close()
       if(!target)this.active=fresh('library')
       else this.active=target
       this.writeUrl(false)
