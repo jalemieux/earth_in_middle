@@ -125,6 +125,18 @@ try {
   await click('filter:6')
   await el('.card a[href="#character=gandalf"]').click()
   assert.equal(await el('.skill').count(), 3)
+  assert.ok(await el('.profile-story .lr-cite').count() > 0)
+  assert.ok(await el('.profile-story').evaluate(story =>
+    story.getBoundingClientRect().bottom <= document.querySelector('.bio .actions').getBoundingClientRect().top))
+  const fire = el('.skill-source[data-lore="chapter-II3"]')
+  await fire.evaluate(el => el.scrollIntoView({ block: 'center' }))
+  const fireY = (await fire.boundingBox()).y
+  await fire.click()
+  await el('#lore-reader[open] h2').waitFor()
+  await el('[data-lr=back]').click()
+  await el('#lore-reader').waitFor({ state: 'hidden' })
+  assert.match(page.url(), /#character=gandalf/)
+  await page.waitForFunction(y => Math.abs(document.querySelector('.skill-source').getBoundingClientRect().top - y) < 2, fireY)
   await click('listen')
   await page.waitForFunction(() => window.narration?.currentTime > 0)
   assert.match(await page.evaluate(() => window.narration.src), /\/narration\/guide-gandalf\.m4a$/)

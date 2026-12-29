@@ -1,3 +1,5 @@
+import { storyText } from '../lore/presentation'
+import { sources } from '../lore/books'
 import { articles } from '../lore/library'
 import { art, atlasLink } from './art'
 import { getPlace } from '../world/catalog'
@@ -17,12 +19,12 @@ function intro(p: Profile) {
       <div class="kicker">${p.kind}${p.fellowship ? ' · The Fellowship' : ''}<i></i></div>
       <h1 data-read="${p.heading}. ${p.kind}.">${p.heading}</h1>
     </div>
-    <div class="lr-brief"><p data-read>${p.story}</p>
-    ${articles.has(p.id)?`<button type="button" class="lr-bio-link" data-lore="${p.id}">${icon('BookOpenText',18)} Read the full story ${icon('ArrowRight',16)}</button>`:''}</div>
+    <div class="lr-brief"><p data-read>${p.story}</p></div>
   </div>`
 }
 
 export function characterPage(p: Profile, favorites: Set<string>, back: { href: string, label: string }) {
+  const article = articles.get(p.id)!
   const place = getPlace(p.place)
   const compare = comparisonLink(suggestedPair(p))
   return `<section class="wrap profile">
@@ -33,15 +35,21 @@ export function characterPage(p: Profile, favorites: Set<string>, back: { href: 
     <div class="bio">
       <div class="book-portrait">${portrait(p, true)}${heart(p, favorites)}</div>
       ${intro(p)}
+      <div class="talents">
+        <h2 data-read="Powers and skills.">Powers &amp; skills</h2>
+        ${p.powers.map(([symbol, name, explanation, refs]) => `<div class="skill">
+          <i>${icon(symbol, 21)}</i><div><h3 data-read>${name}</h3><p data-read>${explanation}</p>
+          ${refs?.map(key => `<button class="skill-source" data-lore="chapter-${key}">${icon('BookOpenText', 15)} ${key === 'II4' ? 'Tunnel light · ' : ''}${sources.get(key)!.title}</button>`).join('') ?? ''}</div>
+        </div>`).join('')}
+      </div>
+      <section class="profile-story">
+        <h2>The full story</h2>
+        ${storyText(article)}
+        <button type="button" class="lr-bio-link" data-lore="${p.id}">${icon('BookOpenText',18)} Open in Lore ${icon('ArrowRight',16)}</button>
+      </section>
       <div class="actions">
         <a class="gold" href="${compare}">${icon('Swords', 21)} Try 1 vs 1 ${icon('ArrowRight')}</a>
         <a class="outline" href="${atlasLink('place=' + p.place)}">${icon('Map', 18)} See on atlas</a>
-      </div>
-      <div class="talents">
-        <h2 data-read="Powers and skills.">Powers &amp; skills</h2>
-        ${p.powers.map(([symbol, name, explanation]) => `<div class="skill">
-          <i>${icon(symbol, 21)}</i><div><h3 data-read>${name}</h3><p data-read>${explanation}</p></div>
-        </div>`).join('')}
       </div>
     </div>
     <div class="fact-pair">
