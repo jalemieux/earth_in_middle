@@ -1319,7 +1319,7 @@
     "setting": "helms-deep",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["III7", "BW"], "body": "[theoden] reaches the fortress with the enemy at his heels. The defenders drive an attack back from the gates, but a blast tears open the Deeping Wall at the culvert. [gimli] is cut off with men who retreat to the caves."},
+      {"sources": ["III7", "BW"], "body": "[theoden] reaches the fortress with the enemy at his heels. The defenders drive an attack back from the gates. As dawn draws near, [gamling/Gamling] warns that the [half-orcs/Half-orcs] will fight on in daylight. A blast tears open the Deeping Wall at the culvert. [gimli] is cut off with men who retreat to the caves."},
       {"sources": ["III7", "III8"], "heading": "The forest at dawn", "body": "The king rides out as his horn sounds. A new forest fills the mouth of the valley. [gandalf] brings [erkenbrand] and men on foot down the slope. The Dunlendings surrender. The Orcs who run into the trees are never seen coming out."},
       {"sources": ["III8", "UIsen"], "body": "The prisoners expect death and are astonished to be set to repair the walls. The strange trees leave overnight. Only the burial mounds and a new mound of stones record the scale of the defeat."}
     ],

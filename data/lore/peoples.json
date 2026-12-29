@@ -561,6 +561,19 @@
     "links": ["nine-rings", "one-ring", "minas-morgul", "flight-ford", "ring-destroyed"]
   },
   {
+    "id": "half-orcs",
+    "name": "Half-orcs",
+    "gateway": "Half-orcs",
+    "aliases": ["Half-orc"],
+    "kind": "Soldiers of Isengard",
+    "text": [
+      {"sources": ["III9"], "body": "How did [merry/Merry] and [aragorn/Aragorn] come to recognise the same soldiers? Merry watched them leave [isengard/Isengard]. Aragorn fought them at the [battle-hornburg/Battle of the Hornburg]."},
+      {"sources": ["III9"], "heading": "Faces in the torchlight", "body": "Merry watched column after column of Orcs march out. Then he saw something strange among the Men. As their torches lit up the ranks, he picked out soldiers as tall as Men but with faces like goblins. When Merry described them afterwards, Aragorn called them Half-orcs. He said the defenders at Helm’s Deep had faced many of them."},
+      {"sources": ["III7"], "heading": "Why dawn might not help", "body": "During the battle, Aragorn had looked up at the fading stars and longed for morning. [gamling/Gamling] warned him that sunlight would do nothing to frighten the Half-orcs away. He believed [saruman/Saruman] had bred them. He did not say who their parents were."}
+    ],
+    "links": ["isengard", "battle-hornburg"]
+  },
+  {
     "id": "orcs",
     "name": "Orcs",
     "gateway": "Orcs",
@@ -568,7 +581,7 @@
     "kind": "Peoples of the dark strongholds",
     "text": [
       {"sources": ["H4", "III3", "F"], "body": "The goblins in [bilbo/Bilbo]’s adventure are Orcs. Some live in mountain tunnels. Others march in armies. A group travelling together might speak several languages and take orders from rival masters."},
-      {"sources": ["H4"], "heading": "What lay behind the cave wall", "body": "Bilbo and the Dwarves took shelter from a storm. A crack opened in the cave and goblins dragged them down into [goblin-town/Goblin-town]. The goblins were skilled at digging tunnels and making weapons. One weapon they knew on sight was [orcrist/Orcrist]. When the [great-goblin/Great Goblin] saw that old enemy blade among the prisoners’ belongings, he flew into a rage."},
+      {"sources": ["H4"], "heading": "What lay behind the cave wall", "body": "Bilbo and the Dwarves took shelter from [high-pass/the storm on the High Pass], where stone-giants were playing catch with rocks. A crack opened in the cave and goblins dragged them down into [goblin-town/Goblin-town]. The goblins were skilled at digging tunnels and making weapons. One weapon they knew on sight was [orcrist/Orcrist]. When the [great-goblin/Great Goblin] saw that old enemy blade among the prisoners’ belongings, he flew into a rage."},
       {"sources": ["III3", "F"], "heading": "An argument the prisoners could understand", "body": "When Orcs carried [merry/Merry] and [pippin/Pippin] across [region-rohan/Rohan], Pippin lay still and listened. He could follow much of the argument. The Orcs came from different tribes and had to use the Common Speech to understand one another."},
       {"sources": ["III3"], "body": "[ugluk/Uglúk] and his [uruk-hai/Uruk-hai] meant to take the hobbits alive to [isengard/Isengard] for Saruman. [grishnakh/Grishnákh] served Mordor. He had orders against searching the prisoners. Yet when he got the hobbits to himself, he felt around for something hidden under their clothes."},
       {"sources": ["IV10"], "heading": "A plan to escape the bosses", "body": "At [cirith-ungol/Cirith Ungol], [sam/Sam] overheard two Orc captains. [gorbag/Gorbag] suggested that he and [shagrat/Shagrat] could slip away with a few companions and live by plundering on their own. For a moment the two sounded like friends."},
