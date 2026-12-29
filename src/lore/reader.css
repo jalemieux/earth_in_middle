@@ -270,3 +270,6 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #interface .search-field:has(input[aria-expanded=true]) #open-lore{display:none}
 #interface .search-field kbd{display:none}
 @media (max-width:1000px) and (min-width:761px){#open-lore span{display:none}}
+
+#lore-reader .lr-races{align-items:center;margin-top:16px}
+#lore-reader .lr-races strong{color:var(--gilt);font-weight:550;margin-right:5px}
