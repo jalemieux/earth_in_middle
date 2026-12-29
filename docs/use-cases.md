@@ -8,7 +8,8 @@ This is a core goal. A reader wants to see how the travelers get from one place 
 
 **Start** on Welcome with Bilbo’s journey, or choose a party from Book routes on the map.
 **Success** means the reader can trace the route, see their party advance and tell which stop they have reached. On the illustrated map, stepping through the stops should move the location marker.
-**Last verdict** — Unverified. The walkthrough confirmed the itinerary opens at Bag End. It did not test progress between stops.
+
+**Last verdict** — Fails · 2026-12-29 · [40002](http://minipc-1.taild87368.ts.net:8080/t/40002), message 40015. On the local atlas at `90a68f2`, playback started and the marker advanced. The first nonzero distance observed on the phone was 2.8 km, already past the Green Dragon at 2 km. The Bag End pin also obscured the company name near departure. See [#14](https://github.com/jalemieux/earth_in_middle/issues/14) and [#15](https://github.com/jalemieux/earth_in_middle/issues/15). The walkthrough used software rendering in Chromium at 390 × 800 and 1280 × 800. Progress on the illustrated map remains unverified.
 
 ## Find a starting point
 
