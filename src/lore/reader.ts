@@ -119,8 +119,16 @@ export class LoreReader {
         return
       }
       const target=e.target as Element
-      if(target.closest('[data-lr-travel]')){
-        if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey)this.dismissForNavigation()
+      const travel=target.closest<HTMLAnchorElement>('[data-lr-travel]')
+      if(travel){
+        if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+        if(travel.pathname===location.pathname)this.dismissForNavigation()
+        else{
+          // Back may rebuild the guide instead of restoring the live dialog.
+          this.remember()
+          const {offset,expanded,stopsScroll}=this.active
+          history.replaceState({...history.state,lorePosition:{offset,expanded,stopsScroll}},'')
+        }
         return
       }
       const el=target.closest<HTMLButtonElement>('button')
@@ -218,13 +226,14 @@ export class LoreReader {
     const u=new URL(location.href)
     u.hash=readingLink(this.active,this.parentHash)
     const state={...history.state,loreOpen:this.ownState}
+    delete state.lorePosition
     if(add)history.pushState(state,'',u)
     else history.replaceState(state,'',u)
   }
   private restore(){
     clearTimeout(this.searchTimer)
     if(!this.open)this.start(!!history.state?.loreOpen)
-    this.active=readingAt(location.hash)
+    this.active={...readingAt(location.hash),...history.state?.lorePosition}
     this.stack=[]
     this.render()
     if(this.active.relative)requestAnimationFrame(()=>this.area.querySelector('.lr-connection')?.scrollIntoView({block:'start'}))
@@ -260,6 +269,7 @@ export class LoreReader {
     const u=new URL(location.href);u.hash=this.parentHash
     const state={...history.state}
     delete state.loreOpen
+    delete state.lorePosition
     history.replaceState(state,'',u)
     this.finish()
   }
