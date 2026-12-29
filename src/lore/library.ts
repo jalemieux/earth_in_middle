@@ -31,6 +31,7 @@ export interface Article {
   facts?:Fact[]
   /** A place to explore for this biography, landmark or event. */
   setting?:string
+  illustrationAlt?:string
   interior?:boolean
   note?:string
   links?:string[]
