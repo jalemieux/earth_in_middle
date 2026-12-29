@@ -116,7 +116,7 @@ export class Interface {
     }
     const view=viewpoints.find(v=>v.id===query.get('view'))
     if(view){this.openView(view,true);return}
-    if(query.has('from')||query.has('to')){
+    if(query.has('directions')||query.has('from')||query.has('to')){
       this.close()
       this.type='directions'
       if(query.has('routes'))this.books.display(query.get('routes')!.split(','))
