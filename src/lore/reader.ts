@@ -75,7 +75,7 @@ export class LoreReader {
       this.render(false)
     }
     this.input.onkeydown=e=>{
-      const first=()=>this.area.querySelector<HTMLButtonElement>('.lr-grid .lr-card,.lr-grid .lr-leaf,.lr-event,.lr-book[open] .lr-source')??this.area.querySelector<HTMLButtonElement>('.lr-match')
+      const first=()=>this.area.querySelector<HTMLButtonElement>('.lr-match[data-lore-shelf],.lr-grid .lr-card,.lr-grid .lr-leaf,.lr-event,.lr-book[open] .lr-source')??this.area.querySelector<HTMLButtonElement>('.lr-match')
       if(e.key==='Enter')first()?.click()
       if(e.key==='ArrowDown'){e.preventDefault();first()?.focus()}
     }
@@ -512,6 +512,7 @@ export class LoreReader {
         ${!period||['0','1'].includes(period)?'<p class="lr-dating">Early events are in narrative order. The first sunrise separates the two earliest sections of the timeline.</p>':''}`:''}
       <div class="lr-tally">${browse}<span role="status">${saved&&!result.length?'Select Save on a reading to keep it here.':count(result.length,time?'event':'reading')+(query?' matching “'+esc(query)+'”':'')}</span>
         ${!saved&&!features?' <button data-lr="copy">'+icon('Share2',15)+' Copy link</button>':''}</div>
+      ${id==='library'&&filter==='All'&&/^races?$/i.test(query.trim())?`<button class="lr-chip lr-match" data-lore="library" data-lore-shelf="Peoples">Explore races in Peoples · Trolls, Orcs and more ${icon('ChevronRight',16)}</button>`:''}
       ${chapters.length?`<button class="lr-chip lr-match" data-lore="${chapters.length===1?'chapter-'+chapters[0].key:'books'}" data-lore-query="${chapters.length===1?'':esc(query)}">${icon('BookOpen',16)}${chapters.length===1?esc(chapters[0].title):chapters.length+' matches in the books'}${icon('ChevronRight',16)}</button>`:''}
       ${time?list.map((e,i)=>`${i&&e.when![0]===list[i-1].when![0]?'':'<h3>'+periods.find(([p])=>p===e.when![0])?.[1]+'</h3>'}${timeRow(e,this.links)}`).join(''):'<div class="lr-grid">'+list.map(e=>card(e,query?searchCaption(e,query):undefined)).join('')+'</div>'}
       ${result.length>list.length?`<button data-lr="more" class="lr-chip lr-more">Show more · ${(result.length-list.length).toLocaleString('en')} left</button>`:''}
