@@ -46,10 +46,10 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader p{color:#d2dfd8;font:425 15.5px/1.76 Inter,sans-serif;overflow-wrap:anywhere;text-wrap:pretty}
 #lore-reader p+p{margin-top:18px}
 #lore-reader .lr-lead{font:500 clamp(20px,2.2vw,23px)/1.48 var(--font);color:#f6edda}
-#lore-reader .lr-ref{display:inline;color:#f2ce89;border-radius:0;white-space:normal;background:none;border-bottom:1px dotted #f4cf7e70;font:inherit;line-height:1.08}
+:is(#lore-reader,.profile-story) .lr-ref{display:inline;color:#f2ce89;border-radius:0;white-space:normal;background:none;border-bottom:1px dotted #f4cf7e70;font:inherit;line-height:1.08}
 #lore-reader .lr-ref:hover{color:#ffe4a8;border-bottom-style:solid}
 #lore-reader sup{line-height:1;white-space:normal}
-#lore-reader .lr-cite{display:inline-flex;align-items:center;justify-content:center;background:#e4cb8c18;
+:is(#lore-reader,.profile-story) .lr-cite{display:inline-flex;align-items:center;justify-content:center;background:#e4cb8c18;
   font:600 11px/1 Inter,sans-serif;color:#f0cf90;min-width:21px;height:21px;padding:0 4px;margin:0 2px 1px;border-radius:5px;vertical-align:1px}
 #lore-reader .lr-cite:hover{color:#143232;background:#f1d398}
 #lore-reader .lr-note{margin:25px 0 6px;padding:16px 20px;border-left:2px solid #c7a76b;
@@ -222,7 +222,10 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   #lore-reader .lr-linked-image img{max-height:168px;object-fit:cover}
   #lore-reader .lr-rail .lr-travel{order:2;margin-bottom:8px}
   #lore-reader .lr-itinerary{order:2;margin:0 0 6px}
-  #lore-reader .lr-story{order:3;margin-top:12px}
+  #lore-reader .lr-story{display:contents}
+  #lore-reader .lr-story>*{order:2}
+  #lore-reader .lr-story>section{order:5}
+  #lore-reader .lr-rail :is(.lr-travel,.lr-itinerary,.lr-local,.lr-map:not(:first-child)){order:3;margin-top:12px}
   #lore-reader .lr-bonds,#lore-reader .lr-passages{order:4;width:100%}
   #lore-reader .lr-rail .lr-bonds{margin-top:22px}
   #lore-reader .lr-overline{font-size:10px}
@@ -236,7 +239,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   #lore-reader .lr-tabs svg{display:none}
   #lore-reader .lr-tally{margin:8px 0 12px}
   #lore-reader .lr-book{margin:10px 0}
-  #lore-reader .lr-cite{font-size:12px;height:24px;min-width:24px}
+  :is(#lore-reader,.profile-story) .lr-cite{font-size:12px;height:24px;min-width:24px}
   #lore-reader .lr-event{flex-wrap:wrap;gap:1px}
   #lore-reader .lr-event time{flex:1 0 100%}
   #lore-reader .lr-event>svg{margin-left:14px}

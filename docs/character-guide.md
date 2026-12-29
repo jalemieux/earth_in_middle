@@ -2,7 +2,9 @@
 
 Start with 36 illustrated profiles from *The Hobbit* and *The Lord of the Rings*. The welcome page lets you open the 3D atlas, meet Gandalf, compare Legolas with Gimli or follow Bilbo from Bag End to the Lonely Mountain. Tap the mountains at the top to come home.
 
-Choose **Explore lore** on Welcome to read about Bag End, the Hobbits or the Battle of Five Armies. You can also open **Lore** at the top of the guide. The [lore library](lore.md) includes family trees, a timeline, places, objects and a chapter index. It gives away plot details through the end of the stories. The short illustrated profiles and challenges are still available separately.
+Choose **Explore lore** on Welcome to read about Bag End, the Hobbits or the Battle of Five Armies. You can also choose **Lore** at the top of the guide or **All 467 biographies** in the gallery. The [lore library](lore.md) includes family trees, a timeline, places, objects and a chapter index.
+
+**Profiles and Lore include spoilers.** On a profile, the full story follows **Powers & skills**. Choose **Open in Lore** below the story to open the reader.
 
 ## Join on an iPad
 
