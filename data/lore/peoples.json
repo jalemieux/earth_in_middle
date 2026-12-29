@@ -561,6 +561,19 @@
     "links": ["nine-rings", "one-ring", "minas-morgul", "flight-ford", "ring-destroyed"]
   },
   {
+    "id": "half-orcs",
+    "name": "Half-orcs",
+    "gateway": "Half-orcs",
+    "aliases": ["Half-orc"],
+    "kind": "Soldiers of Isengard",
+    "text": [
+      {"sources": ["III9"], "body": "How did [merry/Merry] and [aragorn/Aragorn] come to recognise the same soldiers? Merry watched them leave [isengard/Isengard]. Aragorn fought them at the [battle-hornburg/Battle of the Hornburg]."},
+      {"sources": ["III9"], "heading": "Faces in the torchlight", "body": "Merry watched column after column of Orcs march out. Then he saw something strange among the Men. As their torches lit up the ranks, he picked out soldiers as tall as Men but with faces like goblins. When Merry described them afterwards, Aragorn called them Half-orcs. He said the defenders at Helm’s Deep had faced many of them."},
+      {"sources": ["III7"], "heading": "Why dawn might not help", "body": "During the battle, Aragorn had looked up at the fading stars and longed for morning. [gamling/Gamling] warned him that sunlight would do nothing to frighten the Half-orcs away. He believed [saruman/Saruman] had bred them. He did not say who their parents were."}
+    ],
+    "links": ["isengard", "battle-hornburg"]
+  },
+  {
     "id": "orcs",
     "name": "Orcs",
     "gateway": "Orcs",
