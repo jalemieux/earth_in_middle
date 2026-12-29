@@ -142,7 +142,8 @@ textarea{width:100%;resize:vertical;display:block;min-height:64px;margin:9px 0 5
   .action-group button{padding:0 9px}
 }
 @media(max-width:945px){
-  .action-group button span{display:none}
+  .action-group [data-action=layers] span{display:none}
+  .action-group [data-action=directions]{width:70px;flex-direction:column;gap:0;padding:0;font-size:11px}
   .action-group button{width:38px}
   .search-wrap{width:34vw}
   #brand{gap:9px}
@@ -152,6 +153,7 @@ textarea{width:100%;resize:vertical;display:block;min-height:64px;margin:9px 0 5
   #results{width:max(100%,308px);left:50%;translate:-50%}
   #modes button{min-width:unset;padding:0 13px}
 }
+@media(min-width:741px) and (max-width:800px){#modes{left:54%}}
 @media(max-width:740px){
   :root{--edge:14px;--control:40px;--radius:11px}
   #interface>.top{align-items:center}
@@ -176,7 +178,7 @@ textarea{width:100%;resize:vertical;display:block;min-height:64px;margin:9px 0 5
   #interface>#dock{bottom:33px;height:48px}
   .destinations{width:var(--control);padding:0;gap:0}
   .destinations span,.destinations svg:last-child{display:none}
-  #modes{padding:4px;border-radius:13px;gap:1px}
+  #modes{position:static;transform:none;padding:4px;border-radius:13px;gap:1px}
   #modes button{height:36px;min-width:0;padding:0 12px;font-size:12.5px;gap:6px;border-radius:8px}
   #modes button svg{width:16px}
   #readout{bottom:10px;gap:10px;font-size:10px}
@@ -199,8 +201,12 @@ textarea{width:100%;resize:vertical;display:block;min-height:64px;margin:9px 0 5
 @media(max-width:420px) {
   .action-group{padding:3px}
   .action-group button{width:32px}
-  #modes button{padding:0 10px}
+  #modes button{padding:0 7px}
   #readout{font-size:9.5px}
+}
+@media(max-width:386px){
+  #brand strong{font-size:15px}
+  #brand small{letter-spacing:.1em}
 }
 @media(max-width:370px){
   .top-actions [data-action=saved]{display:none}
@@ -208,7 +214,6 @@ textarea{width:100%;resize:vertical;display:block;min-height:64px;margin:9px 0 5
   #modes button span,#position{display:none}
   #modes button{width:45px}
   #altitude{margin-left:auto}
-  #brand strong{font-size:16px}
 }
 @media(max-height:610px){
   #panel,#panel[data-type=layers]{bottom:70px;top:76px;max-height:none;max-width:320px}

@@ -1,5 +1,5 @@
 import {
-  type IconNode, createElement, ArrowDownUp, Search, Layers, Ruler, CircleHelp, Bookmark, BookOpen, Compass, Map, Navigation,
+  type IconNode, createElement, ArrowDownUp, Search, Layers, Ruler, CircleHelp, Bookmark, BookBookmark, BookOpen, Compass, Map, Navigation,
   Footprints, Plus, Minus, X, ChevronUp, ChevronDown, ChevronLeft, ChevronRight, ArrowRight,
   House, MountainSnow, Mouse, MapPin, MousePointer2, Route, Undo2, Trash2, RotateCcw, Check,
   Play, Pause, VolumeX, Music2, Volume2, SkipBack, SkipForward, ListMusic, Clock, Trees, Waves, Castle, Landmark, Building, Sparkles, WandSparkles,
@@ -8,7 +8,7 @@ import {
   Earth, Binoculars, ArrowUpRight, PersonStanding, Clipboard, Move, Eye, EyeOff, Crosshair, LoaderCircle,
   ZoomIn, Copy, Folder, Mountain, Droplets, TreePine, Flame, TrainTrack, Save, Redo2, ExternalLink,
 } from 'lucide'
-const icons = {ArrowDownUp,Search,Layers,Ruler,CircleHelp,Bookmark,BookOpen,Compass,Map,Navigation,Footprints,Plus,Minus,
+const icons = {ArrowDownUp,Search,Layers,Ruler,CircleHelp,Bookmark,BookBookmark,BookOpen,Compass,Map,Navigation,Footprints,Plus,Minus,
   X,ChevronUp,ChevronDown,ChevronLeft,ChevronRight,ArrowRight,House,MountainSnow,Mouse,MapPin,MousePointer2,
   Route,Undo2,Trash2,RotateCcw,Check,Play,Pause,VolumeX,Music2,Volume2,SkipBack,SkipForward,ListMusic,Clock,Trees,Waves,Castle,Landmark,Building,Sparkles,
   WandSparkles,Share2,Download,Upload,Sun,Moon,Sunrise,LocateFixed,Settings2,Globe,PanelLeftClose,Tent,

@@ -64,12 +64,11 @@
 .chronology .live-book{border-block:1px solid var(--line);padding:9px 0 12px}
 .chronology h3{color:var(--gold);font-size:25px}
 @media(max-width:1000px){
-  #book-toggle{width:var(--control);padding:0}
-  #book-toggle span{display:none}
+  #book-toggle{flex-direction:column;gap:1px;padding:0 7px;font-size:11px;white-space:nowrap}
   #book-toggle b{position:absolute;right:-6px;top:-5px}
 }
 @media(max-width:740px){
-  #book-toggle{left:auto;right:0}
+  #book-toggle{position:relative;left:auto;order:1}
   #dock [data-action=fullscreen]{display:none}
   #panel[data-type=books]{width:auto}
   #panel[data-type=books] .book-top{padding:0 16px}
