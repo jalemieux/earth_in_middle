@@ -61,6 +61,7 @@ The first discovery walkthrough **failed** on 2026-12-29 ([39845][thread], messa
 | A traveler wants to follow their own path | Planned route | The marker advances along the chosen path. The traveler can start walking at a selected point. | Unverified |
 | An explorer wants to see daily life | Settlement on the map | The camera follows a resident and switches to another on request. | Unverified |
 | A visitor wants to understand the distance traveled | A journey on the map | A familiar geographic outline and the route remain visible together. | Unverified |
+| A builder wants to save a region or download its landscape | Isengard → Add detail → Region files and references | All editions with the 3D atlas offer the region settings file. Only the local server describes and offers the landscape ZIP. | Works · 2026-12-29 · [40644](http://minipc-1.taild87368.ts.net:8080/t/40644), message 40711. On `91bed8b`, the local server, static root and shared atlas delivered identical region files. All 12 local ZIP entries passed integrity checks. The static test used a local copy. All three used preview terrain. |
 | A builder wants to try local changes | A place on the map | The builder compares before and after, then discards the preview and sees the original scene. | Unverified |
 | A listener wants to explore a scenic view | Music with local recordings available | The listener chooses a scene and leaves the tour at that viewpoint. | Unverified · recordings unavailable during the walkthrough |
 
