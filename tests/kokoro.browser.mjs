@@ -5,6 +5,7 @@ import { spawn } from 'node:child_process'
 import { once } from 'node:events'
 import { chromium, webkit } from 'playwright'
 import { tsImport } from 'tsx/esm/api'
+import { checkStaffTransition } from './guide/reading.mjs'
 const { script } = await tsImport('../tools/narrator/pages.ts', import.meta.url)
 const port = Number(process.env.ATLAS_KOKORO_TEST_PORT || 4994)
 const host = process.argv[2] || 'http://127.0.0.1:' + port + '/'
@@ -172,6 +173,8 @@ async function check(browser, engine) {
     await closed()
     assert.match(await el('.listen').textContent(),/Text only/)
     console.log(engine,'missing clip stopped playback and cleared the highlight')
+    await checkStaffTransition(page, guide)
+    assert.ok(!await page.evaluate(()=>window.fallback))
     assert.deepEqual(errors,[])
   } finally {await page.close()}
 }

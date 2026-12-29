@@ -71,7 +71,7 @@ if (!publishing) {
   // Check the whole set before replacing anything. Keep one line per caption.
   for (const id of changed) copyFileSync(join(output,id+'.m4a'), 'public/narration/'+id+'.m4a')
   const tracks = Object.entries(bundled).map(([id, track]) => {
-    const cues = track.cues.map(({at,text}) => `      {"at": ${at}, "text": ${JSON.stringify(text)}}`)
+    const cues = track.cues.map(({at,text}) => `      {"at": ${Number.isInteger(at) ? at.toFixed(1) : at}, "text": ${JSON.stringify(text)}}`)
     return `  "${id}": {\n    "revision": "${track.revision}",\n    "duration": ${track.duration},\n    "cues": [\n${cues.join(',\n')}\n    ]\n  }`
   })
   writeFileSync(manifest, '{\n' + tracks.join(',\n') + '\n}\n')

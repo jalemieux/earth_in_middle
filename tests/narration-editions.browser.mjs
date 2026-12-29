@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { build, preview } from 'vite'
 import { chromium, webkit } from 'playwright'
+import { checkStaffTransition } from './guide/reading.mjs'
 
 const port = Number(process.env.ATLAS_EDITION_PORT || 4987)
 const standalone = new URL('../exports/Middle-earth-Character-Guide.html', import.meta.url).href
@@ -26,7 +27,7 @@ async function check(browser, url, stale = false) {
     window.spoken = []
     Object.defineProperty(window,'speechSynthesis',{value:{speak:item=>window.spoken.push(item)}})
     const play = HTMLMediaElement.prototype.play
-    HTMLMediaElement.prototype.play = function () {this.muted=true;window.reader=this;return play.call(this)}
+    HTMLMediaElement.prototype.play = function () {this.muted=true;window.media=this;return play.call(this)}
   })
   const el = selector=>page.locator('#lore-reader '+selector).first()
   const search = el('.lr-bar input')
@@ -51,16 +52,20 @@ async function check(browser, url, stale = false) {
     assert.deepEqual(audio,[])
     await find('Rivendell','rivendell',true)
     await read.click()
-    await page.waitForFunction(()=>window.reader?.currentTime>0 && !!document.querySelector('.speaking-now'))
+    await page.waitForFunction(()=>window.media?.currentTime>0 && !!document.querySelector('.speaking-now'))
     await find('Beornings','beornings',false)
     assert.equal(await page.locator('.narrator,.speaking-now').count(),0)
-    assert.ok(await page.evaluate(()=>window.reader.paused && !window.reader.getAttribute('src') &&
+    assert.ok(await page.evaluate(()=>window.media.paused && !window.media.getAttribute('src') &&
       !CSS.highlights?.has('spoken-sentence')))
     assert.match(await el('h2').textContent(),/Beornings/)
     assert.ok((await el('.lr-story').innerText()).length>100)
     await read.evaluate(button=>button.click())
     assert.deepEqual(await page.evaluate(()=>window.spoken),[])
     assert.ok(audio.every(src=>src.endsWith('/rivendell.m4a')))
+    if (!stale) {
+      await checkStaffTransition(page, url)
+      assert.deepEqual(await page.evaluate(()=>window.spoken),[])
+    }
     assert.deepEqual(errors,[])
     console.log(browser.browserType().name(),offline?'portable':stale?'stale cue':'static',
       'labels, playback, navigation to text only, zero speech calls')

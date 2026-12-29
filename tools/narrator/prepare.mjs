@@ -34,7 +34,8 @@ async function render(folder, jobs) {
   for (const [name, expected] of Object.entries(models)) {
     if (await checksum(join(model, name)) !== expected) throw Error('Unexpected model. Run npm run narrator:install.')
   }
-  console.log('Recording', jobs.length, 'new sentences. You can resume an interrupted run with npm run narrator:prepare.')
+  console.log('Recording', jobs.length, jobs.length === 1 ? 'new sentence.' : 'new sentences.',
+    'You can resume an interrupted run with npm run narrator:prepare.')
   const child = spawn(python, ['-u','tools/narrator/render.py',folder], {stdio:['pipe','pipe','inherit']})
   let done = 0
   child.stdout.setEncoding('utf8').on('data', data => {
@@ -49,4 +50,4 @@ async function render(folder, jobs) {
 
 console.log('Checking the Archivist library…')
 const { readings, clips, recorded } = await publishLibrary(dir, planLibrary(catalog()), render)
-console.log(readings, 'readings ready,', recorded, 'new clips,', clips - recorded, 'reused.')
+console.log(readings, 'readings ready,', recorded, recorded === 1 ? 'new clip,' : 'new clips,', clips - recorded, 'reused.')
