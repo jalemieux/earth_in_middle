@@ -66,10 +66,12 @@ export function welcomePage() {
           <p data-read>${copy.intro.replace(/The Hobbit|The Lord of the Rings/g,'<em>$&</em>')}</p>
           <div class="actions">
             <a class="gold" href="#characters" data-read><span>${copy.explore.replace('Explore ','<span class="explore-verb">Explore </span>')}</span> ${icon('ArrowRight', 19)}</a>
+            <button class="gold" data-lore="library" aria-describedby="lore-examples" data-read>${icon('BookOpen', 19)} ${copy.lore}</button>
+          </div>
+          <p id="lore-examples" data-read>${copy.examples}</p>
+          <div class="actions">
             <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${copy.atlas}</a>
-            ${hasFullAtlas ? `
-              <a class="outline" href="${fullAtlasLink('directions')}">${icon('Route', 19)} Plan your own journey</a>
-              <a class="outline" href="${fullAtlasLink('place=hobbiton&mode=inside')}">${icon('KeyRound', 19)} Enter Bag End</a>` : ''}
+            ${copy.journey ? `<a class="outline" href="${fullAtlasLink('directions')}" data-read>${icon('Route', 19)} ${copy.journey}</a>` : ''}
           </div>
         </div>
         ${wifi ? joinCode(art('/join.png'), new URL(location.href)) : ''}

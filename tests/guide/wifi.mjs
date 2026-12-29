@@ -1,4 +1,5 @@
 // Test an already shared guide. Audio is decoded in the browser but silenced at the output.
+import { checkWelcomeLore } from './welcome.mjs'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { networkInterfaces } from 'node:os'
@@ -104,7 +105,7 @@ try {
   assert.match(await el('h1').innerText(), /Welcome to\s+Middle-earth/)
   assert.equal(await el('.open-atlas').getAttribute('href'), '/atlas/')
   assert.equal(await page.getByRole('link', { name: 'Plan your own journey' }).getAttribute('href'), '/atlas/#directions')
-  assert.equal(await page.getByRole('link', { name: 'Enter Bag End' }).getAttribute('href'), '/atlas/#place=hobbiton&mode=inside')
+  await checkWelcomeLore(page, '/atlas/')
   assert.equal(await el('.atlas-link').getAttribute('href'), '/atlas/')
   assert.equal(await el('.map-link[href]').getAttribute('href'), '#atlas')
   assert.equal(await page.evaluate(() => JSON.parse(document.querySelector('#guide-art').textContent)['/join.png']),
@@ -115,7 +116,7 @@ try {
   await tap('#join button')
   assert.equal(await el('#join[open]').count(), 0)
   for (const width of [320, 390, 620, 741, 768, 810, 820, 834, 1024, 1194, 1366]) {
-    await page.setViewportSize({ width, height: width > 850 ? 834 : 1100 })
+    await page.setViewportSize({ width, height: width === 390 ? 800 : width > 850 ? 834 : 1100 })
     await assertFits()
     assert.ok(await page.evaluate(() => {
       const q = document.querySelector('.join-code').getBoundingClientRect()
@@ -197,7 +198,7 @@ try {
   assert.ok(Math.abs(Number(await el('#story-time').inputValue()) - distance) < .001)
   await tap('a#brand')
   await el('.welcome').waitFor()
-  await tap('.welcome .gold')
+  await tap('.welcome a.gold')
   assert.equal(await el('.card').count(), 36)
   await tap('.card a[href="#character=frodo"]')
   await tap('.place')

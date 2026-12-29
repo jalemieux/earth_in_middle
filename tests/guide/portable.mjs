@@ -1,4 +1,5 @@
 // Run after node tools/export-guide.mjs. Use GUIDE_BROWSER=webkit for Safari's rendering engine.
+import { checkWelcomeLore } from './welcome.mjs'
 import assert from 'node:assert/strict'
 import { chromium, webkit } from 'playwright'
 import { readFile } from 'node:fs/promises'
@@ -35,14 +36,14 @@ try {
   assert.equal(await el('.join-code, #guide-music').count(), 0)
   assert.equal(await el('.open-atlas').getAttribute('href'), '#atlas')
   assert.equal(await page.getByRole('link', { name: 'Plan your own journey' }).count(), 0)
-  assert.equal(await page.getByRole('link', { name: 'Enter Bag End' }).count(), 0)
+  await checkWelcomeLore(page)
   assert.equal(await el('.atlas-link').getAttribute('href'), '#atlas')
   await tap('.paths a:last-child')
   await el('.stop').waitFor()
   assert.equal(await el('.map-3d').count(), 0)
   assert.match(page.url(), /#atlas&route=bilbo/)
   await tap('.brand')
-  await tap('.welcome .gold')
+  await tap('.welcome a.gold')
   await el('.card').first().waitFor()
   await checkImages()
   await fits()
