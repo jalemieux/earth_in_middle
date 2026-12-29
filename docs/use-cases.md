@@ -1,0 +1,50 @@
+# Visitor goals
+
+The guide was built for [an eight-year-old](http://minipc-1.taild87368.ts.net:8080/t/39840) who wants to compare favorite characters and explore their world.
+
+On the [website](character-guide.md), readers learn about characters, places, factions and [lore](lore.md). In the [atlas](../README.md), visitors follow journeys and explore places. A visitor may start on either screen.
+
+## Follow a journey on the map
+
+This is a core goal. A reader wants to see how the travelers get from one place to the next.
+
+**Start** on Welcome with Bilbo’s journey, or choose a party from Book routes on the map.
+
+**Success** means the reader can locate the party, watch it approach the next stop, pause before arrival and recognize when it gets there. On the illustrated map, stepping through the stops should move the location marker.
+
+**Last verdict** — Fails · 2026-12-29 · [40002](http://minipc-1.taild87368.ts.net:8080/t/40002), message 40015. On the local atlas at `90a68f2`, playback started and the marker advanced. The first nonzero distance observed on the phone was 2.8 km, already past the Green Dragon at 2 km. The Bag End pin also obscured the company name near departure. See [#14](https://github.com/jalemieux/earth_in_middle/issues/14) and [#15](https://github.com/jalemieux/earth_in_middle/issues/15). The walkthrough used software rendering in Chromium at 390 × 800 and 1280 × 800. Progress on the illustrated map remains unverified.
+
+## Find a starting point
+
+| Visitor and goal | Start | What the visitor sees on success | Last verdict |
+| --- | --- | --- | --- |
+| A newcomer wants to choose a personal trip or a book journey | Fresh phone map | Directions and Book routes have distinct names before the first tap. Each opens its own panel in one tap. | Works · 2026-12-29 · [39845][thread], message 39933 |
+| A map visitor wants the illustrated guide | Fresh local or shared map | One action opens illustrated Welcome without a menu. Reset view separately restores the opening landmark and zoom after a pan and zoom. | Works · 2026-12-29 · [39845][thread], message 39949 |
+| A visitor wants to step inside Bag End | Welcome with 3D available | Enter Bag End opens the room in Walk mode. The green door on Bilbo’s card still opens his itinerary in every edition. | Works · 2026-12-29 · [39845][thread], message 39967 |
+| A traveler wants to plan a personal journey | Local or shared Welcome | One action opens empty Directions. After choosing two places, the traveler sees a line connecting both pins and a travel estimate. | Works · 2026-12-29 · [39845][thread], message 39989 |
+
+The first discovery walkthrough **failed** on 2026-12-29 ([39845][thread], message 39861). The table records individual retests. These used Chromium at phone or desktop sizes with preview terrain. Shared runs used the LAN server with the Wi-Fi export.
+
+## Learn about Middle-earth
+
+| Visitor and goal | Start | What the visitor sees on success | Last verdict |
+| --- | --- | --- | --- |
+| An eight-year-old wants to know which favorite might win and why | [Character gallery](character-guide.md#try-it-together) | The child saves two favorites, sees both together and can explain the guide’s prediction. Switching from Duel to Race shows how different strengths matter. | Unverified |
+| An eight-year-old wants to hear Gandalf’s story | Gandalf’s [lore entry](lore.md) on the shared guide on a physical iPad | The child finds **Read to me** without help, hears the selected story clearly and can tell what Gandalf did. If music is playing, the voice is easy to hear over it. | Unverified on a physical iPad. The laptop browser checks reported in the handoff covered a separate local narration build. |
+| A reader wants to understand a character | Welcome | The reader finds a named character, sees their abilities and opens their story. | Unverified |
+| A reader wants to understand a place | Lore library | The reader finds the place’s history and follows a link to someone who lived there. | Unverified |
+| A reader wants to understand a faction | Welcome | The reader finds the faction, learns its purpose and identifies a member. | Unverified |
+| A reader wants to put an event in context | Lore library | The reader locates the event on a timeline and opens its source chapter. | Unverified |
+| A reader wants to resume reading after a visit | Bag End article with 3D available | The reader steps inside Bag End, then returns to the same article without searching for it again. Check the guide’s return control and browser Back separately. | Unverified |
+
+## Explore the world
+
+| Visitor and goal | Start | What the visitor sees on success | Last verdict |
+| --- | --- | --- | --- |
+| A traveler wants to follow their own path | Planned route | The marker advances along the chosen path. The traveler can start walking at a selected point. | Unverified |
+| An explorer wants to see daily life | Settlement on the map | The camera follows a resident and switches to another on request. | Unverified |
+| A visitor wants to understand the distance traveled | A journey on the map | A familiar geographic outline and the route remain visible together. | Unverified |
+| A builder wants to try local changes | A place on the map | The builder compares before and after, then discards the preview and sees the original scene. | Unverified |
+| A listener wants to explore a scenic view | Music with local recordings available | The listener chooses a scene and leaves the tour at that viewpoint. | Unverified · recordings unavailable during the walkthrough |
+
+[thread]: http://minipc-1.taild87368.ts.net:8080/t/39845
