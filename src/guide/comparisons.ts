@@ -325,28 +325,30 @@ export const takes: Record<string, Record<SceneId, Opinion>> = {
   },
 }
 
-const exceptions = new Map<string, [Opinion, Opinion]>()
-for (const [a, b, id, noteA, noteB, ratings] of readings) {
+const exceptions = new Map<string, [Opinion, Opinion, string?]>()
+for (const [a, b, id, noteA, noteB, ratings, turningPoint] of readings) {
   const left: Opinion = [ratings?.[0] ?? takes[a][id][0], noteA]
   const right: Opinion = [ratings?.[1] ?? takes[b][id][0], noteB]
-  exceptions.set([a, b, id].join(','), [left, right])
-  exceptions.set([b, a, id].join(','), [right, left])
+  exceptions.set([a, b, id].join(','), [left, right, turningPoint])
+  exceptions.set([b, a, id].join(','), [right, left, turningPoint])
 }
 
 export function compare(left: Profile, right: Profile, scene: Scene) {
   // The chart, explanation and next suggestion all use the same pair of readings.
   const rows = scenes.map(s => {
-    const [a, b] = exceptions.get([left.id, right.id, s.id].join(',')) ?? [takes[left.id][s.id], takes[right.id][s.id]]
-    return { scene: s, ratings: [a[0], b[0]], reasons: [a[1], b[1]], margin: a[0] - b[0] }
+    const [a, b, turningPoint] = exceptions.get([left.id, right.id, s.id].join(',')) ?? [takes[left.id][s.id], takes[right.id][s.id]]
+    return { scene: s, turningPoint, ratings: [a[0], b[0]], reasons: [a[1], b[1]], margin: a[0] - b[0] }
   })
-  const { margin, reasons } = rows.find(r => r.scene.id === scene.id)!
+  const { margin, reasons, ratings, turningPoint } = rows.find(r => r.scene.id === scene.id)!
   const winner = margin === 0 ? undefined : margin > 0 ? left : right
   const bestForOther = (n: number) => margin ? -Math.sign(margin) * n : Math.abs(n)
   const alternative = rows.filter(r => r.scene.id !== scene.id)
     .sort((x, y) => bestForOther(y.margin) - bestForOther(x.margin))[0].scene
   const name = winner?.heading.startsWith('The ') ? 'The ' + winner.name : winner?.name
+  const gap = Math.abs(margin)
+  const verdict = gap === 1 ? ' wins narrowly!' : gap === 2 ? ' has the edge!' : ' wins decisively!'
   return {
-    winner, alternative, rows, reasons,
-    title: !winner ? 'Too close to call!' : name + (Math.abs(margin) === 1 ? ' wins by a whisker!' : ' has the edge!'),
+    winner, alternative, rows, reasons, ratings, turningPoint,
+    title: !winner ? 'Too close to call!' : name + verdict,
   }
 }
