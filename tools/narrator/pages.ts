@@ -19,7 +19,7 @@ export function passages(id: string): (Passage | string)[] {
   if (id.startsWith('chapter-')) return chapterReading(id.slice(8))
   if (id.startsWith('family-')) {
     const [start,end,...rest] = id.slice(7).split('.')
-    if (!kin(start).length || rest.length || (end && !pathsFrom(start).has(end))) return []
+    if (!kin(start).length || rest.length || end === '' || (end && !pathsFrom(start).has(end))) return []
     return familyReading(start,end)
   }
   if (id === 'welcome' || id === 'welcome-offline') {
@@ -52,7 +52,11 @@ export function passages(id: string): (Passage | string)[] {
     return place ? [place.name, place.description] : []
   }
   if (id.startsWith('stop-')) {
-    const [r, index] = id.slice(5).split('.')
+    // Only the decimal index emitted by the guide identifies a stop. Coercing
+    // first would also accept an empty suffix, leading zeros and exponents.
+    const stopId = /^stop-([^.]+)\.(0|[1-9]\d*)$/.exec(id)
+    if (!stopId) return []
+    const [, r, index] = stopId
     const stop = routeIndex.get(r)?.stops[Number(index)]
     return stop ? [stop.place.name, stop.note] : []
   }

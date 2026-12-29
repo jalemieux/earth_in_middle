@@ -14,6 +14,10 @@
 
 **The local server** serves built assets, generated elevation tiles and optional audio from separate roots. It binds to loopback. The optional planner accepts constrained inputs. The landscape download runs the Node exporter in a child process. Browser preferences are stored locally.
 
+**Narration** starts when a reader presses play. The browser sends a page ID, sentence number and text revision. The [narration server](../tools/narrator/server.mjs) looks up the sentence in the [catalogue](../tools/narrator/pages.ts) and checks the revision before it generates audio. The local atlas and the Wi-Fi guide each run their own request queue and start a Kokoro worker on demand. Both processes reuse the same disposable MP3 cache on disk, keyed by the voice settings, pronunciations and sentence text.
+
+The [browser player](../src/guide/playback.ts) keeps the current sentence, speed and pause state. If Kokoro becomes unavailable, the player resumes at that sentence using a matching recording or the device’s English voice. The standalone guide uses its embedded recordings and device voices without contacting a server. See [The Archivist setup](authoring.md#the-archivist).
+
 **The lore library** joins the records in [data/lore](../data/lore) to the atlas and guide by stable ID. [The index](../src/lore/library.ts) resolves inline references, return links and sources without a rendering engine. [The reader](../src/lore/reader.ts) uses the same text for the 3D atlas, illustrated guide and portable file. [The reader guide](lore.md) explains the format and the limits of the material.
 
 ## Flows

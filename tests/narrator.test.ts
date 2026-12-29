@@ -73,6 +73,17 @@ test('the local speech service resolves every article, chapter, family, profile,
     assert.deepEqual(script(id),[])
 })
 
+test('family and journey readings require complete, unambiguous page IDs', () => {
+  for (const id of ['stop-bilbo.', 'stop-bilbo.0.extra', 'stop-bilbo.1e0', 'stop-bilbo.01',
+    'stop-bilbo.0.0', 'stop-bilbo.-0', 'family-bilbo.', 'family-.frodo', 'family-bilbo.frodo.']) {
+    assert.deepEqual(script(id), [], id)
+  }
+  assert.equal(script('stop-bilbo.0')[0].text, 'Bag End')
+  assert.equal(script('stop-bilbo.1')[0].text, 'Green Dragon')
+  assert.ok(script('family-bilbo').length)
+  assert.ok(script('family-bilbo.frodo').length)
+})
+
 test('each recorded script matches the page exactly, with ordered seek points and an audio file',()=>{
   for(const [id,record] of Object.entries(recordings)) {
     const lines = script(id)

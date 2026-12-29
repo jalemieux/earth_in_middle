@@ -25,6 +25,18 @@ async function checkAPI() {
   assert.equal((await fetch(api + '/invent-a-page/0-9.mp3', { headers })).status, 404)
   assert.equal((await fetch(api + '/gandalf/432-78.mp3', { headers })).status, 404)
   assert.equal((await fetch(api + '/gandalf/0-wrong.mp3', { headers })).status, 409)
+  // Give each invalid page the valid sentence revision it would otherwise
+  // inherit. A stale revision would only exercise the 409 response.
+  for (const [page, aliases] of [
+    ['stop-bilbo.0', ['stop-bilbo.', 'stop-bilbo.0.extra', 'stop-bilbo.-0']],
+    ['stop-bilbo.1', ['stop-bilbo.1e0', 'stop-bilbo.01']],
+    ['family-bilbo', ['family-bilbo.', 'family-bilbo.frodo.']],
+  ]) {
+    for (const alias of aliases) {
+      const bad = url(page, 0).replace('/' + page + '/', '/' + alias + '/')
+      assert.equal((await fetch(bad, { headers })).status, 404, alias)
+    }
+  }
   assert.equal((await fetch(url('gandalf',0))).status,404)
   assert.equal((await fetch(api, { method:'POST', body:'arbitrary text' })).status,405)
   const first = await fetch(url('gandalf',0), { headers })
