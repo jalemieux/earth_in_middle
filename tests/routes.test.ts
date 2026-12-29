@@ -3,13 +3,30 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { getPlace, index, inWorld, journeys, locations, search } from '../src/world/catalog'
 import { distance, length } from '../src/world/math'
-import { routes, onDay, journeyAt, routeData, splitDate, splitDay, routeIndex, splitRoutes } from '../src/world/routes'
+import { advanceJourney, routes, onDay, journeyAt, routeData, splitDate, splitDay, routeIndex, splitRoutes } from '../src/world/routes'
 import { contains, favourites, findOutlines, outlineBounds, outlinePoints, overlay, overlayLink, type Outline } from '../src/world/comparison'
 import { directions } from '../src/world/routing/directions'
 import { mapStop, readRoute, routeQuery } from '../src/world/routing/links'
 import { routePoint, type Directions } from '../src/world/routing/types'
 import { watersBetween } from '../src/world/routing/geometry'
 import { loadWorld } from '../tools/model'
+
+test('book playback shows short approaches and stops exactly before resuming at cruising speed',()=>{
+  const r=routeIndex.get('bilbo')!
+  const dragon=r.stops[1],bridge=r.stops[2]
+  let km=0
+  for(let frame=1;frame<40;frame++){
+    km=advanceJourney(r,km,.125)
+    assert.ok(km>0&&km<dragon.total)
+  }
+  km=advanceJourney(r,km,.125)
+  assert.equal(km,dragon.total)
+  assert.equal(journeyAt(r,km).index,1)
+  const seconds=bridge.km/(r.total/80)
+  assert.ok(seconds<25)
+  assert.ok(Math.abs(advanceJourney(r,km,seconds/2)-km-bridge.km/2)<1e-6)
+  assert.equal(advanceJourney(r,km,seconds+1),bridge.total)
+})
 
 test('gazetteer uses distinct, searchable anchors in kilometres',()=>{
   assert.equal(index.size,locations.length)
