@@ -91,6 +91,14 @@ export function journeyAt(r:BookRoute,km:number) {
   const stop=r.stops[i]
   return {position:samplePath(stop.line,km-stop.offset),index:km<stop.total-.00001?i-1:i,leg:i}
 }
+/** Keep the full-route pace on long legs, but allow time to see short ones.
+ * Land exactly on the next stop even when a render takes longer than usual. */
+export function advanceJourney(r:BookRoute,km:number,dt:number) {
+  const next=r.stops.find(s=>s.total>km)
+  if(!next)return r.total
+  const speed=Math.min(r.total/clamp(r.total/24,25,80),next.km/5)
+  return Math.min(next.total,km+dt*speed)
+}
 export interface Track {
   route:BookRoute; km:number;position:Point; index:number;leg:number; finished:boolean
 }

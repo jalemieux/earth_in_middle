@@ -1,6 +1,6 @@
 import { metadata } from '../world/catalog'
 import { clamp, DEG, type Point } from '../world/math'
-import { lastDay, onDay, routeData, routeIndex, routes, splitDate, splitRoutes, startingRoutes, track, type BookRoute, type Track } from '../world/routes'
+import { advanceJourney, lastDay, onDay, routeData, routeIndex, routes, splitDate, splitRoutes, startingRoutes, track, type BookRoute, type Track } from '../world/routes'
 import type { Annotations } from '../view/annotations'
 import { home, type Navigation } from '../view/navigation'
 import { button, icon, escapeHTML as esc } from './icons'
@@ -26,6 +26,7 @@ export class Books {
   private day=1
   private km=0
   private running=false
+  private dwell=0
   private previousFrame=0
   private lastTick=0
   private first=true
@@ -106,13 +107,19 @@ export class Books {
     if(this.selected.length)this.fit(this.selected.flatMap(r=>r.line))
     this.refresh()
   }
-  private focus(point:Point,range:number,fly:boolean){
+  private focus(point:Point,range:number,fly:boolean,offset=.238){
     const desktop=innerWidth>740
     const kmPerPixel=range*.76/this.nav.height
-    const target={...home,x:point.x-(desktop?157:0)*kmPerPixel,z:point.z+(desktop?0:innerHeight*.238)*kmPerPixel,
+    const target={...home,x:point.x-(desktop?157:0)*kmPerPixel,z:point.z+(desktop?0:innerHeight*offset)*kmPerPixel,
       pitch:72*DEG,heading:0,range}
     if(fly)this.nav.go(target,.72)
     else Object.assign(this.nav.state,target)
+  }
+  private follow(fly:boolean){
+    const {route,index,position}=this.notes.progress[0]
+    const leg=route.stops[index+1]??route.stops[index]
+    const overview=clamp(route.total*.285,132,385)
+    this.focus(position,clamp(leg.km*5,25,overview),fly,.32)
   }
   private jump(i:number) {
     const r=this.route!
@@ -164,18 +171,30 @@ export class Books {
     }
     const r=this.route
     if(r) {
-      this.km=Math.min(r.total,this.km+dt*r.total/clamp(r.total/24,25,80))
+      if(this.dwell>0){
+        this.dwell-=dt
+        if(this.dwell<=0)this.follow(true)
+        return
+      }
+      this.km=advanceJourney(r,this.km,dt)
       if(this.km>=r.total)this.running=false
     }
-    if(!this.running||now-this.lastTick>27) {
+    const index=this.notes.progress[0]?.index
+    const arrived=r&&this.km===r.stops[index+1]?.total
+    if(!this.running||arrived||now-this.lastTick>27) {
       this.lastTick=now
-      const index=this.notes.progress[0]?.index
       this.sync()
-      if(r)this.focus(this.notes.progress[0].position,clamp(r.total*.285,132,385),false)
       this.changes()
+      if(r){
+        const current=this.notes.progress[0]
+        if(index!==current.index){
+          this.focus(current.position,this.nav.state.range,false,.32)
+          this.dwell=1.5
+          this.scrollCurrent()
+        }else this.follow(false)
+      }
       const range=this.root.querySelector<HTMLInputElement>('#story-time')
       if(range)range.value=String(this.isTimeline?this.day:this.km)
-      if(r&&index!==this.notes.progress[0].index)this.scrollCurrent()
     }
   }
   handle(action:string,arg:string) {
@@ -213,7 +232,8 @@ export class Books {
           if(this.isTimeline&&this.day>=lastDay)this.day=0
           if(r&&this.km>=r.total)this.km=0
           this.sync()
-          if(r)this.focus(this.notes.progress[0].position,clamp(r.total*.285,132,385),true)
+          this.dwell=0
+          if(r)this.follow(true)
         }
         this.refresh()
         break
