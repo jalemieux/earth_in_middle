@@ -3,7 +3,7 @@ import { art, atlasLink, fullAtlasLink, hasFullAtlas, portable, wifi } from './a
 import { comparisonLink, person, suggestedPair } from './catalog'
 import { listenButton } from './detail'
 import { icon } from './icons'
-import { profiles } from './profiles'
+import { welcomeCopy } from './welcomeCopy'
 
 function joinCode(image: string, target: URL) {
   return `<button class="join-code" aria-description="Tap to enlarge the QR code" aria-haspopup="dialog" data-action="join">
@@ -36,23 +36,21 @@ export async function refreshSharing() {
 }
 
 export function welcomePage() {
+  const copy = welcomeCopy(hasFullAtlas)
   const stories = [
     {
-      title: 'Meet Gandalf', href: '#character=gandalf',
+      ...copy.stories[0], href: '#character=gandalf',
       art: `<img alt="" src="${art('/guide/spots/gandalf.webp')}">`,
-      text: 'Find out what this wizard can do with a staff, a sword and a few fireworks.',
     },
     {
-      title: 'Who would win?', href: comparisonLink(suggestedPair(person('legolas'))),
+      ...copy.stories[1], href: comparisonLink(suggestedPair(person('legolas'))),
       art: `<img alt="" src="${art('/guide/portraits/legolas.webp')}">
         <img alt="" src="${art('/guide/portraits/gimli.webp')}">
         <span class="crossed" aria-hidden="true">vs</span>`,
-      text: 'Pick any two characters for a made-up challenge. We’ll share our guess. Do you agree?',
     },
     {
-      title: 'Follow Bilbo’s journey', href: atlasLink('route=bilbo'),
+      ...copy.stories[2], href: atlasLink('route=bilbo'),
       art: `<img alt="" src="${art('/guide/places/bag-end.webp')}">`,
-      text: 'Trace a hobbit’s path from his round green door to a mountain guarded by a dragon.',
     },
   ]
   return `<div class="welcome">
@@ -64,13 +62,11 @@ export function welcomePage() {
             <div class="kicker">${icon('BookOpen', 19)} An illustrated guide <i></i></div>
             ${listenButton()}
           </div>
-          <h1 data-read>Welcome to <span>Middle-earth</span></h1>
-          <p data-read>Meet the heroes and villains of J. R. R. Tolkien’s <em>The Hobbit</em> and <em>The Lord of the Rings</em>. ${hasFullAtlas
-            ? 'Discover their powers, imagine a duel or step inside Bag End in 3D.'
-            : 'Discover their powers, then pick two for a make-believe challenge.'}</p>
+          <h1 data-read>${copy.heading.replace('Middle-earth','<span>Middle-earth</span>')}</h1>
+          <p data-read>${copy.intro.replace(/The Hobbit|The Lord of the Rings/g,'<em>$&</em>')}</p>
           <div class="actions">
-            <a class="gold" href="#characters" data-read><span><span class="explore-verb">Explore </span>${profiles.length} characters</span> ${icon('ArrowRight', 19)}</a>
-            <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${hasFullAtlas ? 'Open 3D Atlas' : 'Open atlas'}</a>
+            <a class="gold" href="#characters" data-read><span>${copy.explore.replace('Explore ','<span class="explore-verb">Explore </span>')}</span> ${icon('ArrowRight', 19)}</a>
+            <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${copy.atlas}</a>
             ${hasFullAtlas ? `
               <a class="outline" href="${fullAtlasLink('directions')}">${icon('Route', 19)} Plan your own journey</a>
               <a class="outline" href="${fullAtlasLink('place=hobbiton&mode=inside')}">${icon('KeyRound', 19)} Enter Bag End</a>` : ''}
@@ -81,7 +77,7 @@ export function welcomePage() {
     </section>
     <section class="wrap beginnings">
       <div class="paths-heading">
-        <h2 data-read>Where will you start?</h2>
+        <h2 data-read>${copy.prompt}</h2>
         <div class="path-links">
           <button class="map-link" data-lore="library">${icon('BookOpen', 18)} Lore library ${icon('ChevronRight', 16)}</button>
           ${wifi && hasFullAtlas ? `<a class="map-link" href="${atlasLink()}">${icon('MapPin', 18)} Illustrated map ${icon('ChevronRight', 16)}</a>` : ''}

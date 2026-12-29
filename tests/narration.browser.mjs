@@ -18,6 +18,9 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     viewport: file ? { width: 375, height: 815 } : { width: 1200, height: 820 },
   })
   page.setDefaultTimeout(10000)
+  // Exercise the voice paths for a host without a model. The companion
+  // kokoro.browser suite uses the actual model and unmodified endpoints.
+  if (!file) await page.route('**/api/narration', route=>route.fulfill({ json:{kokoro:false} }))
   page.on('pageerror', e => errors.push(e.message))
   const loads = []
   page.on('request', req => {
@@ -60,7 +63,11 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
   const control = action => el('[data-voice=' + action + ']')
   const slider = bar.locator('input')
   const caption = () => el('.narrator-line').textContent()
-  const source = () => el('.voice-source').textContent()
+  const source = async () => {
+    const name = await el('.voice-source').textContent()
+    assert.equal(await el('.narrator-heading strong').textContent(), name === 'Device' ? 'Read aloud' : 'The Archivist')
+    return name
+  }
   const seek = part => slider.evaluate((input, n) => {
     input.value = String(n)
     input.dispatchEvent(new Event('input'))
@@ -69,6 +76,7 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
   const checkClosed = async () => {
     await bar.waitFor({ state: 'detached' })
     assert.equal(await page.locator('.speaking-now').count(), 0)
+    assert.ok(!await page.evaluate(() => CSS.highlights?.has('spoken-sentence')))
     assert.ok(await page.evaluate(() => !window.pending.length && (!window.track ||
       (window.track.paused && !window.track.hasAttribute('src')))))
   }
@@ -98,6 +106,32 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     await control('pause').click()
     assert.equal(await caption(), gandalf.cues[1].text)
     assert.ok(await page.evaluate(() => window.track.paused))
+    const visible = () => page.evaluate(() => {
+      const frame = document.querySelector('.lr-scroll').getBoundingClientRect()
+      const r = document.querySelector('.speaking-now').getBoundingClientRect()
+      return r.top >= frame.top - 1 && r.bottom <= frame.bottom + 1
+    })
+    assert.ok(await visible(), 'the first paragraph should clear the player')
+    if (await page.evaluate(() => !!CSS.highlights)) {
+      const highlighted = await page.evaluate(() => Array.from(CSS.highlights.get('spoken-sentence'))[0].toString())
+      assert.equal(highlighted, gandalf.cues[1].text)
+    }
+    // Browse the rest of the article while the recording advances. The
+    // caption should be able to restore following without resuming playback.
+    const viewport = el('.lr-scroll')
+    const away = await viewport.evaluate(e => {
+      e.dispatchEvent(new WheelEvent('wheel', { deltaY: 480, bubbles: true }))
+      e.scrollTop = e.scrollHeight
+      return e.scrollTop
+    })
+    await page.evaluate(at => { window.track.currentTime = at + .1 }, gandalf.cues[2].at)
+    await page.waitForFunction(() => document.querySelector('.narrator input').value === '3')
+    assert.equal(await viewport.evaluate(e => e.scrollTop), away)
+    assert.ok(!await visible())
+    await control('show').click()
+    assert.ok(await visible())
+    assert.ok(await page.evaluate(() => window.track.paused))
+    await control('prev').click()
     await control('next').click()
     assert.equal(await caption(), gandalf.cues[2].text)
     await control('prev').click()
@@ -107,8 +141,8 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     await seek(37)
     await page.waitForFunction(at => !window.track.seeking && Math.abs(window.track.currentTime - at) < .05, gandalf.cues[36].at)
     assert.equal(await caption(), gandalf.cues[36].text)
-    await control('show').click()
     assert.ok(await el('.lr-record').evaluate(e => e.open))
+    assert.ok(await visible(), 'seeking to a fact should expand and find it')
     await control('pause').click()
     await page.waitForFunction(at => window.track.currentTime > at + .1, gandalf.cues[36].at)
     await page.evaluate(() => { window.track.currentTime = window.track.duration - .3 })
@@ -153,6 +187,10 @@ async function exercise(browser, url, { file = false, fallback = false, noSpeech
     await page.goto(url + '#lore=family-bilbo&kin=frodo')
     await reader.click()
     assert.ok(await page.evaluate(() => /cousin/i.test(window.pending.map(p => p.text).join(' '))))
+    await page.evaluate(() => window.pending[1].onstart())
+    assert.match(await el('.lr-descent.speaking-now').innerText(), /first cousins/i)
+    await page.evaluate(() => window.pending[2].onstart())
+    assert.match(await el('.lr-descent.speaking-now').innerText(), /second cousins/i)
     await page.evaluate(() => window.pending.at(-1).onend())
     await checkClosed()
     await page.goto(url + '#lore=chapter-A5')

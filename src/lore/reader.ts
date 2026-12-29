@@ -1,11 +1,12 @@
+import { articleReading, chapterReading, familyReading } from './spoken'
 import './reader.css'
 import { icon,escapeHTML as esc } from '../ui/icons'
 import { readAloud, stopReading } from '../guide/read'
 import { recordingTime } from '../audio/narrator'
-import { articles, books, byShelf, count, entries, initial, library, lookup, plain, searchCaption, shelves, type Shelf } from './library'
-import { chapterNotes, chaptersMatching, sources } from './books'
+import { articles, books, byShelf, count, entries, initial, library, lookup, searchCaption, shelves, type Shelf } from './library'
+import { chaptersMatching, sources } from './books'
 import { kin } from './kinship'
-import { familyIndex, familyReading, familyTree, kinPath } from './families'
+import { familyIndex, familyTree, kinPath } from './families'
 import { articlePage, card, citationButton, picture, chapterPage, symbol, timeRow, type ViewLinks } from './presentation'
 import { fresh, periodOf, periods, readingAt, readingLink, withoutReader, type Visit } from './navigation'
 
@@ -341,25 +342,14 @@ export class LoreReader {
       void this.copy(u.href,el)
       return
     }
-    if(action==='listen'&&this.active.id.startsWith('family-')){
-      const lines=familyReading(this.active.id.slice(7),this.active.relative,this.area)
-      return readAloud(el as HTMLButtonElement,lines,t=>this.notice(t))
-    }
-    if(action==='listen'&&this.active.id.startsWith('chapter-')){
-      const ref=this.active.id.slice(8)
-      readAloud(el as HTMLButtonElement,[{text:this.title,target:this.el('h2')},{text:plain(chapterNotes[ref]),target:this.el('.lr-lead')}],t=>this.notice(t))
+    if(action==='listen'){
+      const {id,relative}=this.active
+      const lines=a?articleReading(a,this.area)
+        :id.startsWith('family-')?familyReading(id.slice(7),relative,this.area)
+        :chapterReading(id.slice(8),this.area)
+      return readAloud(el as HTMLButtonElement,lines,t=>this.notice(t),relative?id+'.'+relative:id)
     }
     if(!a)return
-    if(action==='listen'){
-      const paragraphs=this.area.querySelectorAll<HTMLElement>('.lr-story > p')
-      const facts=this.area.querySelectorAll<HTMLElement>('.lr-facts > div')
-      const lines=[{text:a.name,target:this.el('h2')},...a.text.flatMap((p,i)=>[
-        {text:p.heading??'',target:paragraphs[i].previousElementSibling as HTMLElement},
-        {text:plain(p.body),target:paragraphs[i]}]),
-        {text:plain(a.note??''),target:this.area.querySelector<HTMLElement>('.lr-note')??undefined},
-        ...a.facts?.map((f,i)=>({text:f.label+', '+plain(f.value),target:facts[i]}))??[]]
-      readAloud(el as HTMLButtonElement,lines,t=>this.notice(t),a.id)
-    }
     if(action==='mark'){
       if(this.saved.has(a.id))this.saved.delete(a.id)
       else this.saved.add(a.id)
@@ -480,7 +470,7 @@ export class LoreReader {
           <button class="lr-chip" data-lore="books">${icon('BookOpen',16)}By book</button>
         </div>
       </div>
-      ${intro.length?`<div class="lr-voice-title">${icon('Volume2',16)} Listen with the Grey Wizard</div>
+      ${intro.length?`<div class="lr-voice-title">${icon('Volume2',16)} Listen with the Archivist</div>
       <div class="lr-covers">${intro.map(id=>{
         const e=articles.get(id)!
         const duration=recordingTime(id)

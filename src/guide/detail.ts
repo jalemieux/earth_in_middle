@@ -1,3 +1,4 @@
+import { twists } from './comparisons'
 import { articles } from '../lore/library'
 import { art, atlasLink } from './art'
 import { getPlace } from '../world/catalog'
@@ -8,7 +9,7 @@ import type { Profile } from './profiles'
 import { compare, scenes, type Scene } from './comparisons'
 
 export function listenButton() {
-  return `<button class="listen" data-action="listen" title="Read with the Grey Wizard" aria-pressed="false">${icon('Volume2', 19)} Read to me</button>`
+  return `<button class="listen" data-action="listen" title="Read with the Archivist" aria-pressed="false">${icon('Volume2', 19)} Read to me</button>`
 }
 
 function intro(p: Profile) {
@@ -110,15 +111,6 @@ function relatedStories(pair: Pair) {
       ${icon('ChevronRight', 18)}
     </a>`).join('')}</div>
   </section>`
-}
-
-const twists = {
-  duel: 'What if they had to stand their ground?',
-  speed: 'What if they had a whole hillside to race across?',
-  stealth: 'What if the quietest one wins?',
-  wits: 'What if the answer takes brains instead of brawn?',
-  strength: 'What if they had to use muscles alone?',
-  magic: 'What if the hobbits picked their favorite trick?',
 }
 
 export function comparisonPage(pair: Pair) {

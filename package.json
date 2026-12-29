@@ -25,6 +25,10 @@
     "open": "node tools/open.mjs",
     "test:terrain": "tsx tests/terrain.verify.ts",
     "soundtrack": "node tools/soundtrack.mjs",
+    "narrator:install": "node tools/narrator/install.mjs",
+    "narrator:warm": "tsx tools/narrator/warm.ts",
+    "narrator:record": "tsx tools/narrator/scripts.ts",
+    "test:kokoro": "node tests/kokoro.browser.mjs",
     "test:music": "node tests/music.browser.mjs",
     "test:tour": "tsx tests/scenic.ts"
   },

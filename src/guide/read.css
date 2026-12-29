@@ -42,6 +42,7 @@ html.narrating-guide {scroll-padding-bottom: 128px}
 .narrator-heading .voice-source {color: #bed3cc; border: 1px solid #bbd2ca55; font: 500 11px/1.4 Inter,sans-serif; border-radius: 5px; padding: 0 5px}
 .narrator-heading small {margin-left: 4px; color: #bed3cc; font-size: 12px; font-variant-numeric: tabular-nums}
 .narrator-line {display:block; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; margin-top: 2px; font-size: 14px}
+.voice-browsing .narrator-line::before {content: 'Follow  ›  '; color: var(--voice-gold); font-weight: 600; white-space: pre}
 .narrator-buttons {display: flex; align-items: center; gap: 7px}
 :is(body,#lore-reader) .narrator-buttons :is(button,select) {
   display: grid;
@@ -89,6 +90,7 @@ html.narrating-guide {scroll-padding-bottom: 128px}
 .narrator input::-moz-range-thumb {width: 12px; height: 12px; border-radius: 50%; background: var(--voice-gold); border: 0}
 .narrator :is(button,input,select):focus-visible {outline: 2px solid var(--voice-gold); outline-offset: 2px}
 .speaking-now {background-color: #edcb8a12; outline: 5px solid #edcb8a12; border-radius: 3px}
+.speaking-now::highlight(spoken-sentence),.speaking-now ::highlight(spoken-sentence) {background: #f6cc7636}
 #lore-reader .lr-kindred .speaking-now {box-shadow: 0 0 0 2px #edcb8a}
 #lore-reader .lr-story p.speaking-now {box-shadow: -7px 0 #182727, -9px 0 #edcb8a; color: #fff3da}
 @media (min-width:621px) and (max-width:720px), (max-width:350px) {
@@ -107,7 +109,7 @@ html.narrating-guide {scroll-padding-bottom: 128px}
   #lore-reader:has(.narrator) > output {bottom: 151px}
 }
 @media (max-height: 460px) {
-  .narrator .narrator-text {display: none}
+  :is(body,#lore-reader) .narrator .narrator-text {display: none}
   .narrator {grid-template-columns: 1fr; grid-template-rows: 40px 17px; padding-block: 5px}
   .narrator-buttons {grid-row: 1; margin: auto}
 }

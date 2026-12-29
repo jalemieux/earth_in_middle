@@ -7,7 +7,7 @@ import { chromium, webkit } from 'playwright'
 const port=Number(process.env.ATLAS_LORE_TEST_PORT??4985)
 const origin='http://127.0.0.1:'+port+'/'
 const guide=new URL('../exports/Middle-earth-Character-Guide.html',import.meta.url).href
-const server=spawn(process.execPath,['tools/serve.mjs'],{env:{...process.env,ATLAS_PORT:String(port)},stdio:['ignore','pipe','inherit']})
+const server=spawn(process.execPath,['tools/serve.mjs'],{env:{...process.env,ATLAS_PORT:String(port),ATLAS_VOICE:'off'},stdio:['ignore','pipe','inherit']})
 const errors=[]
 async function check(browser,offline){
   const page=await browser.newPage({

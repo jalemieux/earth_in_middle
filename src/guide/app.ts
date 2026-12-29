@@ -265,7 +265,9 @@ document.addEventListener('click', event => {
         text: target.dataset.read || target.textContent!, target,
       }))
       const script = page.type === 'profile' ? 'guide-' + page.profile.id :
-        page.type === 'welcome' ? (hasFullAtlas ? 'welcome' : 'welcome-offline') : undefined
+        page.type === 'welcome' ? (hasFullAtlas ? 'welcome' : 'welcome-offline') :
+        page.type === 'compare' ? 'compare-' + [pair.left.id,pair.right.id,pair.scene.id].join('.') :
+        main.querySelector<HTMLElement>('[data-reading-id]')?.dataset.readingId
       readAloud(button, parts, notice, script)
       break
     }

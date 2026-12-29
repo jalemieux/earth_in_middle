@@ -32,7 +32,9 @@ The 3D page is also available at `/atlas/` on the shared address. The terrain lo
 
 Tap **Music** or the musical note, then **Done** to keep listening while you explore. **Follow the story** chooses music for the character’s place, the setting of a challenge or the current stop on a journey. Try Bilbo’s page, then a duel in Moria. Pick a song to hear the playlist in order. Open the music controls again to pause, skip or change the volume.
 
-**Read to me** speaks the page and quiets the music until the voice stops. The guide uses the atlas’s [seven local recordings](authoring.md#soundtrack) when they are available. Playback starts with a tap. Neither the browser build nor the offline HTML contains recordings.
+Tap **Read to me** on a character, challenge, place or journey stop. **The Archivist** reads the page and the [music](authoring.md#soundtrack) quiets until you pause or stop. The reader follows the spoken passage. Scroll away to look around and tap the caption to catch up. In **Lore library**, the four gold play buttons start [featured stories](lore.md#listen-to-the-archivist) in one tap.
+
+The Mac uses [Kokoro](authoring.md#the-archivist) for the voice, including on the shared Wi-Fi guide. The offline file carries six readings in the same voice. Those are the welcome, the short Gandalf profile and the library stories for Gandalf, Rivendell, Bag End and Galadriel. Other offline readings use an English voice installed on the device. The soundtrack stays on the Mac.
 
 ## On this Mac or offline
 
@@ -43,7 +45,7 @@ For another computer, copy **exports/Middle-earth-Character-Guide.html** and ope
 ## Try it together
 
 1. Open [Legolas and Gimli on the bridge](http://127.0.0.1:4731/characters.html#compare=legolas,gimli&scene=duel). Ask which one has more room to use his best skill. Choose **Race** to see what changes.
-2. Tap either portrait to change that person. Tap the name underneath to read about their powers, weak spot and friends. **Read to me** uses the browser’s speech feature. On a small screen, look for the speaker icon.
+2. Tap either portrait to change that person. Tap the name underneath to read about their powers, weak spot and friends. Choose **Read to me** to hear the challenge and the reasons for the result. On a small screen, look for the speaker icon.
 3. Try [Sam against Shelob](http://127.0.0.1:4731/characters.html#compare=sam,shelob&scene=duel). How could a little bottle of light help a hobbit against eight strong legs?
 4. Use the hearts to save favorites. With two saved, **Compare favorites** opens the pair. With more, choose the first portrait and then the second. Search accepts names, nicknames such as Strider, groups, powers and familiar places. Missing accents and a misspelled letter are fine for most names.
 5. Follow [Frodo](http://127.0.0.1:4731/characters.html#character=frodo) to Bag End. Tap Bilbo’s portrait there and follow his journey to the Lonely Mountain.
@@ -66,7 +68,7 @@ The 36 profiles give 630 different pairs, each with six questions. A character h
 
 ## Local use and testing
 
-The guide has no sign-in, tracking or chat. Favorites stay in browser storage when available. A different browser, web address or file location can have its own favorites. If storage is blocked, favorites last for the current page session. Speech depends on installed browser or system voices.
+The guide has no sign-in, tracking or chat. Favorites stay in browser storage when available. A different browser, web address or file location can have its own favorites. If storage is blocked, favorites last for the current page session. For local narration the browser requests only an existing page and sentence, and the Mac looks up the text.
 
 To build the standalone file from a checkout, install the project dependencies with `npm ci` and run `node tools/export-guide.mjs`. The file is generated in the ignored `exports/` directory. The export uses the bundled relief image and needs no terrain download. To use the full atlas, use its regular setup and launcher.
 

@@ -1,4 +1,5 @@
 import { spawn } from 'node:child_process'
+import { narration } from './narrator/server.mjs'
 import { createServer } from 'node:http'
 import { createReadStream, existsSync } from 'node:fs'
 import { readFile, stat } from 'node:fs/promises'
@@ -63,6 +64,7 @@ const server = createServer(async (req,res)=>{
       return respond(res,200,result)
     }
     if(req.method!=='HEAD' && req.method!=='GET') return respond(res,405,{error:'Unsupported method'})
+    if(path==='/api/narration'||path.startsWith('/api/narration/'))return await narration(req,res,path)
     // Only the local soundtrack importer can populate this directory. Do not
     // expose the source movies or include private recordings in web builds.
     if(path==='/api/soundtrack'){

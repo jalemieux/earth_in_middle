@@ -27,6 +27,14 @@ export function recordingFor(id: string | undefined, lines: readonly Phrase[]) {
 
 export type ReadingTrack = NonNullable<ReturnType<typeof recordingFor>>
 
+/** Detect an older tab requesting a different sentence after a page edit.
+ * This is only a revision tag. The server always supplies its own text. */
+export function lineRevision(text: string) {
+  let n = 0
+  for (let i=0; i<text.length; i++) n = (Math.imul(n, 31) + text.charCodeAt(i)) | 0
+  return (n >>> 0).toString(36)
+}
+
 type Voice = Pick<SpeechSynthesisVoice, 'name' | 'lang' | 'localService' | 'default'>
 // Do not send the text of the book to an online speech service. Some engines
 // return many novelty and character voices before the regular local narrators.
@@ -65,7 +73,7 @@ const names: Record<string, string> = {
 }
 const name = new RegExp('(?<![\\p{L}])(' + Object.keys(names).join('|') + ')(?!\\p{L})','gu')
 
-export function spokenForm(text: string) {
+export function readingText(text: string) {
   return text
     .replace(/J\.\s*R\.\s*R\.\s*Tolkien/g, 'J R R Tolkien')
     .replace(/\b3D\b/g,'three D')
@@ -74,8 +82,11 @@ export function spokenForm(text: string) {
       (era === 'T' ? 'Third' : era === 'S' ? 'Second' : 'First') + ' Age, year ')
     .replace(/(\b\p{Lu}[\p{L}’-]+)\s+([IVX]+)\b/gu,(all,who,n) =>
       ordinals[n] && !/^(?:Book|Part|Volume|Chapter|Appendix)$/.test(who) ? who+' the '+ordinals[n] : all)
-    .replace(name, n => names[n])
     .replace(/\s+/g, ' ').trim()
+}
+
+export function spokenForm(text: string) {
+  return readingText(text).replace(name, n => names[n])
 }
 
 function shortLines(text: string) {

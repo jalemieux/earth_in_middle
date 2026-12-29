@@ -9,7 +9,7 @@ const port = Number(process.env.GUIDE_TEST_PORT ?? 4982)
 const root = 'http://127.0.0.1:' + port + '/'
 const guide = root + 'characters.html'
 const server = spawn(process.execPath, ['tools/serve.mjs'], {
-  env: { ...process.env, ATLAS_PORT: String(port) }, stdio: ['ignore', 'pipe', 'inherit'],
+  env: { ...process.env, ATLAS_PORT: String(port), ATLAS_VOICE: 'off' }, stdio: ['ignore', 'pipe', 'inherit'],
 })
 const errors = []
 let browser, page

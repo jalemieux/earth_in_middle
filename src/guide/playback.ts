@@ -1,4 +1,5 @@
 import { art } from './art'
+import { hasLocalVoice, LocalVoice } from './localVoice'
 import { wizardVoice, type ReadingTrack, type Phrase } from '../audio/narrator'
 
 export interface ReadingEvents {
@@ -11,6 +12,7 @@ export interface ReadingEvents {
 // audio clock for the whole page. The other pages use local speech in short
 // sentences, retaining the utterances until their last callback has fired.
 export class Playback {
+  private local?: LocalVoice
   private audio?: HTMLAudioElement
   private speech = window.speechSynthesis
   private queue: SpeechSynthesisUtterance[] = []
@@ -22,13 +24,31 @@ export class Playback {
 
   constructor(private lines: Phrase[], private events: ReadingEvents) {}
 
-  start(track: ReadingTrack | undefined, speed: number) {
+  start(id: string | undefined, track: ReadingTrack | undefined, speed: number) {
     this.rate = speed
     this.move(0)
+    if (!id || !hasLocalVoice()) return this.fallback(track)
+    const fallback = () => {
+      this.local?.stop()
+      this.local = undefined
+      if (!this.disposed) this.fallback(track)
+    }
+    try {
+      this.local = new LocalVoice(id, this.lines, {
+        line: i => this.move(i),
+        ready: playing => this.events.source(playing ? 'Kokoro' : 'Preparing…', 'Local narration · Kokoro'),
+        done: () => this.events.finish(),
+        failed: fallback,
+      })
+      this.local.start(speed)
+    } catch { fallback() }
+  }
+
+  private fallback(track?: ReadingTrack) {
     if (!track) return this.speak()
     try {
       const audio = this.audio = new Audio()
-      this.events.source('Recorded', 'Recorded reading · The Grey Wizard')
+      this.events.source('Recorded', 'Recorded reading · The Archivist')
       audio.onended = () => { if (this.audio === audio) this.events.finish() }
       audio.onerror = () => this.useSpeech(audio)
       audio.onloadedmetadata = () => {
@@ -47,7 +67,7 @@ export class Playback {
       audio.ontimeupdate = audio.onseeked = update
       this.starts = track.starts
       audio.src = art(track.path)
-      this.playAudio(audio)
+      if (!this.paused) this.playAudio(audio)
     } catch { this.useSpeech(this.audio) }
   }
 
@@ -131,8 +151,10 @@ export class Playback {
   }
 
   seek(index: number) {
+    index = Math.max(0, Math.min(this.lines.length - 1, index))
+    if (this.local) return this.local.seek(index)
     this.cancelSpeech()
-    this.move(Math.max(0, Math.min(this.lines.length - 1, index)))
+    this.move(index)
     if (this.audio) {
       if (this.audio.readyState) this.audio.currentTime = this.starts[this.index]
       if (!this.paused) this.playAudio(this.audio)
@@ -141,12 +163,14 @@ export class Playback {
 
   setSpeed(speed: number) {
     this.rate = speed
+    if (this.local) return this.local.setSpeed(speed)
     if (this.audio) this.audio.playbackRate = speed
     else this.seek(this.index)
   }
 
   setPaused(paused: boolean) {
     this.paused = paused
+    if (this.local) return this.local.setPaused(paused)
     if (this.audio) {
       if (paused) this.audio.pause()
       else this.playAudio(this.audio)
@@ -159,6 +183,8 @@ export class Playback {
 
   stop() {
     this.disposed = true
+    this.local?.stop()
+    this.local = undefined
     this.cancelSpeech()
     this.releaseAudio()
   }

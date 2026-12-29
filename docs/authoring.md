@@ -17,6 +17,23 @@ npm run open
 
 After preparation, the dataset, textures, fonts, outlines, optional music and local planner work offline. The development command is `npm run dev` on port 5198. For a foreground production server run `npm start` after a build. To use another port set `ATLAS_PORT`. A different origin has its own saved preferences.
 
+## The Archivist
+
+The local and Wi-Fi servers can read a page aloud with Kokoro. On a fresh checkout with `uv` and `curl` installed, run the following once. The second command is optional and caches the opening lines for faster starts.
+
+```sh
+npm run narrator:install
+npm run narrator:warm
+```
+
+The installer sets up a private Python environment and checks the downloaded model and voices under `.cache/kokoro`. Allow about 0.5 GB plus a speech cache that the server periodically trims to 256 MiB. After setup, narration works without internet access. Refresh the page and choose **Read to me**. Use `ATLAS_VOICE=off npm start` to run a server with just the saved recordings and device voices.
+
+The [server](../tools/narrator/server.mjs) accepts known page IDs and sentence numbers. It resolves the [reading text](../tools/narrator/pages.ts) itself and checks that the browser has the same revision. It starts a local speech process as needed and releases it after 90 seconds of inactivity. Restart running servers after editing the text, [pronunciations](../tools/narrator/pronunciation.json) or [voice](../tools/narrator/wizard.py).
+
+To refresh the featured readings, install FFmpeg and run `npm run narrator:record`. Listen to the previews in `.cache/kokoro/recordings`. Run `npm run narrator:record -- --publish` to copy the audio and cue times into the project. Rebuild with `npm run build` and `node tools/export-guide.mjs`. When a page changes, the reader skips any saved recording with different text.
+
+Run `npm run test:narration` after a build to check the recordings, offline guide, device voice fallback and reading controls in Chrome and WebKit. With Kokoro installed, `npm run test:kokoro` also checks on-demand speech, including the decoded audio signal. Supply the current Wi-Fi URL to `node tests/kokoro.browser.mjs` to include the illustrated map and journey stops.
+
 ## Soundtrack
 
 The player is optional. The score uses the seven supplied movies. The source directory can be anywhere on the machine. To reimport, install FFmpeg with ffprobe and run the following command, substituting the folder containing the movies.

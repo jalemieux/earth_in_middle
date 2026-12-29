@@ -71,7 +71,8 @@ try {
     // Keep the real audio decoder, sources, channel count and context state.
     const start = AudioBufferSourceNode.prototype.start
     AudioBufferSourceNode.prototype.start = function (...args) {
-      window.songs.push({ seconds: this.buffer.duration, state: this.context.state, channels: this.buffer.numberOfChannels })
+      if (this.context === window.scoreContext)
+        window.songs.push({ seconds: this.buffer.duration, state: this.context.state, channels: this.buffer.numberOfChannels })
       return start.apply(this, args)
     }
     const connect = AudioNode.prototype.connect
@@ -81,7 +82,10 @@ try {
         silent.gain.value = 0
         connect.call(silent, target)
         const meter = this.context.createAnalyser()
-        window.signal = () => {
+        // The score is started before the reader. Meter the two contexts
+        // separately to confirm the voice is audible while the music is quiet.
+        window.scoreContext ??= this.context
+        window[this.context === window.scoreContext ? 'signal' : 'speechSignal'] = () => {
           const data = new Float32Array(meter.fftSize)
           meter.getFloatTimeDomainData(data)
           return data.reduce((peak, value) => Math.max(peak, Math.abs(value)), 0)
@@ -136,8 +140,15 @@ try {
     assert.equal(await el('[data-cue]').count(), titles.length)
     await tap('[data-song=close]')
     await tap('.welcome .listen')
-    await page.waitForFunction(() => window.narration?.currentTime > 0)
-    assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome\.m4a$/)
+    const local = (await (await request('api/narration')).json()).kokoro
+    if (local) {
+      await page.waitForFunction(() => document.querySelector('.voice-source')?.textContent === 'Kokoro')
+      await page.waitForFunction(() => window.speechSignal?.() > .005 && window.signal() < .000001)
+      assert.ok(requests.some(path=>path.startsWith('/api/narration/welcome/0-')))
+    } else {
+      await page.waitForFunction(() => window.narration?.currentTime > 0)
+      assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome\.m4a$/)
+    }
     await tap('.narrator [data-voice=next]')
     assert.match(await el('.narrator-line').textContent(), /Tolkien/)
     assert.match(await el('#guide-music').getAttribute('title'), /Reading aloud/)

@@ -16,6 +16,16 @@
 | [The War of the Ring](http://127.0.0.1:4731/#lore=timeline&era=war) | Open the battle on the Pelennor Fields to compare events on the same day. Select the place beside an event to go straight to the atlas. |
 | [The Council of Elrond](http://127.0.0.1:4731/#lore=chapter-II2) | Read the chapter note, follow a subject cited there or move to the previous or next chapter. |
 
+## Listen to the Archivist
+
+In the [library](http://127.0.0.1:4731/#lore=library), use the gold play button on Rivendell, Gandalf, Bag End or Galadriel. Tapping the picture itself opens the page quietly. Choose **Read to me** on any entry, chapter note or family tree. **Listen** on an atlas location opens its story and starts reading immediately.
+
+The highlighted passage follows the voice. Scroll to explore on your own, then tap the caption to find the current passage again. Skip a sentence with the arrows or drag the gold line to jump farther. The speed menu remembers your choice on this device. Pausing or stopping restores the music. Leaving the page stops the reading.
+
+[![The Archivist reading Gandalf’s story, with the current sentence highlighted and controls along the bottom](images/archivist.jpg)](http://127.0.0.1:4731/#lore=gandalf)
+
+**Kokoro** means the Mac is speaking the text locally, including when you listen over home Wi-Fi. **Recorded** means you are hearing a saved reading in the same voice. **Device** means an English voice on your computer or tablet is reading. The [single-file guide](character-guide.md#on-this-mac-or-offline) includes all four featured stories, the welcome and the short Gandalf profile in the Archivist’s voice. It uses the device voice elsewhere.
+
 ## Following a family
 
 Start with [Sam’s family](http://127.0.0.1:4731/#lore=family-sam). Choose a parent, spouse or child to centre the tree on that person. **Read biography** returns to the story. Under **How are they connected?**, choose a second person to see the path and its sources.
@@ -29,7 +39,6 @@ Start with [Sam’s family](http://127.0.0.1:4731/#lore=family-sam). Choose a pa
 - **Search** accepts names, other names, titles and phrases. Try [Strider](http://127.0.0.1:4731/#lore=library&find=Strider), `Eowyn` without the accent or [twelve silver pennies](http://127.0.0.1:4731/#lore=library&find=twelve+silver+pennies). Search stays within a selected category. Choose **All** to broaden it.
 - **A–Z** goes to a letter on longer lists. [Éomer is under E](http://127.0.0.1:4731/#lore=characters&letter=E) and The Shire is under S.
 - **By book** accepts a title or a reference such as `Book II Chapter 2`. Numbering follows the six internal books of *The Lord of the Rings*. Select a small number after a paragraph or fact for its reading note. Expand **Cited in** to see which parts of the previous entry use that reference.
-- **Read to me** uses a browser or system voice when available. Starting a different reading stops the voice. Music plays more quietly during narration.
 - **Save** adds an entry to the bookmark button at the top. This list is separate from character favorites and saved map views. It stays in the current browser for this address. When storage is blocked the list lasts for this tab.
 - **Copy link** shares the reading, filter or family connection. Local links work on the atlas Mac. Copy a link from the Wi-Fi version for another device on that network. An offline file link works where that file is present.
 
