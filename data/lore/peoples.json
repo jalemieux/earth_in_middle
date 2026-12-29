@@ -344,9 +344,22 @@
       {"sources": ["II1"], "heading": "The price of a safe road", "body": "Imagine taking goods from [dale/Dale] to [rivendell/Rivendell]. First you need a shallow place to cross the Anduin. Then you need a way over the mountains. Beorn’s son [grimbeorn/Grimbeorn the Old] led the people who kept both crossings open, the Ford of [the-carrock/Carrock] and the [high-pass/High Pass]."},
       {"sources": ["II1"], "body": "When [gloin/Glóin] met Frodo at Rivendell, he grumbled about the tolls the Beornings charged. Yet he thought the road would have become impassable without them. Even Orcs and wolves kept out of their country."},
       {"sources": ["II8"], "heading": "A taste of home on the road", "body": "Glóin’s son [gimli/Gimli] remembered the Beornings for their baking. When the Elves gave him [lembas/waybread], he paid it the highest compliment he could think of. It tasted even better than the Beornings’ honey-cakes. He wished they were more willing to share those cakes with travellers."},
-      {"sources": ["BW"], "heading": "A share of the forest", "body": "After the War of the Ring, [thranduil/Thranduil] and [celeborn/Celeborn] met in [region-mirkwood/Mirkwood]. They gave the forest a new name, Eryn Lasgalen, the Wood of Greenleaves. Thranduil took the north and Celeborn the south. The Beornings and the Woodmen shared the broad stretch between them. The people who had guarded the road west now had a home in the forest to the east."}
+      {"sources": ["BW"], "heading": "A share of the forest", "body": "After the War of the Ring, [thranduil/Thranduil] and [celeborn/Celeborn] met in [region-mirkwood/Mirkwood]. They gave the forest a new name, Eryn Lasgalen, the Wood of Greenleaves. Thranduil took the north and Celeborn the south. The Beornings and the [woodmen/Woodmen] shared the broad stretch between them. The people who had guarded the road west now had a home in the forest to the east."}
     ],
     "links": ["beorns-hall", "high-pass", "the-carrock", "region-mirkwood"]
+  },
+  {
+    "id": "woodmen",
+    "name": "Woodmen of Mirkwood",
+    "gateway": "Woodmen",
+    "aliases": ["Woodmen"],
+    "kind": "People of the forest",
+    "text": [
+      {"sources": ["BW"], "body": "When the War of the Ring ended, the Woodmen and the [beornings/Beornings] received a great stretch of [region-mirkwood/Mirkwood]. To find their land, look between the mountains inside the forest and the narrow waist of the wood farther south."},
+      {"sources": ["H6"], "heading": "Why the wolves waited for night", "body": "Years earlier, on Bilbo’s journey, [gandalf/Gandalf] heard the wolves making plans below his tree. Woodmen had come from the south to build homes along rivers and in wooded valleys. By day the wolves kept away. Even in the dark they feared a large group of armed woodmen. So they were waiting for [orcs/goblins] to help them attack the villages nearest the mountains that night."},
+      {"sources": ["H6", "BW"], "heading": "Who shared the forest?", "body": "The story leaves open whether those village families were among the Woodmen who later shared the forest. What we know is who their neighbours were. When [thranduil/Thranduil] and [celeborn/Celeborn] renamed Mirkwood the Wood of Greenleaves, Thranduil kept the north. Celeborn called his share in the south East Lórien. Between the two Elven realms lay the land of the Woodmen and the Beornings."}
+    ],
+    "links": ["beornings", "region-mirkwood"]
   },
   {
     "id": "dunlendings",
