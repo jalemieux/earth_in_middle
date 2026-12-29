@@ -24,7 +24,7 @@ async function checkResume(page,enter,verify){
   // The page can stop responding or navigate away. Keep the last observed stage in Node.
   await page.addInitScript(()=>{
     for(const type of ['pointerdown','click'])addEventListener(type,event=>{
-      if(event.isTrusted&&event.target.closest?.('#resume-reading'))console.log('resume-input',type)
+      if(event.isTrusted&&event.target instanceof Element&&event.target.closest('#resume-reading'))console.log('resume-input',type)
     },true)
   })
   let stage='entering Bag End',start=performance.now(),crashed=false
@@ -41,18 +41,19 @@ async function checkResume(page,enter,verify){
   }
   const crash=()=>{crashed=true}
   page.on('console',input)
-  page.on('framenavigated',navigation)
   page.on('crash',crash)
   try{
     await enter()
     const resume=page.getByRole('button',{name:'Resume reading Bag End'})
     start=performance.now()
     mark('waiting for pointerdown')
+    page.on('framenavigated',navigation)
     await resume.click({timeout:60000})
     await verify()
     mark('article, passage and Quick facts restored')
   }catch(error){
-    const failure=crashed||/target crashed|page crashed/i.test(error.message)?'page crashed':!browser.isConnected()?'browser disconnected':error.name
+    const failure=crashed||/target crashed|page crashed/i.test(String(error))?'page crashed':
+      !browser.isConnected()?'browser disconnected':error instanceof Error?error.name:'failure'
     console.error('Bag End Resume',failure,Math.round(performance.now()-start),'ms',stage)
     throw error
   }finally{
@@ -139,7 +140,7 @@ async function check(browser,offline){
 
       await page.goto(origin+'#place=bag-end&mode=inside')
       await page.locator('#atlas[data-mode=walk]').waitFor({timeout:60000})
-      assert.equal(await resume.count(),0)
+      assert.equal(await page.getByRole('button',{name:'Resume reading Bag End'}).count(),0)
       await page.goto(origin+'#place=rivendell')
       const panel=page.locator('#panel .lr-panel-link')
       await panel.click()
