@@ -863,10 +863,12 @@
   {
     "id": "high-pass",
     "gateway": "High Pass",
-    "aliases": ["Pass of Imladris", "Cirith Forn en Andrath"],
+    "aliases": ["Pass of Imladris", "Cirith Forn en Andrath", "Stone-giants", "Stone-giant"],
     "kind": "Mountain pass",
     "text": [
-      {"sources": ["H3", "H4", "Wild"], "body": "East of [rivendell], a long winding climb carries travellers high above the trees. In summer the lower valleys can be warm while a storm hurls hailstones across the upper paths. The cave chosen for shelter by [thorin/Thorin’s] company has a crack in its back wall that opens wide in the night."},
+      {"sources": ["H3", "H4", "Wild"], "heading": "The stone-giants’ game", "body": "East of [rivendell], a long winding climb carries travellers high above the trees. In summer the lower valleys can be warm while a storm hurls hailstones across the upper paths."},
+      {"sources": ["H4"], "body": "One stormy night [bilbo/Bilbo] peered out from under his blanket. A flash of lightning showed him stone-giants playing catch across the valley. Their balls were great rocks. Sometimes the giants threw them down into the dark. Bilbo could hear laughter and shouts echoing from the slopes."},
+      {"sources": ["H4"], "body": "Hail blew in under the rock where [thorin/Thorin’s] company huddled. A dry cave seemed a much better shelter until a crack in the back wall opened and [orcs/goblins] came pouring through."},
       {"sources": ["H4", "H6"], "heading": "An unexpected crossing", "body": "The captured company goes under the mountains through [goblin-town]. Escaping by the far door, the travellers discover that the tunnels have actually carried them a good part of the way across the range. They have emerged well to the north of the point they intended to reach."},
       {"sources": ["II1", "II2", "UGlad"], "heading": "A guarded road", "body": "This pass and the ford by the Carrock are vital links between the North and [region-rhovanion/Wilderland]. [gloin/Glóin] credits the [beornings/Beornings] with keeping them open, though as a paying customer he has something to say about their tolls."}
     ],
