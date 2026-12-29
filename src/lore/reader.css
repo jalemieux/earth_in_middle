@@ -30,6 +30,8 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-directory,#lore-reader .lr-article{padding:clamp(26px,4.8vw,58px);padding-bottom:80px}
 #lore-reader .lr-article{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,30%);grid-template-rows:auto 1fr;
   column-gap:clamp(22px,4.5vw,56px);grid-template-areas:"intro rail" "story rail";align-items:start}
+#lore-reader .lr-article.lr-illustrated{grid-template-columns:minmax(0,1fr) 42%}
+#lore-reader .lr-illustrated img.lr-hero{aspect-ratio:auto;max-height:none}
 #lore-reader .lr-intro{grid-area:intro}
 #lore-reader .lr-overline{color:var(--gilt);display:flex;align-items:center;gap:8px;font:600 11.5px/1.4 Inter,sans-serif;text-transform:uppercase;letter-spacing:.13em}
 #lore-reader h2,#lore-reader h3{font:550 clamp(39px,4.7vw,60px)/1.04 var(--font);letter-spacing:-.035em;color:var(--chalk);
@@ -211,6 +213,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   #lore-reader .lr-rail{display:contents}
   #lore-reader .lr-rail:empty{display:none}
   #lore-reader .lr-hero,#lore-reader .lr-linked-image,#lore-reader .lr-map:first-child{order:1;margin-bottom:13px;max-height:220px}
+  #lore-reader .lr-illustrated .lr-rail>.lr-card{order:1;margin-bottom:14px}
   #lore-reader .lr-map:first-child svg{height:208px}
   #lore-reader .lr-local{order:2}
   #lore-reader .lr-local>div{margin:3px 0 10px}

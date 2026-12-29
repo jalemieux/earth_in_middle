@@ -17,6 +17,7 @@ const views=new Set('black-gate bree fen-hollen great-chamber grey-havens high-f
 const scene:Record<string,string>={moria:'duel','region-rohan':'speed','region-mirkwood':'stealth','erebor-hidden-door':'wits','helms-deep':'strength',hobbiton:'magic'}
 export function picture(id:string){
   const e=articles.get(id)
+  if(e?.illustrationAlt)return art('/guide/peoples/'+id+'.webp')
   if(e?.profile)return art('/guide/portraits/'+id+'.webp')
   if(landscapes.has(id))return art('/guide/places/'+id+'.webp')
   if(scene[id])return art('/guide/scenes/'+scene[id]+'.webp')
@@ -205,7 +206,7 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
   const relatedImage=!a.place&&!image&&location&&altImage?
     `<button class="lr-linked-image" data-lore="${location.id}"><img src="${altImage}" alt=""/><span>${icon('MapPin',14)}${esc(location.name)}</span></button>`:''
   const credit=a.gateway?`<a class="lr-gateway" href="${esc(gatewayUrl(a.gateway))}" target="_blank" rel="noopener noreferrer">Tolkien Gateway · ${esc(a.gateway)} ${icon('ExternalLink',14)}</a>`:''
-  return `<article class="lr-article">
+  return `<article class="lr-article${a.illustrationAlt?' lr-illustrated':''}">
     <header class="lr-intro">
       <div class="lr-overline">${icon(symbol[a.shelf],16)}${esc(a.date??a.kind)}${a.place?.region&&a.place.region!==a.name?' · '+esc(a.place.region):''}</div>
       <h2 tabindex="-1">${esc(a.name)}</h2>
@@ -217,7 +218,8 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
       </div>
     </header>
     <aside class="lr-rail${a.shelf==='Characters'?' lr-person':''}">
-      ${image?`<img class="lr-hero ${a.profile?'lr-face':''}" src="${image}" alt="${esc(a.name)}"/>`:a.place||storyRoute?mapFor(a,storyRoute):relatedImage||(anchor?mapFor(anchor):'')}
+      ${image?`<img class="lr-hero ${a.profile?'lr-face':''}" src="${image}" alt="${esc(a.illustrationAlt??a.name)}"/>`:a.place||storyRoute?mapFor(a,storyRoute):relatedImage||(anchor?mapFor(anchor):'')}
+      ${a.illustrationAlt&&location?card(location):''}
       ${records(a)}
       ${walk}
       ${a.when?`<button class="lr-travel lr-branch" data-lore="timeline">${icon('Clock',17)}Browse the timeline${icon('ChevronRight',16)}</button>`:''}
