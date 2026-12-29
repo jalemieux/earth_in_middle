@@ -70,6 +70,14 @@ async function check(browser,offline){
       await close()
       assert.equal(page.url(),origin+'characters.html')
 
+      await page.goForward()
+      await title('Bag End')
+      await page.evaluate(()=>history.replaceState(history.state,'','#lore=rivendell'))
+      await page.reload()
+      await title('Rivendell')
+      assert.equal(await pick('.lr-scroll').evaluate(el=>el.scrollTop),0)
+      await close()
+
       await page.goto(origin+'#place=rivendell')
       const panel=page.locator('#panel .lr-panel-link')
       await panel.click()

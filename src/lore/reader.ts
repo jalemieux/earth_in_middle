@@ -126,8 +126,8 @@ export class LoreReader {
         else{
           // Back may rebuild the guide instead of restoring the live dialog.
           this.remember()
-          const {offset,expanded,stopsScroll}=this.active
-          history.replaceState({...history.state,lorePosition:{offset,expanded,stopsScroll}},'')
+          const {id,offset,expanded,stopsScroll}=this.active
+          history.replaceState({...history.state,lorePosition:{id,offset,expanded,stopsScroll}},'')
         }
         return
       }
@@ -233,7 +233,9 @@ export class LoreReader {
   private restore(){
     clearTimeout(this.searchTimer)
     if(!this.open)this.start(!!history.state?.loreOpen)
-    this.active={...readingAt(location.hash),...history.state?.lorePosition}
+    this.active=readingAt(location.hash)
+    const position=history.state?.lorePosition
+    if(position?.id===this.active.id)Object.assign(this.active,position)
     this.stack=[]
     this.render()
     if(this.active.relative)requestAnimationFrame(()=>this.area.querySelector('.lr-connection')?.scrollIntoView({block:'start'}))
