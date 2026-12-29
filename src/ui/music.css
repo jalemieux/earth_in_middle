@@ -45,5 +45,5 @@
 @media(max-width:740px){#music-panel{top:calc(var(--edge) + 98px);max-height:calc(100% - 2 * var(--edge) - 100px)}}
 @media(max-width:430px){.top-actions:has(#music-toggle){gap:4px}.top-actions:has(#music-toggle) .square,#music-toggle{width:36px}.music-list button{padding-block:10px}}
 @media(max-width:386px){.top-actions:has(#music-toggle) [data-action=saved]{display:none}}
-@media(max-width:450px){.top:has(#music-toggle) #brand strong{font-size:14px}.top:has(#music-toggle) #brand small{letter-spacing:.05em}}
-@media(max-width:347px){#brand:has(+ .search-wrap + .top-actions #music-toggle) span{display:none}#brand:has(+ .search-wrap + .top-actions #music-toggle) img{display:block}}
+@media(max-width:450px){.top:has(#music-toggle) #brand strong{font-size:14px}.top:has(#music-toggle) #brand:not(.guide-link) small{letter-spacing:.05em}}
+@media(max-width:347px){.top:has(#music-toggle) #brand img,.top:has(#music-toggle) #brand svg{display:none}.top:has(#music-toggle) #brand strong,.top:has(#music-toggle) #brand b{font-size:11.5px}.top:has(#music-toggle) #brand small{font-size:9px}}

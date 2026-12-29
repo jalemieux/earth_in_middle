@@ -15,7 +15,14 @@ Use a trusted home network. Other devices on the same subnet can also open the g
 
 ## Explore in 3D
 
-Tap **Open 3D Atlas** next to the characters button on the welcome page. The **3D Atlas** shortcut at the top of the guide opens the same view. Search for **Bag End**, choose **Enter Bag End**, then use the arrows to walk around. Tap **Character guide** at the top left to go back. The compass controls include **Reset view**.
+Tap **Open 3D Atlas** next to the characters button on the welcome page. The **3D Atlas** shortcut at the top of the guide opens the same view. Search for **Bag End**, choose **Enter Bag End**, then use the arrows to walk around.
+
+To return to the illustrated Welcome page, use the top-left link on the map.
+
+- **Local atlas on the Mac** — choose **Explore the guide** for characters, places, lore and challenges.
+- **Shared atlas over Wi-Fi** — choose **Character guide** to return to the shared Welcome page.
+
+To stay on the map and restore the opening view, choose **Reset view** below the compass in either mode.
 
 **Illustrated map** opens a lighter collection of places and journeys. Tap **Visit in 3D** on an illustrated place, or **Follow this journey in 3D** to open the 3D map at the current stop. If the browser cannot start WebGL 2, a link on the loading screen takes you to the illustrated map.
 
