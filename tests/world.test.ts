@@ -214,6 +214,9 @@ test('farms, field boundaries and buildings are independent of view and export t
   assert.ok(tile.agriculture.some(f=>f.yard===centre))
   assert.ok(tile.agriculture.flatMap(f=>f.buildings).length>=2)
   const before=JSON.stringify(near)
+  // Cross the farm cache limit repeatedly, as when zooming back over the Shire.
+  for(let i=0;i<3;i++)farms(w,p.x,p.z,48)
+  assert.equal(JSON.stringify(farms(w,p.x,p.z,2.5)),before)
   w.setPatches([])
   assert.equal(JSON.stringify(farms(w,p.x,p.z,2.5)),before)
   const mordor=getPlace('mount-doom')
