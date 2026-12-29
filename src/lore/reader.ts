@@ -493,6 +493,12 @@ export class LoreReader {
           <button class="lr-chip" data-lore="books">${icon('BookOpen',16)}By book</button>
         </div>
       </div>
+      ${features?`<div class="lr-directories lr-races" role="group" aria-label="Races">
+        <strong>Races</strong>
+        <button class="lr-chip" data-lore="trolls">Trolls</button>
+        <button class="lr-chip" data-lore="orcs">Orcs · Goblins</button>
+        <button class="lr-chip" data-lore="library" data-lore-shelf="Peoples">All Peoples ${icon('ChevronRight',15)}</button>
+      </div>`:''}
       ${intro.length?`<div class="lr-voice-title">${icon('Volume2',16)} Listen with the Grey Wizard</div>
       <div class="lr-covers">${intro.map(id=>{
         const e=articles.get(id)!
