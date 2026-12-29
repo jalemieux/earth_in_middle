@@ -1,0 +1,18 @@
+# Render static site. The terrain is built on Render and published under /world/.
+services:
+  - type: web
+    name: middle-earth-atlas
+    runtime: static
+    repo: https://github.com/jalemieux/earth_in_middle.git
+    branch: main
+    autoDeployTrigger: "off" # a release is deliberate, not every merge
+    buildCommand: pip install uv && npm ci && npm run prepare:world && npm run build && mkdir -p dist/world && cp -r generated/. dist/world/
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+    headers:
+      # The viewer expects the browser to decompress the terrain tiles.
+      - path: /**/*.gz
+        name: Content-Encoding
+        value: gzip
