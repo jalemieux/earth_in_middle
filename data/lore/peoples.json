@@ -333,6 +333,7 @@
   },
   {
     "id": "beornings",
+    "illustrationAlt": "A beekeeper and a bear stand beside straw hives above a river valley.",
     "name": "The Beornings",
     "gateway": "Beornings",
     "aliases": ["People of Beorn"],
@@ -350,6 +351,7 @@
   },
   {
     "id": "woodmen",
+    "illustrationAlt": "An axe rests on a woodsman’s shoulder as others hew logs outside a timber stockade.",
     "name": "Woodmen of Mirkwood",
     "gateway": "Woodmen",
     "aliases": ["Woodmen"],
@@ -617,6 +619,7 @@
   },
   {
     "id": "trolls",
+    "illustrationAlt": "A troll turns to stone among the pines as the sun rises over the mountains.",
     "name": "Trolls",
     "gateway": "Trolls",
     "aliases": ["Stone-trolls", "Olog-hai", "Hill-trolls", "Cave-trolls"],
