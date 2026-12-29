@@ -26,10 +26,10 @@ export const chrome = `
     ${sharedAtlas ? `<a id="brand" href="/" aria-label="Middle-earth character guide" title="Back to the character guide">
       <img src="/mountains.svg" alt="" />
       <span><strong>Middle-earth</strong><small>${icon('ChevronLeft',12)} Character guide</small></span>
-    </a>` : `<button id="brand" data-action="home" title="Return to the opening view" aria-label="Middle-earth home">
+    </a>` : `<a id="brand" class="guide-link" href="/characters.html">
       <img src="/mountains.svg" alt="" />
-      <span><strong>Middle-earth</strong><small>Atlas of the Third Age</small></span>
-    </button>`}
+      <span><b>Explore the guide ${icon('ArrowRight',14)}</b><small>Characters · Places</small></span>
+    </a>`}
     <div class="search-wrap">
       <div class="search-field glass">
         ${icon('Search',19)}
