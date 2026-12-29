@@ -113,7 +113,7 @@
     ]
   },
   "guide-gandalf": {
-    "duration": 90.6,
+    "duration": 88.3,
     "cues": [
       {"at": 0.0, "text": "Gandalf the Grey."},
       {"at": 2.29, "text": "Wizard."},
@@ -124,22 +124,22 @@
       {"at": 22.01, "text": "Fire magic"},
       {"at": 23.65, "text": "He can light a fire in a snowstorm and make fireworks shaped like a dragon."},
       {"at": 30.7, "text": "Staff of light"},
-      {"at": 32.57, "text": "He lights the way through black tunnels and can dazzle enemies."},
-      {"at": 38.16, "text": "Glamdring"},
-      {"at": 39.81, "text": "His Elven sword glows when enemies such as goblins come near."},
-      {"at": 45.8, "text": "A weak spot"},
-      {"at": 47.77, "text": "A burst of magic can give away his hiding place."},
-      {"at": 52.64, "text": "Sometimes he has to solve a problem without it."},
-      {"at": 57.21, "text": "Did you know?"},
-      {"at": 59.09, "text": "Gandalf wears a secret ring called Narya."},
-      {"at": 62.83, "text": "Its job is to kindle courage in tired hearts."},
-      {"at": 68.2, "text": "Moria"},
-      {"at": 70.42, "text": "Deep under the mountains, Gandalf finds a narrow bridge and a huge surprise."},
-      {"at": 78.28, "text": "Friends and foes."},
-      {"at": 80.66, "text": "Balrog"},
-      {"at": 82.38, "text": "His foe in the deep"},
-      {"at": 85.0, "text": "Shadowfax"},
-      {"at": 87.14, "text": "His horse and friend"}
+      {"at": 32.57, "text": "He lights the way through black tunnels."},
+      {"at": 35.86, "text": "Glamdring"},
+      {"at": 37.51, "text": "His Elven sword glows when enemies such as goblins come near."},
+      {"at": 43.5, "text": "A weak spot"},
+      {"at": 45.47, "text": "A burst of magic can give away his hiding place."},
+      {"at": 50.34, "text": "Sometimes he has to solve a problem without it."},
+      {"at": 54.91, "text": "Did you know?"},
+      {"at": 56.79, "text": "Gandalf wears a secret ring called Narya."},
+      {"at": 60.53, "text": "Its job is to kindle courage in tired hearts."},
+      {"at": 65.9, "text": "Moria"},
+      {"at": 68.12, "text": "Deep under the mountains, Gandalf finds a narrow bridge and a huge surprise."},
+      {"at": 75.98, "text": "Friends and foes."},
+      {"at": 78.36, "text": "Balrog"},
+      {"at": 80.08, "text": "His foe in the deep"},
+      {"at": 82.7, "text": "Shadowfax"},
+      {"at": 84.84, "text": "His horse and friend"}
     ]
   },
   "rivendell": {
