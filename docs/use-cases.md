@@ -1,0 +1,45 @@
+# Visitor goals
+
+On the [website](character-guide.md), readers learn about characters, places, factions and [lore](lore.md). In the [atlas](../README.md), visitors follow journeys and explore places. A visitor may start on either screen.
+
+## Follow a journey on the map
+
+This is a core goal. A reader wants to see how the travelers get from one place to the next.
+
+**Start** on Welcome with Bilbo’s journey, or choose a party from Book routes on the map.
+**Success** means the reader can trace the route, see their party advance and tell which stop they have reached. On the illustrated map, stepping through the stops should move the location marker.
+**Last verdict** — Unverified. The walkthrough confirmed the itinerary opens at Bag End. It did not test progress between stops.
+
+## Find a starting point
+
+| Visitor and goal | Start | What the visitor sees on success | Last verdict |
+| --- | --- | --- | --- |
+| A newcomer wants to choose a personal trip or a book journey | Fresh phone map | Directions and Book routes have distinct names before the first tap. Each opens its own panel in one tap. | Works · 2026-12-29 · [39845][thread], message 39933 |
+| A map visitor wants the illustrated guide | Fresh local or shared map | One action opens illustrated Welcome without a menu. Reset view separately restores the opening landmark and zoom after a pan and zoom. | Works · 2026-12-29 · [39845][thread], message 39949 |
+| A visitor wants to step inside Bag End | Welcome with 3D available | Enter Bag End opens the room in Walk mode. The green door on Bilbo’s card still opens his itinerary in every edition. | Works · 2026-12-29 · [39845][thread], message 39967 |
+| A traveler wants to plan a personal journey | Local or shared Welcome | One action opens empty Directions. After choosing two places, the traveler sees a line connecting both pins and a travel estimate. | Works · 2026-12-29 · [39845][thread], message 39989 |
+
+The first discovery walkthrough **failed** on 2026-12-29 ([39845][thread], message 39861). The table records individual retests. These used Chromium at phone or desktop sizes with preview terrain. Shared runs used the LAN server with the Wi-Fi export.
+
+## Learn about Middle-earth
+
+| Visitor and goal | Start | What the visitor sees on success | Last verdict |
+| --- | --- | --- | --- |
+| A reader wants to understand a character | Welcome | The reader finds a named character, sees their abilities and opens their story. | Unverified |
+| A reader wants to understand a place | Lore library | The reader finds the place’s history and follows a link to someone who lived there. | Unverified |
+| A reader wants to understand a faction | Welcome | The reader finds the faction, learns its purpose and identifies a member. | Unverified |
+| A reader wants to put an event in context | Lore library | The reader locates the event on a timeline and opens its source chapter. | Unverified |
+| Two readers want to compare favorites | Character gallery | Both saved characters appear together and changing the challenge updates the comparison. | Unverified |
+| A reader wants to resume reading after a visit | Bag End article with 3D available | The reader goes inside Bag End and returns to the same article. | Proposed · unverified |
+
+## Explore the world
+
+| Visitor and goal | Start | What the visitor sees on success | Last verdict |
+| --- | --- | --- | --- |
+| A traveler wants to follow their own path | Planned route | The marker advances along the chosen path. The traveler can start walking at a selected point. | Unverified |
+| An explorer wants to see daily life | Settlement on the map | The camera follows a resident and switches to another on request. | Unverified |
+| A visitor wants to understand the distance traveled | A journey on the map | A familiar geographic outline and the route remain visible together. | Unverified |
+| A builder wants to try local changes | A place on the map | The builder compares before and after, then discards the preview and sees the original scene. | Unverified |
+| A listener wants to explore a scenic view | Music with local recordings available | The listener chooses a scene and leaves the tour at that viewpoint. | Unverified · recordings unavailable during the walkthrough |
+
+[thread]: http://minipc-1.taild87368.ts.net:8080/t/39845
