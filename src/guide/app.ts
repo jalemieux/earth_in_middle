@@ -164,6 +164,9 @@ document.addEventListener('input', event => {
   if (!(input instanceof HTMLInputElement) || !input.matches('.library .find input[type="search"]')) return
   list().filter.query = input.value
   filterResults()
+  if (!dialog.open && input.value.trim()) {
+    main.querySelector('.results .portrait, .results .lr-extra-people div button')?.scrollIntoView({ block: 'nearest' })
+  }
 })
 
 document.addEventListener('keydown', event => {
@@ -276,10 +279,6 @@ dialog.addEventListener('close', () => {
 })
 
 history.scrollRestoration = 'manual'
-window.addEventListener('popstate', () => {
-  render()
-  window.scrollTo(0, history.state?.scroll ?? 0)
-})
 window.addEventListener('pagehide', stopReading)
 window.addEventListener('focus', refreshSharing)
 window.addEventListener('storage', event => {
@@ -291,6 +290,11 @@ window.addEventListener('storage', event => {
 export function startGuide(map?: AtlasPage) {
   atlasPage = map
   new LoreReader(guideLinks())
+  // Let the reader handle its own history entries before replacing the opener.
+  window.addEventListener('popstate', () => {
+    render()
+    window.scrollTo(0, history.state?.scroll ?? 0)
+  })
   onReadingChange(quietForReading)
   render()
   if (import.meta.env.MODE !== 'portable') void setupMusic()

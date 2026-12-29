@@ -75,7 +75,7 @@ export class LoreReader {
       this.render(false)
     }
     this.input.onkeydown=e=>{
-      const first=()=>this.area.querySelector<HTMLButtonElement>('.lr-grid .lr-card,.lr-grid .lr-leaf,.lr-event,.lr-book[open] .lr-source')??this.area.querySelector<HTMLButtonElement>('.lr-match')
+      const first=()=>this.area.querySelector<HTMLButtonElement>('.lr-match[data-lore-shelf],.lr-grid .lr-card,.lr-grid .lr-leaf,.lr-event,.lr-book[open] .lr-source')??this.area.querySelector<HTMLButtonElement>('.lr-match')
       if(e.key==='Enter')first()?.click()
       if(e.key==='ArrowDown'){e.preventDefault();first()?.focus()}
     }
@@ -129,6 +129,10 @@ export class LoreReader {
           this.remember()
           const {id,offset,expanded,stopsScroll}=this.active
           history.replaceState({...history.state,lorePosition:{id,offset,expanded,stopsScroll}},'')
+          // Only this tab's visit gets a return address. Keep shared links unchanged.
+          if(id==='bag-end'&&travel.hash==='#place=bag-end&mode=inside'&&window.navigation?.currentEntry){
+            window.navigation.updateCurrentEntry({state:{visitingBagEnd:true}})
+          }
         }
         return
       }
@@ -187,6 +191,10 @@ export class LoreReader {
       if(idFromHash())this.restore()
     },true)
     window.addEventListener('pagehide',stopReading)
+    // Returning to the guide ends the visit, even after a back/forward cache restore.
+    window.addEventListener('pageshow',()=>{
+      if(window.navigation?.currentEntry?.getState()?.visitingBagEnd)window.navigation.updateCurrentEntry({state:null})
+    })
     window.addEventListener('storage',e=>{
       if(e.key!==key&&e.key!==null)return
       this.saved=loads()
@@ -303,7 +311,7 @@ export class LoreReader {
     if(action==='close')return this.close()
     if(action==='back'){
       const target=this.stack.pop()
-      if(!target&&this.opener?.closest('.profile'))return this.close()
+      if(!target&&this.opener?.closest('.profile, .trait-books'))return this.close()
       if(!target)this.active=fresh('library')
       else this.active=target
       this.writeUrl(false)
@@ -485,6 +493,12 @@ export class LoreReader {
           <button class="lr-chip" data-lore="books">${icon('BookOpen',16)}By book</button>
         </div>
       </div>
+      ${features?`<div class="lr-directories lr-races" role="group" aria-label="Races">
+        <strong>Races</strong>
+        <button class="lr-chip" data-lore="trolls">Trolls</button>
+        <button class="lr-chip" data-lore="orcs">Orcs · Goblins</button>
+        <button class="lr-chip" data-lore="library" data-lore-shelf="Peoples">All Peoples ${icon('ChevronRight',15)}</button>
+      </div>`:''}
       ${intro.length?`<div class="lr-voice-title">${icon('Volume2',16)} Listen with the Grey Wizard</div>
       <div class="lr-covers">${intro.map(id=>{
         const e=articles.get(id)!
@@ -498,6 +512,7 @@ export class LoreReader {
         ${!period||['0','1'].includes(period)?'<p class="lr-dating">Early events are in narrative order. The first sunrise separates the two earliest sections of the timeline.</p>':''}`:''}
       <div class="lr-tally">${browse}<span role="status">${saved&&!result.length?'Select Save on a reading to keep it here.':count(result.length,time?'event':'reading')+(query?' matching “'+esc(query)+'”':'')}</span>
         ${!saved&&!features?' <button data-lr="copy">'+icon('Share2',15)+' Copy link</button>':''}</div>
+      ${id==='library'&&filter==='All'&&/^races?$/i.test(query.trim())?`<button class="lr-chip lr-match" data-lore="library" data-lore-shelf="Peoples">Explore races in Peoples · Trolls, Orcs and more ${icon('ChevronRight',16)}</button>`:''}
       ${chapters.length?`<button class="lr-chip lr-match" data-lore="${chapters.length===1?'chapter-'+chapters[0].key:'books'}" data-lore-query="${chapters.length===1?'':esc(query)}">${icon('BookOpen',16)}${chapters.length===1?esc(chapters[0].title):chapters.length+' matches in the books'}${icon('ChevronRight',16)}</button>`:''}
       ${time?list.map((e,i)=>`${i&&e.when![0]===list[i-1].when![0]?'':'<h3>'+periods.find(([p])=>p===e.when![0])?.[1]+'</h3>'}${timeRow(e,this.links)}`).join(''):'<div class="lr-grid">'+list.map(e=>card(e,query?searchCaption(e,query):undefined)).join('')+'</div>'}
       ${result.length>list.length?`<button data-lr="more" class="lr-chip lr-more">Show more · ${(result.length-list.length).toLocaleString('en')} left</button>`:''}

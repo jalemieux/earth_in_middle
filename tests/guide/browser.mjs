@@ -79,6 +79,21 @@ try {
   assert.equal(await el('.card').count(), 9)
   await click('filter:0')
   const search = el('main input')
+  for (const [width, height] of [[1280, 800], [390, 800], [390, 400]]) {
+    await page.setViewportSize({ width, height })
+    for (const [query, id] of [['Gan', 'gandalf'], ['Lego', 'legolas']]) {
+      await search.fill(query)
+      const result = el('.card a[href="#character=' + id + '"]')
+      assert.ok(await result.locator('.name').evaluate(name => name.getBoundingClientRect().bottom <= innerHeight))
+      assert.ok(await search.evaluate(input => input === document.activeElement && input.getBoundingClientRect().top >= document.querySelector('#header').getBoundingClientRect().bottom))
+      await result.click()
+      await el('.bio').waitFor()
+      assert.equal(new URL(page.url()).hash, '#character=' + id)
+      await el('nav [href="#characters"]').click()
+      await click('clear')
+    }
+  }
+  await page.setViewportSize({ width: 1366, height: 840 })
   await search.fill('Eowyn')
   assert.equal(await el('.card').count(), 1)
   await click('favorite:eowyn')
@@ -133,12 +148,15 @@ try {
   const fire = el('.skill-source[data-lore="chapter-II3"]')
   await fire.evaluate(el => el.scrollIntoView({ block: 'center' }))
   const fireY = (await fire.boundingBox()).y
-  await fire.click()
+  await fire.press('Enter')
   await el('#lore-reader[open] h2').waitFor()
   await el('[data-lr=back]').click()
   await el('#lore-reader').waitFor({ state: 'hidden' })
   assert.match(page.url(), /#character=gandalf/)
   await page.waitForFunction(y => Math.abs(document.querySelector('.skill-source').getBoundingClientRect().top - y) < 2, fireY)
+  assert.ok(await fire.evaluate(e => e === document.activeElement))
+  await page.keyboard.press('Tab')
+  assert.ok(await el('.skill-source').nth(1).evaluate(e => e === document.activeElement))
   await click('listen')
   await page.waitForFunction(() => window.narration?.currentTime > 0)
   assert.match(await page.evaluate(() => window.narration.src), /\/narration\/guide-gandalf\.m4a$/)
@@ -162,6 +180,27 @@ try {
 
   for (const width of [1280, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 844 })
+    await visit('#compare=boromir,balrog&scene=duel')
+    assert.match(await el('.answer h2').innerText(), /Balrog wins decisively/)
+    assert.ok(await el('.turning-point').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight))
+    await el('.trait-books [data-lore="chapter-II5"]').click()
+    await el('#lore-reader[open] h2').waitFor()
+    await el('[data-lr=back]').click()
+    await el('#lore-reader').waitFor({ state: 'hidden' })
+    await el('.topic[data-scene=speed]').click()
+    assert.match(await el('.answer h2').innerText(), /Boromir wins narrowly/)
+    await visit('#compare=gimli,legolas&scene=duel')
+    const twins = el('.trait-books [data-lore="chapter-II3"]')
+    assert.equal(await twins.count(), 2)
+    for (const opener of await twins.all()) {
+      await opener.evaluate(e => e.scrollIntoView({ block: 'center' }))
+      const y = (await opener.boundingBox()).y
+      await opener.press('Enter')
+      await el('[data-lr=back]').press('Enter')
+      await el('#lore-reader').waitFor({ state: 'hidden' })
+      assert.ok(await opener.evaluate(e => e === document.activeElement))
+      assert.ok(Math.abs((await opener.boundingBox()).y - y) < 2)
+    }
     await visit('#compare=gandalf,smaug')
     for (const [side, id] of [['left', 'legolas'], ['right', 'gimli']]) {
       await click('change:' + side)

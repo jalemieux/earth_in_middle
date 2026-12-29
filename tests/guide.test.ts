@@ -166,6 +166,8 @@ test('all comparisons respect the selected challenge, never favor the first slot
         const b = compare(right, left, scene)
         assert.equal(a.winner, b.winner)
         assert.equal(a.title, b.title)
+        assert.equal(a.turningPoint, b.turningPoint)
+        assert.deepEqual(a.ratings, b.ratings.slice().reverse())
         assert.deepEqual(a.reasons, b.reasons.slice().reverse())
         assert.equal(a.alternative, b.alternative)
         assert.notEqual(a.alternative, scene)
@@ -188,4 +190,17 @@ test('the bridge rewards a close-range fighter and the race rewards the faster t
   const legolas = person('legolas'), gimli = person('gimli')
   assert.equal(compare(legolas, gimli, scenes.find(s => s.id === 'duel')!).winner, gimli)
   assert.equal(compare(legolas, gimli, scenes.find(s => s.id === 'speed')!).winner, legolas)
+})
+
+test('the bridge rewards reach and fire while the race rewards a steady pace', () => {
+  const [duel, race] = scenes
+  const bridge = compare(person('boromir'), person('balrog'), duel)
+  assert.deepEqual(bridge.ratings, [5, 10])
+  assert.match(bridge.title, /Balrog wins decisively/)
+  assert.match(bridge.turningPoint!, /shield.*step back/)
+  const hill = compare(person('boromir'), person('balrog'), race)
+  assert.match(hill.title, /Boromir wins narrowly/)
+  assert.match(hill.turningPoint!, /stride/)
+  assert.match(compare(person('gimli'), person('legolas'), duel).title, /Gimli wins narrowly/)
+  assert.match(compare(person('smaug'), person('bilbo'), duel).title, /Smaug wins decisively/)
 })
