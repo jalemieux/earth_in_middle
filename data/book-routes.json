@@ -1,0 +1,224 @@
+[
+  {
+    "id":"fellowship","name":"The Fellowship","company":"Frodo and his companions","book":"The Lord of the Rings","color":"#ffda78",
+    "description":"The hobbits’ flight from the Shire, the company’s southward passage from Rivendell and its last voyage together.",
+    "stops":[
+      {"at":"bag-end","date":"3018-09-23","note":"Frodo, Sam and Pippin slip away from the Hill on foot."},
+      {"at":"woody-end","date":"3018-09-24","via":[[1032,1916],[1037,1922],[1041,1931],[1054,1934]],"note":"The travellers meet a company of Elves among the trees."},
+      {"at":"bamfurlong","date":"3018-09-25","via":[[1078,1943],[1086,1951]],"note":"A shortcut across the fields brings them to Farmer Maggot."},
+      {"at":"bucklebury-ferry","date":"3018-09-25","via":[[1101,1953],[1103,1949]],"note":"Merry joins the party for the crossing of the Brandywine."},
+      {"at":"crickhollow","date":"3018-09-25","note":"Frodo learns that his friends already know the secret of his journey."},
+      {"at":"old-forest","date":"3018-09-26","via":[[1118,1944],[1126,1941],[1131,1949]],"note":"Beyond the Hedge, the paths draw the hobbits down to the Withywindle."},
+      {"at":"house-by-the-withywindle","date":"3018-09-26","until":"3018-09-28","note":"Tom and Goldberry shelter them for two nights."},
+      {"at":"barrow-downs","date":"3018-09-28","via":[[1158,1946],[1167,1950]],"note":"Fog separates the companions among the ancient burial mounds."},
+      {"at":"bree","date":"3018-09-29","via":[[1175,1948],[1179,1922],[1176,1915]],"note":"At the inn they meet Strider, who becomes their guide."},
+      {"at":"midgewater-marshes","date":"3018-10-03","via":[[1196,1905],[1203,1892],[1213,1884],[1233,1889]],"note":"They skirt the open road, making slow progress through the bogs."},
+      {"at":"weathertop","date":"3018-10-06","via":[[1277,1894],[1305,1881],[1334,1879]],"note":"Frodo is wounded at the camp below the ruined watchtower."},
+      {"at":"last-bridge","date":"3018-10-13","via":[[1358,1904],[1369,1929],[1430,1940],[1475,1929],[1516,1909]],"note":"A token on the bridge signals that the crossing is clear."},
+      {"at":"troll-clearing","date":"3018-10-18","via":[[1568,1913],[1571,1890],[1595,1880],[1620,1883]],"note":"In the hills they find the stone trolls from Bilbo’s journey."},
+      {"at":"ford-of-bruinen","date":"3018-10-20","via":"Great East Road","note":"The pursuing Riders are swept away at the ford."},
+      {"at":"rivendell","date":"3018-10-20","until":"3018-12-25","via":"Great East Road","note":"Frodo recovers here. The nine companions depart together on 25 December."},
+      {"at":"hollin-ridge","date":"3019-01-08","via":"Forgotten trail","note":"The company crosses the old Elven country west of the mountains."},
+      {"at":"redhorn-gate","date":"3019-01-11","via":"Redhorn Pass","note":"Snow on Caradhras forces them back before they can cross the pass."},
+      {"at":"doors-of-durin","date":"3019-01-13","via":[[1746,2118],[1726,2117],[1702,2126],[1697,2145]],"note":"The western doors offer an underground route beneath the range."},
+      {"at":"moria","date":"3019-01-14","mode":"underground","via":[[1705,2157],[1710,2152],[1717,2153]],"note":"The route through the mines is shown in projection on the surface."},
+      {"at":"east-gate","date":"3019-01-15","mode":"underground","via":[[1736,2147],[1749,2148],[1762,2142],[1775,2137]],"note":"After losing Gandalf at the bridge, eight companions escape into daylight."},
+      {"at":"dimrill-dale","date":"3019-01-15","note":"They hurry down the valley from the foot of the mountains."},
+      {"at":"mirrormere","date":"3019-01-15","note":"A brief halt at the forestward road beside the mountain lake."},
+      {"at":"nimrodel","date":"3019-01-15","via":[[1794,2153],[1819,2164],[1837,2174]],"note":"The party reaches the stream after nightfall."},
+      {"at":"cerin-amroth","date":"~3019-01-17","via":[[1868,2158],[1876,2140]],"note":"A rise among the mallorns gives a view across the golden wood."},
+      {"at":"caras-galadhon","date":"3019-01-17","until":"3019-02-16","note":"The travellers rest in the forest city until mid-February."},
+      {"at":"the-naith","date":"3019-02-16","mode":"boat","via":[[1920,2164],[1932,2162]],"note":"Three boats enter the Anduin where it meets the Silverlode."},
+      {"at":"sarn-gebir","date":"3019-02-23","mode":"boat","via":"Anduin","note":"Rapids interrupt the river journey. The boats must be carried past the rough water."},
+      {"at":"argonath","date":"3019-02-25","mode":"boat","via":"Anduin","note":"The company passes between the stone sentinels."},
+      {"at":"parth-galen","date":"3019-02-25","until":"3019-02-26","mode":"boat","via":"Anduin","note":"They land on the west shore. On 26 February the Fellowship divides."}
+    ]
+  },
+  {
+    "id":"frodo-and-sam","name":"Frodo & Sam","company":"Frodo, Sam and Gollum","book":"The Lord of the Rings","color":"#ff9e58",
+    "description":"The eastern branch of the journey, from the lake across the marshes and through the mountains into Mordor.",
+    "stops":[
+      {"at":"parth-galen","date":"3019-02-26","note":"Sam follows Frodo to the boat before it can leave without him."},
+      {"at":"amon-lhaw","date":"3019-02-26","mode":"boat","via":[[2151,2500],[2158,2501]],"note":"They cross to the east shore near the hill opposite Amon Hen."},
+      {"at":"east-emyn-muil","date":"3019-02-29","via":[[2170,2498],[2181,2486],[2188,2493],[2195,2476],[2209,2480]],"note":"The descent ends at a cliff. Gollum becomes their guide."},
+      {"at":"dead-marshes","date":"3019-03-01","via":[[2239,2486],[2251,2489],[2264,2480]],"note":"A winding route over wet ground avoids the roads."},
+      {"at":"black-gate","date":"3019-03-05","via":[[2288,2496],[2299,2502],[2311,2521],[2320,2546],[2336,2561]],"note":"Seeing no way through the guarded entrance, they turn south."},
+      {"at":"henneth-annun","date":"3019-03-07","until":"3019-03-08","via":[[2332,2574],[2311,2593],[2308,2623],[2297,2630]],"note":"Faramir brings the travellers to a refuge behind a waterfall."},
+      {"at":"crossroads","date":"3019-03-10","via":[[2300,2665],[2307,2706],[2304,2728]],"note":"They leave the north-south road for the climb into the Morgul Vale."},
+      {"at":"minas-morgul","date":"3019-03-10","via":"Crossroads","note":"The travellers hide near the city while an army marches out."},
+      {"at":"shelobs-lair","date":"3019-03-12","via":[[2346,2722],[2351,2720],[2356,2723],[2364,2719]],"note":"The stair above the valley ends in a tunnel."},
+      {"at":"cirith-ungol","date":"3019-03-13","until":"3019-03-15","mode":"underground","note":"Sam reaches the captive Frodo on the 14th. They escape together the next morning."},
+      {"at":"morgai","date":"3019-03-16","via":[[2370,2707],[2363,2701]],"note":"They follow the ridge north along the inner edge of Mordor."},
+      {"at":"isenmouthe","date":"3019-03-18","via":[[2356,2667],[2358,2640],[2373,2626],[2386,2620]],"note":"Caught up in a marching column, the pair are taken toward the gate of Udûn."},
+      {"at":"orodruin-road","date":"3019-03-22","via":"Road of Sauron","note":"They abandon the road and head south over broken ground."},
+      {"at":"mount-doom-foot","date":"3019-03-24","via":[[2444,2646],[2448,2658]],"note":"They reach the lower slopes after discarding almost all their gear."},
+      {"at":"mount-doom","date":"3019-03-25","via":"Road to Orodruin","note":"From the northern slope, they follow the last bend to the eastern door and enter the Sammath Naur."}
+    ]
+  },
+  {
+    "id":"three-hunters","name":"The Three Hunters","company":"Aragorn, Legolas and Gimli","book":"The Lord of the Rings","color":"#61f1da",
+    "description":"Across Rohan on foot in pursuit of the captives, then west with the riders of Théoden.",
+    "stops":[
+      {"at":"parth-galen","date":"3019-02-26","note":"The three set out after the band holding Merry and Pippin."},
+      {"at":"west-wall","date":"3019-02-27","via":[[2120,2507],[2091,2485]],"note":"At sunrise they look out across the plains of Rohan."},
+      {"at":"eastemnet","date":"~3019-02-28","via":[[2041,2470],[1993,2453],[1957,2440]],"note":"The trail crosses open grassland toward Fangorn."},
+      {"at":"fangorn-eaves","date":"3019-02-30","via":[[1847,2422],[1800,2425]],"note":"Following the encounter with Éomer they reach the edge of the woods."},
+      {"at":"edoras","date":"3019-03-02","mode":"ride","via":[[1768,2423],[1746,2445],[1738,2489],[1711,2530]],"note":"Reunited with Gandalf, they ride to the Golden Hall."},
+      {"at":"helms-deep","date":"3019-03-03","mode":"ride","via":"Great West Road","note":"The defenders gather in the valley of the Hornburg."},
+      {"at":"fords-of-isen","date":"~3019-03-04","mode":"ride","via":[[1618,2493],[1605,2485],[1596,2482]],"note":"The road north runs past the battlefield at the fords."},
+      {"at":"isengard","date":"3019-03-05","mode":"ride","via":"Road to Isengard","note":"They find the two hobbits alive at the ruined gates."},
+      {"at":"dol-baran","date":"3019-03-05","mode":"ride","via":"Road to Isengard","note":"At the evening camp the travellers divide again."}
+    ]
+  },
+  {
+    "id":"merry-and-pippin","name":"Merry & Pippin","company":"Merry, Pippin and Treebeard","book":"The Lord of the Rings","color":"#cff27b",
+    "description":"Captivity in the Emyn Muil, escape into Fangorn and the march of the Ents.",
+    "stops":[
+      {"at":"parth-galen","date":"3019-02-26","note":"The two hobbits are taken west by their captors."},
+      {"at":"west-wall","date":"~3019-02-26","via":[[2111,2497],[2104,2487],[2082,2486]],"note":"The raiders descend from the broken hill country."},
+      {"at":"eastemnet","date":"~3019-02-27","via":[[2029,2463],[1980,2446],[1951,2436]],"note":"The captives are carried across the grasslands."},
+      {"at":"fangorn-eaves","date":"3019-02-29","via":[[1853,2415],[1789,2416]],"note":"They escape the battle and enter the forest."},
+      {"at":"wellinghall","date":"3019-02-29","via":[[1757,2387],[1730,2351]],"note":"Treebeard takes them to his home among the trees."},
+      {"at":"derndingle","date":"3019-02-30","until":"3019-03-02","note":"The Ents gather to decide whether to march."},
+      {"at":"isengard","date":"3019-03-02","until":"3019-03-05","via":[[1671,2364],[1653,2370],[1634,2377]],"note":"The hobbits arrive with the Ents. Their friends find them three days later."},
+      {"at":"dol-baran","date":"3019-03-05","via":"Road to Isengard","note":"Pippin leaves with Gandalf. Merry remains with the king’s company."}
+    ]
+  },
+  {
+    "id":"grey-company","name":"The Grey Company","company":"Aragorn, Legolas, Gimli and the Rangers","book":"The Lord of the Rings","color":"#86cdff",
+    "description":"The southern passage under the White Mountains and the race up the Anduin to relieve the city.",
+    "stops":[
+      {"at":"dol-baran","date":"3019-03-05","note":"Aragorn takes the road back toward the Hornburg."},
+      {"at":"helms-deep","date":"3019-03-06","mode":"ride","via":[[1586,2454],[1596,2482]],"note":"The Rangers from the North join the three companions."},
+      {"at":"dunharrow","date":"3019-03-07","mode":"ride","via":[[1636,2503],[1672,2525],[1707,2552],[1700,2574]],"note":"They ride up the valley to the entrance of the forbidden way."},
+      {"at":"paths-of-the-dead","date":"3019-03-08","mode":"underground","via":[[1695,2592],[1710,2598]],"note":"The company enters the mountain passages at daybreak."},
+      {"at":"erech","date":"3019-03-08","mode":"ride","via":"Paths of the Dead","note":"The company reaches the great stone by midnight."},
+      {"at":"calembel","date":"3019-03-09","mode":"ride","via":"Gondor Road","note":"The host passes through the town beside the Ciril."},
+      {"at":"ethring","date":"3019-03-10","mode":"ride","via":"Gondor Road","note":"They cross the Ringló on the road through the southern fiefs."},
+      {"at":"linhir","date":"3019-03-11","mode":"ride","via":"Gondor Road","note":"Beyond the crossing lies Lebennin."},
+      {"at":"pelargir","date":"3019-03-13","mode":"ride","via":"Gondor Road","note":"Capturing the fleet gives the company a way to reach the battle by river."},
+      {"at":"harlond-gondor","date":"3019-03-15","mode":"boat","via":"Anduin","note":"The ships reach the landings below the Pelennor."},
+      {"at":"pelennor-fields","date":"3019-03-15","note":"The southern company enters the battle outside the city."},
+      {"at":"minas-tirith","date":"3019-03-15","note":"The travellers reach the White City."}
+    ]
+  },
+  {
+    "id":"gandalf-and-pippin","name":"Gandalf & Pippin","company":"Gandalf and Pippin on Shadowfax","book":"The Lord of the Rings","color":"#ecb8ff",
+    "description":"A four-day ride east beneath the beacon hills.",
+    "stops":[
+      {"at":"dol-baran","date":"3019-03-05","note":"Gandalf and Pippin leave camp at night."},
+      {"at":"edoras","date":"3019-03-06","mode":"ride","via":[[1600,2450],[1641,2495],[1678,2519]],"note":"The riders pass Edoras at dawn."},
+      {"at":"firien-wood","date":"~3019-03-07","mode":"ride","via":"Great West Road","note":"The road enters Anórien. The beacon fires are visible on the heights."},
+      {"at":"minas-tirith","date":"3019-03-09","mode":"ride","via":"Great West Road","note":"They reach the city before the siege."}
+    ]
+  },
+  {
+    "id":"rohirrim","name":"The ride of the Rohirrim","company":"Théoden, Éowyn, Merry and the riders","book":"The Lord of the Rings","color":"#ff839d",
+    "description":"The muster in Harrowdale and the hidden approach to the Pelennor.",
+    "stops":[
+      {"at":"dol-baran","date":"3019-03-05","note":"The king returns toward the Hornburg with Merry."},
+      {"at":"helms-deep","date":"3019-03-06","mode":"ride","via":[[1586,2454],[1596,2482]],"note":"The king takes the road to Harrowdale."},
+      {"at":"dunharrow","date":"3019-03-09","until":"3019-03-10","mode":"ride","via":[[1652,2529],[1688,2547],[1692,2567]],"note":"A messenger brings Gondor’s summons. The riders assemble."},
+      {"at":"edoras","date":"3019-03-10","mode":"ride","via":[[1690,2574]],"note":"Merry rides in secret with Dernhelm."},
+      {"at":"min-rimmon","date":"3019-03-12","mode":"ride","via":"Great West Road","note":"The host camps below the beacon hill."},
+      {"at":"druadan-forest","date":"3019-03-13","mode":"ride","via":[[2114,2678],[2148,2694]],"note":"A guide offers a hidden route around the enemy."},
+      {"at":"grey-wood","date":"3019-03-14","mode":"ride","via":[[2192,2712],[2203,2716]],"note":"A concealed track brings the riders through the hills."},
+      {"at":"pelennor-fields","date":"3019-03-15","mode":"ride","via":[[2236,2719],[2248,2732]],"note":"The riders arrive from the north at dawn."}
+    ]
+  },
+  {
+    "id":"host-of-the-west","name":"The Captains of the West","company":"Aragorn, Gandalf, Legolas, Gimli and Pippin","book":"The Lord of the Rings","color":"#c9c2fd",
+    "description":"The diversionary march from Minas Tirith to the Black Gate.",
+    "stops":[
+      {"at":"minas-tirith","date":"3019-03-18","note":"The host leaves the city and heads for the river."},
+      {"at":"osgiliath","date":"3019-03-18","via":"Crossroads","note":"The army crosses to the east bank of the Anduin."},
+      {"at":"crossroads","date":"3019-03-19","via":"Crossroads","note":"In the Morgul Vale the host turns north."},
+      {"at":"north-ithilien","date":"3019-03-23","via":"Harad Road","note":"Some are sent back toward Cair Andros while the rest continue."},
+      {"at":"black-gate","date":"3019-03-25","via":"Harad Road","note":"The host faces Mordor on the day the Ring reaches the fire."}
+    ]
+  },
+  {
+    "id":"gandalf-the-grey","name":"Gandalf’s race north","company":"Gandalf, Gwaihir and Shadowfax","book":"The Lord of the Rings","color":"#d5e6ef",
+    "description":"From imprisonment at Isengard to a search for the hobbits along the old roads.",
+    "stops":[
+      {"at":"isengard","date":"3018-09-18","note":"An eagle carries Gandalf away from Orthanc."},
+      {"at":"edoras","date":"3018-09-19","until":"3018-09-23","mode":"air","note":"Gandalf gains the trust of Shadowfax before riding north."},
+      {"at":"fords-of-isen","date":"3018-09-24","mode":"ride","via":"Great West Road","note":"He crosses the river on the way into Eriador."},
+      {"at":"tharbad","date":"3018-09-27","mode":"ride","via":"Greenway","note":"The north road crosses the Greyflood at the old ruined town."},
+      {"at":"sarn-ford","date":"3018-09-28","mode":"ride","via":[[1257,2114],[1202,2010],[1144,2012]],"note":"The southern ford leads into the Shire."},
+      {"at":"hobbiton","date":"3018-09-29","mode":"ride","via":"Southfarthing Road","note":"The hobbits have already set out."},
+      {"at":"crickhollow","date":"3018-09-30","mode":"ride","via":[[1059,1920],[1098,1920],[1114,1914]],"note":"Gandalf looks for Frodo in Buckland."},
+      {"at":"bree","date":"3018-09-30","mode":"ride","via":"Great East Road","note":"He reaches the inn just after the party has gone."},
+      {"at":"weathertop","date":"3018-10-03","mode":"ride","via":"Great East Road","note":"A fight on the summit sends flashes across the marshes."},
+      {"at":"rivendell","date":"3018-10-18","via":[[1365,1859],[1392,1832],[1450,1829],[1531,1845],[1640,1843],[1732,1879]],"note":"After a detour to the north Gandalf reaches Rivendell before Frodo."}
+    ]
+  },
+  {
+    "id":"road-home","name":"The road home","company":"Frodo, Sam, Merry, Pippin and their companions","book":"The Lord of the Rings","color":"#9fefa0",
+    "description":"The long homeward journey from the White City to the Shire after the war.",
+    "stops":[
+      {"at":"minas-tirith","date":"3019-07-22","note":"The travelling party departs with Théoden’s funeral escort."},
+      {"at":"edoras","date":"3019-08-07","until":"3019-08-14","mode":"ride","via":"Great West Road","note":"The travellers stay for the king’s funeral."},
+      {"at":"helms-deep","date":"3019-08-18","mode":"ride","via":"Great West Road","note":"They pause at the Hornburg."},
+      {"at":"isengard","date":"3019-08-22","mode":"ride","via":[[1596,2482],[1586,2454],[1591,2410]],"note":"The king of Gondor parts company with the northbound travellers."},
+      {"at":"hollin-ridge","date":"~3019-09-06","mode":"ride","via":[[1572,2372],[1536,2327],[1518,2250],[1542,2198],[1607,2155]],"note":"The party halts within sight of the mountains of Moria."},
+      {"at":"rivendell","date":"~3019-09-21","until":"3019-10-05","mode":"ride","via":"Forgotten trail","note":"Back in the valley, they celebrate Bilbo’s birthday."},
+      {"at":"ford-of-bruinen","date":"3019-10-06","mode":"ride","via":"Great East Road","note":"At the ford, pain returns from Frodo’s old wound."},
+      {"at":"bree","date":"3019-10-28","mode":"ride","via":"Great East Road","note":"The friends return to the inn a year after leaving it."},
+      {"at":"brandywine-bridge","date":"3019-10-30","via":"Great East Road","note":"The road back into the Shire is barred."},
+      {"at":"frogmorton","date":"3019-11-01","via":"Great East Road","note":"The returning travellers meet the Shirriffs."},
+      {"at":"bywater","date":"3019-11-02","via":"Great East Road","note":"They gather support among the villagers."},
+      {"at":"bag-end","date":"3019-11-03","via":"Bywater Road","note":"The four companions reach the Hill."}
+    ]
+  },
+  {
+    "id":"grey-havens","name":"The last journey west","company":"Frodo, Sam and the Ring-bearers","book":"The Lord of the Rings","color":"#c1ddff",
+    "description":"A final ride through the Shire to the shores of the Gulf of Lhûn.",
+    "stops":[
+      {"at":"bag-end","date":"3021-09-21","note":"Frodo and Sam leave the Hill together."},
+      {"at":"woody-end","date":"3021-09-22","mode":"ride","via":[[1035,1923],[1040,1930]],"note":"They meet Bilbo and the Elven company."},
+      {"at":"tower-hills","date":"~3021-09-27","mode":"ride","via":"Great East Road","note":"The hills mark the last stretch of land before Lindon."},
+      {"at":"grey-havens","date":"3021-09-29","mode":"ride","via":"Great East Road","note":"The company sails into the West. The atlas route ends at the harbour."}
+    ]
+  },
+  {
+    "id":"bilbo","name":"Bilbo & Thorin’s company","company":"Bilbo, Gandalf and the thirteen Dwarves","book":"The Hobbit","color":"#89ecfa",
+    "description":"From the Hill to the Lonely Mountain by way of the High Pass, the Elf-path and the Forest River.",
+    "stops":[
+      {"at":"bag-end","date":"Spring 2941","note":"The adventure begins with unexpected visitors at the round door."},
+      {"at":"green-dragon","date":"Spring 2941","via":"Bywater Road","note":"Bilbo hurries down to meet his travelling companions."},
+      {"at":"last-bridge","date":"Spring 2941","mode":"ride","via":"Great East Road","note":"The East Road reaches the river at the edge of the wild country."},
+      {"at":"troll-clearing","date":"Spring 2941","mode":"ride","via":"Great East Road","note":"A fire among the trees draws the hungry company into trouble."},
+      {"at":"rivendell","date":"Early summer 2941","mode":"ride","via":"Great East Road","note":"The company learns how to read the secret of the mountain map."},
+      {"at":"high-pass","date":"Summer 2941","mode":"ride","via":"Great East Road","note":"A storm drives the party to seek shelter in the mountains."},
+      {"at":"goblin-town","date":"Summer 2941","mode":"underground","via":[[1986,1815],[1990,1821],[2003,1814]],"note":"Separated in the passages, Bilbo finds a ring."},
+      {"at":"eagles-eyrie","date":"Summer 2941","mode":"air","via":[[2017,1819],[2027,1807]],"note":"The eagles lift the party out of danger."},
+      {"at":"the-carrock","date":"Summer 2941","mode":"air","note":"The eagles set the travellers down above the river."},
+      {"at":"beorns-hall","date":"Summer 2941","note":"Their host supplies ponies and advice for the crossing of Mirkwood."},
+      {"at":"forest-gate","date":"Summer 2941","mode":"ride","via":[[2090,1790],[2111,1759],[2155,1732]],"note":"The company enters the forest without Gandalf."},
+      {"at":"enchanted-stream","date":"Summer 2941","via":"Elf-path","note":"An abandoned boat provides a crossing."},
+      {"at":"woodland-glade","date":"Summer 2941","via":"Elf-path","note":"Fires appear between the trees. The party strays from the trail."},
+      {"at":"elvenkings-halls","date":"September 2941","via":[[2412,1709],[2424,1698],[2436,1704]],"note":"The captives’ escape depends on the trade in empty barrels."},
+      {"at":"long-lake","date":"September 2941","mode":"boat","via":"Forest River","note":"The barrels drift from the forest into the open lake."},
+      {"at":"lake-town","date":"2941-09-22","mode":"boat","via":[[2545,1727],[2547,1739]],"note":"Bilbo arrives on his birthday."},
+      {"at":"dale","date":"Autumn 2941","via":[[2548,1733],[2545,1712],[2538,1684],[2521,1662]],"note":"The ruins of the old town lie beneath the mountain."},
+      {"at":"erebor-hidden-door","date":"Autumn 2941","via":[[2505,1636],[2509,1630],[2517,1629]],"note":"A hidden ledge gives access to the mountain from the west."},
+      {"at":"erebor","date":"Autumn 2941","mode":"underground","note":"The passage leads down into the kingdom beneath the peak."},
+      {"at":"ravenhill","date":"Late 2941","via":[[2522,1628],[2519,1633]],"note":"The western spur overlooks the valley of the final battle."}
+    ]
+  },
+  {
+    "id":"bilbo-home","name":"Bilbo’s return","company":"Bilbo, Gandalf and Beorn","book":"The Hobbit","color":"#f9bcdd",
+    "description":"Around the northern end of Mirkwood, back across the mountains and along the old road to Bag End.",
+    "stops":[
+      {"at":"erebor","date":"Late 2941","note":"Bilbo turns west after the battle."},
+      {"at":"north-mirkwood","date":"Late 2941","mode":"ride","via":[[2497,1607],[2463,1586],[2435,1547],[2392,1536]],"note":"The homeward party goes around the forest instead of crossing it."},
+      {"at":"beorns-hall","date":"Yule 2941–42","mode":"ride","via":[[2274,1516],[2206,1541],[2161,1598],[2136,1670],[2100,1763]],"note":"Bilbo and Gandalf spend the winter with their host."},
+      {"at":"high-pass","date":"Spring 2942","mode":"ride","via":[[2072,1818],[2058,1822],[2014,1810]],"note":"The two companions return over the Misty Mountains."},
+      {"at":"rivendell","date":"Spring 2942","mode":"ride","via":"Great East Road","note":"They rest again in the hidden valley."},
+      {"at":"troll-clearing","date":"Spring 2942","mode":"ride","via":"Great East Road","note":"They recover the buried treasure on the way west."},
+      {"at":"bywater","date":"June 2942","mode":"ride","via":"Great East Road","note":"Familiar country comes back into view."},
+      {"at":"bag-end","date":"June 2942","mode":"ride","via":"Bywater Road","note":"Bilbo finds his possessions being auctioned at home."}
+    ]
+  }
+]

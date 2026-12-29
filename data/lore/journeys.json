@@ -1,0 +1,184 @@
+[
+  {
+    "id": "journey-bilbo",
+    "name": "Bilbo and Thorin’s company",
+    "gateway": "Quest of Erebor",
+    "aliases": ["There and Back Again", "Quest of Erebor", "Outward journey"],
+    "kind": "Spring to late autumn 2941",
+    "text": [
+      {"sources": ["H1", "H2", "UEr"], "body": "The object of the expedition depends on whom you ask. [thorin/Thorin] wants his kingdom. [gandalf] wants a dangerous dragon removed from the flank of a possible war in the North. [bilbo/Bilbo] has scarcely agreed to anything when he finds himself running down the Hill to meet thirteen Dwarves at the [green-dragon]."},
+      {"sources": ["H3", "H4", "H5", "H6"], "heading": "A journey above and below the mountains", "body": "In [rivendell], Elrond reads the hidden writing on the map. In the [high-pass] a night under cover turns into captivity underground. The one traveller nobody expected to be of any use gets out of [goblin-town] alone, with a sword at his belt and a [one-ring/ring] in his pocket."},
+      {"sources": ["H7", "H8", "H9", "H10"], "heading": "A burglar earns his place", "body": "Without Gandalf, the company in Mirkwood has to depend on the smallest member to get them out of two different prisons. Their arrival at [lake-town] in empty wine barrels makes an extraordinary prelude to a royal reception."},
+      {"sources": ["H11", "H12", "H14", "H16"], "heading": "What the quest becomes", "body": "Bilbo finds a way into the Mountain and discovers where the dragon can be wounded. He cannot stop the quarrel that follows the death of [smaug]. His most courageous act as a burglar may be taking the [arkenstone/Arkenstone] out to the people besieging his friends."}
+    ],
+    "links": ["battle-five-armies", "journey-bilbo-home"],
+    "note": "Seasonal labels mark stages for which the story gives no exact day. The route traces the company’s progress, with Bilbo’s separate adventures included where they affect it."
+  },
+  {
+    "id": "journey-bilbo-home",
+    "name": "Bilbo’s return",
+    "gateway": "Quest of Erebor",
+    "aliases": ["Bilbo’s journey home", "Back Again"],
+    "kind": "Winter 2941 to June 2942",
+    "text": [
+      {"sources": ["H17", "H18"], "body": "The journey begins with a farewell. [thorin/Thorin] and [bilbo/Bilbo] make peace while there is still time. The Dwarves offer Bilbo a reward far larger than he can conveniently carry. He settles for two small chests, one of silver and one of gold."},
+      {"sources": ["H18"], "heading": "A different way round the forest", "body": "Bilbo, Gandalf and [beorn] travel north of Mirkwood. There is no need to go back into the darkness of the trees. They spend midwinter in Beorn’s hall and wait for the spring before crossing the mountains again."},
+      {"sources": ["H19"], "heading": "The auction at Bag End", "body": "At [rivendell] Bilbo hears what Gandalf was doing while the Dwarves were in the forest. On the road west they recover gold they buried near the trolls. The real surprise awaits in the Shire. On 22 June he gets back to [bag-end] in time to interrupt the sale of his own possessions."},
+      {"sources": ["H19", "I1"], "heading": "A traveller comes to stay", "body": "It takes years to put his affairs in order. News from the Mountain comes with a visit from [balin] and [gandalf]. For the rest of Bilbo’s long stay in the Shire the road can bring old friends to his door."}
+    ],
+    "links": ["journey-bilbo"]
+  },
+  {
+    "id": "journey-fellowship",
+    "name": "The road of the Fellowship",
+    "gateway": "Fellowship of the Ring",
+    "aliases": ["Frodo’s flight", "The Nine Walkers", "The Fellowship", "The Ring goes south"],
+    "kind": "23 September 3018 to February 3019",
+    "text": [
+      {"sources": ["I3", "I5", "I8", "I10"], "body": "The journey starts a long time before there is a Fellowship. [frodo/Frodo], [sam/Sam] and [pippin/Pippin] leave [bag-end] on foot. [merry/Merry] meets them in the Marish. By the time they reach [bree] they have escaped a hungry tree and a barrow, acquired four ancient blades and missed a letter that would have told them whom to trust."},
+      {"sources": ["I11", "I12", "II1", "BW"], "heading": "Fourteen days with a splinter", "body": "From the attack at [weathertop] on 6 October to the crossing of the [ford-of-bruinen/ford] on the twentieth, the pace of the party is set by the wound in Frodo’s shoulder. It takes [elrond/Elrond] several days to find and remove the point of the knife."},
+      {"sources": ["II2", "II3", "II5", "BW"], "heading": "Nine set out, eight come through", "body": "On 25 December the [fellowship-of-the-ring/Nine Walkers] leave Rivendell. A failed crossing above the snowline forces a debate about Moria. Behind the gates they find a record of another company trapped underground. At the bridge they lose their guide."},
+      {"sources": ["II8", "II9", "II10"], "heading": "A choice of banks", "body": "They take three boats from Lórien. The Great River carries them south without settling which shore they will finally take. At [parth-galen] one boat goes east, one goes over the falls and the travellers who remain turn back to the north and west."}
+    ],
+    "links": ["journey-frodo-and-sam", "journey-three-hunters", "journey-merry-and-pippin", "journey-gandalf-the-grey", "breaking-fellowship"]
+  },
+  {
+    "id": "journey-frodo-and-sam",
+    "name": "Frodo and Sam to Mount Doom",
+    "gateway": "Quest of the Ring",
+    "aliases": ["Frodo & Sam", "Ring-bearers", "Journey into Mordor"],
+    "kind": "26 February to 25 March 3019",
+    "text": [
+      {"sources": ["II10", "IV1", "IV2"], "body": "[sam/Sam] has guessed that Frodo intends to go alone. [frodo/Frodo] has guessed that someone has been following them since Moria. By the time the hobbits get out of the eastern hills they have a third companion. [gollum] knows a way across the marshes where even the enemy’s scouts rarely come."},
+      {"sources": ["IV3", "IV5", "IV6"], "heading": "The long way south", "body": "The [black-gate] stands open long enough for the travellers to see why they cannot enter. Their guide offers another way. The detour through Ithilien brings them before [faramir], the brother of the man whose attempt to take the Ring drove Frodo from the Company."},
+      {"sources": ["IV8", "IV10", "VI1"], "heading": "Two journeys through one pass", "body": "After Shelob strikes, Sam decides that the quest must go on and takes the Ring. Hearing the Orcs talk about their prisoner changes his understanding of everything he has just done. He has to enter [cirith-ungol/the tower] alone to bring his companion back."},
+      {"sources": ["VI2", "VI3"], "heading": "The armies move out", "body": "At the worst possible moment they are swept into a forced march. At the best possible moment Sauron turns his attention north to [journey-host-of-the-west/another company]. For the last crossing of the plateau the travellers are measuring the distance in mouthfuls of water."}
+    ],
+    "links": ["field-of-cormallen", "ring-destroyed"]
+  },
+  {
+    "id": "journey-three-hunters",
+    "name": "The Three Hunters",
+    "gateway": "Three Hunters",
+    "aliases": ["Aragorn Legolas and Gimli", "Pursuit across Rohan"],
+    "kind": "26 February to 5 March 3019",
+    "text": [
+      {"sources": ["III1", "III2"], "body": "At the falls [aragorn/Aragorn] has to decide which friends he can still help. The Ring-bearer has chosen his road. Merry and Pippin have had no choice. With [legolas] and [gimli] he leaves the river, taking only what the three can run with."},
+      {"sources": ["III2", "III3"], "heading": "A trail written by a prisoner", "body": "A print in the grass, a brooch and a few crumbs of waybread are the nearest the Hunters come to catching their friends. [eomer/Éomer] has already overtaken and destroyed the raiders. He lends them two horses. A Dwarf and an Elf begin the long habit of sharing a saddle."},
+      {"sources": ["III5", "III6", "III7"], "heading": "The quarry changes", "body": "In Fangorn they meet [gandalf] in white. He has news of the hobbits and a more urgent task. The Hunters ride to Edoras, then west with the King into a night of battle at [helms-deep]."},
+      {"sources": ["III8", "III9", "III11"], "heading": "At the end of the chase", "body": "The two prisoners are waiting for them, well fed and smoking pipes, outside [isengard]. The friends barely have time to compare adventures before a stone thrown out of a tower divides their paths again."}
+    ],
+    "links": ["journey-merry-and-pippin", "journey-grey-company"]
+  },
+  {
+    "id": "journey-merry-and-pippin",
+    "name": "Merry and Pippin in Fangorn",
+    "gateway": "Entmoot",
+    "aliases": ["Merry & Pippin", "The captives", "Escape into Fangorn"],
+    "kind": "26 February to 5 March 3019",
+    "text": [
+      {"sources": ["III3"], "body": "Waking among Orcs, [pippin/Pippin] has two unexpected advantages. The different companies have to argue in the Common Speech, and their leaders have orders to deliver the prisoners alive. He makes use of the quarrelling to get his hands free and leaves a sign for anyone following."},
+      {"sources": ["III3", "III4"], "heading": "From a camp to a home", "body": "When the Riders attack, [merry/Merry] and Pippin get into the forest. A pair of eyes in what first seemed part of the hillside studies them closely. [treebeard] has met something left out of his long list of living creatures."},
+      {"sources": ["III4", "BW", "D"], "heading": "The thirtieth of February", "body": "The hobbits spend a long meeting with [quickbeam] while the Ents discuss the war. The date belongs to the calendar of the Shire. On 2 March the travellers are suddenly on the march again, riding high above the ground in an army of their own making."},
+      {"sources": ["III8", "III9", "III11"], "heading": "News from home", "body": "In the ruins of Isengard the friends find food, pipes and barrels from the Southfarthing. The mystery of how goods from home reached a hostile fortress will follow them all the way back to the Shire."}
+    ],
+    "links": ["journey-three-hunters", "journey-gandalf-and-pippin", "journey-rohirrim", "shire-calendar"]
+  },
+  {
+    "id": "journey-grey-company",
+    "name": "Aragorn and the Grey Company",
+    "gateway": "Grey Company",
+    "aliases": ["Paths of the Dead", "Grey Company", "Black ships"],
+    "kind": "5 to 15 March 3019",
+    "text": [
+      {"sources": ["V2"], "body": "Rangers from the North bring [aragorn/Aragorn] a standard sewn by Arwen and a warning from Elrond. At the Hornburg Aragorn shows himself to Sauron in the [palantiri/stone of Orthanc]. What he sees in return convinces him that no ordinary ride to Minas Tirith will save the city."},
+      {"sources": ["V2", "BW"], "heading": "A road under the mountains", "body": "From [dunharrow] the company takes the Paths of the Dead. By midnight on 8 March the riders have reached [erech]. Their followers can now be heard in the dark. Ahead of them a rumour empties the town of Calembel."},
+      {"sources": ["V9", "BW"], "heading": "A change of army", "body": "At [linhir] only Angbor can stand his ground. At [pelargir] the Dead drive the enemy from the ships. Aragorn releases the oathbreakers and gathers a living host to sail and row the captured fleet up the Anduin."},
+      {"sources": ["V6", "V8"], "heading": "The King outside the gate", "body": "On the morning of 15 March the ships reach the Harlond. In the evening the victorious captain chooses to make camp outside the city. He goes in quietly at the request of Gandalf to tend the wounded."}
+    ],
+    "links": ["grey-company-party", "battle-pelennor", "journey-host-of-the-west"]
+  },
+  {
+    "id": "journey-gandalf-and-pippin",
+    "name": "Gandalf and Pippin to Minas Tirith",
+    "gateway": "Shadowfax",
+    "aliases": ["Gandalf & Pippin", "Flight on Shadowfax", "Ride east"],
+    "kind": "5 to 9 March 3019",
+    "text": [
+      {"sources": ["III11"], "body": "A few questions from the far side of a [palantiri/seeing-stone] make [pippin/Pippin] the most urgently wanted hobbit in Middle-earth. The Enemy believes him to be a captive of Saruman. [gandalf] wants to put him far from Orthanc and far from the temptation to look again."},
+      {"sources": ["III11", "V1"], "heading": "A journey in flashes", "body": "From the back of [shadowfax] Pippin sees plains, a dark wood, a stream and suddenly a fire high in the night. He wakes to the sound of Gandalf naming the [beacons/beacons of Gondor] one after the other. Ahead, messengers on swift horses are already riding the other way."},
+      {"sources": ["V1"], "heading": "The price of a memory", "body": "At [minas-tirith] the Wizard’s most urgent business gives way for a time to a father’s questions about his son. Pippin offers his service to [denethor/Denethor] because Boromir died defending him. A passenger who left a camp without warning is now a guard of the Citadel."}
+    ],
+    "links": ["journey-rohirrim", "journey-grey-company"]
+  },
+  {
+    "id": "journey-rohirrim",
+    "name": "The ride of the Rohirrim",
+    "gateway": "Rohirrim",
+    "aliases": ["Ride to Gondor", "The muster of Rohan", "The Red Arrow"],
+    "kind": "5 to 15 March 3019",
+    "text": [
+      {"sources": ["V2", "V3"], "body": "[merry/Merry] watches his friends disappear one by one. Gandalf rides east with Pippin. Aragorn takes the Grey Company ahead. The King of Rohan offers Merry a place in his own service, but when the hour comes to ride to war he means to leave the hobbit in safety."},
+      {"sources": ["V3", "V5"], "heading": "A place behind Dernhelm", "body": "A messenger brings the [red-arrow/Red Arrow] of Gondor to Dunharrow. The King must take the riders already mustered and leave the rest to guard the Mark. One slight warrior quietly makes room behind him for Merry. Nobody else seems to see the extra passenger."},
+      {"sources": ["V5"], "heading": "A road through the woods", "body": "A force out of Mordor blocks the main road. [ghan/Ghân-buri-Ghân] knows another way through [druadan-forest/the woods]. He guides the riders towards the outer wall. At the edge of the trees they find that the messenger who came so far to ask for help never made it home."},
+      {"sources": ["V5", "V6"], "heading": "The answer at daybreak", "body": "As the wind changes and the city gate is broken, a line of horns announces the arrival of Rohan. By the end of the morning [theoden/Théoden] has fallen and Merry knows why the young warrior who brought him here understood so well what it meant to be left behind."}
+    ],
+    "links": ["eowyn", "battle-pelennor"]
+  },
+  {
+    "id": "journey-host-of-the-west",
+    "name": "The Captains of the West",
+    "gateway": "Army of the West",
+    "aliases": ["Army of the West", "Last march", "March to the Morannon"],
+    "kind": "18 to 25 March 3019",
+    "text": [
+      {"sources": ["V9"], "body": "The captains at [minas-tirith] know that even their victory on the Pelennor has left the enemy with vastly superior numbers. Seven thousand march out to make [sauron] think the new lord of Gondor is already trying to use the Ring. Their real hope is to be watched very closely indeed."},
+      {"sources": ["V10"], "heading": "A very public road", "body": "They cross at [osgiliath] and turn north by the statue of the king. Heralds challenge the enemy in every suitable place. When some men can go no farther, [aragorn/Aragorn] sends them to retake [cair-andros], giving them useful work and a way back with honour."},
+      {"sources": ["V10"], "heading": "The tokens", "body": "At the [black-gate] a messenger produces the belongings of the hobbits. For [pippin/Pippin] the sight of the little coat of mail is almost unbearable. The captains have to choose whether to hold to their plan without knowing if anyone is still alive to benefit from it."},
+      {"sources": ["VI3", "VI4"], "heading": "Two endings on the same morning", "body": "The hosts of Mordor surround the hills on which the captains stand. At that instant the master directing them turns his attention elsewhere. Far to the south a hobbit has put on the Ring in the one place where it can be destroyed."}
+    ],
+    "links": ["journey-frodo-and-sam", "ring-destroyed"]
+  },
+  {
+    "id": "journey-gandalf-the-grey",
+    "name": "Gandalf’s race north",
+    "gateway": "Gandalf",
+    "aliases": ["Escape from Orthanc", "Chase of the Black Riders", "Gandalf the Grey"],
+    "kind": "18 September to 18 October 3018",
+    "text": [
+      {"sources": ["II2", "BW"], "body": "[gwaihir] comes to [isengard] carrying news and leaves bearing a very unexpected passenger. From Rohan [gandalf] needs the fastest horse alive. It takes days to win the trust of [shadowfax]. By then the Riders are already at the borders of the Shire."},
+      {"sources": ["I10", "II2", "BW"], "heading": "One day too late", "body": "Gandalf reaches Hobbiton after the hobbits have gone, then finds their new house standing empty. In Bree he learns that his letter was never delivered and that the travellers have left in the company of [aragorn/Aragorn]. For the first time in days that news gives him hope."},
+      {"sources": ["I11", "II2"], "heading": "A signal without a message", "body": "The Riders attack him on [weathertop]. What the hobbits see far away across the marshes is light from the Wizard’s struggle. He draws four of his pursuers away, takes a long route through the hills and reaches [rivendell] two days before the wounded Frodo."}
+    ],
+    "links": ["journey-fellowship", "nazgul"],
+    "note": "The route follows the dated movements of Appendix B with an approximate line between sightings. Gandalf tells the story in retrospect at the Council."
+  },
+  {
+    "id": "journey-road-home",
+    "name": "The road home",
+    "gateway": "Many Partings",
+    "aliases": ["The return to the Shire", "Homeward Bound", "Many Partings"],
+    "kind": "22 July to 3 November 3019",
+    "text": [
+      {"sources": ["VI6", "BW"], "body": "The companions leave Minas Tirith with the funeral escort of [theoden/Théoden]. At Edoras grief gives way to celebration when the betrothal of [eowyn/Éowyn] and [faramir] is announced. At Helm’s Deep Gimli gets his chance to show Legolas the caves."},
+      {"sources": ["VI6", "VI7"], "heading": "A company growing smaller", "body": "The friends take leave of one another by stages. [aragorn/Aragorn] turns back from Isengard. [galadriel] and [celeborn] go towards their own country. At Rivendell the hobbits find a much older Bilbo waiting to hear their news."},
+      {"sources": ["VI7", "VI8"], "heading": "The last task is theirs", "body": "Gandalf leaves the road to visit Tom Bombadil before the travellers reach the Shire. The Bridge is barred, inns are closed and their neighbours are being ordered about. The four hobbits have come home with exactly the experience needed to do something about it."},
+      {"sources": ["VI8"], "heading": "The last refusal", "body": "At [bywater] the hobbits drive out the ruffians. At [bag-end] Frodo refuses to let his neighbours kill the man responsible for the ruin. It is one of the last things he can do to keep the war from becoming the model for life at home."}
+    ],
+    "links": ["battle-bywater", "journey-grey-havens"]
+  },
+  {
+    "id": "journey-grey-havens",
+    "name": "The last journey west",
+    "gateway": "Grey Havens",
+    "aliases": ["The Ring-bearers depart", "Last ride", "Journey to the Havens"],
+    "kind": "21 to 29 September 3021",
+    "text": [
+      {"sources": ["VI9", "BW"], "body": "[frodo/Frodo] asks [sam/Sam] to come with him for a little way in September. He gives him a book with some blank pages at the end. When the friends set out from [bag-end] Sam still thinks the purpose of the journey is a visit to Rivendell."},
+      {"sources": ["VI9"], "heading": "A birthday on the road", "body": "At [woody-end], on the birthday Frodo shares with Bilbo, they meet the last great company of Elves. [bilbo/Bilbo] has passed the Old Took in age. He is sleepy, but he remembers the occasion. Sam begins to understand where the travellers are really going."},
+      {"sources": ["VI9"], "heading": "The last three on the quay", "body": "[gandalf] has made sure [merry/Merry] and [pippin/Pippin] come in time to ride back with Sam. The ship leaves on 29 September. The return journey receives only a few lines, ending with a warm room, [rose-cotton/Rose] and a child on her father’s lap."},
+      {"sources": ["BA", "Pro"], "heading": "The pages left over", "body": "For Sam there are children, gardens, elections and the care of the [red-book/Red Book of Westmarch]. His descendants tell of a last journey of his own many years later, after he entrusted the book to [elanor/Elanor]."}
+    ],
+    "links": ["grey-havens", "departure-ringbearers"]
+  }
+]

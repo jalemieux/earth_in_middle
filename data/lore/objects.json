@@ -1,0 +1,821 @@
+[
+  {
+    "id": "one-ring",
+    "name": "The One Ring",
+    "gateway": "One Ring",
+    "aliases": ["The Ring", "Ring of Power", "Master-ring", "Ruling Ring", "Isildur’s Bane", "Bilbo’s ring", "The Precious", "The Burden"],
+    "kind": "Great Ring",
+    "text": [
+      {"sources": ["Rings", "B2", "II2"], "body": "Around Second Age 1600, [sauron] put much of his own strength into a plain band of gold in the fires of [mount-doom/Orodruin]. He wanted access to the thoughts and works of the wearers of the other [rings-of-power/Rings]. When he first put it on, the Elves knew him and took off their rings."},
+      {"sources": ["Rings", "UGlad", "I2"], "heading": "How it came to a hobbit", "body": "After the last combat of the [last-alliance/Last Alliance], [isildur] cut it from Sauron’s hand. It slipped from him as he swam the Anduin. [deagol/Déagol] brought it out of the mud. [gollum/Sméagol] killed him for it. Centuries later [bilbo/Bilbo] picked it up on a dark floor under the mountains."},
+      {"sources": ["I1", "I2", "II2"], "heading": "The test at Bag End", "body": "Magic rings are common enough in old tales to delay a sure identification. Gandalf becomes suspicious of the way Bilbo talks about the Ring and his difficulty giving it up. In Gondor a record in Isildur’s own hand suggests a test. In the fire at [bag-end] letters appear on the gold in the language of Mordor."},
+      {"sources": ["I11", "II7", "VI1"], "heading": "What it offers", "body": "For a hobbit, slipping it on makes the ordinary world recede and the wraiths terribly clear. Its deeper temptation is personal. [galadriel] sees herself as a queen adored in terror. [sam/Sam] imagines that a whole desolate country could become his garden. Each has to recognise what the vision leaves out."},
+      {"sources": ["VI3", "Letters246"], "heading": "The last owner", "body": "Even [frodo/Frodo] cannot choose to destroy it at the end. His pity and Bilbo’s have kept Gollum alive to take it from him. The Ring returns to the fire in the very instant someone is happiest to have it. Its loss ends the power of the [three-rings/Three] too."}
+    ],
+    "links": ["ring-destroyed", "nazgul"]
+  },
+  {
+    "id": "rings-of-power",
+    "name": "Rings of Power",
+    "gateway": "Rings of Power",
+    "aliases": ["Great Rings", "The Rings", "Twenty Rings"],
+    "kind": "Work of the jewel-smiths",
+    "text": [
+      {"sources": ["II2", "Rings", "UGal"], "body": "In [region-eregion/Eregion] the jewel-smiths made lesser rings as trials of their craft before they made the Great Rings. Their teacher Annatar had plans of his own. By the time his purpose became clear there were nineteen great works in the Elves’ keeping and a twentieth in his."},
+      {"sources": ["Rings", "UGal"], "heading": "How the gifts were divided", "body": "[celebrimbor] concealed the [three-rings/Three]. [sauron] recovered the others by war and torture and used them as gifts. The [seven-rings/Seven] went to Dwarf-lords and the [nine-rings/Nine] to Men. The people who received them responded very differently to the same attempt at mastery."},
+      {"sources": ["I2", "II2", "II7"], "heading": "The fate of a preservation project", "body": "To the Elves a great attraction of ring-making was the hope of slowing the changes of time. Because the [one-ring/One Ring] bound their work to its own fate, their greatest chance of defeating Sauron also meant giving up much they hoped to keep."}
+    ],
+    "links": ["ost-in-edhil"]
+  },
+  {
+    "id": "three-rings",
+    "name": "The Three Rings",
+    "gateway": "Three Rings",
+    "aliases": ["Elven Rings", "Three Rings of the Elves", "Rings of Air Water and Fire"],
+    "kind": "Great Rings of the Eldar",
+    "text": [
+      {"sources": ["Rings", "B2", "UGal"], "body": "[celebrimbor] made these three rings himself. Sauron never laid a hand on them. Yet the knowledge behind them came in part from him, and they were subject to the One. Their keepers dared to put them to use only after Sauron lost it."},
+      {"sources": ["Rings", "II7"], "heading": "What they could preserve", "body": "In [rivendell] and the [region-lothlorien/Golden Wood], the wearers sought to ward off the weariness and decay of time. The third ring passed to a traveller who could rekindle courage in people nearly ready to give up."},
+      {"sources": ["VI9"], "heading": "At last in plain sight", "body": "At the end of September 3021 the ship at Mithlond carries away the bearers of all three. The rings are still beautiful, their stones visible on the hands of their keepers. The power on which their works depended is over."}
+    ],
+    "bonds": [{"id": "vilya", "label": "Ring of Air, borne by Elrond"}, {"id": "nenya", "label": "Ring of Water, borne by Galadriel"}, {"id": "narya", "label": "Ring of Fire, borne by Gandalf"}],
+    "links": ["departure-ringbearers"]
+  },
+  {
+    "id": "narya",
+    "name": "Narya",
+    "gateway": "Narya",
+    "aliases": ["Ring of Fire", "Red Ring", "Narya the Great"],
+    "kind": "One of the Three",
+    "text": [
+      {"sources": ["Rings", "UIst"], "body": "When the Wizards arrived at the [grey-havens], [cirdan/Círdan] gave the ring with the red stone to the last of them. To the Shipwright the quiet grey traveller seemed to face the heaviest task. His gift was meant to help with long toil and the rekindling of courage."},
+      {"sources": ["UIst", "VI9"], "heading": "A secret between the Wise", "body": "One account says that [saruman] discovered the gift and resented it. The reader has to wait almost to the last page of the journey to see the red stone openly on [gandalf/Gandalf’s] hand."}
+    ],
+    "bonds": [{"id": "cirdan", "label": "Keeper at the Havens"}, {"id": "gandalf", "label": "Last bearer"}],
+    "links": ["three-rings"]
+  },
+  {
+    "id": "nenya",
+    "name": "Nenya",
+    "gateway": "Nenya",
+    "aliases": ["Ring of Water", "White Ring", "Ring of Adamant"],
+    "kind": "One of the Three",
+    "text": [
+      {"sources": ["UGal", "II7"], "body": "A white stone set in [mithril], Nenya came to [galadriel] when the Three were hidden from Sauron. The histories connect its use with the preservation of Lórien and with the deepening of its keeper’s own longing for the sea."},
+      {"sources": ["II7"], "heading": "Two witnesses in the garden", "body": "[frodo/Frodo] sees the star-like stone on Galadriel’s hand when she lifts it. [sam/Sam], standing nearby, sees light between her fingers. Frodo’s recognition of the Ring tells her something about how far his own sight has changed since taking up the burden."}
+    ],
+    "bonds": [{"id": "galadriel", "label": "Keeper in the Golden Wood"}],
+    "links": ["three-rings", "mirror-of-galadriel"]
+  },
+  {
+    "id": "vilya",
+    "name": "Vilya",
+    "gateway": "Vilya",
+    "aliases": ["Ring of Air", "Ring of Sapphire", "Blue Ring"],
+    "kind": "Mightiest of the Three",
+    "text": [
+      {"sources": ["Rings", "UGal"], "body": "The ring with the great blue sapphire in a band of gold came to [gil-galad] in Lindon and passed from him to [elrond/Elrond]. In an account of the war in Eriador the transfer takes place at a council after the defeat of Sauron’s invasion."},
+      {"sources": ["II2", "VI9"], "heading": "The hidden keeper", "body": "At his own Council Elrond explains why questions about the whereabouts of the Three should go unanswered. Frodo and his friends finally see the kingly blue ring when its keeper is on the way to the ship. By then there is no reason left to hide it."}
+    ],
+    "bonds": [{"id": "elrond", "label": "Kept it in Rivendell"}],
+    "links": ["three-rings", "rivendell"]
+  },
+  {
+    "id": "seven-rings",
+    "name": "The Seven Rings",
+    "gateway": "Seven Rings",
+    "aliases": ["Seven Rings of the Dwarves", "Thrór’s Ring", "Ring of Durin"],
+    "kind": "Gifts to the Dwarf-lords",
+    "text": [
+      {"sources": ["AD", "Rings"], "body": "The Dwarves could be stirred to immense anger and a hunger for treasure. The Rings could not make them shadows or subject their wills as the Nine did to Men. A ring was said to lie at the beginning of each of the seven great Dwarf hoards."},
+      {"sources": ["AD"], "heading": "The last of the Seven", "body": "[durin/Durin’s] people said that their first ring came directly from the smiths of Eregion. [thror/Thrór] gave it to [thrain/Thráin] before going back to Moria. Sauron took it from Thráin in the dungeons of Dol Guldur. The Dwarves had no way of knowing for certain what had happened to it."},
+      {"sources": ["I2", "II2"], "heading": "A price for information", "body": "Four rings were consumed by dragons. Sauron recovered three and later offered them to [dain/Dáin] in exchange for news of a hobbit and his small possession. The offer sent two Dwarves to warn Bilbo."}
+    ],
+    "links": ["gloin", "gimli"],
+    "note": "The family tradition about the giver of the first ring differs from the broader account of how Sauron distributed the Rings."
+  },
+  {
+    "id": "nine-rings",
+    "name": "The Nine Rings",
+    "gateway": "Nine Rings",
+    "aliases": ["Rings of Men", "The Nine"],
+    "kind": "Gifts to mortal Men",
+    "text": [
+      {"sources": ["Rings", "B2"], "body": "Men who wore these rings achieved great things in their day as kings, warriors and sorcerers. Three were great lords of Númenórean descent. A bearer could walk unseen and live far beyond the ordinary span of a human life. The extension of life became a torment."},
+      {"sources": ["Rings", "I2"], "heading": "A world that fades", "body": "By about Second Age 2251 the Ringwraiths had appeared. They passed out of the world visible to ordinary eyes. Their lives were now bound to the will that governed the [one-ring/One Ring]."},
+      {"sources": ["I11", "II1"], "heading": "How Frodo sees them", "body": "At [weathertop] the dark riders come out of the mist as terrifyingly clear pale figures the moment Frodo puts on the Ring. He is beginning to see them on their own side of the boundary."}
+    ],
+    "links": ["nazgul", "witch-king"]
+  },
+  {
+    "id": "palantiri",
+    "name": "The palantíri",
+    "gateway": "Palantíri",
+    "aliases": ["Palantír", "Seeing-stones", "Seven Stones", "Orthanc-stone", "Anor-stone", "Ithil-stone", "Stone of Elostirion"],
+    "kind": "Heirlooms of the Faithful",
+    "text": [
+      {"sources": ["Rings", "UPal"], "body": "Seven seeing-stones came across the sea with [elendil] and his sons. In the North they stood at [annuminas/Annúminas], [weathertop/Amon Sûl] and [tower-hills/Elostirion]. The South had stones at Orthanc, [minas-tirith/Minas Anor], [minas-morgul/Minas Ithil] and [osgiliath]. The great stone at the bridge could oversee exchanges between others."},
+      {"sources": ["UPal", "III11"], "heading": "What it takes to look", "body": "A stone can show distant places without another stone at the far end. Two users looking towards one another can exchange thought. Direction, practice, strength of will and the right to use the stone all matter. The tower-stone in the west is a special case. It looks over the sea."},
+      {"sources": ["A3", "A4", "UPal"], "heading": "Why so few are left", "body": "The Osgiliath stone disappears into the Anduin during the civil war. Two northern stones sink with [arvedui]. The capture of Minas Ithil puts one into the hands of [sauron]. Fear of meeting him makes the remaining stones dangerous to use."},
+      {"sources": ["III11", "V2", "V7"], "heading": "Three results from one danger", "body": "[pippin/Pippin] gives a false impression quite by accident. [aragorn/Aragorn] deliberately shows himself to draw Sauron’s gaze. [denethor/Denethor] sees enough of the enemy’s true strength to despair. A true picture can be used to mislead simply by hiding everything outside the frame."}
+    ],
+    "links": ["saruman", "isengard"]
+  },
+  {
+    "id": "ring-of-barahir",
+    "name": "Ring of Barahir",
+    "gateway": "Ring of Barahir",
+    "aliases": ["Ring of Felagund", "Serpents of Barahir"],
+    "kind": "Heirloom of the House of Bëor",
+    "text": [
+      {"sources": ["S18", "S19"], "body": "Two serpents with emerald eyes meet beneath a crown of golden flowers. When Barahir saved [finrod/Finrod] in battle, the king gave him this ring with a promise of help to his family. [beren/Beren] recovered it from the Orcs who had killed his father. It was his proof of the promise when he needed help in return."},
+      {"sources": ["A3", "A5"], "heading": "A journey through the ice", "body": "The ring passed down through Númenor to the heirs of Isildur. At the edge of the ice [arvedui] gave it to a chief of the Lossoth in gratitude. The Dúnedain paid to get it back. [elrond/Elrond] eventually put it in the hand of a boy he had raised under a false name."},
+      {"sources": ["A5"], "heading": "A second promise", "body": "On [cerin-amroth] it becomes a pledge between [aragorn/Aragorn] and [arwen/Arwen]. The ring has crossed two lost kingdoms to witness another bond between the families of Elves and Men."}
+    ],
+    "links": ["region-forodwaith"]
+  },
+  {
+    "id": "anduril",
+    "name": "Andúril",
+    "gateway": "Andúril",
+    "aliases": ["Narsil", "Anduril", "Flame of the West", "Sword that was Broken", "Sword of Elendil"],
+    "kind": "Sword of the returning king",
+    "text": [
+      {"sources": ["Rings", "UGlad"], "body": "Narsil was made by Telchar of [nogrod]. It broke beneath [elendil] when he fell in combat with Sauron. [isildur] used the broken blade to cut the Ring away. When Orcs surrounded him years later he sent his esquire Ohtar out of the fight carrying the shards. They reached Rivendell when the King did not."},
+      {"sources": ["I10", "II2", "II3"], "heading": "A broken sword at an inn", "body": "Strider shows [frodo/Frodo] the broken blade at Bree. When [boromir] repeats the words of his dream at the Council, Aragorn can lay their answer on the table. The smiths of Rivendell forge the pieces together and trace stars, Sun and Moon along the sword. Its bearer names it Andúril."},
+      {"sources": ["II8", "III6", "V2"], "heading": "The right to draw it", "body": "[galadriel] gives Aragorn a sheath that will keep the blade from stain or breakage. In Rohan he is reluctant to leave it outside the Golden Hall. At the Hornburg he draws it before the [palantiri/stone of Orthanc] so that the master of Mordor may see the sword that once took his Ring."}
+    ],
+    "bonds": [{"id": "elendil", "label": "First bearer known in Middle-earth’s royal history"}, {"id": "aragorn", "label": "Renamed the sword after its reforging"}],
+    "links": ["rivendell"]
+  },
+  {
+    "id": "sting",
+    "name": "Sting",
+    "gateway": "Sting",
+    "aliases": ["Bilbo’s sword", "Elven knife"],
+    "kind": "Blade of Gondolin",
+    "text": [
+      {"sources": ["H2", "H3", "H5"], "body": "To its Elven makers it was a knife. In [bilbo/Bilbo’s] hand it is a serviceable sword. It comes from the [troll-clearing/troll-hoard] along with two much larger blades. All three give off light when goblins are near, a quality Bilbo finds particularly useful underground."},
+      {"sources": ["H8", "II3"], "heading": "Earning a name", "body": "Alone and caught in webs in Mirkwood, Bilbo kills a great spider without any help. He gives the blade its name. Many years later he sends it out again from Rivendell in the hands of [frodo/Frodo], whose own blade has been broken at the Ford."},
+      {"sources": ["IV9", "IV10", "VI1"], "heading": "The third wielder", "body": "Sting cuts through the great web blocking the tunnel above Cirith Ungol. When [shelob] brings Frodo down, [sam/Sam] takes it up. Its point wounds the spider as she tries to crush him. The blade goes on alone with Sam into the tower."}
+    ],
+    "links": ["glamdring", "orcrist"]
+  },
+  {
+    "id": "glamdring",
+    "name": "Glamdring",
+    "gateway": "Glamdring",
+    "aliases": ["Foe-hammer", "Beater", "Gandalf’s sword"],
+    "kind": "Royal blade of Gondolin",
+    "text": [
+      {"sources": ["H2", "H3"], "body": "At [rivendell], [elrond/Elrond] reads the runes on the sword Gandalf chose from the trolls’ cave. It belonged to the King of [gondolin]. Elrond is looking at a weapon once carried by his own great-grandfather, [turgon]."},
+      {"sources": ["H4", "II5"], "heading": "An enemy knows its name", "body": "The goblins call the sword Beater. In the sudden darkness of the Great Goblin’s hall its light makes the identity of their attacker all the more frightening. A lifetime later in Moria [gandalf] draws it against an enemy old enough to remember the wars in which Gondolin fell."}
+    ],
+    "links": ["orcrist", "great-goblin", "balrog"]
+  },
+  {
+    "id": "orcrist",
+    "name": "Orcrist",
+    "gateway": "Orcrist",
+    "aliases": ["Goblin-cleaver", "Biter", "Thorin’s sword"],
+    "kind": "Blade of Gondolin",
+    "text": [
+      {"sources": ["H3", "H4"], "body": "[thorin/Thorin] is pleased when Elrond tells him that his sword has already accounted for hundreds of goblins. He promises to keep it in work. It very nearly gets his whole company killed when the goblins recognise Biter before their chieftain."},
+      {"sources": ["H9", "H18"], "heading": "A gift at the burial", "body": "The Wood-elves take the sword when they imprison Thorin. After the battle their king [thranduil] lays it on his tomb. The Dwarves say it shines in the dark whenever enemies approach the Mountain. In death the blade keeps watch over the treasure the two kings quarrelled about."}
+    ],
+    "links": ["glamdring", "erebor"]
+  },
+  {
+    "id": "mithril",
+    "name": "Mithril",
+    "gateway": "Mithril",
+    "aliases": ["True-silver", "Moria-silver", "Truesilver", "Ithildin"],
+    "kind": "Precious metal",
+    "text": [
+      {"sources": ["II4", "AD"], "body": "Mithril could be beaten into thin sheets like copper, polished like glass and made harder than tempered steel. It remained bright without tarnishing. In Middle-earth the only source known to [gandalf] was [moria]. The same ore that brought the Dwarves immense wealth led them deeper and deeper beneath Caradhras."},
+      {"sources": ["II4"], "heading": "Writing with moonlight", "body": "From mithril the smiths of Eregion made ithildin, which reflects the light of the stars and moon. The signs on the [doors-of-durin] cannot be made visible by simply holding a torch to the wall. The knowledge to wake the silver has almost disappeared with its makers."},
+      {"sources": ["II4", "II6"], "heading": "The value of one small shirt", "body": "Gandalf tells the Company that the [mithril-coat/coat] given to Bilbo was worth more than the whole Shire. He does not know who is carrying it through the very mine where the metal was won."}
+    ],
+    "links": ["nenya"]
+  },
+  {
+    "id": "mithril-coat",
+    "name": "The mithril coat",
+    "gateway": "Mithril-coat",
+    "aliases": ["Bilbo’s mail", "Silver corslet", "Mithril shirt", "Frodo’s coat"],
+    "kind": "Armour of the Ring-bearers",
+    "text": [
+      {"sources": ["H13", "Pro", "II3"], "body": "Made long ago for a young Elf-prince, a tiny shirt of silver mail lies among Smaug’s treasure. [thorin/Thorin] gives it to his burglar as an advance on his reward. After a spell in a Shire museum it travels with Bilbo to Rivendell. There he asks Frodo to wear it secretly under his clothes."},
+      {"sources": ["II5", "II6"], "heading": "The impossible recovery", "body": "An Orc captain drives a spear straight into [frodo/Frodo] in the Chamber of Mazarbul. [aragorn/Aragorn] carries him out, expecting a mortal wound. Only when he uncovers the great bruise on Frodo’s side does he see the fine linked rings below the torn leather."},
+      {"sources": ["VI1", "V10", "VI6"], "heading": "A trophy twice taken", "body": "The shirt provokes a deadly dispute between two Orc companies. [shagrat] carries it to the Dark Tower. When the [mouth-of-sauron/herald of Mordor] holds it up at the Gate he has no idea that his supposed prisoner is free. On the road home Frodo can at last show Bilbo how well his gift has served."}
+    ],
+    "links": ["mithril"]
+  },
+  {
+    "id": "arkenstone",
+    "name": "The Arkenstone",
+    "gateway": "Arkenstone",
+    "aliases": ["Heart of the Mountain", "Arkenstone of Thráin", "King’s Jewel"],
+    "kind": "Heirloom of Erebor",
+    "text": [
+      {"sources": ["AD", "H12", "H13"], "body": "Thráin I found the great jewel beneath [erebor]. The Dwarves cut and fashioned it so that light entering the stone came back in many colours. [thorin/Thorin] can describe it so clearly from memory that [bilbo/Bilbo] recognises it at once when his small torch catches it among the heaps of gold."},
+      {"sources": ["H13", "H16"], "heading": "A burglar’s share", "body": "Bilbo quietly decides it might count as his fourteenth share of the treasure. Later he offers it to [bard/Bard] and the Elvenking. If Thorin values the stone above gold, they may be able to trade it for a settlement and prevent a battle."},
+      {"sources": ["H17", "H18"], "heading": "Where the jewel comes to rest", "body": "The plan almost gets Bilbo thrown from the wall. After the battle Bard lays the stone on Thorin’s breast, while [thranduil] lays [orcrist] upon his tomb. The two leaders who asked him for a share of the hoard return its most personal treasures to him."}
+    ],
+    "links": ["great-chamber", "battle-five-armies"]
+  },
+  {
+    "id": "black-arrow",
+    "name": "The Black Arrow",
+    "gateway": "Black arrow",
+    "aliases": ["Bard’s arrow"],
+    "kind": "Heirloom of Dale",
+    "text": [
+      {"sources": ["H14"], "body": "The last shot available to [bard/Bard] as Lake-town burns is one he has kept to the end for good reason. His father gave him the arrow, and after every earlier shot he has managed to recover it. He believes it may even have been made in the forges of the true King under the Mountain."},
+      {"sources": ["H12", "H14"], "heading": "The making of a single shot", "body": "A hobbit’s careful flattery makes [smaug] exhibit his underside. A thrush listens to the account of what the hobbit saw. An archer who can understand the bird has the one arrow he trusts. The dragon falls with the whole shaft buried in the unprotected spot on his left breast."}
+    ],
+    "links": ["lake-town", "erebor-hidden-door"]
+  },
+  {
+    "id": "thror-map",
+    "name": "Thrór’s map",
+    "gateway": "Thrór's Map",
+    "aliases": ["Thorin’s map", "Moon-letters", "Key of Erebor", "Thrór’s key"],
+    "kind": "Map and key of the Lonely Mountain",
+    "text": [
+      {"sources": ["H1", "AD"], "body": "The map shows a dragon, a mountain, a pointing hand and a passage small enough to escape a dragon’s notice. Its owner’s son [thrain/Thráin] manages to give it and a key to [gandalf] in Dol Guldur despite losing almost everything else, including his memory of his own name."},
+      {"sources": ["H3", "Wild"], "heading": "A second message", "body": "Moon-letters written with a special pen may be visible only under a moon of the same shape and season as when they were made. By a great stroke of fortune [elrond/Elrond] studies this map on just such an evening in June."},
+      {"sources": ["H11"], "heading": "When to use the key", "body": "The message calls for a different piece of sky in autumn. At the knock of a thrush and the last ray of the sun on [durins-day/Durin’s Day], the hidden keyhole on the Mountain is revealed."}
+    ],
+    "links": ["erebor-hidden-door", "thror"]
+  },
+  {
+    "id": "phial",
+    "name": "The Phial of Galadriel",
+    "gateway": "Phial of Galadriel",
+    "aliases": ["Star-glass", "Phial", "Light of Eärendil", "Glass of Galadriel"],
+    "kind": "Gift from the Golden Wood",
+    "text": [
+      {"sources": ["S24", "II8"], "body": "A [silmarils/Silmaril] shines on the brow of [earendil/Eärendil] as he sails the heavens. [galadriel] catches [star-earendil/its light] in water from her fountain and gives the crystal vessel to [frodo/Frodo] at their parting. A fragment of the story of the First Age is now small enough to carry next to his heart."},
+      {"sources": ["IV8", "IV9"], "heading": "A story still in progress", "body": "On the stairs of Cirith Ungol [sam/Sam] remembers where that light began. The story of [beren/Beren] he listened to as a child has reached the very ledge on which he sits. Inside the tunnel, Galadriel’s gift shines against a descendant of the creature that once devoured the light of the Trees."},
+      {"sources": ["IV10", "VI1", "VI3"], "heading": "When light fails", "body": "Sam takes the glass into the tower, facing the [two-watchers/Two Watchers] with it. Far deeper in Mordor he tries it once more inside the chambers of fire. In the heart of Sauron’s own power even this light is dim."}
+    ],
+    "links": ["shelob", "ungoliant"]
+  },
+  {
+    "id": "mirror-of-galadriel",
+    "name": "Mirror of Galadriel",
+    "gateway": "Mirror of Galadriel",
+    "aliases": ["Galadriel’s Mirror", "Silver basin"],
+    "kind": "Basin in Lórien",
+    "text": [
+      {"sources": ["II7"], "body": "Steps lead down into a hollow near the hill of [caras-galadhon]. Beside the stream is a shallow silver basin on a low pedestal. [galadriel] fills it with water and breathes over it. She can invite someone to look and can guide some of what appears. She cannot guarantee what a visitor will see."},
+      {"sources": ["II7", "VI8"], "heading": "A warning can change the future", "body": "[sam/Sam] sees his father turned out of Bagshot Row and trees cut down at home. His first impulse is to go back. Galadriel warns that an attempt to prevent a vision may bring it about. Much of the ruin he sees does happen. By remaining with Frodo he gains a part in ending it."},
+      {"sources": ["II7"], "heading": "The other watcher", "body": "[frodo/Frodo] sees a dark eye searching for him. The Ring drags at his neck towards the surface. When he steps back Galadriel has her own test to face. He offers to put the Ring in her hands."}
+    ],
+    "links": ["nenya"]
+  },
+  {
+    "id": "elfstone",
+    "name": "The Elfstone",
+    "gateway": "Elfstone",
+    "aliases": ["Elessar", "Green Stone", "Stone of Eärendil"],
+    "kind": "Jewel of healing",
+    "text": [
+      {"sources": ["II8", "III6"], "body": "At their parting [galadriel] gives [aragorn/Aragorn] a green stone set in a silver eagle with spread wings. It has passed through the hands of [celebrian/Celebrían] and [arwen/Arwen]. The name of the jewel, Elessar, becomes the name by which the returning king is known."},
+      {"sources": ["UGal"], "heading": "Was there one stone or two?", "body": "One story tells of a green jewel made in [gondolin] and carried into the West by Eärendil. One account of its return says that [gandalf] brought it back. Another makes the later stone the work of [celebrimbor], trying to give Galadriel a new means of healing what faded in Middle-earth."},
+      {"sources": ["V8"], "heading": "A name from the people", "body": "After Aragorn has walked the streets healing the sick, people who know little of the line of kings begin to speak of the Elfstone. An old name given in an Elven land returns to him in the voices of strangers."}
+    ],
+    "links": ["houses-of-healing"]
+  },
+  {
+    "id": "elven-rope",
+    "name": "Sam’s Elven rope",
+    "gateway": "Elven-rope",
+    "aliases": ["Hithlain", "Elven rope", "Rope of Lórien"],
+    "kind": "Equipment of the Fellowship",
+    "text": [
+      {"sources": ["II3", "II8"], "body": "Leaving Rivendell [sam/Sam] worries about having forgotten a rope. At the boats of Lórien he finds coils of a wonderfully light, silky grey line. The material is called hithlain. The Elves regret they had no chance to show such an interested visitor the craft of making it."},
+      {"sources": ["IV1"], "heading": "A famous knot", "body": "The rope gets the hobbits down a cliff. When Sam tugs it ruefully from below, his knot comes loose. Frodo is prepared to believe the knot was badly tied. Sam trusts his knot and suspects the rope has understood him."},
+      {"sources": ["IV1"], "heading": "Another opinion", "body": "As a leash for [gollum] the same rope proves unbearable. He complains that it hurts him. Frodo takes it off when the prisoner agrees to serve as their guide."}
+    ],
+    "links": ["east-emyn-muil"]
+  },
+  {
+    "id": "lembas",
+    "name": "Lembas",
+    "gateway": "Lembas",
+    "aliases": ["Waybread", "Elven bread", "Elven waybread"],
+    "kind": "Travelling food",
+    "text": [
+      {"sources": ["II8"], "body": "The flat cakes the Elves pack in leaves look enough like the travelling biscuits of Men for [gimli] to try a corner and then finish the whole cake. His hosts are amused. The quantity he has just eaten could keep a large traveller on the move for a very long day."},
+      {"sources": ["III3", "III5", "IV2"], "heading": "Who can eat it", "body": "[merry/Merry] and [pippin/Pippin] stop to eat a little of it as they escape. The leaf and crumbs tell [aragorn/Aragorn] a great deal about the fate of the captives. On the other side of the Anduin [gollum] tries some and cannot get it down."},
+      {"sources": ["VI3"], "heading": "An unexpected strength", "body": "On the approach to Mount Doom it is almost the only food left. The longer the hobbits depend on it alone, the more the bread seems to sustain the will that keeps them going, even as their bodies fail."}
+    ],
+    "links": ["region-lothlorien", "sam"]
+  },
+  {
+    "id": "leaf-brooch",
+    "name": "The leaf brooches",
+    "gateway": "Elven brooches",
+    "aliases": ["Elven cloaks", "Brooch of Lórien", "Leaf of Lórien"],
+    "kind": "Gifts to the Company",
+    "text": [
+      {"sources": ["II8"], "body": "Each companion leaving Lórien receives a cloak the colour of its surroundings, fastened at the throat with a green leaf veined in silver. The people who made the cloth find it difficult to understand what the travellers mean when they ask whether it is magic."},
+      {"sources": ["III2", "III3"], "heading": "A sign on the grass", "body": "[pippin/Pippin] runs aside from the line of captors and drops his brooch where somebody following the trail might find it. [aragorn/Aragorn] recognises the work of Lórien even against a background of grass."},
+      {"sources": ["IV1", "IV4"], "heading": "What a watchful eye can miss", "body": "The cloaks help the hobbits lie hidden among the rocks and trees east of the river. In daylight a careful eye may see folds in a stone or an unexpected patch of shadow before recognising a person."}
+    ],
+    "links": ["eastemnet"]
+  },
+  {
+    "id": "barrow-blades",
+    "name": "Blades of the Barrow-downs",
+    "gateway": "Barrow-blades",
+    "aliases": ["Barrow-blades", "Westernesse blades", "Daggers of Westernesse", "Barrow swords"],
+    "kind": "Weapons of the North-kingdom",
+    "text": [
+      {"sources": ["I8", "A3"], "body": "[tom] takes four long knives from the treasure of a broken barrow. Red and gold patterns run over their blades. The smiths who made them belonged to the enemies of Angmar. In the hands of the four hobbits the knives are long enough to serve as swords."},
+      {"sources": ["I12", "II3", "III1", "IV10"], "heading": "Four different journeys", "body": "[frodo/Frodo] loses his blade at the ford and receives [sting] in its place. The Orcs who capture Merry and Pippin strip them of theirs. [aragorn/Aragorn] recognises the knives among the weapons left behind and keeps them safe. [sam/Sam] leaves his own blade beside Frodo after Shelob’s attack, taking Sting in its place."},
+      {"sources": ["V6", "V10"], "heading": "A maker’s wish fulfilled", "body": "[merry/Merry] uses his against the [witch-king/Witch-king] on the Pelennor. It breaks the power binding the wraith’s unseen sinews and withers away. At the Black Gate [pippin/Pippin] has a blade of the same making when he strikes a troll to save his friend Beregond."}
+    ],
+    "links": ["barrow-downs"]
+  },
+  {
+    "id": "morgul-knife",
+    "name": "Morgul-knife",
+    "gateway": "Morgul-knife",
+    "aliases": ["Morgul blade", "Witch-king’s knife"],
+    "kind": "Weapon of the Ringwraiths",
+    "text": [
+      {"sources": ["I11", "I12"], "body": "At [weathertop] the [witch-king/Witch-king] strikes with a pale knife. In the morning [aragorn/Aragorn] picks up a blade with its point missing. As the light reaches it the metal fades away, leaving a hilt. The point is still inside [frodo/Frodo]."},
+      {"sources": ["II1", "VI7", "VI9"], "heading": "A splinter with a purpose", "body": "Had the fragment reached his heart, Frodo would have become a wraith under the domination of the Nine. [elrond/Elrond] extracts it in Rivendell. Healing the wound takes far longer. On anniversaries of the attack Frodo still feels the cold and darkness returning."}
+    ],
+    "links": ["athelas", "nazgul"]
+  },
+  {
+    "id": "horn-of-gondor",
+    "name": "The Great Horn of Gondor",
+    "gateway": "Great Horn",
+    "aliases": ["Horn of Gondor", "Horn of Boromir", "Great Horn"],
+    "kind": "Heirloom of the Stewards",
+    "text": [
+      {"sources": ["A4", "V1"], "body": "[vorondil/Vorondil the Hunter] was said to have made the horn from one of the great wild cattle found near the [sea-of-rhun/Sea of Rhûn]. Bound in silver and passed down through the family, it was carried by the eldest son of the ruling Steward."},
+      {"sources": ["II3", "III1"], "heading": "Sounding the horn", "body": "When the Company leaves Rivendell, [boromir] insists on sounding it despite the need for secrecy. His last call comes from the woods above [parth-galen]. [aragorn/Aragorn] runs to the sound, too late to save him."},
+      {"sources": ["IV5", "V1", "BW"], "heading": "Two pieces of news", "body": "The broken horn goes into the boat with Boromir. One half turns up in the reeds near the mouths of the Entwash, the other farther downstream. [denethor/Denethor] has both pieces when [pippin/Pippin] arrives in the White City and is asked how his son died."}
+    ],
+    "links": ["faramir", "rauros"]
+  },
+  {
+    "id": "horn-of-mark",
+    "name": "Horn of the Mark",
+    "gateway": "Horn of the Mark",
+    "aliases": ["Horn of Rohan", "Merry’s horn", "Silver horn"],
+    "kind": "Gift of Éowyn",
+    "text": [
+      {"sources": ["VI6", "AR"], "body": "A silver horn made by Dwarves came into the hands of the northern horse people when [fram] killed Scatha. After the burial of her uncle [eowyn/Éowyn] gives it to [merry/Merry]. Its call is said to give heart to friends and strike fear into enemies."},
+      {"sources": ["VI8"], "heading": "The horn in the Shire", "body": "Other travellers have brought home armour, exotic gifts and treasures. Merry brings home a means of calling neighbours out of their houses. The notes he sounds in [bywater] give the countryside the first clear news that the rule of the ruffians is being challenged."}
+    ],
+    "links": ["battle-bywater"]
+  },
+  {
+    "id": "red-book",
+    "name": "The Red Book of Westmarch",
+    "gateway": "Red Book of Westmarch",
+    "aliases": ["Red Book", "There and Back Again", "Bilbo’s book", "Thain’s Book", "Translations from the Elvish"],
+    "kind": "Source of the hobbits’ histories",
+    "text": [
+      {"sources": ["H19", "Pro", "VI6"], "body": "[bilbo/Bilbo] begins a book about his journey to the Lonely Mountain. At [rivendell] he also makes three volumes of translations from Elvish. When [frodo/Frodo] comes back from the war the old hobbit has trouble keeping track of his own papers. Much of the work of turning their adventures into a history falls to the younger Baggins."},
+      {"sources": ["VI9", "Pro"], "heading": "Many hands on one title page", "body": "Frodo fills most of the red-bound volume, leaving [sam/Sam] a little space for the years still to come. Eventually it passes into the keeping of [elanor/Elanor] and her family at Undertowers. The book takes its familiar name from the western district of the Shire in which they lived."},
+      {"sources": ["Pro", "BA"], "heading": "A copy of a copy", "body": "The original does not survive in the history Tolkien gives it. A copy travels south with Pippin and is corrected and enlarged in Gondor. A royal scribe called Findegil completes another copy for [tuckborough/the Great Smials] in Fourth Age 172. That version preserves Bilbo’s translations."},
+      {"sources": ["Pro", "H5"], "heading": "Why two versions of the riddle game survive", "body": "The early story Bilbo told about winning the Ring as a present was left in his own memoir. Later scribes had access to the account he told under questioning. The differences between the tales are evidence about what the Ring had already done to its owner."}
+    ],
+    "links": ["one-ring"]
+  },
+  {
+    "id": "mazarbul-book",
+    "name": "Book of Mazarbul",
+    "gateway": "Book of Mazarbul",
+    "aliases": ["Book of Records", "Chronicle of Balin’s colony"],
+    "kind": "Record from Khazad-dûm",
+    "text": [
+      {"sources": ["II5"], "body": "The book found in the [chamber-of-mazarbul] is burned, hacked and stained. Different hands have entered a running account of the expedition that came to recover Moria. Some pages use runes, others the flowing letters of the Elves. [gandalf] can still pick out words from five years of work."},
+      {"sources": ["II5"], "heading": "How the record changes", "body": "The early pages record the capture of halls, searches for ore and the recovery of treasures. Then [balin] goes down to the lake alone. The last writer, probably [ori], describes closed exits and dwindling company. The sound that ends the account is the sound the readers themselves begin to hear."},
+      {"sources": ["II5", "AD"], "heading": "A message for the North", "body": "Gandalf asks [gimli] to carry the book to [dain/Dáin] if he has the chance. A question that brought Gimli and his father all the way to Rivendell has at last been answered."}
+    ],
+    "links": ["moria"]
+  },
+  {
+    "id": "white-tree",
+    "name": "White Tree of Gondor",
+    "gateway": "White Tree of Gondor",
+    "aliases": ["Tree of the King", "Sapling of Mindolluin", "White Tree", "Nimloth"],
+    "kind": "Living emblem of Gondor",
+    "text": [
+      {"sources": ["S5", "Ak"], "body": "The oldest ancestor of the White Tree was made in the image of Telperion in the West. A descendant called Nimloth grew in the court of the kings of Númenor. When the King was urged to burn it [isildur] went in disguise to take a fruit and barely escaped the guards alive."},
+      {"sources": ["Rings", "A4"], "heading": "A line carried in seedlings", "body": "A young tree survived the drowning of the island. When Sauron took Minas Ithil, Isildur brought a seedling away. After the war he planted it at Minas Anor in memory of his brother. Even the death of that tree in the Great Plague failed to extinguish the line."},
+      {"sources": ["A4", "V1", "VI5"], "heading": "The tree that waited", "body": "When the next tree died in 2872 there was no seedling to replace it. It stayed in the [court-of-the-fountain/Court] under guard. In the year of his coronation [aragorn/Aragorn] discovered a little tree above the snow on [mindolluin]. The old one was carried to the tombs with honour."}
+    ],
+    "links": ["two-trees", "numenor"]
+  },
+  {
+    "id": "red-arrow",
+    "name": "The Red Arrow",
+    "gateway": "Red Arrow",
+    "aliases": ["Arrow of Gondor", "Gondor’s summons"],
+    "kind": "Token of urgent need",
+    "text": [
+      {"sources": ["V3"], "body": "A messenger kneels before [theoden/Théoden] at [dunharrow] and presents a black-feathered arrow with a red mark on its steel point. The King knows what it means. The Steward of Gondor is asking Rohan for help in an emergency so grave that the formal token has been sent."},
+      {"sources": ["V3", "V5"], "heading": "An answer that never arrives", "body": "Théoden promises to ride with six thousand spears. Near the Pelennor his scouts find two dead messengers. One still holds the arrow. In Minas Tirith [denethor/Denethor] never learns from his riders that the summons has been answered."}
+    ],
+    "links": ["oath-cirion", "beacons", "hirgon"]
+  },
+  {
+    "id": "elendilmir",
+    "name": "Elendilmir",
+    "gateway": "Star of Elendil",
+    "aliases": ["Star of Elendil", "Star of the North", "Star of the Dúnedain"],
+    "kind": "Jewel of northern kingship",
+    "text": [
+      {"sources": ["UGlad"], "body": "The kings of Arnor wore a white stone bound with a fine band of [mithril]. When [isildur] tried to escape wearing the One Ring, the Elendilmir shone with an uncanny light on his invisible head. He covered it. The jewel vanished with him into the river."},
+      {"sources": ["UGlad", "A3"], "heading": "The two stars", "body": "Elven smiths made a new jewel for the royal line. Many generations later [aragorn/Aragorn] found the original in a hidden place in Orthanc with the small case Isildur had used to carry the Ring. The discovery told a grim story about the extent of [saruman/Saruman’s] searches near the Gladden Fields."},
+      {"sources": ["UGlad"], "heading": "Which to wear", "body": "The older stone was so precious that Aragorn wore it only on great days in the North. For ordinary occasions he continued to wear the one that had been handed down through so many generations."}
+    ],
+    "links": ["annuminas"]
+  },
+  {
+    "id": "sceptre",
+    "name": "Sceptre of Annúminas",
+    "gateway": "Sceptre of Annúminas",
+    "aliases": ["Silver rod", "Rod of the Lords of Andúnië", "Scepter of Annuminas"],
+    "kind": "Staff of northern kingship",
+    "text": [
+      {"sources": ["A3", "A5"], "body": "This silver rod belonged to the lords of Andúnië in Númenor. It survived the downfall of their island and became a sign of royal authority in the North. [elrond/Elrond] kept it in Rivendell with the heirlooms of a family that no longer occupied a throne."},
+      {"sources": ["A5", "VI5"], "heading": "A gift delayed", "body": "When Aragorn learned his ancestry at twenty, Elrond gave him the ring and the broken sword but kept the sceptre. Its bearer still had to earn the right to it. Elrond brings it to the King of the reunited lands on the eve of his marriage to [arwen/Arwen]."}
+    ],
+    "links": ["aragorn", "annuminas", "ring-of-barahir"]
+  },
+  {
+    "id": "winged-crown",
+    "name": "Crown of Gondor",
+    "gateway": "Crown of Gondor",
+    "aliases": ["Winged Crown", "White Crown", "Silver Crown"],
+    "kind": "Crown of the South-kingdom",
+    "text": [
+      {"sources": ["A4", "VI5"], "body": "The royal crown remembers a helmet worn in battle by a king of Men. The later crown kept the form of a high helm and bore white wings with silver and pearl, seven stars and a jewel at the top. When [earnur/Eärnur] rode away to Minas Morgul he left the crown behind."},
+      {"sources": ["VI5"], "heading": "The hands through which it passes", "body": "At the gate of Minas Tirith [faramir] brings out the crown. [aragorn/Aragorn] asks that the Ring-bearer bring it to [gandalf] and that the Wizard crown him. For the people assembled on the field the action puts two of the most important figures in the war in full view at last."}
+    ],
+    "links": ["minas-tirith", "coronation"]
+  },
+  {
+    "id": "grond",
+    "name": "Grond, Hammer of the Underworld",
+    "gateway": "Grond (battering ram)",
+    "aliases": ["Grond", "The great ram", "Wolf’s head"],
+    "kind": "Siege engine of Mordor",
+    "text": [
+      {"sources": ["S18", "V4"], "body": "The name belonged first to the great hammer with which [morgoth] fought Fingolfin at the doors of Angband. Thousands of years later the soldiers of Mordor give it to a battering ram with a head forged in the likeness of a ravening wolf."},
+      {"sources": ["V4", "V5"], "heading": "Three blows at the Gate", "body": "Immense beasts draw the ram up through the fighting. At the command of the [witch-king/Witch-king] it strikes until the doors break apart. The way into [minas-tirith] is open. Just then a cock crows somewhere in the city and horns sound from the north."}
+    ],
+    "links": ["pelennor-fields"]
+  },
+  {
+    "id": "herugrim",
+    "name": "Herugrim",
+    "gateway": "Herugrim",
+    "aliases": ["Sword of Théoden"],
+    "kind": "Sword of the Mark",
+    "text": [
+      {"sources": ["III6"], "body": "When [theoden/Théoden] comes out of the hall and breathes the air of the morning he asks for his sword. Gríma has it locked away. Háma brings it back in a scabbard clasped with gold. The King draws it, and the years that seemed to weigh so heavily on him begin to drop away."},
+      {"sources": ["III6", "V6"], "heading": "What changes hands", "body": "[eomer/Éomer] has just offered his own sword to the King. Théoden’s ability to take up Herugrim again means that both men can ride to war under their own command. On the Pelennor it is the King himself who leads the charge."}
+    ],
+    "links": ["meduseld", "hama"]
+  },
+  {
+    "id": "silmarils",
+    "name": "The Silmarils",
+    "gateway": "Silmarils",
+    "aliases": ["Great Jewels", "Silmarilli", "Jewels of Fëanor", "Silmaril"],
+    "kind": "Jewels of the First Age",
+    "text": [
+      {"sources": ["S7", "S8", "S9"], "body": "[feanor/Fëanor] made three jewels that held the blended light of the [two-trees/Two Trees]. After the Trees were poisoned, the Valar asked whether he would release the light needed to restore them. Before any such choice could be acted on, news came of the death of his father and the theft of the jewels."},
+      {"sources": ["S19", "S22"], "heading": "The price of one jewel", "body": "[morgoth] set them in his iron crown. [beren/Beren] and [luthien/Lúthien] managed to bring one away, at the cost of Beren’s hand. The jewel passed to Thingol and became part of a quarrel over the work of the Dwarves. Its history went on through Dior and [elwing/Elwing]."},
+      {"sources": ["S24"], "heading": "Air, earth and water", "body": "[earendil/Eärendil] carried that jewel to the West and sails with it among the stars. [maedhros] and [maglor] took the other two after the War of Wrath. Their deeds made the jewels burn them. One went into a fiery chasm with Maedhros. Maglor threw the other into the sea."},
+      {"sources": ["IV8", "IV9"], "heading": "Light in a tunnel", "body": "The jewel in the sky shines in [phial/Galadriel’s little glass]. When Sam realises the connection, he understands that the tale of the old heroes and his own travels are parts of one long story."}
+    ],
+    "links": ["oath-feanor"]
+  },
+  {
+    "id": "two-trees",
+    "name": "Two Trees of Valinor",
+    "gateway": "Two Trees of Valinor",
+    "aliases": ["Telperion", "Laurelin", "White Tree of Valinor", "Golden Tree"],
+    "kind": "Lights of the West",
+    "text": [
+      {"sources": ["S1", "S7"], "body": "[yavanna/Yavanna] sang while Nienna watered the mound outside the city of the Valar with tears. Two trees grew there. Telperion gave silver light and Laurelin gold. Each waxed and waned, and for two intervals in every day their lights mingled. [feanor/Fëanor] caught something of those hours in the Silmarils."},
+      {"sources": ["S8", "S11"], "heading": "What survived the darkness", "body": "[morgoth] wounded the trees and [ungoliant] drank their sap. From the dying silver tree came one flower and from the golden tree one fruit. The Valar set them in vessels. These became the Moon and the Sun."},
+      {"sources": ["S5", "Ak"], "heading": "A family of trees", "body": "At the request of the Elves a tree resembling Telperion had been made for them. Though it gave no light, the line of that tree continued through Eressëa and Númenor to the [white-tree/White Tree] in the courtyard of Minas Tirith."}
+    ],
+    "links": ["valinor"]
+  },
+  {
+    "id": "mallorn",
+    "name": "The mallorn tree",
+    "gateway": "Mallorn",
+    "aliases": ["Mallorn", "Mellyrn", "Golden trees", "Malinornë"],
+    "kind": "Tree of the Golden Wood",
+    "text": [
+      {"sources": ["UNum", "UGal", "II6"], "body": "The grey trunks support great crowns of branches. In autumn the leaves turn gold and stay on until new leaves and yellow flowers come in spring. Traditions about their journey to Middle-earth tell of seeds brought from the West and of [galadriel/Galadriel’s] success growing them east of the Misty Mountains."},
+      {"sources": ["II6", "II7"], "heading": "A tree as a house", "body": "The branches can support a platform large enough to sleep on and, in the greatest trees, a chamber fit for the rulers of [region-lothlorien/Lórien]. The first thing a visitor may notice about the arrangement is the distance down to the ground."},
+      {"sources": ["II8", "VI9"], "heading": "One seed in a small box", "body": "Among the [garden-box/grey dust] [sam/Sam] carries home is a silver nut. He plants it in the [party-field/Party Field] where the old tree stood. The next year a sapling with golden flowers makes Hobbiton the most remarkable garden in the Shire."}
+    ],
+    "links": ["high-flet", "hobbiton"]
+  },
+  {
+    "id": "athelas",
+    "name": "Athelas",
+    "gateway": "Athelas",
+    "aliases": ["Kingsfoil", "Asëa aranion", "King’s foil", "Healing herb"],
+    "kind": "Plant of the Dúnedain",
+    "text": [
+      {"sources": ["I12", "V8"], "body": "The Men of Númenor brought this plant to Middle-earth. It still grows in places where their settlements once stood. After the attack on Weathertop, [aragorn/Aragorn] finds it in the dark by its scent. The vapour from bruised leaves in hot water gives Frodo relief, though it cannot remove the point of the knife."},
+      {"sources": ["V8"], "heading": "A herb-master and a wise woman", "body": "In [minas-tirith] the herb-master knows several impressive names for kingsfoil and sees little use for it beyond freshening the air. [ioreth] remembers an old saying about a king’s hands. When Aragorn calls for leaves it is a small boy, [bergil], who comes running with them."},
+      {"sources": ["V8"], "heading": "Three different awakenings", "body": "[faramir], [eowyn/Éowyn] and [merry/Merry] all return from the darkness under Aragorn’s care. The fragrances experienced by those in the room are strikingly different each time."}
+    ],
+    "links": ["houses-of-healing"]
+  },
+  {
+    "id": "pipe-weed",
+    "name": "Pipe-weed",
+    "gateway": "Pipe-weed",
+    "aliases": ["Longbottom Leaf", "Old Toby", "Southern Star", "Westmansweed", "Galenas", "Tobacco"],
+    "kind": "Herb of the Southfarthing",
+    "text": [
+      {"sources": ["Pro"], "body": "[merry/Merry] wrote a small history of the subject after his travels. Tobold Hornblower first grew the prized plant in [longbottom] in Shire year 1070. Merry traced the trail farther back through Bree and down to Gondor, where people valued the fragrant flowers and knew the plant as a herb brought over the sea."},
+      {"sources": ["Pro", "III9"], "heading": "Where the custom spread", "body": "The [prancing-pony/Prancing Pony] stands at the meeting of roads used by Dwarves, Rangers, hobbits and at least one Wizard fond of blowing smoke-rings. Trade travelled a long way from Bree and the Southfarthing. Even the victorious hunters at Isengard can enjoy a pipe of leaf grown in the Shire."},
+      {"sources": ["III9", "VI8"], "heading": "The significance of a date", "body": "The Hornblower marks and year on Saruman’s barrels make them evidence of recent dealings inside the Shire. A comfortable reminder of home turns out to be an early warning that home is in trouble."}
+    ],
+    "links": ["lotho", "saruman"]
+  },
+  {
+    "id": "angrist",
+    "name": "Angrist",
+    "gateway": "Angrist",
+    "aliases": ["Iron-cleaver"],
+    "kind": "Knife of Nogrod",
+    "text": [
+      {"sources": ["S19"], "body": "[telchar] made a knife that could cut iron as if it were green wood. [curufin] carried it, but the person who would put its edge to the greatest test was a man he had tried to kill. After their encounter on the road [beren/Beren] stripped Curufin of his gear."},
+      {"sources": ["S19"], "heading": "One cut too many", "body": "Angrist freed a Silmaril from the iron crown of the sleeping Morgoth. The attempt to cut out a second broke the blade. A fragment struck Morgoth’s cheek. The sleepers began to stir and the intruders fled with their one prize."}
+    ],
+    "links": ["nogrod", "quest-silmaril", "angband"]
+  },
+  {
+    "id": "dragon-helm",
+    "name": "The Dragon-helm of Dor-lómin",
+    "gateway": "Dragon-helm of Dor-lómin",
+    "aliases": ["Helm of Hador", "Dragon Helm", "Dragon-helm"],
+    "kind": "Heirloom of the House of Hador",
+    "text": [
+      {"sources": ["UNarn"], "body": "[telchar] made the great masked helm for Azaghâl of Belegost. A likeness of [glaurung] rose from its crest. It passed as a gift through the hands of Maedhros and Fingon before coming to Hador. Its size put it beyond the strength even of some of his descendants."},
+      {"sources": ["UNarn", "S21"], "heading": "A name that gives away a secret", "body": "Morwen sent the helm to her son in Doriath. When [beleg/Beleg] brought it to the outlaws’ refuge the Dragon-helm became a sign of hope in the border lands. Reports of its reappearance also gave Morgoth a clue to the whereabouts of [turin/Túrin]."}
+    ],
+    "links": ["dor-lomin", "hador", "belegost"]
+  },
+  {
+    "id": "gurthang",
+    "name": "Gurthang",
+    "gateway": "Gurthang",
+    "aliases": ["Anglachel", "Iron of Death", "Black Sword"],
+    "kind": "Sword of Túrin",
+    "text": [
+      {"sources": ["S21", "UNarn"], "body": "[eol] made two dark swords from iron fallen from the sky. The one called Anglachel went to Thingol. [melian] warned Beleg that something of the smith’s ill will remained in it. It was the blade that slipped while cutting Túrin free and that he took from his friend in the dark."},
+      {"sources": ["S21"], "heading": "Black iron and a pale edge", "body": "At [nargothrond] it was forged anew and named Gurthang. By its colour the stranger who wielded it became known as the Black Sword. With it [turin/Túrin] killed Glaurung from beneath."},
+      {"sources": ["S21"], "body": "At the end Túrin asked whether the sword would accept his own life. Its answer remembered Beleg. The broken pieces were laid beside the dead man."}
+    ],
+    "links": ["beleg", "glaurung", "brethil"]
+  },
+  {
+    "id": "nauglamir",
+    "name": "The Nauglamír",
+    "gateway": "Nauglamír",
+    "aliases": ["Necklace of the Dwarves", "Nauglamir"],
+    "kind": "Necklace of two peoples",
+    "text": [
+      {"sources": ["S13", "S22"], "body": "Dwarves made the necklace for [finrod/Finrod] from the treasures he brought out of Aman. Heavy with gems, it sat as lightly as a thread on its wearer. After the ruin of [nargothrond], Húrin carried it to Thingol as a bitter payment for the care of his family."},
+      {"sources": ["S22"], "heading": "A jewel set in a jewel", "body": "Smiths of Nogrod set the recovered Silmaril in it. The quarrel over the finished work ended in [thingol/Thingol]’s death. After the sack of Doriath, [beren/Beren] recovered the necklace and brought it to Lúthien."},
+      {"sources": ["S22", "S24"], "body": "Dior received it in a coffer. His daughter Elwing carried the jewel on to the mouths of Sirion. The story of its light continues far beyond the story of the necklace."}
+    ],
+    "links": ["silmarils", "hurin", "luthien", "dior", "elwing"]
+  },
+  {
+    "id": "stone-of-erech",
+    "name": "The Stone of Erech",
+    "gateway": "Stone of Erech",
+    "aliases": ["Black Stone of Erech", "Black Stone"],
+    "kind": "Relic of Númenor",
+    "text": [
+      {"sources": ["V2"], "body": "A black globe as high as a man stands half buried on a bare hill above the Morthond. The people of the valleys said that [isildur] had brought it from Númenor. At this stone the king of the mountains swore to serve him."},
+      {"sources": ["V2"], "heading": "An appointment kept late", "body": "The oath went unfulfilled for more than three thousand years. When [aragorn/Aragorn] reaches the hill the sons of Elrond are with him, a horn sounds and the dead gather. The words of a seer of Arthedain have found their moment."}
+    ],
+    "links": ["erech", "oathbreakers", "king-dead", "summons-erech"]
+  },
+  {
+    "id": "aeglos",
+    "name": "Aeglos",
+    "gateway": "Aeglos (spear)",
+    "aliases": ["Aiglos", "Snow-point"],
+    "kind": "Spear of Gil-galad",
+    "text": [
+      {"sources": ["II2", "Rings"], "body": "At the Council [elrond/Elrond] remembers the two weapons no enemy could face in the days of the Last Alliance. The spear belonged to Gil-galad and the sword Narsil to Elendil. Elrond was the Elven king’s herald and was there when both kings fell."},
+      {"sources": ["II2"], "body": "The sword lies broken in plain view before the Council. No such account of the later fate of the spear is given. Readers of different editions may meet its name as Aiglos or Aeglos."}
+    ],
+    "links": ["gil-galad", "anduril", "last-alliance"]
+  },
+  {
+    "id": "ringil",
+    "name": "Ringil",
+    "gateway": "Ringil",
+    "kind": "Sword of Fingolfin",
+    "text": [
+      {"sources": ["S18"], "body": "King [fingolfin] carried Ringil to the black gates of Angband. The sword shone like ice against the shadow of Morgoth’s shield. Each blow of Morgoth’s hammer cut a pit in the ground. The king avoided the blows and wounded his enemy seven times."},
+      {"sources": ["S18"], "heading": "The last stroke", "body": "Fingolfin stumbled in the churned ground. As the victor crushed him, he drove Ringil into Morgoth’s foot. The wound left his enemy lame for the rest of his time in the world."}
+    ],
+    "links": ["angband", "morgoth", "thorondor"]
+  },
+  {
+    "id": "ithildin",
+    "name": "Ithildin",
+    "gateway": "Ithildin",
+    "aliases": ["Starmoon", "Moon-silver"],
+    "kind": "Substance of Eregion",
+    "text": [
+      {"sources": ["II4"], "body": "The smiths of Eregion made a material from [mithril] that answered to the light of moon and stars. It allowed [celebrimbor] to work a design on the West-gate of Moria that the unprepared visitor could pass without seeing."},
+      {"sources": ["II4"], "heading": "Two different secrets", "body": "Gandalf’s first success at the doors makes the signs appear. It takes him rather longer to understand what the newly visible writing tells him to say in order to open them. The key to one puzzle is deliberately almost too simple for the other."}
+    ],
+    "links": ["doors-of-durin", "narvi", "region-eregion"]
+  },
+  {
+    "id": "moon-letters",
+    "name": "Moon-letters",
+    "gateway": "Moon-letters",
+    "aliases": ["Moon runes", "Moon-letters of Thrór"],
+    "kind": "Dwarvish writing",
+    "text": [
+      {"sources": ["H3"], "body": "[elrond/Elrond] holds [thror-map/Thrór’s map] against the Moon and finds a second instruction. Moon-letters are written with silver pens and can be read when moonlight shines through them. The subtler sort require a Moon of the same shape and season as the one at the time of writing."},
+      {"sources": ["H3", "H11"], "heading": "A clue with its own calendar", "body": "The letters were written at midsummer under a crescent. They point to an autumn evening when a thrush and a last ray of sunlight will reveal something else hidden in plain sight, [erebor-hidden-door/the keyhole in a wall]."}
+    ],
+    "links": ["thror-map", "durins-day", "erebor-hidden-door", "rivendell"]
+  },
+  {
+    "id": "iron-crown",
+    "name": "The Iron Crown",
+    "gateway": "Iron Crown",
+    "aliases": ["Crown of Morgoth"],
+    "kind": "Crown of Angband",
+    "text": [
+      {"sources": ["S9", "S19"], "body": "After returning to [angband], Morgoth set the three Silmarils in a heavy crown and wore it even though the touch of the jewels burned him. The weight played its part when Lúthien sang him into sleep. The crown rolled from his head and lay within reach of Beren’s knife."},
+      {"sources": ["S24"], "body": "At the end of the war the two remaining lights were taken from the crown. Its iron was beaten into a collar for the defeated tyrant. The last claim on the jewels still remained to be settled."}
+    ],
+    "links": ["morgoth", "silmarils", "angrist", "war-wrath"]
+  },
+  {
+    "id": "vingilot",
+    "name": "Vingilot",
+    "gateway": "Vingilot",
+    "aliases": ["Vingilótë", "Foam-flower", "Ship of Eärendil"],
+    "kind": "Ship of the Mariner",
+    "text": [
+      {"sources": ["S24"], "body": "[earendil/Eärendil] built his ship with the help of Círdan. Its voyages reached cold and enchanted seas without discovering the way into the West. The turning point was the arrival on deck of a white bird carrying a Silmaril."},
+      {"sources": ["S24", "II1"], "heading": "A ship in the sky", "body": "The Valar hallowed Vingilot and raised it above the world. A jewel won from the enemy now shone over both land and sea. In Rivendell, Bilbo made a long poem about the ship and the strange equipment of its sailor."}
+    ],
+    "links": ["cirdan", "elwing", "silmarils", "war-wrath"]
+  },
+  {
+    "id": "evermind",
+    "name": "Simbelmynë",
+    "gateway": "Simbelmynë",
+    "aliases": ["Evermind", "Simbelmyne", "Uilos"],
+    "kind": "Flower of the royal mounds",
+    "text": [
+      {"sources": ["III6"], "body": "In any season a traveller arriving at [edoras] can see white stars in the grass beneath the walls. [gandalf] gives the small flower a name in the Common Speech, Evermind. It grows where the Riders have buried their kings."},
+      {"sources": ["AR"], "heading": "An old king’s mound", "body": "The thickest growth is on the mound of [helm/Helm Hammerhand]. The stories have him ranging alone through the snow outside his fortress with a great horn. The whiteness remains on his grave even in summer."},
+      {"sources": ["VI6"], "heading": "Among the mourners", "body": "When [theoden/Théoden] at last comes home from Gondor his burial adds another mound to the [barrowfield/field]. Twelve Riders circle it. [merry/Merry], who arrived in this land as a prisoner and leaves it a knight, says his farewell at the grave."}
+    ],
+    "links": ["theoden-burial", "rohirric"]
+  },
+  {
+    "id": "niphredil",
+    "name": "Niphredil",
+    "gateway": "Niphredil",
+    "aliases": ["White stars of Lórien"],
+    "kind": "Flower of the Elder Days",
+    "text": [
+      {"sources": ["S10"], "body": "A white flower appears in the woods of [doriath] when [luthien/Lúthien] is born. Its story begins under the stars. Beleriand has yet to see a sunrise."},
+      {"sources": ["II6"], "heading": "Flowers in winter", "body": "Far into the Third Age [frodo/Frodo] sees pale flowers in the grass of [cerin-amroth]. They grow there with golden [elanor-flower/elanor] when much of the world outside the wood lies under winter. Yellow, white and a faint green are among the colours he remembers most vividly on the hill."},
+      {"sources": ["II6", "A5"], "heading": "The last sight of the hill", "body": "The tale of [arwen/Arwen] returns to this same place in the Fourth Age. At the close of her story the fate of its two small flowers becomes a measure of how distant the living world of the Elves will one day seem."}
+    ],
+    "links": ["region-lothlorien", "evermind"]
+  },
+  {
+    "id": "elanor-flower",
+    "name": "Elanor, the flower",
+    "gateway": "Elanor (flower)",
+    "aliases": ["Elanor flower", "Sun-star", "Golden stars of Lórien"],
+    "kind": "Flower of the Golden Wood",
+    "text": [
+      {"sources": ["II6"], "body": "Look at the grass under the trees on [cerin-amroth]. The gold comes from small star-shaped flowers, distinct from both the pale [niphredil] at their feet and the golden leaves of the mallorn trees above."},
+      {"sources": ["UAld"], "heading": "Flowers for a ship", "body": "The flower also grew on [numenor/Númenor]. When the Eldar came from the West for the wedding of [aldarion/Aldarion] and [erendis], their ship carried flowers including elanor. A plant familiar to a gardener in the Golden Wood connects two worlds separated by the Sea."},
+      {"sources": ["VI9"], "heading": "A name in the Shire", "body": "[sam/Sam] and [rose-cotton/Rose] have a daughter. Names of flowers have a good history in their families, and Frodo asks Sam to remember those he saw in Lórien. Their choice is [elanor/Elanor]. In the next generation the flower has a namesake at Bag End."}
+    ],
+    "links": ["mallorn", "region-lothlorien"]
+  },
+  {
+    "id": "miruvor",
+    "name": "Miruvor",
+    "gateway": "Miruvor",
+    "aliases": ["Cordial of Imladris", "Cordial of Rivendell"],
+    "kind": "Elven provision",
+    "text": [
+      {"sources": ["II3"], "body": "The blizzard on [caradhras] is dangerous partly because cold and tired travellers begin to welcome sleep. [gandalf] has a flask from [elrond/Elrond]. A swallow of the cordial brings back warmth and the desire to move."},
+      {"sources": ["II3", "II4"], "heading": "A small reserve", "body": "There is very little of it. The Company still needs shelter, fuel and a way down through the snow. A little later, on the road to the western gate of Moria, ordinary things like water and a chance to sleep grow urgent again."}
+    ],
+    "links": ["snow-caradhras", "rivendell", "lembas"]
+  },
+  {
+    "id": "ent-draughts",
+    "name": "Ent-draughts",
+    "gateway": "Ent-draught",
+    "aliases": ["Ent draught", "Ent water", "Ent-draught"],
+    "kind": "Drink of Fangorn",
+    "text": [
+      {"sources": ["III4"], "body": "What [treebeard] serves in his house looks at first like water. The taste is another matter. The two hobbits remember the smell of a forest after rain, and feel the drink working all the way down to their toes. A later draught has different qualities, more like a meal."},
+      {"sources": ["III9", "Pro"], "heading": "A change of height", "body": "When they meet their friends again amid the wreckage of [isengard], [merry/Merry] and [pippin/Pippin] seem to have grown. The Shire records eventually set them beside the great [bandobras/Bullroarer] in the very short list of exceptionally tall hobbits."}
+    ],
+    "links": ["wellinghall", "ents", "region-fangorn"]
+  },
+  {
+    "id": "cram",
+    "name": "Cram",
+    "gateway": "Cram",
+    "aliases": ["Biscuit of Dale"],
+    "kind": "Travel food",
+    "text": [
+      {"sources": ["H13"], "body": "The Men of the lake know how to make a hard biscuit that will keep on the road. It can keep a traveller alive for a long time, too, provided the traveller can face chewing it. [bilbo/Bilbo] comes to know its qualities on the slopes of the Lonely Mountain."},
+      {"sources": ["II8"], "heading": "A comparison at first sight", "body": "At the departure from Lórien, [gimli] recognises what seems to be a familiar provision. He tries a little and quickly eats the whole cake. His hosts find the comparison with cram entertaining. He has just made the acquaintance of [lembas]."}
+    ],
+    "links": ["dale", "lake-town", "honey-cakes", "erebor"]
+  },
+  {
+    "id": "honey-cakes",
+    "name": "Honey-cakes",
+    "gateway": "Honey-cakes",
+    "aliases": ["Beorn’s cakes", "Twice-baked cakes"],
+    "kind": "Travel food",
+    "text": [
+      {"sources": ["H7"], "body": "The bees outside [beorns-hall/Beorn’s hall] are enormous and the honey is excellent. The cakes he supplies to [thorins-company/Thorin’s company] have been baked twice so they will keep. They are good food on the march, though they give the travellers a thirst."},
+      {"sources": ["H7", "H8"], "heading": "An uncomfortable combination", "body": "A thirst is an awkward thing to take into [region-mirkwood/Mirkwood]. One of the few streams the party is certain to find there is precisely the one from which Beorn has warned them never to drink."},
+      {"sources": ["II8"], "heading": "A Dwarf’s verdict", "body": "Many years later [gimli] uses the cakes of the [beornings/Beornings] as his standard when praising the waybread of the Elves. Their bakers have kept their reputation even among people on the far side of the mountains."}
+    ],
+    "links": ["enchanted-stream", "cram", "lembas"]
+  },
+  {
+    "id": "elven-cloaks",
+    "name": "The cloaks of Lórien",
+    "gateway": "Elven cloaks",
+    "aliases": ["Elven cloaks", "Grey cloaks", "Galadhrim cloaks"],
+    "kind": "Gifts of the Galadhrim",
+    "text": [
+      {"sources": ["II8"], "body": "A cloak made for each traveller, a hood, and a green [leaf-brooch/leaf] to fasten it. The cloth was woven by the Lady herself and her maidens. A single name for its colour proves elusive. A fold that looks like grey stone takes on the green of leaves or the brown of earth in different surroundings."},
+      {"sources": ["III2"], "heading": "What the Riders see", "body": "The [three-hunters/Three Hunters] sit on open grass as the éored of [eomer/Éomer] passes close beside them. The company would have gone by without noticing anything unusual if Aragorn had stayed silent."},
+      {"sources": ["IV1", "IV4"], "heading": "A different use for concealment", "body": "In the Emyn Muil the cloth helps Frodo and Sam wait for a creature climbing down a cliff in the dark. In Ithilien it helps to hide two small travellers when armed Men are moving through the woods. There are limits to its protection. A careful tracker can still look for signs left on the ground."}
+    ],
+    "links": ["galadriel", "farewell-lorien", "region-lothlorien"]
+  },
+  {
+    "id": "garden-box",
+    "name": "Sam’s garden box",
+    "gateway": "Sam's garden box",
+    "aliases": ["Galadriel’s gift to Sam", "Box of earth", "Mallorn seed", "Silver nut", "Earth of Lórien"],
+    "kind": "A farewell gift from Lórien",
+    "text": [
+      {"sources": ["II7", "II8"], "body": "[sam/Sam] has looked into the [mirror-of-galadriel/Mirror] and seen trees coming down in the Shire. The Lady of the Wood gives him something for the journey home. A single silver letter on a small grey wooden box can stand both for [galadriel/Galadriel] and for garden in his own language."},
+      {"sources": ["VI8", "VI9"], "heading": "How far will it go?", "body": "When the travellers get home, the damage extends far beyond Sam’s garden. He could use the whole supply in one place. Instead he plants new trees all over the Shire, with a grain of the precious earth at each root. He takes the last dust up to the [three-farthing-stone/Three-Farthing Stone] and lets the wind distribute it."},
+      {"sources": ["VI9"], "heading": "A single nut", "body": "In the middle of the dust was something like a nut with a silver shell. Sam plants it where the Party Tree used to stand. After a winter of waiting, a [mallorn/mallorn] grows in the [party-field/field]. People come from miles around to see it."}
+    ],
+    "facts": [{"label": "Given at", "value": "The departure from [region-lothlorien/Lórien]", "sources": ["II8"]}, {"label": "Contents", "value": "Earth from Galadriel’s orchard and one seed", "sources": ["II8", "VI9"]}],
+    "links": ["year-plenty", "farewell-lorien", "hobbiton"]
+  },
+  {
+    "id": "star-earendil",
+    "name": "The Star of Eärendil",
+    "gateway": "Star of Eärendil",
+    "aliases": ["Gil-Estel", "Gil-Estel the Star of High Hope", "The evening star", "Star of High Hope", "Eärendil’s star"],
+    "kind": "A light over Middle-earth",
+    "text": [
+      {"sources": ["S24"], "body": "Two brothers look up at a new star in the west. [maedhros/Maedhros] recognises a jewel he has spent his life trying to recover. [maglor/Maglor] is content to see it where no hand can reach it. The light is that of the [silmarils/Silmaril] their father made, carried into the sky aboard [vingilot]."},
+      {"sources": ["S24", "Ak"], "heading": "The way across the sea", "body": "To the people below it is a sign that they have not been forgotten. After the war the [edain/Edain] follow the bright star across the water to [numenor/Númenor]. The name Elenna remembers the direction of the voyage, towards the star."},
+      {"sources": ["II8", "IV8", "IV9"], "heading": "What Sam remembers", "body": "On the stairs above Minas Morgul, [sam/Sam] works out that the [phial/light in Frodo’s glass] comes from the very jewel that [beren/Beren] cut out of an iron crown. He and Frodo have been listening all their lives to a story they are now helping to tell."}
+    ],
+    "facts": [{"label": "Mariner", "value": "[earendil]", "sources": ["S24"]}, {"label": "Light", "value": "One of the three [silmarils/Silmarils]", "sources": ["S7", "S24"]}],
+    "links": ["elwing", "quest-silmaril", "gift-island"]
+  }
+]

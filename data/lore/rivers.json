@@ -1,0 +1,542 @@
+[
+  {
+    "id": "river-nimrodel",
+    "gateway": "Nimrodel (river)",
+    "aliases": ["Nimrodel stream", "River Nimrodel"],
+    "kind": "Tributary of the Silverlode",
+    "text": [
+      {"sources": ["II6", "Map"], "body": "The short mountain stream meets the [river-silverlode/Silverlode] on the western edge of Lórien. The Company reach it after a hard march down [dimrill-dale]. There is a sound like singing in the fall of the water. [legolas] says that once the voice of an Elf could be heard in it."},
+      {"sources": ["II6", "UGal"], "heading": "The river in the song", "body": "[nimrodel-elf/Nimrodel] lived close to this stream before she went south. In one tradition her long journey towards the sea was interrupted by the sound of another river so like the stream of home that she sat down and fell asleep beside it."}
+    ],
+    "links": ["nimrodel", "river-gilrain"],
+    "facts": [
+      {"label": "Joins", "value": "The [river-silverlode/Silverlode] on the western edge of Lórien", "sources": ["II6"]},
+      {"label": "A traveller’s memory", "value": "[legolas] sings part of the tale of [nimrodel-elf/Nimrodel] by the water", "sources": ["II6"]}
+    ]
+  },
+  {
+    "id": "river-anduin",
+    "gateway": "Anduin",
+    "aliases": ["Great River", "Long River", "Langflood", "Anduin the Great", "The Great River"],
+    "kind": "River from Wilderland to the Sea",
+    "text": [
+      {"sources": ["Map", "UCir"], "body": "The [river-langwell/Langwell] and [river-greylin/Greylin] meet near the old country of the Éothéod. Their combined waters give the valley its name all the way south between the Misty Mountains and Mirkwood. Follow the river past the Carrock, Lórien and the Argonath, through Gondor and out by many mouths into the [region-bay-of-belfalas/Bay of Belfalas]."},
+      {"sources": ["UGlad", "I2"], "heading": "What the river kept", "body": "Near the [gladden-fields], [isildur] lost his life and the [one-ring/One Ring]. It might have lain there indefinitely if a fish had not dragged a hobbit called [deagol/Déagol] into the water. The encounter that follows the finding is the beginning of Gollum’s story."},
+      {"sources": ["II8", "II9", "III1"], "heading": "Three small boats", "body": "The river carries the companions away from Lórien without a decision about their final direction. As long as they can stay afloat they can go south together. The rapids of [sarn-gebir] cost them a portage. The roar of [rauros] makes the choice of a bank unavoidable."},
+      {"sources": ["V4", "V9", "VI4"], "heading": "An obstacle and a highway", "body": "At [osgiliath] the defenders try to keep enemies from crossing. Down at [pelargir] Aragorn needs ships, crews and wind to bring help upstream. After the war the very water that divided the two armies carries the Ring-bearers back from Ithilien to the celebrations in Gondor."},
+      {"sources": ["Index", "Map", "II9"], "heading": "The length of a name", "body": "The first part of Anduin tells us that the river is long. The [sindarin/Sindarin] word duin can also be heard in [river-baranduin/Baranduin], far to the west, and [river-celduin/Celduin], far to the east. The companions know this particular waterway as the Great River. By the time they launch their boats below the trees of [region-lothlorien/Lórien], it has already flowed from the far north past the [the-carrock/Carrock] and the [gladden-fields/Gladden Fields]."}
+    ],
+    "links": ["region-vales-of-anduin", "cair-andros"],
+    "facts": [
+      {"label": "Headwaters", "value": "The [river-langwell] and the [river-greylin] near [framsburg]", "sources": ["Map"]},
+      {"label": "By boat", "value": "From [the-naith/the Naith] past the [argonath] to [parth-galen]", "sources": ["II8", "II9"]},
+      {"label": "Delta", "value": "Ethir Anduin, opposite [tolfalas]", "sources": ["South"]}
+    ]
+  },
+  {
+    "id": "river-langwell",
+    "gateway": "Langwell",
+    "kind": "Western source of Anduin",
+    "text": [
+      {"sources": ["Map", "UCir"], "body": "The Langwell comes down from the upper valleys near [mount-gundabad]. Follow its eastward course to the meeting with the [river-greylin/Greylin]. A single channel bearing the name [river-anduin/Anduin] continues south from their junction."},
+      {"sources": ["UCir", "AR"], "heading": "A refuge near the source", "body": "When the [eotheod/Éothéod] looked for country farther from the growing shadow of Dol Guldur, the fall of Angmar made the northern valleys accessible. Their stronghold of [framsburg] stood in the angle between the streams. These were the pastures that raised the horses of [eorl/Eorl]’s people."}
+    ],
+    "facts": [
+      {"label": "Source", "value": "Upper valleys of the [region-misty-mountains/Misty Mountains]", "sources": ["Map"]},
+      {"label": "At the confluence", "value": "Meets the [river-greylin] to form the [river-anduin/Anduin]", "sources": ["West"]}
+    ]
+  },
+  {
+    "id": "river-greylin",
+    "gateway": "Greylin",
+    "kind": "Eastern source of Anduin",
+    "text": [
+      {"sources": ["Map", "West"], "body": "Rising in the [region-grey-mountains/Grey Mountains], the Greylin runs south-west to meet the [river-langwell/Langwell]. Look between the two rivers just above the confluence for [framsburg], an old seat of the ancestors of the Riders of Rohan."},
+      {"sources": ["UCir"], "heading": "A messenger’s destination", "body": "A traveller sent from Gondor to [eorl/Eorl] had to come up the great valley for hundreds of miles to reach this northern country. Of the pairs of messengers the Steward sent north, [borondir/Borondir] alone reached the lord of the horse people. Eorl’s return journey would be made at the head of an army."}
+    ],
+    "links": ["river-anduin"],
+    "facts": [
+      {"label": "Source", "value": "The [region-grey-mountains/Grey Mountains]", "sources": ["Map", "West"]},
+      {"label": "Old homeland", "value": "The [eotheod/Éothéod] dwelt near its meeting with the [river-langwell]", "sources": ["UCir", "West"]}
+    ]
+  },
+  {
+    "id": "river-gladden",
+    "gateway": "Gladden River",
+    "aliases": ["Sîr Ninglor", "Iris river"],
+    "kind": "Tributary of Anduin",
+    "text": [
+      {"sources": ["Map", "II3"], "body": "The Gladden drains the eastern side of the Misty Mountains and runs out into the wetlands beside the Anduin. One of the mountain passes comes down near its sources. Scouts from [rivendell] cross this way when seeking news of the Riders before the Company sets out."},
+      {"sources": ["UGlad", "I2"], "heading": "Flowers and a lost king", "body": "At the meeting of the waters a spreading marsh bears yellow flowers. Both river and [gladden-fields/fields] take their names from these irises. On the far side of the Anduin, [isildur] had just reached this part of the valley when he was attacked on his way back to the North."}
+    ],
+    "links": ["river-anduin"],
+    "facts": [
+      {"label": "Course", "value": "From the eastern Misty Mountains to the [river-anduin/Anduin]", "sources": ["Map"]},
+      {"label": "Marshland", "value": "The [gladden-fields/Gladden Fields], where the Ring was lost", "sources": ["I2", "UGlad"]}
+    ]
+  },
+  {
+    "id": "river-silverlode",
+    "gateway": "Celebrant",
+    "aliases": ["Celebrant", "Kibil-nâla", "Silverlode"],
+    "kind": "River of the Golden Wood",
+    "text": [
+      {"sources": ["II6", "Map"], "body": "Below [mirrormere] a spring wells from the ground. It is the source of the stream [gimli] knows as Kibil-nâla and the Elves call Celebrant. The Company follows its valley down towards Lórien. The [river-nimrodel/Nimrodel] comes in on the way."},
+      {"sources": ["II6", "II8"], "heading": "Walking on water", "body": "The border guards know how to carry a rope over the river. They stretch two more for the companions to hold. [legolas] crosses the first as if he were on a path. Farther downstream the travellers return to the water in boats. The current carries them past the last shore of Lórien into the [river-anduin/Anduin]."}
+    ],
+    "links": ["the-naith"],
+    "facts": [
+      {"label": "Other names", "value": "Celebrant in Sindarin, Kibil-nâla in [khuzdul]", "sources": ["II6"]},
+      {"label": "Spring", "value": "Below [mirrormere] in Dimrill Dale", "sources": ["II6"]},
+      {"label": "Joins", "value": "The [river-anduin/Anduin] at the point of the [the-naith/Naith]", "sources": ["II8"]}
+    ]
+  },
+  {
+    "id": "river-limlight",
+    "gateway": "Limlight",
+    "aliases": ["Limlaith", "Limliht"],
+    "kind": "Northern border of Rohan",
+    "text": [
+      {"sources": ["UCir", "AR", "Map"], "body": "Running out from the northern woods of [region-fangorn/Fangorn], the Limlight joins the Anduin south of the Field of Celebrant. It marks how far the grazing lands of the Riders extend towards [region-lothlorien/Lórien]. Beyond it the old political boundaries are harder to draw."},
+      {"sources": ["UCir"], "heading": "A river at a turning point", "body": "In 2510 Gondor’s northern army found itself driven across the Limlight and caught with little room to escape. The new enemy coming up behind the attackers was [eorl/Eorl]. The horsemen who won the northern battle would live south of the river under the oath sworn that summer."}
+    ],
+    "links": ["the-wold", "oath-cirion"],
+    "facts": [
+      {"label": "Course", "value": "From [region-fangorn/Fangorn] to the Anduin, south of the Field of Celebrant", "sources": ["Map"]},
+      {"label": "Border", "value": "The northern limit of the land given to [eorl/Eorl] by [cirion]", "sources": ["UCir"]}
+    ]
+  },
+  {
+    "id": "river-entwash",
+    "gateway": "Entwash",
+    "aliases": ["Onodló", "Entwade", "Entwash Mouths"],
+    "kind": "River of Rohan",
+    "text": [
+      {"sources": ["III4", "Map"], "body": "High on the slopes of [methedras] water comes down through the home of [treebeard]. The river leaves the forest to flow through the open country of Rohan. Its Sindarin name Onodló and its name among the Riders both preserve the connection with the shepherds of trees."},
+      {"sources": ["III2", "III3"], "heading": "A chase along the upper waters", "body": "The stream runs close to the place where Éomer’s riders catch the Orcs carrying two hobbits. One side of the river opens towards the plains, the other towards a forest that even the horsemen have little wish to enter."},
+      {"sources": ["South", "V5"], "heading": "A very different mouth", "body": "Farther east it winds in many bends, receives the [river-snowbourn/Snowbourn] and spreads out in marshy channels before joining the [river-anduin/Anduin]. Riders coming to Gondor must go round the wet country to reach the city."}
+    ],
+    "links": ["eastemnet", "westemnet"],
+    "facts": [
+      {"label": "Sindarin name", "value": "Onodló, the river of the [ents/Ents]", "sources": ["III4"]},
+      {"label": "Headwaters", "value": "The slopes of [methedras] above Fangorn", "sources": ["III4", "Map"]},
+      {"label": "Tributary", "value": "The [river-snowbourn] from Harrowdale", "sources": ["South"]}
+    ]
+  },
+  {
+    "id": "river-snowbourn",
+    "gateway": "Snowbourn",
+    "aliases": ["Harrowdale stream"],
+    "kind": "River below Edoras",
+    "text": [
+      {"sources": ["V3", "III6", "South"], "body": "The waters of the Starkhorn run down Harrowdale below the climbing road to [dunharrow]. At the mountain gate the river passes [edoras], then changes direction and follows the foot of the White Mountains east towards the [river-entwash/Entwash]."},
+      {"sources": ["III6", "V3"], "heading": "The approach to the King", "body": "The river, the [barrowfield/mounds of the dead] and the [meduseld/roof on the hill] are the features by which the travellers read the landscape as they approach the royal town. When [theoden/Théoden] musters the Riders for Gondor, horses and messengers crowd the same narrowing valley upstream."}
+    ],
+    "links": ["barrowfield"],
+    "facts": [
+      {"label": "Upper valley", "value": "Harrowdale, below the Starkhorn and [dunharrow]", "sources": ["V3"]},
+      {"label": "Across the plains", "value": "Past [edoras] to the [river-entwash/Entwash]", "sources": ["III6", "South"]}
+    ]
+  },
+  {
+    "id": "river-mering-stream",
+    "gateway": "Mering Stream",
+    "aliases": ["Glanhír", "Glanhir"],
+    "kind": "Boundary of Gondor and Rohan",
+    "text": [
+      {"sources": ["UCir", "South"], "body": "The stream comes down through a cleft beside [halifirien] and winds out through the oaks of [firien-wood]. Its name in the language of the Riders describes what it does. On one bank is the Eastfold of Rohan. On the other lies [region-anorien/Anórien] in Gondor."},
+      {"sources": ["UCir", "AR"], "heading": "When the boundary moved", "body": "The hill above the water once stood near the middle of Gondor. In 2510 [cirion/Cirion] gave Calenardhon to the people of [eorl/Eorl]. That gift turned a stream inside the kingdom into a border between allies. The westernmost beacon stands above it."}
+    ],
+    "links": ["oath-cirion"],
+    "facts": [
+      {"label": "In the wood", "value": "Runs below [halifirien] through the [firien-wood/Firien Wood]", "sources": ["UCir"]},
+      {"label": "Border since 2510", "value": "Between [region-rohan/Rohan] and [region-anorien/Anórien]", "sources": ["AR", "UCir"]}
+    ]
+  },
+  {
+    "id": "river-morgulduin",
+    "gateway": "Morgulduin",
+    "aliases": ["Morgul stream", "River of Minas Morgul"],
+    "kind": "River in Ithilien",
+    "text": [
+      {"sources": ["IV8", "South"], "body": "The road from [crossroads/the Crossroads] leads up a valley with a stream running down it from the [region-mountains-of-shadow/Mountains of Shadow]. Near [minas-morgul] a pale bridge crosses the water. Carved figures guard the approach to the gate."},
+      {"sources": ["IV8"], "heading": "An alarming fragrance", "body": "There are meadows and pale flowers by the water even here. Their smell makes the travellers sick. [frodo/Frodo] seems compelled to walk towards the bridge until his companions draw him back to the way Gollum knows. The path they need begins on the northern side of the valley."}
+    ],
+    "links": ["cirith-ungol"],
+    "facts": [
+      {"label": "Upper valley", "value": "Past [minas-morgul] and the foot of the [stairs-cirith-ungol/Stairs]", "sources": ["IV8"]},
+      {"label": "Downstream", "value": "Through [region-ithilien/Ithilien] to the Anduin", "sources": ["South"]}
+    ]
+  },
+  {
+    "id": "river-poros",
+    "gateway": "Poros",
+    "aliases": ["Crossings of Poros", "Haudh in Gwanûr"],
+    "kind": "River of South Gondor",
+    "text": [
+      {"sources": ["South", "A4"], "body": "The Poros runs out of the mountains to join the lower Anduin. The road from Harad crosses it south of Ithilien. When [region-harondor/Harondor] became disputed ground, the crossing marked a line the Stewards of Gondor repeatedly had to defend."},
+      {"sources": ["AR", "B3"], "heading": "The mound of the twins", "body": "In 2885 King [folcwine/Folcwine] sent help to Gondor in memory of the aid his own people had received. His twin sons [folcred/Folcred] and [fastred-rohan/Fastred] fell together in the fighting. The Riders made one mound for them by the passage of the river. It was called Haudh in Gwanûr, the grave of the twins."}
+    ],
+    "links": ["road-harad-road"],
+    "facts": [
+      {"label": "Border", "value": "[region-ithilien/Ithilien] and [region-harondor/South Gondor]", "sources": ["South", "A4"]},
+      {"label": "Battle at the crossings", "value": "Third Age 2885, when Folcwine’s twin sons fall defending Gondor", "sources": ["AR", "B3"]}
+    ]
+  },
+  {
+    "id": "river-erui",
+    "gateway": "Erui",
+    "aliases": ["Crossings of Erui"],
+    "kind": "River of Lossarnach",
+    "text": [
+      {"sources": ["South", "Hills"], "body": "A short, swift river comes down through the populated valleys of Lossarnach south of [mindolluin]. It reaches the [river-anduin/Anduin] below the White City. Travellers approaching from [pelargir] have to cross its lower course."},
+      {"sources": ["A4"], "heading": "The end of a usurper", "body": "When [eldacar/Eldacar] came back from northern exile, the two sides of Gondor’s civil war met at the Crossings of Erui. He killed [castamir/Castamir], who had put his son to death. The struggle then moved downstream to the ships. The quarrel that began over a royal marriage would go on for generations at sea."}
+    ],
+    "links": ["kin-strife"],
+    "facts": [
+      {"label": "Course", "value": "Through Lossarnach to the [river-anduin/Anduin] below Minas Tirith", "sources": ["South"]},
+      {"label": "Battle at the crossings", "value": "Third Age 1447, when Eldacar defeats Castamir in the [kin-strife/Kin-strife]", "sources": ["A4", "B3"]}
+    ]
+  },
+  {
+    "id": "river-sirith",
+    "gateway": "Sirith",
+    "aliases": ["Celos and Sirith"],
+    "kind": "River of Lebennin",
+    "text": [
+      {"sources": ["South", "Hills"], "body": "The Sirith runs south out of the [region-white-mountains/White Mountains]. After the cold Celos joins it, the stream continues across [region-lebennin/Lebennin] to the Anduin. Both waters are remembered in the name of that province, the land of five rivers."},
+      {"sources": ["A4", "V9"], "heading": "A harbour at the junction", "body": "The port of [pelargir] stands where the Sirith enters the much larger river. Men who had followed [aragorn/Aragorn] on foot across the country could join sailors here for the journey to Minas Tirith. The last part of their race to the city took place almost entirely on water."}
+    ],
+    "links": ["river-anduin"],
+    "facts": [
+      {"label": "Mountain tributary", "value": "The Celos, one of the five waters of [region-lebennin/Lebennin]", "sources": ["Hills"]},
+      {"label": "Mouth", "value": "At [pelargir] on the Anduin", "sources": ["South"]}
+    ]
+  },
+  {
+    "id": "river-gilrain",
+    "gateway": "Gilrain",
+    "kind": "River by Linhir",
+    "text": [
+      {"sources": ["South", "Hills"], "body": "The Gilrain flows down through the country west of [region-lebennin/Lebennin]. At [linhir] it meets the Serni. Below their meeting the combined river keeps the name Serni on the way to the bay."},
+      {"sources": ["UGal", "Hills"], "heading": "The river that sounded familiar", "body": "In one story of [nimrodel-elf/Nimrodel], her wanderings bring her to the slow water of a wooded pool on the Gilrain. The sound of falling water farther on reminds her so much of her stream in the north that she lingers and falls asleep. When she reaches the coast the ship has sailed."},
+      {"sources": ["V9"], "heading": "A crossing under attack", "body": "Men from the fleets of Umbar and Harad come up from the sea to fight the defenders of the passage. The sound that breaks the battle is the approach of the Grey Company and its terrible followers."}
+    ],
+    "links": ["river-nimrodel"],
+    "facts": [
+      {"label": "Confluence", "value": "Meets the Serni at [linhir]", "sources": ["Hills", "South"]},
+      {"label": "A lost traveller", "value": "An account of [nimrodel-elf/Nimrodel] places her by a pool beside this river", "sources": ["UGal"]}
+    ]
+  },
+  {
+    "id": "river-ringlo",
+    "gateway": "Ringló",
+    "aliases": ["Ringlo"],
+    "kind": "River of the southern valleys",
+    "text": [
+      {"sources": ["South", "Hills"], "body": "In a high valley snowmelt fills an icy pool that can spread into a shallow lake. From it the Ringló runs down through Lamedon. It passes [ethring], gathers the [river-ciril/Ciril] and meets the Blackroot near the old haven of [edhellond]."},
+      {"sources": ["V1", "V9"], "heading": "Two movements of men", "body": "[dervorin] brings three hundred men of the valley on foot to Minas Tirith. At much the same time another company crosses the river on a southward march, making for the harbours where the ships of the enemy are gathering."}
+    ],
+    "links": ["river-morthond"],
+    "facts": [
+      {"label": "Source", "value": "A high snowfield in the [region-white-mountains/White Mountains]", "sources": ["Hills"]},
+      {"label": "Crossing", "value": "[ethring], on the way from Erech to Pelargir", "sources": ["South", "BW"]},
+      {"label": "Receives", "value": "The [river-ciril/Ciril] before meeting the [river-morthond/Morthond]", "sources": ["South"]}
+    ]
+  },
+  {
+    "id": "river-morthond",
+    "gateway": "Morthond",
+    "aliases": ["Blackroot", "Morthond Vale", "Blackroot Vale"],
+    "kind": "River below the Paths of the Dead",
+    "text": [
+      {"sources": ["V2", "Hills"], "body": "An icy stream runs out of a narrow gorge in the southern face of the mountains. High above it the [paths-of-the-dead/Paths of the Dead] return to daylight. The Sindarin name means Blackroot, a memory of the dark place from which the water and the ancient road emerge."},
+      {"sources": ["V1", "V2", "V6"], "heading": "The archers of the valley", "body": "[duinhir] and his sons [duilin/Duilin] and [derufin/Derufin] bring five hundred bowmen from the vale to defend the White City. Their skill is sorely needed against the great [mumakil/mûmakil]. Both sons fall on the Pelennor. While their people fight far away, [aragorn/Aragorn] summons another army by the stone of [erech]."}
+    ],
+    "links": ["edhellond"],
+    "facts": [
+      {"label": "Common Speech", "value": "Blackroot, also the name of its vale", "sources": ["V2"]},
+      {"label": "Head of the valley", "value": "Below the southern end of the [paths-of-the-dead/Paths of the Dead]", "sources": ["V2"]},
+      {"label": "Men of the vale", "value": "Duinhir’s five hundred archers march to [minas-tirith]", "sources": ["V1"]}
+    ]
+  },
+  {
+    "id": "river-ciril",
+    "gateway": "Ciril",
+    "aliases": ["Kiril"],
+    "kind": "Stream of Lamedon",
+    "text": [
+      {"sources": ["South", "Hills"], "body": "The Ciril descends from high ground in [lamedon/Lamedon], passes close to [calembel] and goes on south to meet the [river-ringlo/Ringló]. The road from the Blackroot Vale has to find a way across it before reaching the next bridge at [ethring]."},
+      {"sources": ["V2"], "heading": "Silence at the ford", "body": "When [aragorn/Aragorn] reaches the crossing with the host of the Dead, the usual traffic has vanished. News of the coming army has travelled faster than the riders. The valley is one of the first places to learn of the return of the King, and the first response is flight."}
+    ],
+    "links": ["journey-grey-company"],
+    "facts": [
+      {"label": "Crossing", "value": "The fords below [calembel] in Lamedon", "sources": ["South", "V2"]},
+      {"label": "Joins", "value": "The [river-ringlo] on its way towards the sea", "sources": ["Hills", "South"]}
+    ]
+  },
+  {
+    "id": "river-lefnui",
+    "gateway": "Lefnui",
+    "kind": "River west of Anfalas",
+    "text": [
+      {"sources": ["Map", "South", "Hills"], "body": "Near the western end of the White Mountains the Lefnui begins a winding course to the sea. Its lower waters mark the western limit of [region-anfalas/Anfalas]. Across the river lie the much less settled lands of the cape of Andrast."},
+      {"sources": ["Hills"], "heading": "A name that counts", "body": "Tolkien explained the name as a form of the word for fifth. Count the great rivers westwards from the Anduin, beginning with the [river-erui/Erui]. The Sirith, Serni and Morthond follow. The Lefnui comes fifth in that reckoning. Rivers that come together before reaching the sea are counted under a single name."}
+    ],
+    "links": ["region-bay-of-belfalas"],
+    "facts": [
+      {"label": "Name", "value": "The fifth in a count of the chief rivers west of the Anduin", "sources": ["Hills"]},
+      {"label": "At the coast", "value": "Western boundary of [region-anfalas/Anfalas]", "sources": ["Map", "South"]}
+    ]
+  },
+  {
+    "id": "river-isen",
+    "gateway": "Isen",
+    "aliases": ["Angren", "Sîr Angren"],
+    "kind": "River of the Gap",
+    "text": [
+      {"sources": ["Map", "UIsen"], "body": "The Isen comes out of the southern Misty Mountains, passes [isengard] and runs across the Gap of Rohan. Just before it reaches the White Mountains it turns west towards the sea. At the great [fords-of-isen/fords] its strength is divided between two wide, shallow channels."},
+      {"sources": ["III8", "III9"], "heading": "A river taken away", "body": "Riding towards Isengard, the company finds a stony bed where the river should be. The [ents] have diverted it upstream to flood Saruman’s works. In the night the returning water runs by with a roar. By the time the travellers hear the whole story much of the flood has already drained away."},
+      {"sources": ["AR"], "heading": "A disputed border", "body": "Farther west the [river-adorn/Adorn] comes down to meet the Isen. Between the rivers lived families who could count ancestors among both the people of Dunland and the Riders."}
+    ],
+    "links": ["region-dunland"],
+    "facts": [
+      {"label": "Course", "value": "Past [isengard] and through the [gap-of-rohan/Gap of Rohan]", "sources": ["Map", "UIsen"]},
+      {"label": "Crossings", "value": "The [fords-of-isen/Fords of Isen], contested twice in 3019", "sources": ["UIsen"]},
+      {"label": "Diverted by", "value": "The [ents/Ents], to flood Saruman’s works", "sources": ["III8", "III9"]}
+    ]
+  },
+  {
+    "id": "river-adorn",
+    "gateway": "Adorn",
+    "kind": "River of the western marches",
+    "text": [
+      {"sources": ["Map", "AR", "UIsen"], "body": "The Adorn comes down from the west of the [region-white-mountains/White Mountains] to join the [river-isen/Isen] on its way to the sea. The angle of land between the two rivers is one of the more troubled corners of the Mark. The people there had kin on both sides of the frontier."},
+      {"sources": ["AR"], "heading": "A lord with his own stronghold", "body": "Freca held lands on both sides of the Adorn and a stronghold near its sources. He brought a large following to court when he asked for the King’s daughter for his son [wulf]. His fatal quarrel with [helm] turned a dispute over a marriage into a war for the kingdom."}
+    ],
+    "links": ["region-rohan"],
+    "facts": [
+      {"label": "Course", "value": "Down from the [region-white-mountains/White Mountains] into the [river-isen/Isen]", "sources": ["Map"]},
+      {"label": "Border country", "value": "The ancestors of [wulf/Wulf] held lands along the river", "sources": ["AR"]}
+    ]
+  },
+  {
+    "id": "river-baranduin",
+    "gateway": "Baranduin",
+    "aliases": ["Brandywine", "Branda-nîn", "Bralda-hîm", "Border-water"],
+    "kind": "Great river of the Shire",
+    "text": [
+      {"sources": ["Map", "I5"], "body": "From [lake-evendim/Lake Evendim] the river runs towards the lands of the hobbits. For most Shire-folk it is the boundary of home. The Brandybucks crossed it, built their Hall and kept a [bucklebury-ferry/ferry]. A name that seemed to mean the edge of the world to one hobbit meant the way to visit cousins to another."},
+      {"sources": ["F"], "heading": "Three names and a joke", "body": "The Elvish name refers to the golden-brown colour of the water. The old hobbit name Branda-nîn meant border-water. A joke about the colour gave them a second name suggesting heady ale. Brandywine is the translator’s way of keeping both a resemblance to Baranduin and a joke about drink."},
+      {"sources": ["I1", "I4", "I5"], "heading": "Different relationships with water", "body": "[frodo/Frodo] lost both parents on the river. [merry/Merry] grows up at ease in boats. [sam/Sam] crosses in the dark with considerable misgivings. Even the danger pursuing them has to respect the stretch of water between the ferry and [brandywine-bridge/the Bridge]."}
+    ],
+    "links": ["sarn-ford", "haysend"],
+    "facts": [
+      {"label": "Source", "value": "[lake-evendim], beside the old capital of Arnor", "sources": ["Map"]},
+      {"label": "Shire crossings", "value": "[brandywine-bridge/The Bridge of Stonebows] and the [bucklebury-ferry/Ferry]", "sources": ["I5"]},
+      {"label": "Local speech", "value": "Branda-nîn, border-water, and the punning Bralda-hîm, strong ale", "sources": ["F"]}
+    ]
+  },
+  {
+    "id": "river-the-water",
+    "gateway": "The Water",
+    "aliases": ["Shire-water", "Bywater Pool"],
+    "kind": "Stream of Hobbiton",
+    "text": [
+      {"sources": ["Shire", "I1"], "body": "Follow the Water from the wet country of the Westfarthing towards [hobbiton]. A mill stands beside the bridge. The stream broadens at [bywater] to give the village its name, continues towards [frogmorton] and joins the Brandywine close to the great road east."},
+      {"sources": ["H1", "VI8", "VI9"], "heading": "The mill above the bridge", "body": "A view of the Water and its far bank is part of what makes Bag End so pleasant. On the hobbits’ return a new mill has dirtied the stream and the neighbourhood has lost many trees. [sam/Sam] has to begin repairing the Shire within sight of his own front door."}
+    ],
+    "links": ["bag-end", "river-baranduin"],
+    "facts": [
+      {"label": "Course", "value": "From the Westfarthing through [hobbiton] and [bywater] towards the Brandywine", "sources": ["Shire"]},
+      {"label": "Mill", "value": "[sandyman/Sandyman’s] water-wheel, later replaced by the Chief’s machinery", "sources": ["I2", "VI8"]}
+    ]
+  },
+  {
+    "id": "river-withywindle",
+    "gateway": "Withywindle",
+    "aliases": ["Withywindle valley"],
+    "kind": "Stream of the Old Forest",
+    "text": [
+      {"sources": ["I6", "Shire"], "body": "A winding stream runs down out of the country of the barrows and through the heart of the [old-forest/Old Forest]. The paths that keep leading the hobbits downhill bring them to its banks. There are willow trees in the valley with powers [merry/Merry] has only half believed in."},
+      {"sources": ["I6", "I7", "Bomb"], "heading": "Two households by one river", "body": "The roots of [old-man-willow] reach into the water. Upstream [goldberry], the River-woman’s daughter, waits for [tom] to return with his armful of lilies. Follow the water in the other direction and it comes out by [haysend] into the Brandywine."},
+      {"sources": ["Nomen", "I6", "I7"], "heading": "Willow country", "body": "A withy is a willow or one of its flexible shoots. Windle is an old word for a reel or spindle. As the stream twists through the [old-forest/Old Forest], the sight of the first willows might put both parts of the name into a traveller’s mind. Soon [old-man-willow] will be doing the thinking."}
+    ],
+    "links": ["house-by-the-withywindle"],
+    "facts": [
+      {"label": "Course", "value": "From the hills through the [old-forest/Old Forest] to [haysend]", "sources": ["I6", "Shire"]},
+      {"label": "Familiar faces", "value": "[goldberry], the River-woman’s daughter, and [tom]", "sources": ["I6", "I7"]}
+    ]
+  },
+  {
+    "id": "river-lhun",
+    "gateway": "Lhûn",
+    "aliases": ["Lune", "River Lune"],
+    "kind": "River of Lindon",
+    "text": [
+      {"sources": ["Map", "F"], "body": "The river rises in the north and collects streams from the slopes of the [region-blue-mountains/Blue Mountains]. Its waters run into the long gulf beside the [grey-havens]. The names Lune and Lhûn preserve two ways of saying the name, one adapted to speakers of the Common Speech."},
+      {"sources": ["Rings", "UGal"], "heading": "The last line of defence", "body": "During the war of the Elves and Sauron the forces of [gil-galad] fell back towards this river. With Eregion destroyed and Eriador overrun, help from the sea was desperately needed. The fleet sent by Minastir from Númenor reached the gulf in time."}
+    ],
+    "links": ["river-little-lune", "region-gulf-of-lhun"],
+    "facts": [
+      {"label": "Other name", "value": "The Lune, west of [region-eriador/Eriador]", "sources": ["Map", "F"]},
+      {"label": "Estuary", "value": "The [region-gulf-of-lhun/Gulf of Lune], home to the [grey-havens/Grey Havens]", "sources": ["Map"]}
+    ]
+  },
+  {
+    "id": "river-little-lune",
+    "gateway": "Little Lune",
+    "aliases": ["Little Lune River"],
+    "kind": "Tributary of the Lhûn",
+    "text": [
+      {"sources": ["West", "Map", "Banks"], "body": "A stream comes east from the northern [region-blue-mountains/Blue Mountains] to join the [river-lhun/Lhûn]. The little river appears without a label on familiar maps of the West. Its name is preserved in Tolkien’s later notes about the relations of Dwarves and Men."},
+      {"sources": ["Banks"], "heading": "A border in the hills", "body": "In the description of the country around Lindon, the Little Lune marks a limit of Elven land. Dwarf country and old mines lay to the north. A small tributary helps us see how closely people who seem far apart in the stories actually lived."}
+    ],
+    "links": ["region-lindon", "gil-galad", "dwarves"],
+    "facts": [
+      {"label": "Tributary", "value": "Flows east from the Blue Mountains to the [river-lhun/Lhûn]", "sources": ["West", "Banks"]},
+      {"label": "Northern limit", "value": "Elven territory in [region-lindon/Lindon], near Dwarf country", "sources": ["Banks"]}
+    ]
+  },
+  {
+    "id": "river-hoarwell",
+    "gateway": "Hoarwell",
+    "aliases": ["Mitheithel", "Bridge of Mitheithel"],
+    "kind": "River of eastern Eriador",
+    "text": [
+      {"sources": ["Map", "A3"], "body": "The Hoarwell rises in the northern mountains, flows down past the country of the Ettenmoors and comes under the [last-bridge/Last Bridge] on the road to Rivendell. South of the bridge it receives the [river-bruinen/Bruinen]. The land between the converging rivers was known as the Angle."},
+      {"sources": ["Pro", "A3"], "heading": "A place in hobbit history", "body": "The Angle was once a home of Stoors who came over the mountains. Later the rise of the [witch-king/Witch-king] in Angmar made the eastern lands too dangerous for many of them. Some moved west, some went back east, and the history of the hobbits began to run along different rivers."}
+    ],
+    "links": ["river-gwathlo", "region-rhudaur"],
+    "facts": [
+      {"label": "Crossing", "value": "The [last-bridge] on the East Road", "sources": ["Map", "I12"]},
+      {"label": "The Angle", "value": "Land between the Hoarwell and the [river-bruinen/Loudwater], once settled by [stoors/Stoors]", "sources": ["Pro", "A3"]}
+    ]
+  },
+  {
+    "id": "river-bruinen",
+    "gateway": "Bruinen",
+    "aliases": ["Loudwater", "Bruinen of Rivendell"],
+    "kind": "River of the hidden valley",
+    "text": [
+      {"sources": ["H3", "I12", "Map"], "body": "Water from the western side of the Misty Mountains runs down the deep valley of [rivendell]. A traveller coming from the west has to cross the [ford-of-bruinen/ford] before reaching the house. Farther downstream the Loudwater turns towards the [river-hoarwell/Hoarwell]."},
+      {"sources": ["I12", "II1"], "heading": "A river under command", "body": "The horses of the Nine can enter the river. What they cannot master is the sudden flood called down by [elrond/Elrond]. In the water [frodo/Frodo] thinks he sees white riders. Later [gandalf] admits that he had a hand in shaping the appearance of the waves."},
+      {"sources": ["I12", "II1", "Nomen"], "heading": "A name to hear", "body": "Loudwater is the translation a traveller can use without knowing [sindarin/Sindarin]. At the [ford-of-bruinen/ford] the sound tells part of the story. A noise of rushing water grows while the Riders hesitate. What [frodo/Frodo] sees in the crests of the waves requires a second explanation, which he gets after he wakes in Elrond’s house."}
+    ],
+    "links": ["glorfindel"],
+    "facts": [
+      {"label": "Valley", "value": "[rivendell], the home of [elrond/Elrond]", "sources": ["H3", "I12"]},
+      {"label": "Flood", "value": "[flight-ford/20 October 3018], when the Nine pursue Frodo across the ford", "sources": ["II1", "BW"]}
+    ]
+  },
+  {
+    "id": "river-glanduin",
+    "gateway": "Glanduin",
+    "aliases": ["Border River", "Swanfleet", "Nîn-in-Eilph"],
+    "kind": "Southern boundary of Eregion",
+    "text": [
+      {"sources": ["UGal", "West"], "body": "The Glanduin comes out of the mountains and runs along the southern side of [region-eregion/Eregion]. Its name recalls a border that shifted with history, first the limit of [celebrimbor/Celebrimbor]’s Elven country and later part of the southern boundary of Arnor."},
+      {"sources": ["UGal", "Map"], "heading": "Where a river becomes a marsh", "body": "In the low country the channel spreads out into the fens of Swanfleet, a haunt of waterbirds. The marsh and the river have sometimes traded labels on maps. Below the meeting with the [river-hoarwell/Hoarwell] the combined river is the [river-gwathlo/Greyflood]."}
+    ],
+    "links": ["tharbad"],
+    "facts": [
+      {"label": "Older border", "value": "Southern edge of [region-eregion/Eregion]", "sources": ["UGal"]},
+      {"label": "Wetlands", "value": "Swanfleet, near the meeting with the [river-hoarwell/Hoarwell]", "sources": ["UGal", "West"]}
+    ]
+  },
+  {
+    "id": "river-sirannon",
+    "gateway": "Sirannon",
+    "aliases": ["Gate-stream", "Stair Falls"],
+    "kind": "Stream at the Doors of Durin",
+    "text": [
+      {"sources": ["II4"], "body": "The Gate-stream is the old guide to the western entrance of [moria]. A road from the Elven city once ran along its valley. Where the water fell from a shelf of stone there were steps for a traveller on foot and a winding way for the road."},
+      {"sources": ["II4", "II5"], "heading": "The missing sound", "body": "On the Company’s approach a bare trickle comes down the old falls. At the top of the steps a dam has made a lake against the wall of the mountains. The road is submerged. The last entries in the book kept by [balin/Balin’s] people explain how long the water has been a danger at the western doors."},
+      {"sources": ["II4", "Index", "IV3"], "heading": "Two gates", "body": "The Sirannon is the Gate-stream. Its second half is the word for a gate that [gandalf] uses as he tries to open the [doors-of-durin/Doors of Durin]. Once you know it, you can find another gate far across the map. The same word ends Morannon, the name of the [black-gate/Black Gate] of Mordor."}
+    ],
+    "links": ["doors-of-durin", "watcher-in-the-water"],
+    "facts": [
+      {"label": "Name", "value": "Gate-stream, beside the road to the [doors-of-durin/West-gate of Moria]", "sources": ["II4"]},
+      {"label": "Pool above the falls", "value": "The lair of the [watcher-in-the-water/Watcher in the Water]", "sources": ["II4", "II5"]}
+    ]
+  },
+  {
+    "id": "river-gwathlo",
+    "gateway": "Gwathló",
+    "aliases": ["Greyflood", "Gwathir", "River of Shadow"],
+    "kind": "Southern river of Eriador",
+    "text": [
+      {"sources": ["UGal", "West"], "body": "The Hoarwell and Glanduin come together above [tharbad]. Near their meeting the ground is marshy and the river broad and slow. The old name remembers shadows cast across the water by great trees. By the end of the Third Age a boat could make much of the passage in open country."},
+      {"sources": ["UAld", "UGal"], "heading": "A highway for timber", "body": "Ships from [numenor/Númenor] worked from a harbour at [lond-daer] by the estuary. The river gave the shipwrights access to timber on both banks. Cutting and burning changed the country so profoundly that the river’s name became a clue to a landscape otherwise almost lost."},
+      {"sources": ["UGal", "B2"], "heading": "The battle of the Greyflood", "body": "Forces landed at the estuary caught Sauron’s army as it retreated from Lindon. The victory in 1701 of the Second Age ended the invasion of Eriador and left the influence of Númenor stronger than ever along the coasts."}
+    ],
+    "links": ["region-minhiriath", "region-enedwaith"],
+    "facts": [
+      {"label": "Headwaters", "value": "The [river-hoarwell/Hoarwell] and [river-glanduin/Glanduin] above [tharbad]", "sources": ["UGal", "West"]},
+      {"label": "Estuary", "value": "The haven of [lond-daer] between Minhiriath and Enedwaith", "sources": ["UAld", "UGal"]},
+      {"label": "Battle on the river", "value": "[battle-gwathlo/Second Age 1701], in the war with Sauron", "sources": ["B2", "UGal"]}
+    ]
+  },
+  {
+    "id": "river-celduin",
+    "gateway": "River Running",
+    "aliases": ["River Running", "Running River", "Celduin"],
+    "kind": "River of Dale",
+    "text": [
+      {"sources": ["H13", "Wild"], "body": "The river begins inside the [great-chamber/Great Chamber of Thrór]. It runs out through the Front Gate, bends around [dale] and feeds the [long-lake/Long Lake]. South of the falls below the lake the waters travel on towards the plains and ultimately the [sea-of-rhun/Sea of Rhûn]."},
+      {"sources": ["H9", "H10"], "heading": "A trade route in a song", "body": "Wine and other goods travel towards Lake-town from the south. Barrels move between the lake and the Elvenking’s cellars. When a song promises that the river will run with gold again, the listeners have very good reasons to want the old exchanges between Mountain, lake and forest restored."},
+      {"sources": ["Map", "AD"], "heading": "The country of the Bardings", "body": "The [river-carnen/Redwater] joins the river on the eastern plain. In the days of King Brand the growing power of Dale reached towards these waters and brought the kingdom into conflict with allies of Mordor."}
+    ],
+    "links": ["lake-town", "dorwinion"],
+    "facts": [
+      {"label": "Source", "value": "A spring in the [great-chamber/Great Chamber of Thrór] under the Lonely Mountain", "sources": ["H13"]},
+      {"label": "Towns", "value": "[dale] and [lake-town] on the upper route", "sources": ["H10", "Map"]},
+      {"label": "Destination", "value": "The [sea-of-rhun/Sea of Rhûn] after the [river-carnen/Redwater] joins it", "sources": ["Map"]}
+    ]
+  },
+  {
+    "id": "river-forest-river",
+    "gateway": "Forest River",
+    "aliases": ["Forest River of Mirkwood"],
+    "kind": "River of the Woodland Realm",
+    "text": [
+      {"sources": ["Wild", "H9"], "body": "From the Grey Mountains the river flows under the trees of northern Mirkwood. It receives the black [enchanted-stream/Enchanted Stream] and passes the stone bridge before the great doors of the [elvenkings-halls/Elvenking’s Halls]. Inside the hill a channel of water gives the cellars an outlet."},
+      {"sources": ["H9", "H10"], "heading": "An unpromising voyage", "body": "[bilbo/Bilbo] rides outside a barrel while the Dwarves suffer inside theirs. Raft-elves gather the barrels and lash them together. When the river widens at last, Bilbo sees the Lonely Mountain over the trees and understands where the next and much harder part of his job will begin."}
+    ],
+    "links": ["long-lake"],
+    "facts": [
+      {"label": "Course", "value": "Through northern [region-mirkwood/Mirkwood] to the [long-lake/Long Lake]", "sources": ["Wild", "H9"]},
+      {"label": "Cargo", "value": "Barrels from [elvenkings-halls/the king’s cellars], once carrying thirteen Dwarves", "sources": ["H9"]}
+    ]
+  },
+  {
+    "id": "river-carnen",
+    "gateway": "Carnen",
+    "aliases": ["Redwater", "Red Water"],
+    "kind": "River of the Iron Hills",
+    "text": [
+      {"sources": ["Map"], "body": "The Redwater runs south from the [iron-hills/Iron Hills] to join the [river-celduin/Running River] on the long journey east. Its name pairs the Elvish elements for red and water. It is one of the last named streams a traveller encounters before reaching the great inland sea."},
+      {"sources": ["II1", "AD"], "heading": "A frontier of Dale", "body": "[gloin/Glóin] tells Frodo how prosperous the lands of the Bardings have become under King Brand. The new kingdom extends far south and east of the Mountain. Much of what happens to those borderlands during the War of the Ring reaches the reader only in the account of the Dwarves in the appendices."}
+    ],
+    "links": ["brand", "dale"],
+    "facts": [
+      {"label": "Source", "value": "The [iron-hills] in north-eastern Wilderland", "sources": ["Map"]},
+      {"label": "Confluence", "value": "Joins the [river-celduin/Celduin] on its way to the Sea of Rhûn", "sources": ["Map"]}
+    ]
+  },
+  {
+    "id": "river-harnen",
+    "gateway": "Harnen",
+    "aliases": ["South-water"],
+    "kind": "Border river of Harad",
+    "text": [
+      {"sources": ["Map", "A4"], "body": "The Harnen runs from the southern mountains of Mordor to the sea. For the mapmakers of Gondor it is the southern edge of [region-harondor/Harondor]. For a traveller coming up from Near Harad it is the first of two great frontier rivers on the road north through Ithilien."},
+      {"sources": ["A4", "AR"], "heading": "A frontier in motion", "body": "King [hyarmendacil/Ciryaher] took his army across the Harnen and returned with claims of dominion over the South. Long afterwards the soldiers of the Stewards fought to hold the [river-poros/Poros], a whole province closer to home. The distance between the rivers measures something of the loss of Gondor’s power."}
+    ],
+    "links": ["crossings-of-harnen", "road-harad-road"],
+    "facts": [
+      {"label": "Course", "value": "From the southern mountains of [region-mordor/Mordor] to the sea", "sources": ["Map"]},
+      {"label": "Border", "value": "Between [region-harondor/Harondor] and Near Harad", "sources": ["A4", "Map"]}
+    ]
+  }
+]

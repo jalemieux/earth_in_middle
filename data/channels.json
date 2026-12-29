@@ -1,0 +1,17 @@
+{
+  "hobbiton": {"river": "The Water", "halfWidth": 8, "offset": 84, "amplitude": 19, "frequency": 12, "flow": 1},
+  "rivendell": {"river": "Bruinen", "halfWidth": 16, "offset": 50, "amplitude": 14, "frequency": 15, "flow": -1},
+  "osgiliath": {"river": "Anduin", "halfWidth": 75, "offset": 0, "amplitude": 16, "frequency": 8, "flow": 1, "south": true},
+  "the-naith": {"river": "Anduin", "halfWidth": 65, "offset": 0, "amplitude": 24, "frequency": 5, "flow": 1, "south": true},
+  "brandywine-bridge": {"river": "Baranduin", "halfWidth": 33, "offset": 0, "amplitude": 20, "frequency": 5, "flow": 1, "south": true},
+  "last-bridge": {"river": "Hoarwell", "halfWidth": 32, "offset": 0, "amplitude": 16, "frequency": 8, "flow": 1, "south": true},
+  "ford-of-bruinen": {"river": "Bruinen", "halfWidth": 25, "offset": 0, "amplitude": 17, "frequency": 8, "flow": 1, "south": true},
+  "fords-of-isen": {"river": "Isen", "halfWidth": 34, "offset": 0, "amplitude": 24, "frequency": 6, "flow": -1},
+  "crossings-of-harnen": {"river": "Harnen", "halfWidth": 37, "offset": 0, "amplitude": 22, "frequency": 6, "flow": -1},
+  "house-by-the-withywindle": {"river": "Withywindle", "halfWidth": 9, "offset": 66, "amplitude": 18, "frequency": 10, "flow": -1},
+  "dale": {"river": "Celduin", "halfWidth": 38, "offset": 83, "amplitude": 38, "frequency": 12, "flow": 1},
+  "elvenkings-halls": {"river": "Forest River", "halfWidth": 32, "offset": 58, "amplitude": 14, "frequency": 8, "flow": 1},
+  "ethring": {"river": "Ringló", "halfWidth": 38, "offset": 0, "amplitude": 17, "frequency": 8, "flow": 1, "south": true},
+  "linhir": {"river": "Gilrain", "halfWidth": 31, "offset": 0, "amplitude": 12, "frequency": 9, "flow": 1, "south": true},
+  "argonath": {"river": "Anduin", "halfWidth": 51, "offset": 0, "amplitude": 3, "frequency": 8, "flow": 1, "south": true}
+}

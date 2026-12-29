@@ -1,0 +1,8 @@
+[
+  {"place":"lake-evendim", "bounds":[971,1650,1120,1803],"surfaceM":162},
+  {"place":"long-lake","bounds":[2418,1646,2647,1870],"surfaceM":174},
+  {"place":"nen-hithoel","bounds":[2094,2415,2210,2542],"surfaceM":135},
+  {"place":"mirrormere","bounds":[1785,2133,1795,2155],"surfaceM":1730,"widthKm":1.2,"lengthKm":3.55},
+  {"place":"sea-of-rhun","bounds":[2760,1980,3430,2520],"surfaceM":0},
+  {"place":"sea-of-nurnen","bounds":[2540,2735,3100,3100],"surfaceM":0}
+]

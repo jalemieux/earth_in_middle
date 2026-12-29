@@ -1,0 +1,56 @@
+import { profiles } from './profiles'
+
+// A profile has one main illustration. Other book locations can introduce the
+// same people when a reader starts on the map or follows a journey.
+export const visits: Record<string, string[]> = {
+  'mount-doom': ['frodo', 'sam', 'gollum'],
+  'region-the-shire': ['frodo', 'sam', 'bilbo', 'merry', 'pippin'],
+  'region-mirkwood': ['legolas', 'bilbo', 'radagast'],
+  'region-fangorn': ['treebeard', 'merry', 'pippin'],
+  'region-lothlorien': ['galadriel', 'gimli', 'frodo'],
+  'region-mordor': ['sauron', 'frodo', 'sam'],
+  'region-gondor': ['aragorn', 'faramir', 'boromir'],
+  'region-rohan': ['eomer', 'eowyn', 'theoden'],
+  'green-dragon': ['bilbo', 'balin', 'thorin'],
+  hobbiton: ['frodo', 'bilbo'],
+  bywater: ['sam', 'merry', 'pippin'],
+  'old-forest': ['tom', 'goldberry', 'merry'],
+  'barrow-downs': ['tom', 'frodo'],
+  bree: ['aragorn', 'frodo', 'gandalf'],
+  'prancing-pony': ['aragorn', 'frodo', 'pippin'],
+  weathertop: ['frodo', 'aragorn', 'witch-king'],
+  'ford-of-bruinen': ['glorfindel', 'frodo', 'witch-king'],
+  'grey-havens': ['frodo', 'bilbo', 'gandalf', 'galadriel'],
+  'goblin-town': ['bilbo'],
+  'high-pass': ['bilbo', 'gandalf', 'thorin'],
+  'doors-of-durin': ['gandalf', 'gimli', 'frodo'],
+  'east-gate': ['aragorn', 'gimli', 'legolas'],
+  mirrormere: ['gimli', 'frodo', 'sam'],
+  'cerin-amroth': ['aragorn', 'arwen'],
+  'the-carrock': ['beorn', 'bilbo', 'gandalf'],
+  'dol-guldur': ['sauron', 'gandalf'],
+  'elvenkings-halls': ['thorin', 'bilbo'],
+  dale: ['bard', 'smaug'],
+  'lake-town': ['smaug', 'bilbo'],
+  erebor: ['bilbo', 'thorin', 'balin'],
+  'helms-deep': ['legolas', 'aragorn', 'theoden'],
+  dunharrow: ['eowyn', 'merry', 'theoden'],
+  'paths-of-the-dead': ['aragorn', 'legolas', 'gimli'],
+  isengard: ['treebeard', 'merry', 'pippin'],
+  'fangorn-eaves': ['treebeard', 'merry', 'pippin'],
+  derndingle: ['treebeard', 'merry', 'pippin'],
+  'amon-hen': ['frodo', 'boromir', 'aragorn'],
+  'parth-galen': ['boromir', 'frodo', 'sam'],
+  'minas-tirith': ['pippin', 'gandalf', 'faramir'],
+  'pelennor-fields': ['eowyn', 'merry', 'witch-king', 'theoden'],
+  pelargir: ['aragorn', 'legolas', 'gimli'],
+  'dead-marshes': ['gollum', 'frodo', 'sam'],
+  'shelobs-lair': ['sam', 'frodo', 'gollum'],
+  'cirith-ungol': ['sam', 'frodo'],
+  'black-gate': ['aragorn', 'gandalf', 'pippin'],
+  'field-of-cormallen': ['frodo', 'sam', 'aragorn'],
+}
+
+export function peopleAt(place: string) {
+  return profiles.filter(p => p.place === place || visits[place]?.includes(p.id))
+}

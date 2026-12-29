@@ -1,0 +1,30 @@
+{
+  "id": "west-of-middle-earth",
+  "title": "Middle-earth",
+  "epoch": "Late Third Age, before the fall of Barad-dûr",
+  "version": 1,
+  "seed": 3018,
+  "coordinates": {
+    "origin": "northwest",
+    "x": "kilometres east",
+    "z": "kilometres south",
+    "height": "metres above model sea level",
+    "extentKm": 4000,
+    "projection": "local Cartesian",
+    "scaleReference": "Hobbiton to Rivendell, about 737 km in a straight line"
+  },
+  "terrain": {
+    "source": "https://github.com/bburns/Arda/releases/download/dem-32k-source-v1/medem-tiles.zip",
+    "sha256": "e774d945d35428d1f7f2b4454caad4f32af6dd9de9996ce0442f79120819e641",
+    "credit": "Pete Lewis (therealJiko), 32k terrain via Arda, CC BY 4.0. Based on ME-DEM by monks and Redrobes.",
+    "levels": [
+      { "id": "overview", "tiles": 1, "cells": 2016 },
+      { "id": "regional", "tiles": 8, "cells": 1008 },
+      { "id": "detail", "tiles": 32, "cells": 1008 }
+    ],
+    "heightCurve": [[0,-900],[3400,-120],[5050,-16],[5584,-2],[5650,0],[6200,15],[7600,61],[10000,128],[15000,397],[20000,770],[30000,1640],[40000,2575],[52000,3780],[65535,5120]]
+  },
+  "roadControls": "road-controls.json",
+  "transfers": "transfers.json",
+  "layers": ["places.json", "regions.json", "waterways.json", "channels.json", "lakes.json", "roads.json", "streets.json", "journeys.json", "book-routes.json", "transfers.json", "viewpoints.json", "vegetation.json", "refinements.json", "references.json"]
+}

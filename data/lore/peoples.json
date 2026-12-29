@@ -1,0 +1,811 @@
+[
+  {
+    "id": "fellowship-of-the-ring",
+    "name": "The Fellowship of the Ring",
+    "gateway": "Fellowship of the Ring",
+    "aliases": ["Company of the Ring", "The Nine Walkers", "Fellowship"],
+    "kind": "Companions of the Ring-bearer",
+    "text": [
+      {"sources": ["II2", "II3"], "body": "One task emerges from the Council. Nine people leave Rivendell. Almost two months lie between those decisions while scouts go out, a sword is remade and Elrond considers who should go. Nine walkers will stand against the Nine Riders."},
+      {"sources": ["II3"], "heading": "Who is bound to go?", "body": "[frodo/Frodo] has undertaken to carry the Ring. [sam/Sam] insists on going with him. [gandalf] argues for the friendship of [merry/Merry] and [pippin/Pippin] over the strength of even a great Elf-lord. [legolas] and [gimli] represent their peoples. [aragorn/Aragorn] and [boromir] both have business in Minas Tirith."},
+      {"sources": ["II10", "III1"], "heading": "The final arrangement", "body": "The company is never formally dismissed. At Parth Galen a choice of roads becomes a separation forced by violence. Every member who survives the day will still play a part in the defeat of Sauron."},
+      {"sources": ["VI6"], "body": "The return journey brings many of the companions together again. Their last gradual parting begins on the road north from Gondor."}
+    ],
+    "links": ["journey-fellowship", "nine-leave", "breaking-fellowship", "journey-road-home"]
+  },
+  {
+    "id": "thorins-company",
+    "name": "Thorin and Company",
+    "gateway": "Thorin and Company",
+    "aliases": ["Thorin’s company", "Company of Thorin Oakenshield", "The thirteen Dwarves"],
+    "kind": "Company of the Quest of Erebor",
+    "text": [
+      {"sources": ["H1", "H2", "UEr"], "body": "[gandalf] wanted a quiet expedition. [thorin/Thorin] wanted a kingdom back. The result was a party of thirteen Dwarves with one remarkably unprepared burglar. Bilbo’s eventual contract suggested a fourteenth share of the profits. The wizard could offer no guarantee there would be any."},
+      {"sources": ["H1", "AD"], "heading": "The first seven", "body": "[dwalin] and [balin] were brothers, as were [oin] and [gloin]. The youngest Dwarves, [fili] and [kili], were the sons of Thorin’s sister. Those six and Thorin are the members whose places in the royal family are set out in detail."},
+      {"sources": ["H1", "AD"], "heading": "The other six", "body": "[dori], [nori] and [ori] were more distant kin and played flutes together. [bifur], [bofur] and [bombur] came of the Dwarves of Moria but belonged to a different line. Their contribution to the music at Bag End was two clarinets and a drum."},
+      {"sources": ["H18", "II1"], "body": "Ten Dwarves survived the battle. Three of those ten later left with the colony bound for Moria. With [bilbo/Bilbo] present at the feast, Glóin can still give Frodo a report on the others in Rivendell."}
+    ],
+    "links": ["journey-bilbo", "journey-bilbo-home", "battle-five-armies", "balin-colony"]
+  },
+  {
+    "id": "three-hunters",
+    "name": "The Three Hunters",
+    "gateway": "Three Hunters",
+    "aliases": ["Hunters of the Orcs"],
+    "kind": "Pursuit across Rohan",
+    "text": [
+      {"sources": ["III1", "III2"], "body": "With Frodo beyond reach and two friends in the hands of Orcs, [aragorn/Aragorn] decides which of the company’s many needs he can still serve. He, [legolas] and [gimli] leave the river with little besides their weapons and the food of the Elves."},
+      {"sources": ["III2"], "heading": "What a brooch can tell them", "body": "One set of little footprints leads off the main track. A leaf from Lórien lies where the prisoner dropped it. At least one of the hobbits is still alive and alert enough to think of pursuers."},
+      {"sources": ["III2", "III5"], "body": "Éomer measures their feat at forty-five leagues in less than four days. At Fangorn the hunters learn that the captives escaped by their own efforts. The guide they lost in Moria has a new journey for them."}
+    ],
+    "links": ["journey-three-hunters", "leaf-brooch", "pippin", "merry", "eomer"]
+  },
+  {
+    "id": "grey-company-party",
+    "name": "The Grey Company",
+    "gateway": "Grey Company",
+    "aliases": ["The Dúnedain of the North", "Grey Company of the North"],
+    "kind": "Rangers and the sons of Elrond",
+    "text": [
+      {"sources": ["V2"], "body": "Thirty Rangers answer a summons from Rivendell, all [halbarad] can gather at short notice. [elladan] and [elrohir] ride with them. Each Ranger wears a silver star. The long staff borne by Halbarad carries a standard wrapped in black."},
+      {"sources": ["V2", "V9"], "heading": "A company grows", "body": "With [aragorn/Aragorn], Legolas and Gimli they take the road under the mountains. The Dead answer them. In the south the living rally too, until the few riders who seemed such slight help to Théoden can bring an army by ship to the city."},
+      {"sources": ["V6"], "body": "The standard opens at the river. On the field where the king at last shows his colours, Halbarad dies carrying them."}
+    ],
+    "links": ["journey-grey-company", "dunedain", "paths-of-the-dead", "pelargir", "battle-pelennor"]
+  },
+  {
+    "id": "white-council",
+    "name": "The White Council",
+    "gateway": "White Council",
+    "aliases": ["Council of the Wise"],
+    "kind": "Alliance of the Wise",
+    "text": [
+      {"sources": ["B3", "Rings", "II7"], "body": "After Sauron returned to Dol Guldur in strength, the Wise formed a council in 2463. Its best-known members include [elrond/Elrond], [cirdan/Círdan], [galadriel] and the Wizards. Galadriel wanted [gandalf] to lead. He would accept no ties that might keep him from travelling where he was needed."},
+      {"sources": ["B3", "II2"], "heading": "A chair with private interests", "body": "[saruman], learned in the making of Rings, took the chair. He opposed an attack on Dol Guldur in 2851, hoping the Ring would reveal itself. He agreed ninety years later when Sauron’s own search threatened to succeed."},
+      {"sources": ["B3"], "body": "The last meeting in 2953 ended with an assurance that the Ring had gone down the river to the sea. Gandalf’s willingness to question that assurance shaped the fate of the Shire."}
+    ],
+    "links": ["council-strikes", "istari", "dol-guldur", "one-ring"]
+  },
+  {
+    "id": "ainur",
+    "name": "The Ainur",
+    "gateway": "Ainur",
+    "aliases": ["Holy Ones", "Ainu"],
+    "kind": "Spirits before the world",
+    "text": [
+      {"sources": ["Ain"], "body": "Each of the Ainur begins with an understanding of one part of the thought of [eru]. Listening and singing together gives them knowledge of one another. The Music becomes a vision and then a creation they can enter."},
+      {"sources": ["Ain", "Vala"], "heading": "The choice to enter", "body": "Some remain beyond the world. Those who enter it undertake to stay with its history until its end. The greatest are called [valar/the Valar]. Others of the same order, with less power, are the [maiar/Maiar]. Those names describe beings whose visible shapes can be as varied as their work."}
+    ],
+    "links": ["music-ainur", "arda"]
+  },
+  {
+    "id": "valar",
+    "name": "The Valar",
+    "gateway": "Valar",
+    "aliases": ["Powers of the World", "Vala", "Valier", "Valar of the West", "Aratar"],
+    "kind": "Powers of Arda",
+    "text": [
+      {"sources": ["Vala"], "body": "The Eldar name fourteen great Powers, seven lords and seven queens. Eight are especially exalted. Melkor, once greatest in native power, is left out of their count. Their abilities overlap, as the work of a living world requires."},
+      {"sources": ["Vala"], "heading": "Air, earth and water", "body": "[manwe/Manwë] and [varda/Varda] dwell on the heights. [ulmo] hears in the waters. The work of [aule/Aulë] in the substance of the world meets that of [yavanna/Yavanna] in growing things. The hunter [orome] rides far beyond the shores of Aman."},
+      {"sources": ["Vala"], "heading": "The other houses", "body": "[mandos] keeps the dead, [vaire/Vairë] weaves the past and [nienna] teaches pity. [lorien-irmo] and [este/Estë] tend the gardens of rest. [vana/Vána] brings flowers, [nessa] dances and [tulkas/Tulkas] delights in contests of strength."},
+      {"sources": ["Ak"], "body": "Their authority has a boundary. The fate of Men is the gift of Ilúvatar. Even the Powers cannot grant a king a different fate because he sails to their country."}
+    ],
+    "links": ["aman", "valinor", "morgoth", "ainur"]
+  },
+  {
+    "id": "maiar",
+    "name": "The Maiar",
+    "gateway": "Maiar",
+    "aliases": ["Maia", "Lesser Ainur"],
+    "kind": "Spirits of Arda",
+    "text": [
+      {"sources": ["Vala"], "body": "The Maiar belong to the same order as the Valar. Some are known through the greater Power whose work they share. [osse] and [uinen] serve Ulmo at sea. [eonwe] is the herald of Manwë. [melian] came to Middle-earth and lived as a queen among the Grey-elves."},
+      {"sources": ["Vala", "UIst"], "heading": "A familiar stranger", "body": "Olórin, known to hobbits as [gandalf], is one of the Maiar. The Wizards came in the bodies of old men under special conditions. Their hunger and weariness were real."},
+      {"sources": ["Vala"], "body": "Other spirits followed Melkor. Among them were the [balrogs] and a former follower of Aulë who became the second Dark Lord, [sauron]."}
+    ],
+    "links": ["ainur", "istari"]
+  },
+  {
+    "id": "istari",
+    "name": "The Wizards",
+    "gateway": "Wizards",
+    "aliases": ["Istari", "Istar", "Ithryn", "Order of Wizards", "Five Wizards"],
+    "kind": "Emissaries from the West",
+    "text": [
+      {"sources": ["UIst", "B3"], "body": "The Wizards came to encourage the enemies of Sauron. Sent in bodies that could tire and suffer, they were forbidden to win the struggle by mastering the peoples they came to aid. Their age gave them the appearance of advisers. It also made the work genuinely difficult."},
+      {"sources": ["UIst", "II2"], "heading": "Names in the West", "body": "Curunír, [saruman] the White, studied the arts of the Enemy. Mithrandir, [gandalf] the Grey, wandered and made friends. Aiwendil, [radagast] the Brown, loved birds and beasts. Two went into the East and passed out of the accounts known in the West."},
+      {"sources": ["III10", "UIst"], "body": "The authority of the order comes under pressure at Orthanc. The old leader tries to bargain his way back to power. The wanderer in borrowed company is now the one who can cast him out."}
+    ],
+    "links": ["maiar", "blue-wizards", "white-council", "wizards-arrive"]
+  },
+  {
+    "id": "blue-wizards",
+    "name": "The Blue Wizards",
+    "gateway": "Blue Wizards",
+    "aliases": ["Ithryn Luin", "Alatar", "Pallando", "Morinehtar", "Rómestámo", "The missing Wizards"],
+    "kind": "Emissaries in the East",
+    "text": [
+      {"sources": ["UIst"], "body": "One account names them Alatar and Pallando. Alatar was chosen by [orome/Oromë] and took Pallando as a companion. Both went east with [saruman]. He returned to the West, where little else was known of their fate."},
+      {"sources": ["Five"], "heading": "Another possibility", "body": "In late notes the two eastern emissaries have different names, Morinehtar and Rómestámo. Their work begins already in the Second Age. By encouraging resistance they may have prevented the West from being overwhelmed by armies raised in the East."}
+    ],
+    "note": "These are evolving accounts of the two missing Wizards. The alternate names do not establish a second, additional pair.",
+    "links": ["istari", "saruman", "orome", "region-rhun"]
+  },
+  {
+    "id": "elves",
+    "name": "The Elves",
+    "gateway": "Elves",
+    "aliases": ["Firstborn", "Quendi", "Elvenkind", "Elf"],
+    "kind": "Children of Ilúvatar",
+    "text": [
+      {"sources": ["S3", "S12"], "body": "The first Children wake under starlight at [cuivienen]. They call themselves Quendi, speakers. Their lives are bound to the life of the world. They can be killed, and grief can break them, but even the dead are summoned to the halls of Mandos within Arda."},
+      {"sources": ["S3", "S5"], "heading": "A people divided by a journey", "body": "Those who set out west become the [eldar/Eldar], divided into [vanyar/the Vanyar], [noldor/the Noldor] and [teleri/the Teleri]. Some reach the light of the Trees. Some stop along the way. Others, the [avari/Avari], refuse the invitation from the beginning."},
+      {"sources": ["Rings", "II7"], "heading": "A long farewell", "body": "The makers of the rings want to keep beautiful places from fading. The loss of the One threatens those works as surely as its recovery by Sauron would have done. Galadriel’s decision in Lórien is a choice about the future of an entire people."}
+    ],
+    "links": ["sindar", "silvan-elves", "galadriel", "three-rings", "great-journey"]
+  },
+  {
+    "id": "vanyar",
+    "name": "The Vanyar",
+    "gateway": "Vanyar",
+    "aliases": ["Fair Elves", "First Kindred"],
+    "kind": "Eldar of Aman",
+    "text": [
+      {"sources": ["S3", "S5"], "body": "Ingwë led the first host west. The Vanyar crossed the sea and shared the hill of Tirion with the Noldor before moving closer to the light of the Trees and the mountain of Manwë. Their love of song is remembered even among those who never went west."},
+      {"sources": ["S6", "S24"], "heading": "A thread in the exile", "body": "[indis] brought Vanyarin ancestry into the royal house of the Noldor. The host of the West at the end of the First Age included the Vanyar under the banner of the herald [eonwe]."}
+    ],
+    "links": ["elenwe", "finarfin", "tirion", "war-wrath"]
+  },
+  {
+    "id": "noldor",
+    "name": "The Noldor",
+    "gateway": "Noldor",
+    "aliases": ["Deep Elves", "Noldo", "Golodhrim"],
+    "kind": "Second kindred of the Eldar",
+    "text": [
+      {"sources": ["S5", "S6"], "body": "Led by [finwe], the Noldor reached Aman and became pupils of [aule/Aulë]. They found gems in the hills, loved the making of words and gave the world a system of writing that could serve many languages."},
+      {"sources": ["S9", "S13"], "heading": "The returning exiles", "body": "After the theft of the Silmarils, some followed [feanor] across the sea, others [fingolfin] across the ice. Many remained in Aman with [finarfin]. In Beleriand the exiles built hidden cities, kept a long siege and found allies among Men."},
+      {"sources": ["Rings", "B2"], "body": "In the Second Age their centres in the West were Lindon under [gil-galad] and Eregion with its master smiths. Rivendell began as a refuge for survivors of the war that ended the latter."}
+    ],
+    "links": ["silmarils", "tengwar", "region-eregion", "rivendell"]
+  },
+  {
+    "id": "teleri",
+    "name": "The Teleri",
+    "gateway": "Teleri",
+    "aliases": ["Lindar", "Third Kindred"],
+    "kind": "Third kindred of the Eldar",
+    "text": [
+      {"sources": ["S3", "S4", "S5"], "body": "The largest host on the Great Journey tarried longest on the road. The [nandor/Nandor] turned south along Anduin. Some stayed on the coast of Beleriand or searched for their missing lord Elwë. The [falmari/Teleri who followed Olwë across the sea] were only one part of the whole people."},
+      {"sources": ["S5", "S9"], "heading": "The ships of the Swan-haven", "body": "Taught by [osse], the sea-loving Teleri built white ships with the forms of swans. Their refusal to surrender those vessels to Fëanor made the harbour of [alqualonde] the place of the first killing between Elves."}
+    ],
+    "links": ["thingol", "sindar", "silvan-elves", "tol-eressea"]
+  },
+  {
+    "id": "sindar",
+    "name": "The Sindar",
+    "gateway": "Sindar",
+    "aliases": ["Grey-elves", "Sinda", "Grey Elves"],
+    "kind": "Elves of Beleriand",
+    "text": [
+      {"sources": ["S4", "S10"], "body": "Many of the Teleri who remained in Beleriand recognised [thingol/Thingol] as king. His people included forest dwellers in the heart of the country and mariners on the coast under [cirdan/Círdan]. Their language changed apart from the related speech of the Elves in Aman."},
+      {"sources": ["S15", "UGal"], "heading": "A language and a memory", "body": "The returning Noldor learned [sindarin]. When Thingol forbade the public use of Quenya the language of his people took on still greater importance. In later ages lords of Sindarin descent ruled in Lórien and among the Wood-elves across the river."}
+    ],
+    "links": ["doriath", "thranduil", "amdir"]
+  },
+  {
+    "id": "silvan-elves",
+    "name": "The Silvan Elves",
+    "gateway": "Silvan Elves",
+    "aliases": ["Wood-elves", "Wood Elves", "Woodland Elves", "Galadhrim", "Tawarwaith"],
+    "kind": "Woodland peoples of the Anduin",
+    "text": [
+      {"sources": ["S3", "UGal"], "body": "The woodland peoples of the Third Age have deep roots in the [nandor/groups that broke away] from the westward journey before the crossing of the Misty Mountains. Their lords in the later histories often came from west of the mountains. The distinction matters when following names and languages."},
+      {"sources": ["UGal", "II6"], "heading": "A river between two realms", "body": "In the [region-lothlorien/Golden Wood] travellers meet guards who rarely leave their borders. Across Anduin the [thranduil/Elvenking]’s people trade by river with [lake-town]. Both countries have endured the darkness in the south of Mirkwood for centuries."}
+    ],
+    "links": ["region-lothlorien", "region-mirkwood", "haldir", "oropher", "thranduil"]
+  },
+  {
+    "id": "half-elven",
+    "name": "The Half-elven",
+    "gateway": "Half-elven",
+    "aliases": ["Peredhil", "Peredhel", "Half-elves"],
+    "kind": "The two kindreds",
+    "text": [
+      {"sources": ["S23", "S24"], "body": "The mortal [tuor] and the Elf [idril/Idril] were the parents of Eärendil. His wife Elwing was the granddaughter of [beren/Beren] and [luthien/Lúthien]. Through them two stories of extraordinary marriages meet in one family."},
+      {"sources": ["S24", "A5"], "heading": "A choice with consequences", "body": "Eärendil, Elwing and their sons were allowed to choose which kindred they would join. [elrond/Elrond] chose the Elves and [elros] chose Men. The descendants of Elros were mortal, even when their lives lasted for centuries."},
+      {"sources": ["A5", "Pro"], "body": "The choice came also to the children of Elrond. Arwen’s decision is told in full. The sons remained in Rivendell after him and their final decision is unrecorded."}
+    ],
+    "links": ["earendil", "elwing", "arwen", "elladan", "elrohir"]
+  },
+  {
+    "id": "men",
+    "name": "Men",
+    "gateway": "Men",
+    "aliases": ["Aftercomers", "Atani", "Secondborn", "Hildor", "Mortals"],
+    "kind": "Children of Ilúvatar",
+    "text": [
+      {"sources": ["S12", "S17"], "body": "The younger Children wake far to the east at the first sunrise. The Elves come to know them through travellers who have already lived for generations beyond the mountains. One musician in a forest, [finrod/Finrod], is among the first in Beleriand to hear their speech."},
+      {"sources": ["S1", "Ak", "Athra"], "heading": "The gift and the fear", "body": "The lives of Men end within the world and their spirits leave it. What follows remains hidden even from the Elves. The [eldar/Eldar] call this freedom a [gift-men/gift]. The mortal [andreth] questions that account. In Númenor the desire to escape death becomes a danger to the whole island."},
+      {"sources": ["F", "IV4"], "heading": "Many histories", "body": "The peoples of the Third Age speak different languages and remember different wars. [sam/Sam] catches a glimpse of a fallen soldier from [region-harad/Harad]. He wonders what brought that particular man so far from home."}
+    ],
+    "links": ["edain", "numenor", "haradrim", "easterlings"]
+  },
+  {
+    "id": "edain",
+    "name": "The Edain",
+    "gateway": "Edain",
+    "aliases": ["Three Houses of the Edain", "Atani", "Elf-friends"],
+    "kind": "First Age peoples of the West",
+    "text": [
+      {"sources": ["S17"], "body": "In Beleriand the name came to mean especially the three houses of Men who allied themselves with the Eldar. [beor]’s people settled in the highlands. The Haladin followed [haleth] into the woods of Brethil. The people of Marach became known by the name of their later lord [hador]."},
+      {"sources": ["S18", "S20"], "heading": "Holding the passes", "body": "What these alliances cost can be seen in two battles. Sudden Flame broke the home of the first house. At the Battle of Unnumbered Tears the stand of the third allowed the King of Gondolin to escape."},
+      {"sources": ["Ak"], "body": "Many survivors crossed the sea to [numenor]. Kin who had stayed east of the mountains had their own long history in the valleys of Anduin."}
+    ],
+    "links": ["bragollach", "nirnaeth", "gift-island", "dunedain"]
+  },
+  {
+    "id": "faithful",
+    "name": "The Faithful",
+    "gateway": "Faithful",
+    "aliases": ["Elendili", "Elf-friends of Númenor"],
+    "kind": "Númenórean allegiance",
+    "text": [
+      {"sources": ["Ak", "A1"], "body": "As the rulers of the island grew hostile to the Valar, those who kept their friendship with the Eldar came to be called the Faithful. Many lived on the western coast near [andunie]. The crown forced them east to [romenna], hoping to watch them more closely."},
+      {"sources": ["Ak"], "heading": "What could be saved", "body": "Contact with Elven ships continued in secret. When the final disaster came, [elendil] and his sons were ready to sail. A family tree, a seedling and the knowledge recorded in books mattered as much to the new kingdoms as ships and weapons."}
+    ],
+    "links": ["amandil", "white-tree", "kings-men", "numenor"]
+  },
+  {
+    "id": "kings-men",
+    "name": "The King’s Men",
+    "gateway": "King's Men",
+    "aliases": ["Adûnâim", "King’s Men of Númenor"],
+    "kind": "Númenórean allegiance",
+    "text": [
+      {"sources": ["Ak", "A1"], "body": "The name belonged to the great party that supported the rulers’ growing defiance of the Ban of the Valar. On the mainland their settlements reached far south. [umbar] became one of the great fortresses of their power."},
+      {"sources": ["Ak"], "heading": "The king they opposed", "body": "When [tar-palantir] sought to restore the old friendship, the King’s Men followed his brother [gimilkhad] against the king himself. His nephew seized the sceptre. The division had become a quarrel over the meaning of the kingdom."}
+    ],
+    "links": ["ar-pharazon", "faithful", "numenor"]
+  },
+  {
+    "id": "dunedain",
+    "name": "The Dúnedain",
+    "gateway": "Dúnedain",
+    "aliases": ["Dúnadan", "Men of the West", "Rangers of the North", "Northern Dúnedain"],
+    "kind": "Númenóreans and their descendants",
+    "text": [
+      {"sources": ["A1", "A2", "F"], "body": "The name means Men of the West. The survivors of the Downfall established kingdoms on either side of the Misty Mountains, carrying with them the use of Elvish names, a tradition of long life and the memory of an island their children would never see."},
+      {"sources": ["A3", "Pro"], "heading": "Keepers of a vanished country", "body": "In the North the royal line survived as chieftains after the fall of Arthedain. [rivendell] kept the heirlooms and fostered the heirs. [rangers-north/Rangers] walked the roads and guarded the Shire so quietly that its people mostly knew nothing of the protection."},
+      {"sources": ["I10", "II2", "VI7"], "heading": "A reputation at Bree", "body": "The innkeeper warns the hobbits about Strider. At the Council, Aragorn can explain what that mistrust costs. When the Rangers leave for the war, the people of [bree] have a chance to learn what their absence means."}
+    ],
+    "links": ["aragorn", "aranarth", "halbarad", "grey-company-party", "region-gondor"]
+  },
+  {
+    "id": "stewards",
+    "name": "The Stewards of Gondor",
+    "gateway": "Ruling Stewards",
+    "aliases": ["Ruling Stewards", "House of Húrin", "Arandur"],
+    "kind": "Office of Gondor",
+    "text": [
+      {"sources": ["A4"], "body": "The king’s chief counsellor became a hereditary officer in the house of Húrin of Emyn Arnen. When [earnur] disappeared, Mardil took up the rule of Gondor on the king’s behalf. His successors governed for nearly a thousand years without taking the title."},
+      {"sources": ["A4", "V1"], "heading": "What a visitor sees", "body": "A white rod marks the office. In the great hall the Steward sits below an empty throne. The plain white banner of the Stewards bears no device. [denethor/Denethor] takes particular pride in the charge entrusted to his house."},
+      {"sources": ["VI5"], "body": "At the gates [faramir] gives back the rod. Aragorn returns it to him. The rule in the absence of a king has ended, while the service of the Steward continues."}
+    ],
+    "links": ["minas-tirith", "steward-rule", "cirion", "coronation"]
+  },
+  {
+    "id": "rangers-ithilien",
+    "name": "The Rangers of Ithilien",
+    "gateway": "Rangers of Ithilien",
+    "aliases": ["Rangers of the South", "Rangers of Gondor"],
+    "kind": "Soldiers of Gondor",
+    "text": [
+      {"sources": ["A4", "IV4", "IV5"], "body": "After the abandonment of much of Ithilien, Gondor kept hidden refuges east of Anduin. Men familiar with the land moved among them in green and brown, watching the roads into Mordor and striking at the enemy’s supplies."},
+      {"sources": ["IV4", "IV5"], "heading": "At the ambush", "body": "Two Rangers, Mablung and Damrod, keep Sam and Frodo under guard while [faramir] attacks a column coming up the road from Harad. Afterwards the strangers have to go blindfold for the last part of the way to the refuge behind the fall."}
+    ],
+    "links": ["region-ithilien", "henneth-annun", "window-west"]
+  },
+  {
+    "id": "eotheod",
+    "name": "The Éothéod",
+    "gateway": "Éothéod",
+    "aliases": ["Horse-people", "Riders of the North"],
+    "kind": "Northmen of the Anduin",
+    "text": [
+      {"sources": ["AR", "UCir"], "body": "After the invasions of the Wainriders, survivors of the Northmen gathered in the valleys of Anduin. Later they moved north to the headwaters of the river. The legends of Fram and the dragon belong to their years between the mountains."},
+      {"sources": ["UCir"], "heading": "The room for horses", "body": "By the time [eorl/Eorl] answered Gondor’s call the people had outgrown their pasture. The gift of Calenardhon gave them space, and Gondor gained an ally responsible for a long exposed frontier. The new land was named the Mark by its settlers."}
+    ],
+    "links": ["framsburg", "fram", "region-rohan", "rohirrim", "wainriders"]
+  },
+  {
+    "id": "rohirrim",
+    "name": "The Rohirrim",
+    "gateway": "Rohirrim",
+    "aliases": ["Riders of Rohan", "Eorlingas", "Riders of the Mark", "Horse-lords"],
+    "kind": "People of the Mark",
+    "text": [
+      {"sources": ["AR", "UCir", "F"], "body": "The people of Eorl came from the far north in the middle of the Third Age. Gondor called them the Rohirrim. They called their land the Mark. Their speech remained closer to the old northern tongues than to the Common Speech that a traveller from the Shire would know."},
+      {"sources": ["III2", "III6", "V3"], "heading": "A household on horseback", "body": "The eored is a company of riders. The mustering of Rohan gathers such companies from great distances. A king also has a household of his own, with guards at his door and close companions in the first rush of battle."},
+      {"sources": ["III6", "V6", "VI6"], "heading": "The mounds and the songs", "body": "Outside [edoras] the lines of kings can be read in two rows of grass-covered mounds. After Théoden’s last ride the songs of the riders carry his name round the new grave."}
+    ],
+    "links": ["eorl", "theoden", "eomer", "mearas", "meduseld", "journey-rohirrim"]
+  },
+  {
+    "id": "beornings",
+    "name": "The Beornings",
+    "gateway": "Beornings",
+    "aliases": ["People of Beorn"],
+    "kind": "Northmen of the Anduin",
+    "text": [
+      {"sources": ["H18", "II1"], "body": "After the Battle of Five Armies, people settled round [beorn] and he became a chief. A capacity for changing shape survived in parts of his family. Bilbo’s account distinguishes the sometimes dangerous descendants from those who were strong protectors of the district."},
+      {"sources": ["II1", "BW"], "heading": "The price of a safe road", "body": "Under [grimbeorn] they guard the High Pass and the ford. The Dwarves dislike the tolls and depend on the service. After the war Beornings and Woodmen receive the central part of the restored forest."}
+    ],
+    "links": ["beorns-hall", "high-pass", "the-carrock", "region-mirkwood"]
+  },
+  {
+    "id": "dunlendings",
+    "name": "The Dunlendings",
+    "gateway": "Dunlendings",
+    "aliases": ["Hillmen of Dunland", "Wild Men of Dunland"],
+    "kind": "People of the western hills",
+    "text": [
+      {"sources": ["F", "AR", "UIsen"], "body": "The ancestors of the Dunlendings lived on both sides of the Isen before the riders came. From the hills they remembered lands lost to settlers. The quarrels around Isengard and the marriage proposed by Freca brought older resentments into the history of the royal house."},
+      {"sources": ["III7", "III8"], "heading": "What the prisoners expected", "body": "[saruman] used those grievances. On the Deeping Wall [gamling] can understand what the attackers are shouting. Those who lay down their weapons expect to be burned alive. The victors put them to work repairing the damage and then let them go under oath."}
+    ],
+    "links": ["region-dunland", "helm", "wulf", "battle-hornburg"]
+  },
+  {
+    "id": "druedain",
+    "name": "The Drúedain",
+    "gateway": "Drúedain",
+    "aliases": ["Drúath", "Woses", "Wild Men of the Woods", "Drughu"],
+    "kind": "People of the forest",
+    "text": [
+      {"sources": ["UDru"], "body": "In the Elder Days some of the Drúedain lived among the people of Haleth. The accounts remember their tracking, their distinctive laughter, and figures carved in stone that could be almost indistinguishable from a watcher sitting still. Traditions about the watch-stones go further still."},
+      {"sources": ["V5", "VI6"], "heading": "The price of a road", "body": "In the Third Age the people of [ghan] know a way round the enemy’s roadblock. His bargain with Théoden asks for an end to the hunting of his people. On the return journey King Elessar declares the forest theirs and forbids entry without their permission."}
+    ],
+    "note": "The name Wild Men is also applied by other speakers to Dunlendings. The people in the Drúadan Forest have a separate history.",
+    "links": ["druadan-forest", "ride-druadan", "dunharrow"]
+  },
+  {
+    "id": "lossoth",
+    "name": "The Lossoth",
+    "gateway": "Lossoth",
+    "aliases": ["Snowmen of Forochel", "People of the Icebay"],
+    "kind": "People of the far North",
+    "text": [
+      {"sources": ["A3"], "body": "The Lossoth live around the Icebay of Forochel. They travel on the ice, build shelters of snow and know the seasonal behaviour of the sea. When a fugitive king arrives with treasures he has nothing they find especially useful."},
+      {"sources": ["A3"], "heading": "An unheeded warning", "body": "They shelter [arvedui] and warn him against taking ship before the change of season. Their chief keeps the ring the king gives him as a pledge. The Dúnedain eventually recover that heirloom. The two seeing stones carried on board are lost."}
+    ],
+    "links": ["region-forodwaith", "ring-of-barahir", "palantiri"]
+  },
+  {
+    "id": "oathbreakers",
+    "name": "The Oathbreakers",
+    "gateway": "Oathbreakers",
+    "aliases": ["Dead Men of Dunharrow", "Sleepless Dead", "Army of the Dead", "Shadow Host", "Men of the Mountains"],
+    "kind": "The unquiet dead",
+    "text": [
+      {"sources": ["V2"], "body": "The Men of the Mountains had worshipped Sauron before the coming of [isildur]. They pledged service to Isildur and then would not fight their former lord. The king’s curse left them no rest until a second summons should come."},
+      {"sources": ["V2", "V9"], "heading": "What the dead could do", "body": "From [erech] the dead host follows the living through the southern vales. At Pelargir their presence alone is enough to empty the ships. Legolas cannot say whether their blades could still bite. Aragorn releases them there. The fleet that reaches the Pelennor is crewed by living men."}
+    ],
+    "links": ["king-dead", "stone-of-erech", "paths-of-the-dead", "journey-grey-company"]
+  },
+  {
+    "id": "corsairs",
+    "name": "The Corsairs of Umbar",
+    "gateway": "Corsairs of Umbar",
+    "aliases": ["Corsairs", "Black ships", "Pirates of Umbar"],
+    "kind": "Sea raiders",
+    "text": [
+      {"sources": ["A4"], "body": "The haven of Umbar was a fortress long before the Kin-strife. After the civil war, surviving supporters of Castamir took their ships there. Descendants of Gondor’s own rebels could raid its shores with detailed knowledge of the coasts and rivers."},
+      {"sources": ["A4", "V1", "V9"], "heading": "The ships that did not come", "body": "Fear of a landing keeps many men of the southern fiefs at home when Minas Tirith calls. The former captain Thorongil, who once destroyed shipping in the haven, now takes a whole fleet at [pelargir]. For a second time [aragorn/Aragorn] changes the war at sea."}
+    ],
+    "links": ["umbar", "kin-strife", "pelargir-fleet"]
+  },
+  {
+    "id": "easterlings",
+    "name": "Easterlings",
+    "gateway": "Easterlings",
+    "aliases": ["Men of the East", "Swarthy Men"],
+    "kind": "A name used in the West",
+    "text": [
+      {"sources": ["S18", "S20"], "body": "The term covers different peoples in different ages. Among the newcomers to Beleriand, the people of Bór stood by the sons of Fëanor. The sons of Ulfang betrayed them. The same name in a western account tells us little by itself about the loyalty of a particular family."},
+      {"sources": ["A4", "UCir", "BW"], "heading": "The eastern wars", "body": "The Wainriders and later the Balchoth threatened Gondor at different times. In the War of the Ring a great eastern army attacks [dale]. The enemies of Sauron there have to fight their own battle while the southern kingdoms face the attack on the city."}
+    ],
+    "links": ["region-rhun", "wainriders", "battle-dale", "nirnaeth"]
+  },
+  {
+    "id": "wainriders",
+    "name": "The Wainriders",
+    "gateway": "Wainriders",
+    "aliases": ["Wagon-people"],
+    "kind": "Confederation from the East",
+    "text": [
+      {"sources": ["A4", "UCir"], "body": "The Wainriders moved in great wagons and fought with chariots. Their victory on the plains in 1856 cost Gondor a king and broke the strength of its allies in Rhovanion. Some survivors moved west to Anduin, ancestors of the horsemen who would later return from the north."},
+      {"sources": ["UCir"], "heading": "An attack on two fronts", "body": "In 1944 their alliance with enemies in the south stretched Gondor’s armies apart. The northern army was destroyed and the royal house almost extinguished. [earnil] marched up from victory in the south and struck the enemy in camp."}
+    ],
+    "links": ["eotheod", "region-rhovanion", "battle-camp"]
+  },
+  {
+    "id": "haradrim",
+    "name": "The Haradrim",
+    "gateway": "Haradrim",
+    "aliases": ["Southrons", "Men of Harad", "Swertings"],
+    "kind": "Peoples of the South",
+    "text": [
+      {"sources": ["A4", "IV4"], "body": "The northern histories remember the peoples of [region-harad/Harad] largely through wars over river frontiers and a contested coast. On the road through [region-ithilien/Ithilien], [sam/Sam] sees a southern soldier fall and wonders about his name, his home and whether he would have preferred to be there."},
+      {"sources": ["V6", "VI5"], "heading": "War and its aftermath", "body": "On the [pelennor-fields/Pelennor] the [theoden/king of Rohan] fights a chieftain with the emblem of a black serpent. [mumakil/Huge beasts] make a moving defence against horses. After the war Aragorn receives embassies and makes peace with peoples of Harad."}
+    ],
+    "links": ["region-harad", "mumakil", "umbar", "battle-pelennor"]
+  },
+  {
+    "id": "hobbits",
+    "name": "Hobbits",
+    "gateway": "Hobbits",
+    "aliases": ["Halflings", "Periannath", "Holbytlan", "Stoors", "Harfoots", "Fallohides"],
+    "kind": "A branch of humankind",
+    "text": [
+      {"sources": ["Pro", "F"], "body": "Beyond the mountains, before there was a Shire, three broad kinds of hobbit remembered different ways of life. [harfoots] favoured hills and highlands. [stoors] lived near rivers and were comfortable with boats. [fallohides] loved woods, songs and tales. The lines became much mixed west of the mountains."},
+      {"sources": ["Pro", "I1"], "heading": "A country that almost runs itself", "body": "Families and custom do most of the governing. The [thain/Thain] has little to do in ordinary times, the [master-buckland/Master] looks after Buckland and the [mayor-shire] presides over the post and the watch. Meals, birthdays and the exact calculation of kinship are matters of greater daily interest."},
+      {"sources": ["Pro", "VI8"], "heading": "What survives the road", "body": "Hobbits are quick to disappear when larger people approach. Very few of their neighbours know how stubbornly they can withstand hardship. When war reaches their own lanes, a horn call, a few bows and an intimate knowledge of the hedges count for a great deal."}
+    ],
+    "links": ["region-the-shire", "bree", "hobbits-west", "shire-calendar", "battle-bywater"]
+  },
+  {
+    "id": "dwarves",
+    "name": "Dwarves",
+    "gateway": "Dwarves",
+    "aliases": ["Khazâd", "Naugrim", "Seven Fathers"],
+    "kind": "Children of Aulë",
+    "text": [
+      {"sources": ["S2", "AD"], "body": "Aulë made seven fathers. Ilúvatar gave them independent life and decreed that they sleep until after the awakening of the Elves. The eldest, [durin], is associated with the line of the [longbeards/Longbeards] and the city of Khazad-dûm. Other houses had a history of their own in the Blue Mountains and east of the familiar maps."},
+      {"sources": ["AD", "F"], "heading": "Names inside and outside", "body": "The Dwarves kept their language with extraordinary care. They used names from the peoples among whom they lived for dealings outside. Their private names were kept back even from the lettering on tombs."},
+      {"sources": ["AD", "Banks"], "heading": "A people on the road", "body": "A lost home could mean generations of life in other people’s towns. The family of Thorin knew the mountains of the north, the lands of Dunland and the Blue Mountains before it regained [erebor]. The same histories remember alliances with Men as well as battles with Orcs."}
+    ],
+    "links": ["aule", "moria", "khuzdul", "belegost", "nogrod", "thorins-company"]
+  },
+  {
+    "id": "ents",
+    "name": "Ents",
+    "gateway": "Ents",
+    "aliases": ["Onodrim", "Onod", "Shepherds of the Trees", "Tree-herds"],
+    "kind": "Keepers of the forests",
+    "text": [
+      {"sources": ["S2", "III4"], "body": "In an early story [yavanna/Yavanna] fears for the trees of the world when the Children begin to use tools. The answer comes in the promise of guardians. Treebeard remembers Elves waking trees to speech and teaching the Ents to talk. These are two different views of the distant beginning."},
+      {"sources": ["III4"], "heading": "A life in a name", "body": "An Ent’s real name tells the story of its life and lengthens as the years pass. Some Ents grow increasingly like the trees they tend. Some trees become alert and restless. The difference is easier for an Ent to recognise than for a passing hobbit."},
+      {"sources": ["III4", "III9"], "heading": "A rare decision", "body": "The loss of the [entwives/Entwives] means there are no young Ents. Still, the old ones can gather in council and act. The destruction of Isengard is the last great march of the tree-herds recorded in the tale."}
+    ],
+    "links": ["treebeard", "quickbeam", "huorns", "entmoot", "region-fangorn", "entish"]
+  },
+  {
+    "id": "entwives",
+    "name": "The Entwives",
+    "gateway": "Entwives",
+    "aliases": ["Entmaidens", "Fimbrethil", "Wandlimb"],
+    "kind": "Tenders of gardens",
+    "text": [
+      {"sources": ["III4"], "body": "Where the [ents/Ents] loved great trees allowed to grow as they would, the Entwives took delight in orchards, grain and smaller plants that answered to careful tending. They crossed [river-anduin/Anduin] and made gardens in the east. Men learned much there."},
+      {"sources": ["III4", "II9"], "heading": "An unanswered question", "body": "When [treebeard] returned, war had left a scorched land where the gardens had been. No search brought back Fimbrethil, his beloved Wandlimb. The hobbits know the country he describes by another name, the Brown Lands."},
+      {"sources": ["III4", "I2"], "body": "Treebeard wonders whether the Shire might suit them. [halfast/A tale of a walking tree] in the Northfarthing has invited much speculation. It gives no certain answer."}
+    ],
+    "links": ["treebeard", "river-anduin", "region-the-shire"]
+  },
+  {
+    "id": "huorns",
+    "name": "Huorns",
+    "gateway": "Huorns",
+    "aliases": ["Walking trees", "Shadow wood"],
+    "kind": "Trees of Fangorn",
+    "text": [
+      {"sources": ["III8", "III9"], "body": "[merry/Merry]’s account is deliberately uncertain. Some Ents have become very like trees. Some trees have become able to move and speak to the Ents. Dark, angry and capable of swift movement under a covering of shadow, the Huorns belong somewhere on that border."},
+      {"sources": ["III7", "III8"], "heading": "A forest where there was none", "body": "The army outside the [hornburg/Hornburg] finds its retreat blocked by a forest that arrived in the dark. Orcs who enter it never come out. When the trees are gone, the people of the valley find a mound of stones on the spot."}
+    ],
+    "links": ["ents", "treebeard", "helms-deep", "battle-hornburg"]
+  },
+  {
+    "id": "eagles",
+    "name": "The Great Eagles",
+    "gateway": "Great Eagles",
+    "aliases": ["Eagles", "Eagles of Manwë"],
+    "kind": "Lords of the air",
+    "text": [
+      {"sources": ["S2", "S18", "S24"], "body": "The Eagles have a long connection with Manwë and the high places of the world. [thorondor] rescued the body of Fingolfin and his people watched the mountains around Gondolin. In the great battle at the end of the age they fought against the newly unleashed winged dragons."},
+      {"sources": ["H6", "H17"], "heading": "Allies with their own quarrels", "body": "The northern Eagles dislike the Orcs. They also remember an old debt to Gandalf, who healed their lord after an arrow wound. They are wary of men with bows who resent losing sheep, a practical limit on the help they offer Bilbo’s company."},
+      {"sources": ["II2", "VI4"], "body": "In the later war [gwaihir] comes to Orthanc carrying news. His last errand for Gandalf takes him above the ruin of Mordor with [landroval] and Meneldor."}
+    ],
+    "links": ["eagles-eyrie", "gandalf", "battle-five-armies"]
+  },
+  {
+    "id": "mearas",
+    "name": "The Mearas",
+    "gateway": "Mearas",
+    "aliases": ["Great horses of Rohan", "Mearh"],
+    "kind": "Royal horses of the Mark",
+    "text": [
+      {"sources": ["AR"], "body": "[felarof] understood the speech of Men and let Eorl ride without saddle or bridle. The horses descended from him were long-lived and swift, ordinarily carrying only the king and his sons. The riders traced their first ancestor back to Béma, their name for Oromë."},
+      {"sources": ["II2", "III5"], "heading": "The exception", "body": "When [gandalf] is told he can take a horse and go, he chooses the one that no one can master. [shadowfax] chooses him in turn. The friendship gives the West a way to carry news at a speed on which several lives depend."}
+    ],
+    "links": ["orome", "theoden", "rohirrim"]
+  },
+  {
+    "id": "nazgul",
+    "name": "The Nazgûl",
+    "gateway": "Nazgûl",
+    "aliases": ["The Nine", "Black Riders", "Ringwraiths", "Úlairi", "The Nine Riders"],
+    "kind": "Servants of the Rings",
+    "text": [
+      {"sources": ["Rings", "I2"], "body": "The Nine were Men who accepted Rings of Power. Life lengthened, the visible world grew dim and their wills came under the rule of the One. The black garments give shape to figures ordinary eyes can no longer see. A wearer of the Ring sees far more than is safe."},
+      {"sources": ["UHunt", "I11", "II1"], "heading": "On the hunt", "body": "The [witch-king/Witch-king of Angmar] leads them. One account names his second as [khamul]. They use spies, questions, smell and the presence of the Ring to find their quarry. The flood at the Ford destroys their horses and deprives them of their gear. It cannot destroy the Riders themselves."},
+      {"sources": ["V4", "V6", "VI3"], "heading": "Fear from above", "body": "Mounted on winged beasts, they break the will of defenders before their armies reach the wall. Their captain falls on the Pelennor. The others are called back towards the Mountain in the last moments of the Ring."}
+    ],
+    "links": ["nine-rings", "one-ring", "minas-morgul", "flight-ford", "ring-destroyed"]
+  },
+  {
+    "id": "orcs",
+    "name": "Orcs",
+    "gateway": "Orcs",
+    "aliases": ["Goblins", "Orc", "Yrch", "Snaga"],
+    "kind": "Peoples of the dark strongholds",
+    "text": [
+      {"sources": ["H4", "III3", "F"], "body": "The [goblin-town/goblins] of [bilbo/Bilbo]’s adventure and the Orcs of the later war belong to the same broad people. Their groups have different speech, commanders and interests. Prisoners in Rohan can understand much of their captors’ argument because Orcs from distant strongholds have to use the Common Speech together."},
+      {"sources": ["IV10", "VI1"], "heading": "Inside the garrison", "body": "Two captains, [gorbag] and [shagrat], imagine life far from the scrutiny of their superiors and the threat of war. Give them the possessions of one captured hobbit to divide and the alliance collapses in a fight that destroys most of the garrison."},
+      {"sources": ["S3", "Letters153"], "heading": "The problem of origins", "body": "The published Silmarillion reports an Elvish belief that the first Orcs were made by corrupting captives. Tolkien continued to wrestle with the question of creatures that speak and choose, and with the limits of a tyrant’s ability to create life."}
+    ],
+    "links": ["great-goblin", "goblin-town", "uruk-hai", "gorbag", "shagrat"]
+  },
+  {
+    "id": "uruk-hai",
+    "name": "The Uruk-hai",
+    "gateway": "Uruk-hai",
+    "aliases": ["Uruks", "Uruk", "Great Orcs"],
+    "kind": "Orc soldiers",
+    "text": [
+      {"sources": ["A4", "F"], "body": "The strong black Uruks appear in the wars of Gondor centuries before Saruman’s attack on Rohan. Their name comes from the Black Speech. In use it distinguishes the larger fighting Orcs from lesser kinds whom they contemptuously call slaves."},
+      {"sources": ["III3", "III7"], "heading": "The White Hand", "body": "The company under [ugluk] claims the name with pride. Its members wear the mark of Isengard, keep moving in sunlight and treat the quarrelsome northerners with scorn. At the Hornburg the defenders meet troops disciplined enough to raise their shields together under the wall."}
+    ],
+    "links": ["orcs", "saruman", "isengard", "battle-hornburg", "black-speech"]
+  },
+  {
+    "id": "wargs",
+    "name": "Wargs",
+    "gateway": "Wargs",
+    "aliases": ["Wild Wolves", "Wolf-riders"],
+    "kind": "Wolves of the wild",
+    "text": [
+      {"sources": ["H6"], "body": "Gandalf understands the speech of the wolves that gather in a clearing east of the mountains. The Wargs and Goblins have arranged a raid on the scattered homes of the woodmen. The fugitives treed above them have arrived in the middle of a council of war."},
+      {"sources": ["H17"], "heading": "Two of five armies", "body": "The wolves carry Orc riders in battle but also count as an army in their own right at Erebor. The speed of the advance helps [bolg] bring a war into the valley before the other claimants have settled their dispute."}
+    ],
+    "links": ["orcs", "battle-five-armies", "eagles"]
+  },
+  {
+    "id": "trolls",
+    "name": "Trolls",
+    "gateway": "Trolls",
+    "aliases": ["Stone-trolls", "Olog-hai", "Hill-trolls", "Cave-trolls"],
+    "kind": "Creatures of stone and darkness",
+    "text": [
+      {"sources": ["H2", "I12"], "body": "[three-trolls/Three argumentative trolls] with a taste for roast mutton turn to stone when [gandalf] keeps them talking until sunrise. Their hoard supplies weapons of extraordinary age. Many years later the hobbits meet them again, now quite safe to sit beside."},
+      {"sources": ["II5", "V10", "F"], "heading": "Different adversaries", "body": "A great foot through a door in [moria/Moria] is enough to make Frodo discover what his little blade can do. At the [black-gate/Black Gate] [pippin/Pippin] faces a hill-troll. The appendices distinguish a terrible later kind, the Olog-hai, able to endure daylight while Sauron directs them."}
+    ],
+    "links": ["troll-clearing", "arador", "sting", "pippin"]
+  },
+  {
+    "id": "dragons",
+    "name": "Dragons",
+    "gateway": "Dragons",
+    "aliases": ["Great Worms", "Fire-drakes", "Cold-drakes", "Urulóki"],
+    "kind": "Creatures of the northern wars",
+    "text": [
+      {"sources": ["S13", "S24"], "body": "The earliest great dragon in the stories, [glaurung], fought on the ground. Only in the final battle of the First Age did Morgoth send out winged dragons. Their leader [ancalagon] fell on the towers above Angband."},
+      {"sources": ["AD", "H12"], "heading": "From ruined halls to guarded gold", "body": "In the north a cold-drake killed King Dáin I. Scatha was killed by Fram. Smaug could breathe fire, fly and conduct a highly dangerous conversation. A talent for detecting a thief’s weaknesses could be as destructive as a talent for finding gold."},
+      {"sources": ["I2"], "body": "Dragon fire consumed some of the Dwarf rings. The One lay beyond even the greatest dragon’s power to unmake."}
+    ],
+    "links": ["smaug", "fram", "dain-i", "seven-rings", "region-withered-heath"]
+  },
+  {
+    "id": "balrogs",
+    "name": "Balrogs",
+    "gateway": "Balrogs",
+    "aliases": ["Valaraukar", "Valarauko", "Demons of Terror"],
+    "kind": "Maiar of fire",
+    "text": [
+      {"sources": ["Vala", "S9"], "body": "Spirits of fire who followed Melkor took terrible forms wreathed in flame and shadow. Their whips could drive off even [ungoliant]. In the wars of the north their captain [gothmog-balrog/Gothmog] had a hand in the deaths of two High Kings."},
+      {"sources": ["S23", "II5", "III5"], "heading": "A high price", "body": "Glorfindel fought one in a mountain pass above Gondolin. Ecthelion fought their lord in the city. The thing the Dwarves disturbed beneath Moria was another survivor of those ancient wars. Gandalf’s battle with it took him from a bridge in darkness to the top of a mountain."}
+    ],
+    "links": ["glorfindel", "ecthelion-fountain", "balrog", "moria"]
+  },
+  {
+    "id": "barrow-wights",
+    "name": "Barrow-wights",
+    "gateway": "Barrow-wights",
+    "aliases": ["Wights", "Wight of the Barrow-downs"],
+    "kind": "Spirits of the Downs",
+    "text": [
+      {"sources": ["A3", "B3"], "body": "After plague destroyed the last people of Cardolan, evil spirits came out of Angmar and entered the old mounds. The dead of the North had been buried there long before. The histories distinguish the intruders from the people whose tombs they occupied."},
+      {"sources": ["I8"], "heading": "A memory in the dark", "body": "When [merry/Merry] wakes from the spell in the barrow he speaks for a moment as if he had fallen in battle against men of Carn Dûm. [tom] brings the hobbits out, breaks the spell on the treasure and gives them blades forged in the old war."}
+    ],
+    "links": ["barrow-downs", "barrow-blades", "region-cardolan", "carn-dum"]
+  },
+  {
+    "id": "mumakil",
+    "name": "Mûmakil",
+    "gateway": "Oliphaunts",
+    "aliases": ["Mûmak", "Oliphaunts", "Oliphaunt"],
+    "kind": "Great beasts of Harad",
+    "text": [
+      {"sources": ["IV3", "IV4"], "body": "[sam/Sam] knows an old rhyme about an animal so large and improbable that many hobbits doubt it exists. In [region-ithilien] a great beast comes crashing down through the trees, carrying the remains of a war tower. Sam has seen an oliphaunt at last."},
+      {"sources": ["V6"], "heading": "Why a horseman fears one", "body": "On the open field the beasts give the southern forces tall, mobile strongholds. Horses will not approach. Men on foot and archers face a very different problem from the riders charging between them."}
+    ],
+    "links": ["haradrim", "battle-pelennor"]
+  },
+  {
+    "id": "rangers-north",
+    "name": "The Rangers of the North",
+    "gateway": "Rangers of the North",
+    "aliases": ["Northern Rangers", "Rangers", "Rangers of Eriador"],
+    "kind": "Watchers of the old roads",
+    "text": [
+      {"sources": ["A3", "I9", "II2"], "body": "Behind the weather-beaten strangers who come and go at [bree] stands a royal household without a court. [aranarth], son of the last king in the North, became the first chieftain of the surviving [dunedain/Dúnedain]. His heirs kept watch over people who had forgotten the name of their kingdom."},
+      {"sources": ["I2", "I10", "II2", "UHunt"], "heading": "A guard no one sees", "body": "In bad years the Rangers increase the watch on the [region-the-shire/Shire]. The protection has its limits. When the [nazgul/Black Riders] reach [sarn-ford], the men holding the crossing cannot keep them out. Some flee to bring news to their captain."},
+      {"sources": ["V2", "VI7"], "heading": "The cost of going south", "body": "[halbarad] brings thirty kinsmen to join [aragorn/Aragorn] in Rohan. The innkeeper who once warned Frodo about Strider can now put a price on the absence of the Rangers. His own neighbours have died fighting at the gate."}
+    ],
+    "links": ["rangers-arrive", "grey-company-party", "journey-grey-company", "arnor", "barliman", "rangers-ithilien"]
+  },
+  {
+    "id": "harfoots",
+    "name": "Harfoots",
+    "gateway": "Harfoots",
+    "aliases": ["Harfoot"],
+    "kind": "One of the three kindreds of hobbits",
+    "text": [
+      {"sources": ["Pro", "B3"], "body": "The most numerous branch of the [hobbits] liked hillsides. Small, brown-skinned and deft with their hands and feet, the Harfoots kept the habit of digging homes into the ground long after many of their cousins had begun to build above it."},
+      {"sources": ["Pro", "B3"], "heading": "Before the Shire", "body": "The Harfoots were the first of the three groups to move into [region-eriador/Eriador]. A record of their arrival in Third Age 1050 supplies the first mention of halflings in northern records. Another five centuries would pass before [marcho-and-blanco/Marcho and Blanco] led the settlers into the Shire."},
+      {"sources": ["Pro"], "heading": "Neighbours under the hills", "body": "Of the three kinds they had most to do with [dwarves/Dwarves]. The two peoples shared a liking for a solid roof of earth or stone. A hillside made an attractive site for a long stay."}
+    ],
+    "links": ["hobbits-west", "found-shire", "stoors", "fallohides", "smials"]
+  },
+  {
+    "id": "stoors",
+    "name": "Stoors",
+    "gateway": "Stoors",
+    "aliases": ["Stoor", "Stoors of the Angle", "River-folk"],
+    "kind": "One of the three kindreds of hobbits",
+    "text": [
+      {"sources": ["Pro", "I2"], "body": "Fishing, swimming and the handling of small boats come naturally to many Stoors. They were broader and heavier than other [hobbits] and more at home on flat land. In the Shire a trace of down on a chin could still suggest Stoor ancestry."},
+      {"sources": ["Pro", "B3"], "heading": "Two ways west", "body": "Some settled between the Hoarwell and the Loudwater, others further south in [region-dunland/Dunland]. War and a worsening climate drove some of the northern Stoors back across the mountains. Those who later came up from Dunland settled around the [marish/Marish] and the lower Brandywine."},
+      {"sources": ["I2", "B3"], "heading": "A birthday on the river", "body": "The kinship of [gollum/Sméagol] with the hobbits becomes easier to understand in this light. His people lived beside the Anduin, and [deagol/Déagol] came upon the Ring on a fishing trip."}
+    ],
+    "links": ["hobbits-west", "finding-ring", "gladden-fields", "buckland", "harfoots", "fallohides"]
+  },
+  {
+    "id": "fallohides",
+    "name": "Fallohides",
+    "gateway": "Fallohides",
+    "aliases": ["Fallohide"],
+    "kind": "One of the three kindreds of hobbits",
+    "text": [
+      {"sources": ["Pro"], "body": "The least numerous of the three groups preferred woodland. Tall for [hobbits], the Fallohides had a taste for hunting and a gift for language and song. They had more dealings with [elves/Elves] than either of the other kindreds."},
+      {"sources": ["Pro", "B3"], "heading": "Down the Hoarwell", "body": "Their westward crossing took them north of [rivendell]. They followed the [river-hoarwell] down into Eriador and found the Harfoots already there. Their willingness to set out into unfamiliar country helped make them leaders among their new neighbours."},
+      {"sources": ["Pro", "I1"], "heading": "Traces in the Shire", "body": "[marcho-and-blanco/Marcho and Blanco], who won leave for the first settlement, were Fallohides. Long after the kindreds had mingled, the Tooks and the heads of the Brandybuck family still showed signs of this inheritance."}
+    ],
+    "links": ["found-shire", "gerontius", "merry", "pippin", "harfoots", "stoors"]
+  },
+  {
+    "id": "eldar",
+    "name": "The Eldar",
+    "gateway": "Eldar",
+    "aliases": ["Elda", "Elves of the Great Journey", "People of the Stars", "West-elves"],
+    "kind": "Elves who set out for the West",
+    "text": [
+      {"sources": ["S3", "Index"], "body": "[orome/Oromë] gave a name associated with the stars to the Elves he found at [cuivienen/Cuiviénen]. In the history of the [great-journey/Great Journey] the name acquires a more particular meaning. The Eldar are the people who accepted the invitation of the Valar and began the long journey west."},
+      {"sources": ["S3", "S4", "S5"], "heading": "Three companies", "body": "The [vanyar/Vanyar] and [noldor/Noldor] reached the Blessed Realm. The [teleri/Teleri] divided many times along the way. Some settled beside the Anduin. Others waited in Beleriand for a king who had disappeared into the forest. Both groups still belonged to the Eldar."},
+      {"sources": ["S3", "S5", "F"], "heading": "Two different questions", "body": "To ask whether an Elf is one of the Eldar is to ask about a people’s decision to set out. To ask whether that Elf saw the light of the [two-trees/Two Trees] in Aman is to ask a different question."}
+    ],
+    "links": ["avari", "sindar", "nandor", "falmari"]
+  },
+  {
+    "id": "avari",
+    "name": "The Avari",
+    "gateway": "Avari",
+    "aliases": ["The Unwilling", "Avar", "Elves of the East"],
+    "kind": "Elves who refused the summons",
+    "text": [
+      {"sources": ["S3"], "body": "After the first three visitors came back from the West, the Elves had a decision to make. The Avari preferred the stars and the lands they already knew to the wonders the travellers described. Their name in the histories of the [eldar/Eldar] remembers their refusal."},
+      {"sources": ["S3", "S17"], "heading": "Voices in the east", "body": "Most stories in the west lose sight of these Elves. An echo reaches [finrod/Finrod] when he meets the first Men to cross the Blue Mountains. Their speech contains words learned in the east from Elves of the wild, and he can recognise the kinship of the languages."},
+      {"sources": ["S3", "UGal"], "heading": "A distinction at the mountains", "body": "The [nandor/Nandor], who left the march at the Misty Mountains, had accepted the invitation. Both peoples might live far from the West without having made the same choice."}
+    ],
+    "links": ["awakening-elves", "cuivienen", "great-journey"]
+  },
+  {
+    "id": "nandor",
+    "name": "The Nandor",
+    "gateway": "Nandor",
+    "aliases": ["Nando", "Followers of Lenwë", "Green-elves", "Laiquendi"],
+    "kind": "A branch of the Teleri",
+    "text": [
+      {"sources": ["S3", "S10"], "body": "When the [teleri/Teleri] came to the [river-anduin/Anduin], the wall of the Misty Mountains stood beyond it. Lenwë took part of the host south along the river. His people came to know the woods and running waters of a great stretch of Middle-earth."},
+      {"sources": ["S10", "S14"], "heading": "Those who went on", "body": "In time Lenwë’s son Denethor led some of them over the mountains after all. [thingol/Thingol] welcomed them to [ossiriand/Ossiriand]. Their king died in the first battle in Beleriand. Those who stayed in the land of seven rivers became known as the Green-elves."},
+      {"sources": ["UGal"], "heading": "A woodland inheritance", "body": "Other branches remained east of the mountains. The traditions collected in Unfinished Tales connect them with the [silvan-elves/Silvan Elves] of the Golden Wood and the forest across the river."}
+    ],
+    "note": "The Denethor of Ossiriand lived thousands of years before the Steward of Gondor who bore the same name.",
+    "links": ["great-journey", "region-misty-mountains", "region-mirkwood", "region-lothlorien"]
+  },
+  {
+    "id": "falmari",
+    "name": "The Falmari",
+    "gateway": "Falmari",
+    "aliases": ["Sea-elves", "Elves of the waves"],
+    "kind": "The Teleri of Aman",
+    "text": [
+      {"sources": ["S5", "Index"], "body": "The [teleri/Teleri] who followed [olwe/Olwë] west had learned to love the sea while waiting for passage. Even after [ulmo/Ulmo] brought them across on an island, they stayed on [tol-eressea/Tol Eressëa] within sight of the shores of Aman."},
+      {"sources": ["S5"], "heading": "The first ships", "body": "[osse/Ossë] taught them shipbuilding. Swans drew their vessels across the last stretch of water. At [alqualonde/Alqualondë] the Teleri built a haven lit by lamps, approached through an arch of natural rock."},
+      {"sources": ["S9"], "heading": "What could never be replaced", "body": "When [feanor/Fëanor] asked for the ships, Olwë tried to explain their value to a maker of jewels. His people could no more repeat that work than Fëanor could repeat his own greatest creation. The Noldor tried to take the ships by force."}
+    ],
+    "links": ["first-kinslaying", "silmarils"]
+  },
+  {
+    "id": "longbeards",
+    "name": "Durin’s Folk",
+    "gateway": "Longbeards",
+    "aliases": ["Longbeards", "House of Durin", "Sigin-tarâg", "Durin’s people"],
+    "kind": "One of the seven kindreds of Dwarves",
+    "text": [
+      {"sources": ["AD", "II4"], "body": "The history of the Longbeards begins beside [mirrormere/Mirrormere]. The stars [durin/Durin] saw in the water gave his people an image of kingship that survived the loss of the kingdom itself. On the doors of their western gate a crown hangs beneath seven stars."},
+      {"sources": ["AD", "B3"], "heading": "A people with several homes", "body": "After the [bane-awakes/awakening of the Balrog], the survivors left [moria/Khazad-dûm]. Follow the names on the royal line and the centre of the story moves to [erebor/Erebor], north to the [region-grey-mountains/Grey Mountains] and then back to the Mountain. A branch under [gror/Grór] settled in the Iron Hills."},
+      {"sources": ["AD", "H17", "H18"], "heading": "Two branches meet", "body": "[thorin/Thorin] and [dain/Dáin] descend from two brothers. When Thorin and his sister’s sons fall in the battle outside the gate, the lord of the Iron Hills becomes King under the Mountain."}
+    ],
+    "links": ["doors-of-durin", "dwarves", "battle-five-armies"]
+  },
+  {
+    "id": "petty-dwarves",
+    "name": "The Petty-dwarves",
+    "gateway": "Petty-dwarves",
+    "aliases": ["Noegyth Nibin", "Nibin-nogrim", "Little Dwarves"],
+    "kind": "Dwarves of Beleriand",
+    "text": [
+      {"sources": ["S21", "UNarn"], "body": "Long before [turin/Túrin] became an outlaw, Dwarves driven from their own people had made homes in the hills of [beleriand/Beleriand]. Their numbers dwindled. A hidden door, a secret way of cutting a stair and the knowledge of which roots to gather could make the difference between survival and discovery."},
+      {"sources": ["S21", "S22"], "heading": "Two homes", "body": "[mim/Mîm] gave the outlaws shelter on Amon Rûdh, a hill they could see for miles without guessing its secret. Years later [hurin/Húrin] found him among the treasures of [nargothrond/Nargothrond]. Mîm claimed that his people had lived there before the Elven king began his excavations."}
+    ],
+    "links": ["finrod", "dwarves"]
+  },
+  {
+    "id": "black-numenoreans",
+    "name": "The Black Númenóreans",
+    "gateway": "Black Númenóreans",
+    "aliases": ["Black Númenorean", "Men of the western havens in the South"],
+    "kind": "Númenórean descendants in the South",
+    "text": [
+      {"sources": ["Ak", "Rings", "A4"], "body": "The [downfall-numenor/Downfall] left Númenórean settlements all along the coasts of Middle-earth. Among the southern havens were strongholds of the [kings-men/King’s Men]. Many of their people had taken [sauron/Sauron] as their master. The histories of Gondor remember [umbar/Umbar] as a particular centre of their power."},
+      {"sources": ["Rings"], "heading": "Two lords in Harad", "body": "Herumor and Fuinur rose to power among the [haradrim/Haradrim]. Their names survive because the account of the last years of the Second Age pauses to explain how far south Sauron’s influence reached."},
+      {"sources": ["V10"], "heading": "A name forgotten", "body": "At the Black Gate a herald rides out to negotiate with the captains of the West. The history gives his ancestry among the Black Númenóreans and the title [mouth-of-sauron/Mouth of Sauron]. His own name has gone."}
+    ],
+    "links": ["numenor", "faithful", "black-gate"]
+  },
+  {
+    "id": "spiders",
+    "name": "The spiders of Mirkwood",
+    "gateway": "Spiders of Mirkwood",
+    "aliases": ["Great spiders", "Giant spiders", "Spiders", "Attercop"],
+    "kind": "Hunters of the dark forest",
+    "text": [
+      {"sources": ["H8"], "body": "When the feasting lights go out for the last time, [bilbo/Bilbo] wakes to find a spider fastening his legs. Killing it alone in the dark changes his opinion of himself. He gives his small sword a name, [sting/Sting], before setting out to find the others."},
+      {"sources": ["H8"], "heading": "A weapon they understand", "body": "The Dwarves hang in bundles high in the trees. An invisible burglar can draw the spiders away by throwing stones, but it is the insults he sings that really infuriate them. He doubles back to cut through the threads before they return."},
+      {"sources": ["IV9"], "heading": "A longer history", "body": "In the pass above [minas-morgul/Minas Morgul] the story of another journey supplies the family history of the spiders. Among the offspring of [shelob/Shelob] are creatures that found their way to the dark places of [region-mirkwood/Mirkwood]."}
+    ],
+    "links": ["ungoliant", "thorins-company"]
+  },
+  {
+    "id": "nameless-things",
+    "name": "The nameless things",
+    "gateway": "Nameless Things",
+    "aliases": ["Things beneath Moria", "Nameless things of the deep"],
+    "kind": "Dwellers beneath the mountains",
+    "text": [
+      {"sources": ["III5"], "body": "[gandalf] knows something about what lies beneath the deepest workings of [moria/Moria]. Pursuing the [balrog/Balrog] in the dark, he followed passages made by other beings, older than Sauron by his account. His enemy knew those ways and led him at last to the [endless-stair/Endless Stair]."},
+      {"sources": ["H5", "III5"], "heading": "The limits of the story", "body": "Farther north, the tale of [gollum/Gollum]’s lake also hints at things that were there before the goblins excavated the mountain. Neither account supplies a name or a history that would allow the inhabitants of the two places to be identified with confidence."}
+    ],
+    "links": ["goblin-town", "battle-peak"]
+  }
+]

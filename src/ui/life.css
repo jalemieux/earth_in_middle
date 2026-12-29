@@ -1,0 +1,16 @@
+#daily-life{position:absolute;bottom:110px;z-index:3;left:50%;transform:translateX(-50%);width:min(388px,calc(100vw - 28px));padding:7px 10px 13px;border-radius:16px;background:#102123f0;pointer-events:auto}
+#daily-life :where(.resident-head,.resident-task,.resident-head div){display:flex;align-items:center;gap:7px}
+#daily-life .resident-head{padding:0 0 6px 6px;border-bottom:1px solid var(--line);gap:3px}
+#daily-life .resident-head div{flex:1;color:var(--gold);font-size:12.5px;font-weight:550}
+#daily-life .resident-head button{min-height:31px;min-width:31px;padding:6px;border-radius:8px}
+#daily-life [data-action=life-step]{font-size:12px;gap:5px;padding:6px 9px;color:var(--cyan,#a1d9d9);background:#abcfd511}
+#daily-life button:hover{background:#ffffff14}
+#daily-life .resident-task{margin-top:10px;gap:4px}
+#daily-life .resident-task div{flex:1;text-align:center}
+#daily-life .resident-task button{min-width:32px;border-radius:8px;min-height:39px}
+#daily-life strong{font:500 21px/1.06 Garamond,serif;display:block;text-wrap:balance}
+#daily-life p{font:400 11.5px/1.3 Inter,sans-serif;color:var(--muted);margin:4px 0 9px}
+#daily-life i{display:block;width:91%;height:2px;border-radius:2px;background:#bcc8b92d;overflow:hidden;margin:auto}
+#daily-life b{display:block;height:100%;background:var(--gold);transform-origin:left center;transition:transform .25s linear}
+@media(max-width:740px){#interface:has(#daily-life:not([hidden]))>#map-buttons{display:none}#daily-life{bottom:102px}#daily-life strong{font-size:19px}}
+@media(max-height:565px){#daily-life{bottom:12px;left:12px;width:294px;transform:none}#daily-life strong{font-size:18px}}

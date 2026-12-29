@@ -1,0 +1,379 @@
+[
+  {
+    "id": "arda",
+    "name": "Arda",
+    "gateway": "Arda",
+    "aliases": ["The Realm", "The World", "Ambar"],
+    "kind": "The world within Eä",
+    "text": [
+      {"sources": ["Ain", "Vala"], "body": "Eä is the universe made real at the command of [eru]. Arda is the world within it that the Valar enter and shape. Middle-earth is the great land east of the western sea, one part of a much larger geography."},
+      {"sources": ["S1", "S24", "Ak"], "heading": "A coastline is a date", "body": "The destruction of the Lamps changes the first arrangement of lands and waters. The War of Wrath drowns much of [beleriand]. The downfall of [numenor] changes the very possibility of reaching the West by ship."}
+    ],
+    "note": "The atlas uses the familiar western lands late in the Third Age. The accounts of the earlier world are given here in the form told in The Silmarillion. Tolkien also explored other cosmologies.",
+    "links": ["region-belegaer", "aman", "music-ainur"]
+  },
+  {
+    "id": "cuivienen",
+    "name": "Cuiviénen",
+    "gateway": "Cuiviénen",
+    "aliases": ["Water of Awakening", "Nen Echui"],
+    "kind": "Eastern Middle-earth",
+    "text": [
+      {"sources": ["S3"], "body": "A gulf in the sea of Helcar beside mountains in the east was the first home of the [elves/Elves]. Falling water and the sound of the streams filled the silence under the stars. Here a people with no other speakers to teach them began making names."},
+      {"sources": ["S3"], "heading": "The first parting", "body": "[orome] found them here. The journey he offered would lead some into the far West and others only as far as the valleys of Anduin. There were also those who stayed. Later changes in the world left no road by which the first shore could be found again."}
+    ],
+    "links": ["awakening-elves", "great-journey", "varda"]
+  },
+  {
+    "id": "aman",
+    "name": "Aman",
+    "gateway": "Aman",
+    "aliases": ["The Blessed Realm", "The Undying Lands", "The Uttermost West"],
+    "kind": "The western continent",
+    "text": [
+      {"sources": ["S1", "S5"], "body": "Across the Great Sea, the Valar made a new home after the ruin of Almaren. On the seaward side of their mountain wall lie the shores where the Eldar built cities. Beyond the wall are the plains, gardens and halls of [valinor]."},
+      {"sources": ["Ak"], "heading": "What a mortal could find", "body": "The messengers sent to Númenor explain a distinction at the heart of the downfall. Those who live there are deathless by nature. Their country cannot give a mortal the same nature. The last king sends a fleet to test that warning."},
+      {"sources": ["Ak", "VI9"], "heading": "After the world changes", "body": "Ordinary ships can no longer reach those shores. For the Elves a way remains. At the end of the Third Age a few mortals receive leave to take it with them."}
+    ],
+    "links": ["straight-road", "tol-eressea", "region-belegaer", "grey-havens", "departure-ringbearers"]
+  },
+  {
+    "id": "valinor",
+    "name": "Valinor",
+    "gateway": "Valinor",
+    "aliases": ["Land of the Valar"],
+    "kind": "Realm of the Powers",
+    "text": [
+      {"sources": ["S1", "S5"], "body": "The [valar/Valar] establish their dwelling within the great curve of the Pelóri in Aman. Manwë and Varda look out from Taniquetil. Inland are the city of bells, Valmar, the gardens of Irmo and Estë, and the great halls of Mandos in the west."},
+      {"sources": ["S1", "S8"], "heading": "The measure of a day", "body": "On the green mound outside Valmar grew the [two-trees]. Their changing light gave the land its rhythm. When the light ceased the Powers gathered round a work they could not repeat."},
+      {"sources": ["S11", "Ak"], "body": "A pass through the mountains leaves one line of communication with the Elvish shores. To the mariners of later ages the faint gleam in the West is a source of longing and of danger."}
+    ],
+    "links": ["aman", "tirion", "varda", "darkening"]
+  },
+  {
+    "id": "tol-eressea",
+    "name": "Tol Eressëa",
+    "gateway": "Tol Eressëa",
+    "aliases": ["The Lonely Isle", "Eressëa", "Avallónë"],
+    "kind": "Island off the shores of Aman",
+    "text": [
+      {"sources": ["S5"], "body": "[ulmo] used a great island to carry the Eldar over the sea. On the later crossing the [teleri/Teleri] were reluctant to go further. The island was anchored in the Bay of Eldamar and remained a little apart from the land of the Powers."},
+      {"sources": ["Ak", "UNum"], "heading": "The nearest light in the West", "body": "From high places in Númenor some could make out the white tower of Avallónë. Elves came from the island to visit the mariners, bringing gifts that included beautiful trees. In the last days of the kingdom welcoming such a visitor became dangerous."},
+      {"sources": ["Rings", "UPal"], "body": "Far to the east a stone in the [tower-hills] looked out across the water towards the lost West. Elendil had no answering stone in Middle-earth to seek along that line of sight."}
+    ],
+    "links": ["numenor", "aman", "palantiri"]
+  },
+  {
+    "id": "tirion",
+    "name": "Tirion upon Túna",
+    "gateway": "Tirion",
+    "aliases": ["Tirion", "Tirion the Fair", "Túna"],
+    "kind": "City of the Eldar in Aman",
+    "text": [
+      {"sources": ["S5"], "body": "In the gap cut through the Pelóri the Eldar raised a green hill and set a city on it. Its towers looked east over the sea and west towards the Trees. Vanyar and Noldor built it together. In the court of the king grew a white tree from which the tree of Gondor ultimately descended."},
+      {"sources": ["S9", "S24"], "heading": "Two very different arrivals", "body": "Here [feanor] addressed a crowd in darkness and swore his oath. Long afterwards [earendil/Eärendil] walked the streets and found them empty. The people were away at a festival. A solitary voice hailed the mariner on his return towards the sea."}
+    ],
+    "links": ["finwe", "white-tree", "oath-feanor", "eonwe"]
+  },
+  {
+    "id": "alqualonde",
+    "name": "Alqualondë",
+    "gateway": "Alqualondë",
+    "aliases": ["The Swan-haven", "Swanhaven"],
+    "kind": "Haven of the Teleri",
+    "text": [
+      {"sources": ["S5"], "body": "North of the pass through the Pelóri, the ships of the Teleri came and went through a natural arch of rock. The shore was bright with gems, gifts from the Noldor. Their own great achievement lay afloat in the harbour, ships with necks and prows like swans."},
+      {"sources": ["S9", "S15"], "heading": "What happened at the quays", "body": "When [olwe] refused the demand for ships, fighting broke out. The violence reached across an ocean in another form when news came to Thingol. The king of Doriath would no longer hear the tongue of the ship-takers in his land."}
+    ],
+    "links": ["teleri", "noldor", "first-kinslaying", "quenya"]
+  },
+  {
+    "id": "helcaraxe",
+    "name": "The Helcaraxë",
+    "gateway": "Helcaraxë",
+    "aliases": ["Grinding Ice", "Narrow Ice"],
+    "kind": "Far north of the ancient world",
+    "text": [
+      {"sources": ["S9", "S13"], "body": "At the northern end of the Great Sea, between Aman and the outer lands of Middle-earth, moving ice offered a terrible alternative to a voyage. Once the ships had been burned, [fingolfin]’s people faced the choice of returning in shame or crossing it on foot."},
+      {"sources": ["S13", "Shib"], "heading": "The crossing", "body": "Among the leaders were Finrod and Galadriel. Elenwë, wife of Turgon, was lost. The survivors came at last into the northern lands as the Moon rose for the first time. The memory of those left on the ice followed the exiles into their new kingdoms."}
+    ],
+    "links": ["elenwe", "galadriel", "finrod", "first-sunrise"]
+  },
+  {
+    "id": "utumno",
+    "name": "Utumno",
+    "gateway": "Utumno",
+    "aliases": ["Udûn", "Utumna"],
+    "kind": "First northern fortress",
+    "text": [
+      {"sources": ["S1", "S3"], "body": "[morgoth/Melkor] dug his first great fortress far in the north while the other Powers rested after the making of the Lamps. Their light was weak there. Growing things began to sicken before the Valar knew exactly where the new evil had its home."},
+      {"sources": ["S3"], "heading": "After the awakening", "body": "The Valar made war to protect the Elves. [tulkas] overcame Melkor in the depths and the prisoner was taken west. The search of the underground places was incomplete. Servants escaped, and [angband/a western outpost] would become a greater danger."},
+      {"sources": ["II5", "Index"], "heading": "A name still heard", "body": "The Sindarin form Udûn is heard in Gandalf’s challenge on the bridge in Moria. A valley with the same name lies inside Mordor’s northern gate."}
+    ],
+    "links": ["udun", "angband", "tulkas", "balrog"]
+  },
+  {
+    "id": "angband",
+    "name": "Angband",
+    "gateway": "Angband",
+    "aliases": ["The Iron Hell", "Angamando", "Thangorodrim"],
+    "kind": "Fortress of Morgoth",
+    "text": [
+      {"sources": ["S3", "S9", "S14"], "body": "First an outwork guarding against attack from the West, Angband became Morgoth’s seat after the theft of the Silmarils. Under the Iron Mountains were vast pits, prisons and armouries. Above the gates rose the three smoking peaks of Thangorodrim."},
+      {"sources": ["S13", "S18", "S19"], "heading": "At the gates", "body": "Fingon came alone for [maedhros]. Fingolfin came to challenge the master of the fortress. [beren/Beren] and [luthien/Lúthien] went further than either, as far as the throne, and left with one of the three lights from the crown."},
+      {"sources": ["S24"], "body": "The fall of Ancalagon broke the peaks. The host of the West opened the pits and prisoners emerged into the light. The geography of the whole country changed with the ending of the war."}
+    ],
+    "links": ["siege-angband", "fingolfin", "morgoth", "war-wrath"]
+  },
+  {
+    "id": "beleriand",
+    "name": "Beleriand",
+    "gateway": "Beleriand",
+    "kind": "Western lands of the Elder Days",
+    "text": [
+      {"sources": ["S14", "Beleriand"], "body": "Begin with the [region-blue-mountains]. On the Third Age map they stand near the western sea. In the Elder Days the same range formed the eastern boundary of a vast country. The river Sirion divided its western and eastern parts. Gelion gathered the streams from the mountains in the east."},
+      {"sources": ["S14", "S15"], "heading": "Three hidden kingdoms", "body": "In the centre lay the guarded forests of [doriath]. A tributary valley to the west sheltered [nargothrond]. Further north, within a ring of mountains, [gondolin] was hidden even from most of its allies."},
+      {"sources": ["S24", "Map"], "heading": "What to look for now", "body": "The last war against Morgoth brought the sea over most of the country. The edge of [ossiriand] survives in Lindon. The names [himling] and [tol-fuin] on later maps carry memories of uplands once surrounded by fields and forests."}
+    ],
+    "note": "The earlier coastline is described from the map in The Silmarillion. The later relief cannot locate its drowned valleys with survey precision.",
+    "links": ["region-lindon", "war-wrath"]
+  },
+  {
+    "id": "doriath",
+    "name": "Doriath",
+    "gateway": "Doriath",
+    "aliases": ["The Guarded Realm", "Eglador", "Region and Neldoreth"],
+    "kind": "Forest kingdom of Beleriand",
+    "text": [
+      {"sources": ["S4", "S10", "S14"], "body": "The great woods on either side of the Esgalduin formed the heart of the kingdom of [thingol/Thingol] and [melian]. After the first war with the Orcs the queen set a barrier of bewilderment about them. A traveller could be lost within reach of a country that appeared on no ordinary road."},
+      {"sources": ["S19", "S21"], "heading": "Two mortals in the forest", "body": "[beren/Beren] crossed the Girdle under the weight of a destiny even Melian could not turn aside. [turin/Túrin] was admitted as a child and fostered by the king. Their stories enter the same halls for very different reasons."},
+      {"sources": ["S22"], "body": "With Thingol dead and Melian gone, the land lay open. Two attacks broke the kingdom, first from Nogrod and then from the sons of Fëanor."}
+    ],
+    "links": ["menegroth", "luthien", "second-kinslaying"]
+  },
+  {
+    "id": "menegroth",
+    "name": "Menegroth",
+    "gateway": "Menegroth",
+    "aliases": ["The Thousand Caves"],
+    "kind": "Seat of Thingol",
+    "text": [
+      {"sources": ["S10"], "body": "A bridge led over the Esgalduin to doors in a rocky hill. Under it Dwarves and Elves made a second forest in stone. Pillars became trees, stone branches carried carved leaves and the walls held woven histories. [melian] brought the memory of the living woods of Valinor into the design."},
+      {"sources": ["S13", "S19", "S22"], "heading": "An example and a warning", "body": "A visit here gave Finrod a model for his own hidden halls. In this court Thingol named the price for Lúthien’s hand. In these same halls the Silmaril that came of the bargain became the centre of his quarrel with the smiths of Nogrod."}
+    ],
+    "links": ["doriath", "nargothrond", "nauglamir", "belegost"]
+  },
+  {
+    "id": "gondolin",
+    "name": "Gondolin",
+    "gateway": "Gondolin",
+    "aliases": ["Ondolindë", "The Hidden City", "Tumladen"],
+    "kind": "Hidden city of Turgon",
+    "text": [
+      {"sources": ["S15", "UTuor"], "body": "A circle of steep mountains enclosed the green plain of Tumladen. On a hill in the middle [turgon] built a city in memory of Tirion. An old watercourse gave access to a hidden road. In the long account of Tuor’s coming, seven successive gates guard the approach."},
+      {"sources": ["S18", "S20"], "heading": "A secret worth dying for", "body": "Húrin and Huor saw the city as boys and kept their word never to reveal it. They saved its army in battle. The treachery that finally gave it away came from a prince of its own house, [maeglin]."},
+      {"sources": ["S23", "H3"], "heading": "What survived", "body": "[idril/Idril]’s tunnel brought refugees to safety with [earendil/Eärendil]. Two swords of the city, [glamdring] and [orcrist], eventually turned up in a troll hoard east of the Last Bridge. Their path between the two places is unknown."}
+    ],
+    "links": ["tuor", "fall-gondolin", "glorfindel", "troll-clearing"]
+  },
+  {
+    "id": "nargothrond",
+    "name": "Nargothrond",
+    "gateway": "Nargothrond",
+    "aliases": ["Caverns of Narog"],
+    "kind": "Hidden stronghold of Finrod",
+    "text": [
+      {"sources": ["S13", "S15"], "body": "A line of caves above the Narog became a city with the help of Dwarf craftsmen. Inspired by [menegroth], [finrod/Finrod] placed his capital within the rock. The guards kept the surrounding country quiet by making it difficult for enemies to return with news."},
+      {"sources": ["S19", "S21"], "heading": "What a bridge reveals", "body": "Finrod surrendered his crown to help Beren. Under [orodreth] the advice of [turin/Túrin] brought the armies into open warfare. A broad new bridge made their sorties easier. In the end it let Glaurung into the city."},
+      {"sources": ["S21", "S22"], "body": "The dragon lay on its wealth until he went out after Túrin. Mîm later claimed the abandoned halls and the treasure that remained."}
+    ],
+    "links": ["glaurung", "mim", "fall-nargothrond", "finduilas-elf"]
+  },
+  {
+    "id": "brethil",
+    "name": "Brethil",
+    "gateway": "Brethil",
+    "aliases": ["Forest of Brethil"],
+    "kind": "Woodland of the Haladin",
+    "text": [
+      {"sources": ["S14", "S17"], "body": "Between the Teiglin and Sirion, on the western side of Thingol’s guarded country, stood a forest with a road crossing the river nearby. [haleth] secured the right to settle her people here. Their part of the agreement was to hold the crossings against the enemy."},
+      {"sources": ["S21", "UNarn"], "heading": "A last refuge", "body": "[turin/Túrin] came here hoping to lay down the black sword and live under a new name. His last home, his marriage to Níniel and the killing of Glaurung all belong to this small country. The ravine that gave him his victory took his sister’s life."}
+    ],
+    "links": ["nienor", "glaurung", "hareth"]
+  },
+  {
+    "id": "dor-lomin",
+    "name": "Dor-lómin",
+    "gateway": "Dor-lómin",
+    "aliases": ["Land of Hador"],
+    "kind": "Southern Hithlum",
+    "text": [
+      {"sources": ["S14", "S17", "S18"], "body": "Behind the Ered Wethrin in the north-west, [fingolfin] gave his ally Hador a lordship. The household of the lords of Dor-lómin is one of the rare places where the wars of the Elder Days can be followed at the scale of a child, a family meal and a conversation with a carpenter."},
+      {"sources": ["S20", "UNarn"], "heading": "Life under occupation", "body": "After the Battle of Unnumbered Tears, Morgoth confined some of his eastern allies to Hithlum. Morwen stayed in her house while sending Túrin away. When he finally came back he found a country altered beyond recognition and his mother already gone."}
+    ],
+    "links": ["hador", "morwen", "turin", "huor", "tuor"]
+  },
+  {
+    "id": "dorthonion",
+    "name": "Dorthonion",
+    "gateway": "Dorthonion",
+    "aliases": ["Taur-nu-Fuin", "Forest under Night", "Land of Pines"],
+    "kind": "Northern highlands of Beleriand",
+    "text": [
+      {"sources": ["S14", "S18"], "body": "From the northern plain the highlands rose through forests of pine. To the south their cliffs dropped into a land of terror. Angrod and Aegnor held the heights, with the people of Bëor living in Ladros to the east."},
+      {"sources": ["S18", "S19", "Map"], "heading": "An island after the war", "body": "The Battle of Sudden Flame made a land of secret resistance out of a defended frontier. Barahir’s outlaws gathered at Tarn Aeluin. By the Third Age even the surrounding country was gone. The island [tol-fuin] preserves a remnant of the highland."}
+    ],
+    "links": ["barahir", "beren", "emeldir", "bragollach"]
+  },
+  {
+    "id": "ossiriand",
+    "name": "Ossiriand",
+    "gateway": "Ossiriand",
+    "aliases": ["Land of Seven Rivers"],
+    "kind": "Eastern Beleriand",
+    "text": [
+      {"sources": ["S14", "S17"], "body": "Six rivers descended from the Blue Mountains to join Gelion, the seventh. Among the trees lived the Green-elves, skilled in hiding and cautious of strangers. When Men came over the mountains [finrod/Finrod] first heard their voices in this country."},
+      {"sources": ["S19", "S22"], "heading": "The island of the living dead", "body": "[beren/Beren] and [luthien/Lúthien] made their last home on Tol Galen in the southern river Adurant. Their return from death made the country round about a place few dared approach. Their son Dior was born here."},
+      {"sources": ["S14", "S24"], "body": "The name Lindon was used of the country of the singers. After the great drowning it belonged to the lands left beside the new coast."}
+    ],
+    "links": ["region-lindon", "beor"]
+  },
+  {
+    "id": "belegost",
+    "name": "Belegost",
+    "gateway": "Belegost",
+    "aliases": ["Gabilgathol", "Great Fortress"],
+    "kind": "Dwarf city of the Blue Mountains",
+    "text": [
+      {"sources": ["S10", "S20"], "body": "One of the two great Dwarf cities in the mountains east of Beleriand, Belegost was renowned for mail and stonework. Its craftsmen helped Thingol make [menegroth]. The long trade carried both goods and knowledge across the mountains."},
+      {"sources": ["S20"], "heading": "The masks of the Dwarves", "body": "In the Battle of Unnumbered Tears the masked Dwarves held their ground before dragon fire. King Azaghâl wounded Glaurung as he died. His people lifted his body and marched away singing a dirge. No one tried to stop them."}
+    ],
+    "links": ["nirnaeth", "glaurung", "nogrod", "region-blue-mountains"]
+  },
+  {
+    "id": "nogrod",
+    "name": "Nogrod",
+    "gateway": "Nogrod",
+    "aliases": ["Tumunzahar", "Hollowbold"],
+    "kind": "Dwarf city of the Blue Mountains",
+    "text": [
+      {"sources": ["S10", "S19", "UNarn"], "body": "The city of Nogrod was home to the great smith [telchar]. A blade from his forge went into Morgoth’s throne room in Beren’s hand. A helm from the same tradition came to the mortal house of Hador. The work of the eastern smiths travelled a long way."},
+      {"sources": ["S22"], "heading": "The broken friendship", "body": "Craftsmen from Nogrod killed Thingol in a dispute over the remade Nauglamír. An army followed and sacked his halls. The Dwarves of neighbouring [belegost] had tried to dissuade them. The two cities made different choices."}
+    ],
+    "links": ["angrist", "dragon-helm", "nauglamir", "doriath"]
+  },
+  {
+    "id": "isle-balar",
+    "name": "The Isle of Balar",
+    "gateway": "Isle of Balar",
+    "aliases": ["Balar"],
+    "kind": "Island off the coast of Beleriand",
+    "text": [
+      {"sources": ["S5", "S20", "Beleriand"], "body": "A piece of the island that carried the Eldar west was said to have broken away and remained in the great bay. The coast nearby supported a people who made their living on the water and who could still reach an island when the roads inland were lost."},
+      {"sources": ["S20", "S24"], "body": "[cirdan/Círdan] and [gil-galad] took refuge here after the fall of the coastal havens. Ships came from Balar to help the people at the mouths of Sirion when the sons of Fëanor attacked, too late to save the settlement."}
+    ],
+    "links": ["mouths-sirion", "tol-eressea"]
+  },
+  {
+    "id": "mouths-sirion",
+    "name": "The Havens of Sirion",
+    "gateway": "Havens of Sirion",
+    "aliases": ["Mouths of Sirion", "Arvernien"],
+    "kind": "Havens of the refugees",
+    "text": [
+      {"sources": ["S23", "S24"], "body": "At the sea end of Beleriand’s great river, two groups of refugees made one home. [elwing/Elwing] came from Doriath with the Silmaril. [earendil/Eärendil] came from Gondolin with his parents. They grew up, married and had twin sons here."},
+      {"sources": ["S24"], "heading": "The last haven on the mainland", "body": "Ships built with Círdan carried the hope of a passage to the West. While Eärendil was away, the last claim of the sons of Fëanor on the jewel turned into an attack. The children survived, separated from both parents."}
+    ],
+    "links": ["isle-balar", "third-kinslaying", "elrond", "elros"]
+  },
+  {
+    "id": "numenor",
+    "name": "Númenor",
+    "gateway": "Númenor",
+    "aliases": ["Westernesse", "Anadûnê", "Elenna", "Atalantë", "Akallabêth", "Land of Gift", "Númenórë"],
+    "kind": "Island kingdom of the Second Age",
+    "text": [
+      {"sources": ["UNum", "Ak"], "body": "Five long promontories reached out from the central land like the rays of a star. The mountain [meneltarma] rose in the middle. A road ran from the eastern port through the country of the kings towards the high western bay of [andunie]. Further west, beyond the sea, lay the one destination forbidden to its sailors."},
+      {"sources": ["Ak", "UAld"], "heading": "The changing relationship with the coast", "body": "The people of [elros] first returned to Middle-earth as visitors and teachers. Later they needed timber for ships, built permanent havens and began to take tribute. [lond-daer] and [umbar] belong to different moments in that long change."},
+      {"sources": ["Ak"], "heading": "The fear of death", "body": "Generations of long-lived kings became jealous of a life no king could have. The last took [sauron] home as a prisoner, listened to him as an adviser and sailed to seize the land of the Powers. The island went down in the year 3319."},
+      {"sources": ["A1", "UGlad"], "heading": "What the survivors carried", "body": "The kingdoms in exile kept records, the seeing stones, a seedling of the White Tree and heirlooms that had already crossed the sea once in the opposite direction."}
+    ],
+    "links": ["gift-island", "downfall-numenor", "faithful", "kings-men", "elendil", "region-belegaer"]
+  },
+  {
+    "id": "meneltarma",
+    "name": "Meneltarma",
+    "gateway": "Meneltarma",
+    "aliases": ["Pillar of Heaven", "Holy Mountain"],
+    "kind": "Sacred mountain of Númenor",
+    "text": [
+      {"sources": ["UNum"], "body": "From the base of the mountain five long ridges reached towards the five peninsulas of the island. A road wound up to a broad, shallow hollow open to the sky. No temple stood there. Even the birds were silent except for the presence of three great Eagles keeping watch."},
+      {"sources": ["UNum", "Ak"], "heading": "Three times a year", "body": "In spring, at midsummer and in autumn the ruler led the people up the mountain and spoke on their behalf to [eru]. In the last disaster [tar-miriel] tried to reach the holy place. The later belief that the summit still rose above the sea sent mariners searching for a lost island."}
+    ],
+    "links": ["numenor", "eagles"]
+  },
+  {
+    "id": "armenelos",
+    "name": "Armenelos",
+    "gateway": "Armenelos",
+    "aliases": ["City of the Kings", "Armenelos the Golden", "Arminalêth"],
+    "kind": "Capital of Númenor",
+    "text": [
+      {"sources": ["Ak", "UNum"], "body": "Near the central mountain, [elros] built his tower and the rulers of Númenor made their home. A white tree, Nimloth, grew in the court. Its descent linked the city to the Elves across the sea. An Eagle’s nest high on the tower was another sign of friendship with the West."},
+      {"sources": ["Ak"], "heading": "A court transformed", "body": "[isildur] risked death to steal a fruit from Nimloth before the tree was felled. Its wood fed the first fire at the great temple raised under Sauron’s influence. The smoke made a terrible contrast with the open, empty place of worship above the city."}
+    ],
+    "links": ["white-tree", "meneltarma", "ar-pharazon"]
+  },
+  {
+    "id": "andunie",
+    "name": "Andúnië",
+    "gateway": "Andúnië",
+    "aliases": ["Sunset"],
+    "kind": "Western haven of Númenor",
+    "text": [
+      {"sources": ["UNum", "Ak"], "body": "Houses climbed the slopes behind the shore of a bay opening to the sunset. This was a natural meeting place for the islanders and ships from Tol Eressëa. [silmarien], the elder daughter of a king, married a man of Andúnië. Their son became its first lord."},
+      {"sources": ["Ak"], "heading": "The line that survived", "body": "The lords remained close to the sceptre as counsellors and held to the old friendship when the court abandoned it. The last lord was [amandil]. His son [elendil] carried a claim of descent from the earliest kings across the sea."}
+    ],
+    "links": ["faithful", "numenor", "romenna"]
+  },
+  {
+    "id": "romenna",
+    "name": "Rómenna",
+    "gateway": "Rómenna",
+    "aliases": ["Haven of Rómenna"],
+    "kind": "Eastern haven of Númenor",
+    "text": [
+      {"sources": ["UNum", "UAld"], "body": "On the sheltered eastern shore lay the haven best placed for voyages to Middle-earth. From here the long separations of the mariner [aldarion] and [erendis] can be followed in ships departing and returning, often years later than promised."},
+      {"sources": ["Ak"], "heading": "An enforced move", "body": "The king ordered many of the [faithful/Faithful] to live here so that he could keep watch on them. The order brought them together at the very place from which the nine ships could escape eastwards. When the great wave came, the sails were ready."}
+    ],
+    "links": ["andunie", "elendil", "downfall-numenor"]
+  },
+  {
+    "id": "straight-road",
+    "name": "The Straight Road",
+    "gateway": "Straight Road",
+    "aliases": ["Straight Way", "Lost Road", "Straight Path"],
+    "kind": "Passage into the West",
+    "text": [
+      {"sources": ["Ak"], "body": "After the Downfall, sailors who held a westward course on the ordinary seas eventually found themselves coming home from the east. The world had been bent. The old way to the lands beyond the sunset remained for those permitted to follow it."},
+      {"sources": ["Ak", "VI9", "Letters153"], "heading": "The final voyage", "body": "The tradition of the mariners describes a path that leaves the round world. It gives a setting for [frodo/Frodo]’s last voyage from the [grey-havens]. The permission granted to a mortal Ring-bearer offers healing and rest for a time. It does not change the fate of mortals."}
+    ],
+    "note": "The line of a ship on a Third Age map can take a traveller to the harbour. It cannot supply ordinary sea miles from there to Valinor.",
+    "links": ["aman", "tol-eressea", "departure-ringbearers", "sam-last-journey"]
+  },
+  {
+    "id": "arnor",
+    "name": "Arnor",
+    "gateway": "Arnor",
+    "aliases": ["North-kingdom", "Northern Kingdom", "Kingdom of the North"],
+    "kind": "Realm of the Dúnedain",
+    "text": [
+      {"sources": ["A2", "A3", "B2"], "body": "[elendil] made his home beside [lake-evendim]. The streets of his capital, [annuminas], looked out over a lake far from either of the great cities his sons had built on the Anduin. From here the High King ruled the northern kingdom and held authority over both."},
+      {"sources": ["A3", "Map"], "heading": "The extent of the kingdom", "body": "Most of [region-eriador/Eriador] once lay within Arnor. The Lune marked the edge of the Elven lands in the west. To the south and east the line ran along the Greyflood and the Loudwater. The king’s people were concentrated in a much smaller area, particularly round the lake and along the Brandywine."},
+      {"sources": ["A3", "B3"], "heading": "Three rivals", "body": "The death of [earendur/Eärendur] in Third Age 861 left three sons and [divide-arnor/three kingdoms]. The eldest line ruled [region-arthedain/Arthedain] from [fornost]. All three kingdoms wanted the watchtower on [weathertop]. Its stone could look very far down the old roads."},
+      {"sources": ["A3", "A5", "VI5", "BA"], "heading": "What the Rangers kept", "body": "The [sceptre] survived the loss of the cities. In the keeping of [elrond/Elrond] it passed through generations of chieftains until he brought it south to the wedding of his foster son. Under [aragorn/Aragorn], one king again ruled both Gondor and Arnor."}
+    ],
+    "links": ["realms-exile", "angmar-rises", "battle-fornost", "arvedui", "rangers-north", "coronation", "region-gondor"],
+    "facts": [{"label": "Founded", "value": "Second Age 3320, after the [downfall-numenor/Downfall]", "sources": ["A2", "B2"]}, {"label": "Seat of the High King", "value": "[annuminas], by the source of the [river-baranduin/Brandywine]", "sources": ["A3", "Map"]}, {"label": "Last king before the division", "value": "Eärendur, died in Third Age 861", "sources": ["A3", "B3"]}]
+  }
+]

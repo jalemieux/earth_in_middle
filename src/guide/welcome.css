@@ -1,0 +1,172 @@
+.threshold {
+  background: #14231f; position: relative; isolation: isolate; border-bottom: 1px solid var(--gilding);
+}
+.vista, .threshold::before { position: absolute; width: 100%; height: 100%; inset: 0; z-index: -2; object-position: 65% 52% }
+.threshold::before {
+  content: ''; z-index: -1;
+  background: linear-gradient(90deg, #051416eb, #09191aca 20%, #0d171486 37%, transparent 60%),
+    linear-gradient(0deg, #07161880, transparent 22%);
+}
+.welcome-copy {
+  display: flex; align-items: flex-start; flex-direction: column; justify-content: center;
+  min-height: clamp(400px, 32vw, 540px); padding: clamp(32px, 3.3vw, 52px) 0;
+  width: min(46%, 560px); text-shadow: 0 2px 10px #03100ea1;
+}
+.welcome h1 { font-size: clamp(2.2rem, 3vw, 3.25rem); line-height: 1; margin: 18px 0 16px }
+.welcome h1 span { display: block; margin-top: 3px; font-size: clamp(4.3rem, 6.85vw, 7rem); letter-spacing: -.04em; white-space: nowrap }
+.welcome-copy p { max-width: 30em; color: #fff7e6; font-size: clamp(1.02rem, 1.3vw, 1.19rem); line-height: 1.55 }
+.welcome-copy em { color: #ffe1a0; font-style: normal; font-weight: 550 }
+.welcome-copy .actions { margin-top: 25px; text-shadow: none }
+.welcome-overline { display: flex; align-items: center; gap: 5px; margin-block: -8px }
+.welcome-overline .kicker i { width: clamp(36px, 4.2vw, 74px) }
+.welcome .listen { color: var(--ivory); background: #0c1b1ea6; min-height: 44px; padding-inline: 12px; border-radius: 9px; gap: 7px; font-size: .89rem }
+.welcome .open-atlas { background: #0c1d20eb; border-color: #f1cc82bc; color: var(--highlight) }
+.welcome .open-atlas:hover { background: #203d39; border-color: var(--highlight) }
+.welcome .listen:hover, .welcome .listen[aria-pressed=true] { color: var(--highlight); background: #283633; border-color: var(--gold) }
+.beginnings { padding: clamp(24px, 2vw, 35px) 0 42px }
+.paths-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; align-items: center; margin-bottom: 19px }
+.path-links { display: flex; flex-wrap: wrap; gap: 0 20px }
+.path-links:not(:has(.map-link:not([hidden]))) { display: none }
+.map-link { display: inline-flex; color: var(--gold); align-items: center; min-height: 44px; gap: 7px; font-size: .93rem; font-weight: 550 }
+.map-link:hover { color: var(--highlight); text-decoration: underline; text-underline-offset: 4px }
+.paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px) }
+.paths a {
+  overflow: hidden; border: 1px solid #d2b7797d; border-radius: 16px;
+  background: linear-gradient(125deg,#20362f,#132429); box-shadow: 0 5px 14px #06100e50;
+}
+.paths a:hover { border-color: var(--highlight); background: #203733 }
+.glimpse { display: flex; position: relative; height: clamp(139px, 11.5vw, 193px); border-bottom: 1px solid var(--line) }
+.glimpse img { min-width: 0; width: 100%; height: 100%; object-position: 50% 43% }
+.paths a:first-child img { object-position: 94% 46% }
+.glimpse:has(.crossed) img { width: 50%; object-position: 50% 29% }
+.crossed {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  display: grid; place-items: center; border-radius: 50%; width: 48px; height: 48px;
+  font: 600 1.23rem/1 Cinzel, serif; color: var(--highlight); background: #0e2021;
+  border: 1px solid var(--gold); box-shadow: 0 0 16px #050d1070;
+}
+.path-copy { padding: 16px clamp(15px, 1.4vw, 22px) 21px }
+.path-copy h3 { display: flex; align-items: center; justify-content: space-between; gap: 5px; font-size: clamp(1.67rem,2vw,2.04rem); margin-bottom: 7px }
+.path-copy h3 svg { color: var(--gold) }
+.path-copy p { line-height: 1.5; font-size: .99rem }
+@media (max-width: 1050px) {
+  .welcome-copy { width: 52% }
+  .welcome-copy .actions { gap: 12px }
+  .welcome-copy .actions > * { font-size: .92rem; padding-inline: 15px }
+  .path-copy p { font-size: .95rem }
+  .threshold::before { background: linear-gradient(90deg, #041719ed, #0a1a1bc2 35%, transparent 68%) }
+}
+@media (max-width: 900px) {
+  .welcome-copy { padding: 32px 0; min-height: 385px }
+  .welcome-copy h1 span { font-size: 7.6vw }
+  .welcome-copy .actions { gap: 10px }
+  .welcome-copy .actions > * { font-size: .87rem; padding-inline: 12px; gap: 8px }
+  .welcome-copy p { font-size: 1rem }
+  .welcome-copy .kicker { font-size: .66rem }
+  .glimpse { height: 148px }
+  .path-copy h3 { font-size: 1.52rem }
+  .path-copy { padding: 16px 13px }
+  .path-copy h3 svg { width: 16px }
+  .paths a:first-child img { object-position: 79% 50% }
+  .crossed { width: 37px; height: 37px; font-size: 1rem }
+}
+@media (max-width: 740px) {
+  .welcome-copy { width: 56% }
+  .welcome-copy h1 span { font-size: 8.4vw }
+  .welcome-copy .actions > * { font-size: .82rem; padding-inline: 12px; gap: 5px }
+  .paths { grid-template-columns: 1fr }
+  .paths a { display: grid; grid-template-columns: 34% 1fr; align-items: center; border-radius: 13px }
+  .glimpse { height: 100%; min-height: 140px; border-bottom: none }
+  .glimpse img { position: absolute; inset: 0 }
+  .glimpse:has(.crossed) img { position: absolute; width: 100%; height: 50%; object-position: 50% 33% }
+  .glimpse img + img { top: 50% }
+  .path-copy { padding: 14px 17px }
+  .path-copy h3 { font-size: 1.7rem }
+  .path-copy p { font-size: .94rem }
+}
+@media (max-width: 620px) {
+  .threshold { background: #0e1e21 }
+  .vista { height: 275px; object-position: 77% 50% }
+  .threshold::before { background: linear-gradient(0deg, #0e1e21, #0e1e21 50%, transparent 78%); height: 560px; max-height: 100% }
+  .welcome-copy { width: 100%; padding: 189px 0 26px }
+  .welcome-copy h1 { font-size: 2rem; margin: 9px 0 12px }
+  .welcome-copy h1 span { font-size: clamp(3.15rem, 13vw, 4.35rem) }
+  .welcome-copy p { font-size: .96rem; line-height: 1.5 }
+  .welcome-copy .actions { margin-top: 18px }
+  .welcome-copy .actions > * { font-size: .88rem; padding-inline: 13px; gap: 7px }
+  .beginnings { padding-top: 20px }
+  .beginnings h2 { font-size: 1.9rem }
+  .paths-heading { margin-bottom: 14px }
+  .welcome-overline .kicker i { display: none }
+  .welcome-overline { justify-content: space-between; width: 100% }
+  .welcome-overline .listen { font-size: .81rem; padding-inline: 9px }
+  .welcome .welcome-copy h1 { margin-top: 17px }
+  .path-copy h3 { font-size: 1.45rem }
+  .path-copy { padding: 14px 12px }
+  .path-copy p { font-size: .9rem }
+  .paths a:first-child img { object-position: 75% 50% }
+  .paths a:last-child img { object-position: 45% 50% }
+  .crossed { width: 32px; height: 32px; font-size: .86rem }
+}
+@media (max-width: 370px) {
+  .welcome-copy .actions { gap: 7px }
+  .welcome-copy .actions > * { font-size: .77rem; padding-inline: 9px }
+  .path-copy h3 svg { display: none }
+}
+
+.welcome-inner { display: flex; align-items: flex-end; justify-content: space-between }
+.join-code {
+  display: flex; flex-direction: column; gap: 11px; align-items: center; margin-bottom: 27px;
+  padding: 13px 13px 14px; border-radius: 16px; background: #071b1bf2; border: 1px solid #f4da9aa6;
+  color: #ffdfa1; box-shadow: 0 4px 24px #020d0f60; font-size: 1rem; font-weight: 650; line-height: 1.25;
+}
+.join-code small { display: block; font-size: .8rem; font-weight: 480; color: var(--soft); margin-top: 4px }
+.join-code:hover { border-color: var(--highlight); background: var(--jade) }
+.join-code img, #join img { border-radius: 7px; image-rendering: pixelated; background: white; object-fit: contain }
+#join {
+  text-align: center; background: var(--jade); color: var(--ivory); border-radius: 22px; border: 1px solid var(--gold);
+  padding: 34px 28px 26px; width: min(460px, 94vw); max-height: 93dvh;
+}
+#join::backdrop { background: #021014d9 }
+#join form { position: absolute; top: 12px; right: 12px }
+#join h2 { font-size: 2rem; margin-bottom: 10px }
+#join img { width: min(100%, 351px, 55vh); height: auto; margin: 18px auto }
+#join a { display: inline-block; color: var(--gold); text-decoration: underline; text-underline-offset: 4px }
+@media (max-width: 1100px) {
+  .join-code { padding: 10px; gap: 8px; font-size: .92rem; margin-bottom: 22px }
+  .join-code img { width: 117px; height: 117px }
+  .join-code small { font-size: .76rem }
+}
+@media (max-width: 620px) {
+  .welcome-inner { display: block }
+  .join-code { width: 100%; padding: 10px 18px; gap: 18px; margin-bottom: 18px; text-align: left; flex-direction: row; font-size: 1.05rem }
+  .join-code img { width: 117px; height: 117px }
+  .join-code small { font-size: .85rem }
+  .welcome-inner:has(.join-code) .welcome-copy { padding-bottom: 18px }
+  #join { padding-inline: 18px }
+  #join h2 { font-size: 1.75rem }
+}
+@media (max-width: 370px) {
+  .join-code { gap: 12px; font-size: .93rem; padding-inline: 10px }
+  .join-code small { font-size: .76rem }
+}
+
+@media (min-width: 621px) and (max-width: 810px), (max-width: 420px) {
+  .welcome-copy .explore-verb { display: none }
+  .welcome-overline .kicker i { display: none }
+  .welcome-copy .actions > * { padding-inline: 11px; gap: 7px; font-size: .85rem }
+  .welcome-overline { gap: 12px }
+}
+@media (max-width: 530px) {
+  .paths-heading:has(.map-link:not([hidden])) { margin-bottom: 9px }
+  .path-links { column-gap: 14px }
+  .map-link { font-size: .88rem }
+  .map-link svg:last-child { display: none }
+}
+@media (max-width: 370px) {
+  .welcome-overline { gap: 2px }
+  .welcome-overline .kicker { font-size: .6rem; letter-spacing: .12em; gap: 6px }
+  .welcome-overline .listen { padding-inline: 6px; font-size: .79rem }
+  .welcome-copy .actions > * { padding-inline: 8px; font-size: .81rem }
+  .welcome-copy .gold > svg { display: none }
+}

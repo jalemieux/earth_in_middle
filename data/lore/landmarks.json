@@ -1,0 +1,573 @@
+[
+  {
+    "id": "hall-of-fire",
+    "name": "The Hall of Fire",
+    "gateway": "Hall of Fire",
+    "aliases": ["Fire Hall"],
+    "kind": "Hall in the House of Elrond",
+    "text": [
+      {"sources": ["II1"], "body": "A fire burns here throughout the year. In the daytime anyone who wants quiet for thought can find it in this hall. On a feast night the seats fill and, as the firelight takes over, a room in [rivendell] becomes a place where very distant events can seem present again."},
+      {"sources": ["II1"], "heading": "An unexpected poet", "body": "[frodo/Frodo] recognises an old hobbit by the hearth. [bilbo/Bilbo] has a poem to finish, a project that seems to make [aragorn/Aragorn] unusually cautious. The subject is [earendil/Eärendil], father of the master of the house. Strider’s contribution is a green stone."},
+      {"sources": ["II1", "IV10"], "heading": "A memory that travels", "body": "As Frodo listens, the words and music carry him into a waking dream. Much later, in darkness on the borders of Mordor, [sam/Sam] reaches for an invocation of Elbereth that he heard in this hall."}
+    ],
+    "setting": "rivendell",
+    "interior": true,
+    "links": ["elrond", "lindir", "varda", "elfstone"]
+  },
+  {
+    "id": "twenty-first-hall",
+    "name": "The Twenty-first Hall",
+    "gateway": "Twenty-first Hall",
+    "aliases": ["Twenty First Hall", "Hall of the Twenty-first"],
+    "kind": "Hall of Khazad-dûm",
+    "text": [
+      {"sources": ["II4"], "body": "High pillars run away into darkness. The edge of Gandalf’s light is a poor guide to the size of the room. The Company spends its last night in [moria] here. By morning the travellers will know what became of the Dwarves who tried to reclaim the city."},
+      {"sources": ["II5"], "heading": "An address in a lost city", "body": "The record of [balin/Balin]’s people identifies the Twenty-first Hall in the North End on the Seventh Level. The colonists had good air and a clear shaft. Their words give a working address to what otherwise seems a trackless world under stone."},
+      {"sources": ["II4", "II5"], "heading": "A morning of discoveries", "body": "Light from above makes the shape of the roof and the ranks of pillars visible. Exploring a passage off the hall brings the Company to the [chamber-of-mazarbul], where the record and the tomb explain the silence."}
+    ],
+    "setting": "moria",
+    "interior": true,
+    "links": ["balin-colony", "mazarbul-book", "ori", "gimli"]
+  },
+  {
+    "id": "sammath-naur",
+    "name": "Sammath Naur",
+    "gateway": "Sammath Naur",
+    "aliases": ["Chambers of Fire", "Cracks of Doom", "Crack of Doom"],
+    "kind": "Chambers in Mount Doom",
+    "text": [
+      {"sources": ["II2", "VI3"], "body": "There is a door in the mountainside. The road from [barad-dur] climbs to it in a last series of turns cut into the cone. A traveller entering the tunnel can walk straight towards the chasm whose light, heat and noise fill the chambers."},
+      {"sources": ["Rings", "II2"], "heading": "A workshop and a hiding place", "body": "Here [sauron] made the [one-ring/One Ring] in secret. The place is the only forge the Council knows where anyone might undo his work. Long before Frodo, [isildur] stood close enough to the fire to be urged to throw the prize away."},
+      {"sources": ["VI3", "BW", "Letters246"], "heading": "Three at the fire", "body": "On 25 March 3019 [sam/Sam] follows [frodo/Frodo] into the darkness. The Ring-bearer makes a claim of his own. In the struggle that follows, [gollum] recovers the Ring and steps over the edge. The road outside begins to break apart almost at once."}
+    ],
+    "setting": "mount-doom",
+    "interior": true,
+    "links": ["orodruin-road", "ring-destroyed", "last-climb"]
+  },
+  {
+    "id": "bridge-khazad-dum",
+    "name": "The Bridge of Khazad-dûm",
+    "gateway": "Bridge of Khazad-dûm",
+    "aliases": ["Durin’s Bridge", "Bridge of Moria"],
+    "kind": "Last defence of the East-gate",
+    "text": [
+      {"sources": ["II5"], "body": "One strip of unguarded stone, about fifty feet across the gulf, takes a traveller from the Second Hall towards the [east-gate]. Anyone coming in by that gate would have to cross the bridge in single file before they could reach the great hall."},
+      {"sources": ["II5"], "heading": "The wrong direction", "body": "The Company is trying to get out. The defence works just as well in reverse once [gandalf] lets the others pass. The Balrog’s first weapon breaks. When the Wizard brings his staff down on the stone, part of the bridge goes with it."},
+      {"sources": ["III5"], "heading": "Below the gap", "body": "The abyss has a bottom. Gandalf’s later account continues far beyond the point at which his companions lose sight of him, down to deep water and passages beneath the oldest workings."}
+    ],
+    "setting": "moria",
+    "links": ["bridge-of-khazad-dum", "balrog", "endless-stair"]
+  },
+  {
+    "id": "endless-stair",
+    "name": "The Endless Stair",
+    "gateway": "Endless Stair",
+    "aliases": ["Durin’s Stair"],
+    "kind": "Stair of Khazad-dûm",
+    "text": [
+      {"sources": ["III5"], "body": "[gimli] knows of a stair climbing all the way through the Mountain. He also knows how easily the loss of a city can turn a real piece of work into a doubtful story. The one traveller present who has used the stair is [gandalf]."},
+      {"sources": ["III5", "BW"], "heading": "From root to summit", "body": "Chasing the [balrog/Balrog] out of the [nameless-things/deep], the Wizard climbed a winding way from the lowest places to Durin’s Tower. They came out above the clouds on [celebdil]. In the ruin of the peak the tower fell and the stair was blocked."}
+    ],
+    "setting": "celebdil",
+    "links": ["moria", "battle-peak", "bridge-khazad-dum"]
+  },
+  {
+    "id": "bagshot-row",
+    "name": "Bagshot Row",
+    "gateway": "Bagshot Row",
+    "aliases": ["Number Three", "No. 3 Bagshot Row"],
+    "kind": "Homes below the Hill",
+    "text": [
+      {"sources": ["I1", "I2"], "body": "Below [bag-end] a row of smaller holes has its own gardens, neighbours and very good sources of information about the family up the Hill. Number Three is the home of [gaffer] and his son [sam/Sam]. Plants and family history are both part of the Gaffer’s business."},
+      {"sources": ["I3"], "heading": "A visitor after dark", "body": "Just as Frodo is leaving, he overhears a stranger asking impatient questions down by the gate. The Gaffer’s answer sends the visitor towards Buckland. It gives the walking party a little time and leaves a Black Rider with an address to try."},
+      {"sources": ["VI8", "VI9"], "heading": "New Row", "body": "The original homes are dug up during the occupation. Replacing them becomes one of the first jobs after the fighting. New Row acquires a second name, Sharkey’s End, which gives the destruction a place in the village’s everyday speech."}
+    ],
+    "setting": "hobbiton",
+    "links": ["ivy-bush", "crickhollow", "saruman"]
+  },
+  {
+    "id": "party-field",
+    "name": "The Party Field",
+    "gateway": "Party Field",
+    "aliases": ["Party Tree", "The Party Tree", "Birthday Field"],
+    "kind": "Field below Bag End",
+    "text": [
+      {"sources": ["I1"], "body": "Guests coming through the new white gate find a field covered in tents. In the biggest pavilion the old tree still stands, its branches carrying lamps above the tables. Only the closest gathering of relatives and friends will hear Bilbo’s speech at dinner."},
+      {"sources": ["VI8"], "heading": "What the victors find", "body": "After the [battle-bywater/Battle of Bywater] the hobbits see the stump and the fallen trunk. [sam/Sam] has seen something like this already, far away, in the water of a silver basin."},
+      {"sources": ["II8", "VI9"], "heading": "The one seed", "body": "There is a nut among the dust in [garden-box/Galadriel’s little box]. Sam puts it here. The next spring a [mallorn/mallorn] grows on the site of the Party Tree, bringing a piece of the Golden Wood to the heart of the Shire."}
+    ],
+    "setting": "hobbiton",
+    "links": ["farewell-party", "mirror-of-galadriel", "bag-end"]
+  },
+  {
+    "id": "ivy-bush",
+    "name": "The Ivy Bush",
+    "gateway": "The Ivy Bush",
+    "aliases": ["Ivy Bush Inn"],
+    "kind": "Inn on the Bywater road",
+    "text": [
+      {"sources": ["I1"], "body": "The audience for the history of the Baggins family gathers here before the great party. Most of the people at the inn know something about the subject. [gaffer], gardener at Bag End, can speak from a lifetime of close observation."},
+      {"sources": ["I1"], "heading": "Who has the best information?", "body": "[daddy-twofoot] finds the Bucklanders strange. [sandyman] has a theory about the death of Frodo’s parents. Hamfast tries to separate what he knows from what he has heard, and the miller makes it difficult. Much of the reader’s first knowledge of [frodo/Frodo] comes from this quarrel."}
+    ],
+    "setting": "hobbiton",
+    "links": ["bagshot-row", "green-dragon", "drogo", "primula"]
+  },
+  {
+    "id": "old-mill",
+    "name": "The Old Mill",
+    "gateway": "Old Mill",
+    "aliases": ["Sandyman’s Mill", "Hobbiton Mill", "The Mill"],
+    "kind": "Mill on the Water",
+    "text": [
+      {"sources": ["H2", "I2", "Shire"], "body": "A mill wheel beside the bridge is one of the familiar landmarks on the way out of Hobbiton. A late [bilbo/Bilbo] runs past it on his way to the Green Dragon. Years afterwards, the miller’s son and the gardener’s son argue over what might lie beyond the Shire."},
+      {"sources": ["II7", "VI8"], "heading": "A glimpse of the new mill", "body": "Sam sees smoke and destruction before he understands what he is looking at. When he comes home, a much larger building stands beside the [river-the-water/Water]. It has plenty of machinery, very little grain to grind and an alarming effect on the stream."},
+      {"sources": ["VI8", "VI9"], "heading": "Who works for whom", "body": "[ted-sandyman] once stood to inherit the family business. By the time of the battle he is doing the dirty work in a mill owned by others. The new building is among the first things the returning hobbits want pulled down."}
+    ],
+    "setting": "hobbiton",
+    "links": ["mirror-of-galadriel", "lotho", "bywater"]
+  },
+  {
+    "id": "golden-perch",
+    "name": "The Golden Perch",
+    "gateway": "The Golden Perch",
+    "aliases": ["Golden Perch Inn"],
+    "kind": "Inn of the Eastfarthing",
+    "text": [
+      {"sources": ["I4"], "body": "On the morning after the meeting with the Elves, [pippin/Pippin] can think of an excellent reason for keeping to the road. At Stock there is a house with a reputation for the best beer in the Eastfarthing."},
+      {"sources": ["I4"], "heading": "The cost of a shortcut", "body": "Frodo’s route through the fields rules out the inn. Instead of an easy walk to a good drink the friends get wet feet, thorns and the prospect of meeting three farm dogs. The hospitality of [farmer-maggot] more than compensates for the lost stop."}
+    ],
+    "setting": "stock",
+    "links": ["marish", "bamfurlong", "woody-end"]
+  },
+  {
+    "id": "great-smials",
+    "name": "The Great Smials",
+    "gateway": "Great Smials",
+    "aliases": ["Great Smials of the Tooks"],
+    "kind": "Seat of the Thains",
+    "text": [
+      {"sources": ["Pro", "B3", "C"], "body": "Isengrim II began the tunnels at [tuckborough] in Third Age 2683. As the Took family spread through the hills around them, the Smials became the household of the Thain, a place from which an ancient authority could still be exercised."},
+      {"sources": ["VI8"], "heading": "Gathering the Tooks", "body": "The Chief’s men have a particularly difficult time in Tookland. [paladin/Paladin Took] refuses to admit their authority. When his son reaches home from Gondor there are armed hobbits ready to ride with him."},
+      {"sources": ["Pro"], "heading": "A copy with a long journey behind it", "body": "The library kept books about the kingdoms of Men. A copy of the Thain’s Book made by Findegil, a scribe of Gondor, preserved the translations from Elvish that Bilbo had worked on at Rivendell."}
+    ],
+    "setting": "tuckborough",
+    "links": ["pippin", "red-book", "gerontius"]
+  },
+  {
+    "id": "three-farthing-stone",
+    "name": "The Three-Farthing Stone",
+    "gateway": "Three-Farthing Stone",
+    "aliases": ["Three Farthing Stone"],
+    "kind": "Boundary marker",
+    "text": [
+      {"sources": ["Shire", "Pro"], "body": "Three of the four divisions of the Shire come together by the East Road. They are the Westfarthing, Southfarthing and Eastfarthing. A traveller looking for the fourth would have to go north."},
+      {"sources": ["VI9"], "heading": "A gardener’s geography", "body": "[sam/Sam] has covered much of the Shire, putting a little of the earth from Lórien beside newly planted trees. He saves the last dust for a place near the centre. At the Stone he lets the wind take it where he cannot go himself."}
+    ],
+    "setting": "region-the-shire",
+    "links": ["party-field", "road-great-east-road", "galadriel"]
+  },
+  {
+    "id": "brandy-hall",
+    "name": "Brandy Hall",
+    "gateway": "Brandy Hall",
+    "aliases": ["Buck Hill", "Great Hall of Buckland"],
+    "kind": "Seat of the Master of Buckland",
+    "text": [
+      {"sources": ["I5"], "body": "What began as the hole of a single family grew into a hill full of rooms. From the river at night the windows look like a succession of lights in different tiers. The village of [bucklebury] gathered around the home of the Master."},
+      {"sources": ["I1", "C"], "heading": "A house full of relations", "body": "[primula] was a daughter of the Master, Gorbadoc. After her death the young Frodo lived here among a great many cousins. The move to a comfortable home with just one older relative seems to the Gaffer an excellent escape from overcrowding."},
+      {"sources": ["I5", "I6"], "heading": "A useful destination", "body": "News of strangers crossing the ferry can spread quickly. On the night the four hobbits reach Buckland it is important that anyone asking about Frodo should hear about his new house at [crickhollow]."}
+    ],
+    "setting": "bucklebury",
+    "links": ["buckland", "merry", "gorbadoc"]
+  },
+  {
+    "id": "buckland",
+    "name": "Buckland",
+    "gateway": "Buckland",
+    "aliases": ["The Eastmarch", "Buckland of the Shire"],
+    "kind": "Country of the Brandybucks",
+    "text": [
+      {"sources": ["Pro", "I5"], "body": "The home of the Brandybucks is a long strip of country beyond the eastern river boundary of the old Shire. Gorhendad Oldbuck led his household across the water, began [brandy-hall] and took a new family name. In time people across the river in the Marish also looked to the Master."},
+      {"sources": ["I5", "I6"], "heading": "An island on dry land", "body": "A river on one side and a great hedge on the other make life here different. Bucklanders use boats and many can swim. They also have a disturbing habit, by the standards of Hobbiton, of locking their doors at night."},
+      {"sources": ["I11", "VI8"], "heading": "The horn-call", "body": "The call that raises Buckland against the attack on Crickhollow belongs to a tradition of standing watch together. Merry puts the strength of another horn to similar use in the Shire when the travellers come back."}
+    ],
+    "setting": "bucklebury",
+    "links": ["high-hay", "bucklebury-ferry", "haysend", "road-buckland-road", "horn-of-mark"]
+  },
+  {
+    "id": "high-hay",
+    "name": "The High Hay",
+    "gateway": "High Hay",
+    "aliases": ["The Hedge", "Great Hedge", "Hay Gate"],
+    "kind": "Eastern boundary of Buckland",
+    "text": [
+      {"sources": ["I5", "I6"], "body": "The trees on the far side of this hedge sometimes seem interested in crossing it. The Bucklanders maintain a living barrier running from near the Bridge to [haysend]. There is an old quarrel over a time when roots and branches reached right up against it."},
+      {"sources": ["I6"], "heading": "A way through", "body": "A cutting and a tunnel take the four hobbits beneath the hedge. The touch of Merry’s key in the gate makes the difference between being at home and being alone in the [old-forest]. They can see the strip of land their neighbours once cleared with fire."}
+    ],
+    "setting": "bucklebury",
+    "links": ["buckland", "crickhollow", "old-man-willow"]
+  },
+  {
+    "id": "marish",
+    "name": "The Marish",
+    "gateway": "The Marish",
+    "aliases": ["Marish", "The Marsh"],
+    "kind": "Low farms beside the Brandywine",
+    "text": [
+      {"sources": ["Pro", "I4", "Shire"], "body": "Between the low country near Stock and the river lie some of the most carefully managed fields of the Eastfarthing. There are drains, gates, lanes and hedges. Good farming makes for a particularly bad shortcut."},
+      {"sources": ["Pro", "I4"], "heading": "A different kind of home", "body": "The wet ground encourages building above it. There are farmhouses and barns here, and a strong inheritance from the Stoors. Frodo’s early life in [buckland] brought him close enough to the mushroom beds of Farmer Maggot to form a lasting impression of his dogs."}
+    ],
+    "setting": "bamfurlong",
+    "links": ["farmer-maggot", "bucklebury-ferry", "golden-perch"]
+  },
+  {
+    "id": "shire-westmarch",
+    "name": "The Westmarch",
+    "gateway": "Westmarch",
+    "aliases": ["Undertowers", "West March"],
+    "kind": "Western extension of the Shire",
+    "text": [
+      {"sources": ["BA"], "body": "The King’s gift in Shire year 1452 moved the western limit of the Shire out to the Tower Hills. The country between the old boundary at the Far Downs and the new one needed a Warden. [fastred] received the office a few years later."},
+      {"sources": ["Pro", "BA"], "heading": "At the end of Sam’s road", "body": "Fastred and [elanor/Elanor] made their home at Undertowers. As the keeper of the [red-book/Red Book] and the last of her family to see her father, Elanor became the source of the story of Sam’s final departure. Her descendants kept the family’s papers here."}
+    ],
+    "setting": "tower-hills",
+    "links": ["elfstan", "region-the-shire", "grey-havens"]
+  },
+  {
+    "id": "bree-land",
+    "name": "Bree-land",
+    "gateway": "Bree-land",
+    "aliases": ["Breeland", "Bree-hill", "Chetwood"],
+    "kind": "Four villages at the crossroads",
+    "text": [
+      {"sources": ["I9", "Pro"], "body": "Big Folk and Little Folk live in four villages within a few miles of one another. [bree] stands on the western side of the hill. [staddle] occupies the gentler slopes across it. The valley shelters [combe] and farther into the trees lies [archet]."},
+      {"sources": ["I9"], "heading": "A place where names cross", "body": "The two peoples know one another’s business well enough to share village gossip and sometimes surnames. Hobbits visiting from the Shire are surprised by the local families. The feeling is mutual."},
+      {"sources": ["I11", "VI7"], "heading": "Leaving the roads", "body": "The woods beyond the villages give Strider a way to take the travellers out of sight. On their return a much quieter common room reveals what the protection of the Rangers used to mean."}
+    ],
+    "setting": "bree",
+    "links": ["prancing-pony", "barliman", "road-greenway", "road-great-east-road"]
+  },
+  {
+    "id": "hornburg",
+    "name": "The Hornburg",
+    "gateway": "The Hornburg",
+    "aliases": ["Hornrock", "Fortress of Aglarond"],
+    "kind": "Stronghold of the Westfold",
+    "text": [
+      {"sources": ["III7", "UIsen"], "body": "The ravine and the fortress at its mouth have different names. The Hornburg stands on a spur of rock thrust out from the northern cliff. Below its gate a causeway runs down to the valley floor. The [deeping-wall/Deeping Wall] stretches away across the gap to the other cliff."},
+      {"sources": ["AR", "III7"], "heading": "An old defence reused", "body": "The men of Gondor built a fortification here long before the Mark was their neighbour. In the Long Winter it sheltered the remnant of [helm/Helm]’s people. A single horn in the tower could fill the whole gorge with an answering noise."},
+      {"sources": ["III7"], "heading": "A door beside the gate", "body": "A small postern gives [aragorn/Aragorn] and [eomer] a way to fall on the attackers from the side. At dawn it is the great gate that opens. Théoden leads the riders down the causeway as the king’s horn sounds again."}
+    ],
+    "setting": "helms-deep",
+    "links": ["battle-hornburg", "glittering-caves", "erkenbrand"]
+  },
+  {
+    "id": "deeping-wall",
+    "name": "The Deeping Wall",
+    "gateway": "Deeping Wall",
+    "aliases": ["Deeping-wall", "Culvert of the Deeping-stream"],
+    "kind": "Wall across the ravine",
+    "text": [
+      {"sources": ["III7"], "body": "About twenty feet of sheer stone rise above the foot of the wall. On top, four men can walk abreast behind a parapet. Below it, a small opening for the stream is large enough to admit more than water."},
+      {"sources": ["III7"], "heading": "Two attempts", "body": "The first Orcs through the culvert are discovered and driven back. The defenders pile stones into the opening. What comes next breaks the masonry itself and cuts the defence in two. Some of the men are forced back towards the caves, others towards the fortress."},
+      {"sources": ["III7", "III8"], "heading": "Counting in the dark", "body": "The breach parts [legolas] from [gimli]. Only after the battle does the Elf learn where his friend has been, how the contest between them has ended and what more important discovery the Dwarf has made behind the wall."}
+    ],
+    "setting": "helms-deep",
+    "links": ["hornburg", "glittering-caves", "battle-hornburg"]
+  },
+  {
+    "id": "glittering-caves",
+    "name": "The Glittering Caves",
+    "gateway": "Glittering Caves",
+    "aliases": ["Aglarond", "Caves of Helm’s Deep"],
+    "kind": "Caverns of the White Mountains",
+    "text": [
+      {"sources": ["III7", "III8"], "body": "During the attack on the Hornburg the caves provide shelter for the people of the Westfold. In the intervals of fighting [gimli] has a chance to look at the place to which he has been driven. He sees chambers reflected in clear pools, curtains of stone and veins of colour in the rock."},
+      {"sources": ["III8"], "heading": "A bargain on the road", "body": "[legolas] worries about what a colony of Dwarves might do to such a place. Gimli wants to open up the caverns with the care a gardener gives to trees. The friends agree to visit together if the Dwarf will in turn walk through Fangorn."},
+      {"sources": ["VI6", "AD"], "heading": "Lord of the caves", "body": "The Elf keeps his promise and comes out silent. In the years after the war Gimli brings people south from Erebor. The new lordship supplies workmen whose craft reaches as far as the gates of [minas-tirith]."}
+    ],
+    "setting": "helms-deep",
+    "links": ["deeping-wall", "hornburg", "region-fangorn", "great-gate-minas-tirith"]
+  },
+  {
+    "id": "dimholt",
+    "name": "The Dimholt",
+    "gateway": "Dimholt",
+    "aliases": ["Dark Door", "Haunted Mountain", "Dwimorberg"],
+    "kind": "Wood above Dunharrow",
+    "text": [
+      {"sources": ["V2", "V3"], "body": "Beyond the last standing stones on the Firienfeld, the road disappears into a dark grove beneath the Haunted Mountain. At the far side of the wood lies a great single stone and the entrance to a passage under the mountains."},
+      {"sources": ["V2"], "heading": "The horses at the door", "body": "Fear can undo the expedition before it begins. The horses of the Rangers follow their masters. [arod], who carries [legolas] and [gimli], refuses the passage until the Elf speaks to him in his own tongue. The Dwarf later finds it hard to explain how he himself followed."},
+      {"sources": ["AR", "V2"], "heading": "A promise kept too well", "body": "Long before the Grey Company, [baldor] had taken the same road to fulfil a boast. The remains of an armed man beside a closed door deep inside the mountain recall the story of the lost heir."}
+    ],
+    "setting": "dunharrow",
+    "links": ["paths-of-the-dead", "king-dead", "grey-company-party", "arod"]
+  },
+  {
+    "id": "orthanc",
+    "name": "Orthanc",
+    "gateway": "Orthanc",
+    "aliases": ["Tower of Isengard", "The Cunning Mind"],
+    "kind": "Tower in the ring of Isengard",
+    "text": [
+      {"sources": ["III8", "III10"], "body": "At the centre of the circle stands a tower formed from four great piers of black stone. High above the plain their tips divide into horns. A balcony over the door puts anyone who wants to speak to the master of the tower in a particularly awkward position."},
+      {"sources": ["B3", "II2"], "heading": "A key from Gondor", "body": "The Steward Beren gave [saruman] the keys of Orthanc in 2759 of the Third Age. A servant of Gondor in name, the Wizard eventually claimed the stronghold as his own. The flat roof made an excellent prison for a visitor without wings."},
+      {"sources": ["III9", "III10", "III11"], "heading": "What the water could not reach", "body": "The Ents stripped the circle and flooded the pits. The tower held. Saruman’s voice was still dangerous, and a heavy object thrown from an upper window proved to be one of the lost seeing stones of the South-kingdom."},
+      {"sources": ["VI6", "UPal"], "heading": "After the victory", "body": "The keys finally came back to the king. A later account of the search inside the tower explains how Saruman’s interest in the Gladden Fields came to light."}
+    ],
+    "setting": "isengard",
+    "links": ["orthanc-stone", "gandalf-imprisoned", "treebeard", "elendilmir", "nan-curunir"]
+  },
+  {
+    "id": "nan-curunir",
+    "name": "Nan Curunír",
+    "gateway": "Nan Curunír",
+    "aliases": ["Wizard’s Vale", "The Wizard’s Vale"],
+    "kind": "Valley at the head of the Isen",
+    "text": [
+      {"sources": ["III8", "II2"], "body": "The valley under the last southern roots of the Misty Mountains takes its later name from Curunír, the Elvish name of [saruman]. The [river-isen/Isen] comes out of the mountains here and runs beside the fortified circle at the valley head."},
+      {"sources": ["III8", "III9"], "heading": "A river made into a weapon", "body": "Travellers coming north find the riverbed strangely empty. Only when the water returns in the night do they begin to understand what has happened upstream. The Ents had diverted the river and turned it loose inside the ring."},
+      {"sources": ["VI6"], "heading": "The road home", "body": "At the end of summer the returning companions find a lake, a garden and a single high tower where there had been furnaces, roads and pits. Treebeard has taken responsibility for the valley."}
+    ],
+    "setting": "isengard",
+    "links": ["methedras", "orthanc", "fall-isengard"]
+  },
+  {
+    "id": "rammas-echor",
+    "name": "Rammas Echor",
+    "gateway": "Rammas Echor",
+    "aliases": ["The Rammas", "Outer Wall", "Wall of the Pelennor", "Causeway Forts"],
+    "kind": "Outer defences of Minas Tirith",
+    "text": [
+      {"sources": ["V1", "South"], "body": "A traveller from Rohan meets a wall long before reaching the first of the seven circles of [minas-tirith]. The Rammas runs for ten leagues or more, enclosing farms, orchards, pasture and the road to the landings. At its easternmost point the Causeway Forts guard the approach from [osgiliath]."},
+      {"sources": ["V1", "V4"], "heading": "The repair crew", "body": "Gandalf and Pippin meet [ingold] at the northern gate with men repairing the stonework. The effort seems very late. South of them the men coming back from the river will need every yard of protection the masons can give them."},
+      {"sources": ["V5", "V6"], "heading": "A breach used twice", "body": "What has been broken to let the besieging army in also leaves a way open from the north. Riders who have come in secret by the Stonewain Valley reach the wreck of the wall before the enemy properly understands their approach."}
+    ],
+    "setting": "pelennor-fields",
+    "links": ["great-gate-minas-tirith", "ride-druadan", "battle-pelennor"]
+  },
+  {
+    "id": "great-gate-minas-tirith",
+    "name": "The Great Gate of Minas Tirith",
+    "gateway": "Great Gate of Minas Tirith",
+    "aliases": ["City Gate", "Gates of Minas Tirith", "Great Gate of the City"],
+    "kind": "Entrance to the first circle",
+    "text": [
+      {"sources": ["V1"], "body": "The lower gate looks straight out over the [pelennor-fields]. Visitors coming through it see the rock of the city rise far above them like a ship’s prow. The road upwards has to change direction again and again to find the openings in the inner walls."},
+      {"sources": ["V4", "V5"], "heading": "The last minutes of the night", "body": "The ram [grond/Grond] reaches the gate. The Witch-king speaks as the ram strikes and the doors break. Only Gandalf on Shadowfax stands in the open way. Two sounds interrupt the encounter, a cock crowing somewhere in the town and horns answering from the north."},
+      {"sources": ["VI5", "AD"], "heading": "A new beginning", "body": "The entrance becomes the place where Faramir asks the people to recognise their king. After the war the Dwarves of [glittering-caves/Aglarond] make gates of steel and mithril to replace the broken ones."}
+    ],
+    "setting": "minas-tirith",
+    "links": ["rammas-echor", "witch-king", "shadowfax"]
+  },
+  {
+    "id": "citadel-gondor",
+    "name": "The Citadel of Gondor",
+    "gateway": "Citadel of Gondor",
+    "aliases": ["Citadel of Minas Tirith", "High City", "Seventh Circle"],
+    "kind": "Highest level of the White City",
+    "text": [
+      {"sources": ["V1"], "body": "The seventh circle stands seven hundred feet above the Great Gate. The last tunnel brings a traveller out on the high place where the White Tower, the royal hall and the [court-of-the-fountain] stand. From the end of the stone bastion the city wall below looks terribly small."},
+      {"sources": ["V1", "V4"], "heading": "The life of the Guard", "body": "An oath can bring a stranger into the service of the Citadel. [pippin/Pippin] learns how to wear the black and silver, where to find food and what to look for on the distant roads. Most of his instruction comes from a single man of the Guard."},
+      {"sources": ["V7", "VI5"], "heading": "A law and a life", "body": "[beregond] breaks the law of his service by leaving his post and shedding blood in a forbidden place. The king’s eventual judgement remembers both the law and the reason for breaking it."}
+    ],
+    "setting": "minas-tirith",
+    "links": ["tower-ecthelion", "tower-hall", "white-tree"]
+  },
+  {
+    "id": "tower-ecthelion",
+    "name": "The Tower of Ecthelion",
+    "gateway": "Tower of Ecthelion",
+    "aliases": ["White Tower", "White Tower of Gondor", "Tower of Denethor"],
+    "kind": "Tower of the Citadel",
+    "text": [
+      {"sources": ["V1", "B3"], "body": "The last three hundred feet above the Citadel belong to the White Tower. King Calimehtar built a tower here in 1900 of the Third Age. The Steward whose name is attached to the later building is Ecthelion I, who rebuilt it in 2698. He lived centuries before Denethor’s father of the same name."},
+      {"sources": ["V1", "V4", "V7"], "heading": "Two places of judgement", "body": "At the foot of the tower [denethor/Denethor] receives petitioners and messengers in the great hall. At the top he shuts himself away to seek his own intelligence of the enemy. People below sometimes see a strange light in the high windows."},
+      {"sources": ["V7", "UPal"], "heading": "The Stone of Anor", "body": "The Steward has the right to look into the stone. What he cannot know is how much of the world he is missing when he looks where another mind wants him to look."}
+    ],
+    "setting": "minas-tirith",
+    "links": ["palantiri", "tower-hall", "citadel-gondor"]
+  },
+  {
+    "id": "tower-hall",
+    "name": "The Hall of the Kings",
+    "gateway": "Hall of the Kings",
+    "aliases": ["Tower Hall", "Hall of the White Tower", "Hall of the Tower"],
+    "kind": "Audience chamber of Gondor",
+    "text": [
+      {"sources": ["V1"], "body": "Tall pillars lead the eye past the statues of dead kings to a throne beneath a carved canopy. A visitor has to look lower to find the person who actually rules here. The plain chair at the foot of the dais belongs to the [stewards/Stewards]."},
+      {"sources": ["V1"], "heading": "A service offered", "body": "The object Denethor shows his guests is the broken horn of his eldest son. For [pippin/Pippin], who saw Boromir defending the two hobbits, the sight brings a chance to repay a debt. The Steward has the words of the oath ready."},
+      {"sources": ["V1", "VI5"], "heading": "The two seats", "body": "The return of the King raises a question about the chair at the foot of the steps. Outside the ruined city gate Aragorn hands the white rod back to Faramir and confirms that there will still be a Steward."}
+    ],
+    "setting": "minas-tirith",
+    "links": ["tower-ecthelion", "horn-of-gondor", "pippin-service"]
+  },
+  {
+    "id": "house-stewards",
+    "name": "The House of the Stewards",
+    "gateway": "House of the Stewards",
+    "aliases": ["House of the Dead", "Tombs of the Stewards"],
+    "kind": "Tomb in the Hallows",
+    "text": [
+      {"sources": ["V4", "V7"], "body": "A street on the far side of the city leads down to the burial houses between the hill and the mountain. Inside the house of his fathers [denethor/Denethor] has the bearers put the sick Faramir on a stone table. He orders a fire prepared for both of them."},
+      {"sources": ["V7"], "heading": "The locked door", "body": "[pippin/Pippin] runs for help. He tells [beregond] what is happening and goes in search of [gandalf]. Beregond leaves his post without orders and holds the door against the servants carrying fire. Every minute he wins counts towards saving [faramir]."},
+      {"sources": ["V7"], "heading": "What is left", "body": "The fire destroys the house. The dome falls and the head of the Steward’s rod lies broken. His son is carried away to the [houses-of-healing/Houses of Healing]."}
+    ],
+    "setting": "rath-dinen",
+    "links": ["fen-hollen", "pyre-denethor", "beregond", "faramir"]
+  },
+  {
+    "id": "morgul-vale",
+    "name": "The Morgul Vale",
+    "gateway": "Morgul Vale",
+    "aliases": ["Morgul Valley", "Imlad Morgul"],
+    "kind": "Valley beneath the pass",
+    "text": [
+      {"sources": ["IV7", "IV8"], "body": "At the Cross-roads the eastward branch leaves the green country of Ithilien and climbs towards the old city of the Moon. A stream below the road runs down from the valley, carrying a smell of corruption. Pale flowers grow so thickly by the water that they seem to light it."},
+      {"sources": ["IV8"], "heading": "The pull of the bridge", "body": "When the path divides, [frodo/Frodo] starts towards the bridge almost against his own will. Sam and Gollum turn him back. From higher up they watch a signal in the east answered by fire from the tower. The road beneath them fills with troops."},
+      {"sources": ["VI5"], "heading": "A slow recovery", "body": "Faramir will bring life back to Ithilien. Aragorn warns him that this one valley will take many years to heal."}
+    ],
+    "setting": "minas-morgul",
+    "links": ["stairs-cirith-ungol", "river-morgulduin", "witch-king"]
+  },
+  {
+    "id": "stairs-cirith-ungol",
+    "name": "The Stairs of Cirith Ungol",
+    "gateway": "Winding Stair",
+    "aliases": ["Straight Stair", "Winding Stair", "Stairs of the Pass"],
+    "kind": "Ascent above the Morgul Vale",
+    "text": [
+      {"sources": ["IV8"], "body": "The first staircase goes straight up between walls of rock. The second is longer, turning repeatedly across the mountainside, with openings that show the road still far below. The danger of falling comes before the travellers have even seen the creature that guards the way."},
+      {"sources": ["IV8"], "heading": "A story without an ending yet", "body": "At a resting place above the stairs [sam/Sam] recognises a connection between the story of Beren and the light in the glass Frodo carries. For a little while the two hobbits imagine what it would be like to hear someone tell the story of their own journey."},
+      {"sources": ["IV8", "Letters246"], "heading": "An almost invisible decision", "body": "When [gollum] comes back he sees the two asleep and reaches out to Frodo. Sam wakes, sees the movement and speaks sharply. Tolkien later singled out this meeting as a moment when the end of the tale might have changed."}
+    ],
+    "setting": "cirith-ungol",
+    "links": ["phial", "morgul-vale", "shelobs-lair"]
+  },
+  {
+    "id": "tower-cirith-ungol",
+    "name": "The Tower of Cirith Ungol",
+    "gateway": "Tower of Cirith Ungol",
+    "aliases": ["Tower of the Pass", "Tower of the Spider"],
+    "kind": "Guard tower on the Mordor side",
+    "text": [
+      {"sources": ["VI1"], "body": "Built by Gondor to keep watch on the Black Land, the tower faces into Mordor. Its tiers of stone look out from the cliff like the prows of ships. The old logic of the fortification makes more sense once Sam sees it from the inner side of the mountains."},
+      {"sources": ["IV10", "VI1"], "heading": "A door he cannot open", "body": "[sam/Sam] has to come round by the outside after the Orcs carry Frodo through a blocked passage. The [two-watchers/Two Watchers] guard the gate. Inside, the evidence of a fight runs from the courtyard to the highest rooms."},
+      {"sources": ["VI1"], "heading": "A voice above the ceiling", "body": "The last obstacle is an entrance Sam cannot see. A song in the dark draws a faint answer, and the arrival of an Orc with a ladder shows the way to the prisoner."}
+    ],
+    "setting": "cirith-ungol",
+    "links": ["shagrat", "gorbag", "tower-rescue", "mithril-coat"]
+  },
+  {
+    "id": "two-watchers",
+    "name": "The Two Watchers",
+    "gateway": "Two Watchers",
+    "aliases": ["Watchers of Cirith Ungol", "Three-headed Watchers"],
+    "kind": "Guardians of the tower gate",
+    "text": [
+      {"sources": ["VI1"], "body": "On either side of the archway sit two figures with three joined bodies apiece. Their heads look in different directions. The gap between them seems quite open until [sam/Sam] tries to walk through it."},
+      {"sources": ["VI1"], "heading": "An alarm without a bell", "body": "The light of the [phial/Phial of Galadriel] lets Sam force a way past. Getting out again with Frodo requires another effort. The barrier yields, but the cry of the Watchers brings a terrible answer out of the sky."}
+    ],
+    "setting": "cirith-ungol",
+    "links": ["tower-cirith-ungol", "nazgul"]
+  },
+  {
+    "id": "mathom-house",
+    "name": "The Mathom-house",
+    "gateway": "Mathom-house",
+    "aliases": ["Mathom House", "Museum of Michel Delving"],
+    "kind": "Collection of the Shire",
+    "text": [
+      {"sources": ["Pro"], "body": "The safest place to look for a weapon in the peaceful Shire might be a museum. After many years without a battle, blades and armour tend to become [mathoms], objects whose usefulness has passed but whose owners cannot bear to part with them."},
+      {"sources": ["H19", "I1", "II3"], "heading": "A shirt goes back to work", "body": "[bilbo/Bilbo] lends his little [mithril-coat/coat of mail] to the collection. When he leaves the Shire he takes it back. At [rivendell] he offers it to Frodo in private. The thin rings will turn aside a spear in a place where no one would think to look for an exhibit from Michel Delving."},
+      {"sources": ["II4", "II5"], "heading": "A fortune behind glass", "body": "In [moria] Gandalf estimates what the shirt was worth. His audience includes its astonished new owner, who has been walking about in a treasure worth more than the Shire itself."}
+    ],
+    "setting": "michel-delving",
+    "links": ["mithril", "erebor", "frodo"]
+  },
+  {
+    "id": "lockholes",
+    "name": "The Lockholes",
+    "gateway": "Lockholes",
+    "aliases": ["Lock-holes"],
+    "kind": "Prison of the Chief",
+    "text": [
+      {"sources": ["VI8"], "body": "A country where few people have ever needed locking up already possesses a convenient set of underground store rooms. Under the Chief’s rule the tunnels at Michel Delving acquire prisoners and a new name."},
+      {"sources": ["VI8", "VI9"], "heading": "Three ways to come here", "body": "[will-whitfoot/Will Whitfoot] had set out to say something about the new order. [fredegar/Fredegar Bolger] led a band in hiding in the Hills of Scary. [lobelia/Lobelia] raised an umbrella against one of the men putting up sheds at Bag End. All three end up in the Lockholes."},
+      {"sources": ["VI9", "BW"], "heading": "When the doors open", "body": "The day after the [battle-bywater/Battle of Bywater] the prisoners come out. Fredegar has lost the roundness that gave him his nickname. Lobelia hears a reception that she has never had from her neighbours before. The crowd cheers her."}
+    ],
+    "setting": "michel-delving",
+    "links": ["mayor-shire", "lotho", "saruman", "brockenborings"]
+  },
+  {
+    "id": "lossarnach",
+    "name": "Lossarnach",
+    "gateway": "Lossarnach",
+    "aliases": ["Arnach", "The vales of Lossarnach"],
+    "kind": "Valleys below the White Mountains",
+    "text": [
+      {"sources": ["V1", "South"], "body": "The country close behind [minas-tirith/Minas Tirith] includes the valleys south of the mountains near the [river-erui/Erui]. It is close enough to the city for the families of the guard to have somewhere to go when the women and children are sent away. [bergil/Bergil] has managed to stay behind."},
+      {"sources": ["AR"], "heading": "A queen of Rohan", "body": "[morwen-steelsheen/Morwen] came from Lossarnach. [thengel/Thengel] married her during his years away from home. Their son [theoden/Théoden] was born while the family was still in the south."},
+      {"sources": ["V1", "V6"], "heading": "A familiar face at the gate", "body": "[forlong/Forlong] leads the first company to arrive from the fiefs. The people crowding the gate know him well enough to shout a welcome before they have counted his men."}
+    ],
+    "setting": "river-erui",
+    "facts": [{"label": "Lord", "value": "[forlong]", "sources": ["V1"]}, {"label": "Nearby river", "value": "The [river-erui/Erui]", "sources": ["South"]}],
+    "links": ["outlands-arrive"]
+  },
+  {
+    "id": "pinnath-gelin",
+    "name": "Pinnath Gelin",
+    "gateway": "Pinnath Gelin",
+    "aliases": ["Green Hills of Gondor", "Green Hills of the South"],
+    "kind": "Hills above Anfalas",
+    "text": [
+      {"sources": ["South", "V1"], "body": "On the southern map, follow the line of hills inland from [region-anfalas/the Langstrand] between the [river-lefnui/Lefnui] and the [river-morthond/Morthond]. The coast and the heights above it send two very different companies to the aid of Minas Tirith."},
+      {"sources": ["V1", "V6"], "heading": "The colour of home", "body": "[golasgil/Golasgil] has gathered up people of every occupation from the coast. The men from the hills come in a single colour under [hirluin/Hirluin]. He is one of the captains remembered by the singers of Rohan after the battle."}
+    ],
+    "setting": "region-anfalas",
+    "facts": [{"label": "Captain", "value": "[hirluin]", "sources": ["V1", "V6"]}, {"label": "Company", "value": "Three hundred men in green", "sources": ["V1"]}],
+    "links": ["outlands-arrive"]
+  },
+  {
+    "id": "blackroot-vale",
+    "name": "Blackroot Vale",
+    "gateway": "Blackroot Vale",
+    "aliases": ["Morthond Vale", "Vale of Morthond"],
+    "kind": "Southern valley of the White Mountains",
+    "text": [
+      {"sources": ["V2", "South"], "body": "Coming out of the [paths-of-the-dead/Paths of the Dead], [gimli/Gimli] and his companions have a steep descent before them. An icy stream from the gorge gives the long valley below its name. It widens into good grassland with scattered houses and lights."},
+      {"sources": ["V1", "V2"], "heading": "Two armies pass", "body": "[duinhir/Duinhir] has taken his archers to the city. The people still in the valley hear the rumour that a king is coming out of the mountains. Their fear spreads east with the riders. The [stone-of-erech/black stone] where the host gathers stands on a bare hill overlooking the vale."}
+    ],
+    "setting": "river-morthond",
+    "facts": [{"label": "River", "value": "The [river-morthond/Morthond], or Blackroot", "sources": ["V2", "South"]}, {"label": "Lord", "value": "[duinhir]", "sources": ["V1"]}],
+    "links": ["summons-erech", "outlands-arrive"]
+  },
+  {
+    "id": "lamedon",
+    "name": "Lamedon",
+    "gateway": "Lamedon",
+    "aliases": ["Hills of Lamedon"],
+    "kind": "Fief of southern Gondor",
+    "text": [
+      {"sources": ["South", "V1", "V9"], "body": "The people watching the companies march into [minas-tirith/Minas Tirith] see only a few hillmen of Lamedon, with no captain. To find their lord one must follow the rivers down from the mountains towards the shore. [angbor/Angbor] is fighting for a crossing at [linhir/Linhir]."},
+      {"sources": ["V2", "V9", "BW"], "heading": "An empty road", "body": "On 9 March [aragorn/Aragorn] comes over Tarlang’s Neck into Lamedon. The people have gone from [calembel/Calembel]. The country is in such fear of his followers that only when he reaches Angbor does he find someone who will stand and listen."}
+    ],
+    "setting": "calembel",
+    "facts": [{"label": "Lord", "value": "[angbor]", "sources": ["V9"]}, {"label": "Town", "value": "[calembel] above the fords of the [river-ciril/Ciril]", "sources": ["V9", "South"]}],
+    "links": ["outlands-arrive", "pelargir-fleet"]
+  },
+  {
+    "id": "ethir-anduin",
+    "name": "Ethir Anduin",
+    "gateway": "Ethir Anduin",
+    "aliases": ["Mouths of Anduin", "Anduin’s Mouths", "The Ethir"],
+    "kind": "Delta of the Great River",
+    "text": [
+      {"sources": ["South", "V1"], "body": "Below [pelargir/Pelargir] the great line of the [river-anduin/Anduin] splits into channels before it reaches the Bay of Belfalas. The long island of [tolfalas/Tolfalas] lies off their mouths. From this country of shifting water come some of the least heavily armed of the defenders of Minas Tirith."},
+      {"sources": ["V1", "V9"], "heading": "A war along the waterways", "body": "The fishermen of the Ethir who march into the city are a small part of the strength of the river country. The danger keeping their neighbours at home becomes clear when [legolas/Legolas] tells the story of the [corsairs/Corsairs] and the capture of their fleet."}
+    ],
+    "setting": "tolfalas",
+    "facts": [{"label": "People", "value": "Fisherfolk of the mouths of Anduin", "sources": ["V1"]}, {"label": "Offshore", "value": "[tolfalas] in the [region-bay-of-belfalas/Bay of Belfalas]", "sources": ["South"]}],
+    "links": ["outlands-arrive", "pelargir-fleet"]
+  }
+]

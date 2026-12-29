@@ -1,0 +1,51 @@
+{
+  "name": "middle-earth-atlas",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node tools/serve.mjs --dev",
+    "build": "tsc --noEmit && vite build",
+    "start": "node tools/serve.mjs",
+    "prepare:roads": "uv run tools/align_roads.py",
+    "prepare:earth": "uv run tools/boundaries.py",
+    "prepare:world": "uv run tools/terrain.py",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test:lore": "node tools/export-guide.mjs && node tests/lore.browser.mjs",
+    "test:lore-layout": "node tests/lore.layout.mjs",
+    "test:narration": "node tools/export-guide.mjs && node tests/narration.browser.mjs",
+    "export": "tsx tools/export.ts",
+    "refine": "tsx tools/refine.ts",
+    "develop:region": "tsx tools/develop.mjs",
+    "thumbnails": "node tools/thumbnails.mjs",
+    "open": "node tools/open.mjs",
+    "test:terrain": "tsx tests/terrain.verify.ts",
+    "soundtrack": "node tools/soundtrack.mjs",
+    "test:music": "node tests/music.browser.mjs",
+    "test:tour": "tsx tests/scenic.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "d3-interpolate": "^3.0.2",
+    "lucide": "^1.96.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@types/d3-interpolate": "^3.0.4",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "fflate": "^0.8.4",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

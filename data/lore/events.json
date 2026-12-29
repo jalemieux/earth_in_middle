@@ -1,0 +1,1935 @@
+[
+  {
+    "id": "music-ainur",
+    "name": "The Music of the Ainur",
+    "gateway": "Music of the Ainur",
+    "aliases": ["Ainulindalë", "The Great Music"],
+    "kind": "Creation",
+    "text": [
+      {"sources": ["Ain"], "body": "[eru] gives the [ainur/Ainur] a theme to develop together. Melkor weaves in music of his own, drawing some voices after him. Twice a new theme answers the discord. When the music stops the singers are shown a history unfolding before them."},
+      {"sources": ["Ain", "Letters131"], "heading": "A world to enter", "body": "The vision includes beings the singers had never imagined, the Children of Ilúvatar. Eru gives the world real existence. Some of the singers enter it to make good what they have heard. Their labour, and the effort of [morgoth/Melkor] to possess their work, begin the history of [arda]."}
+    ],
+    "when": "0-0000",
+    "date": "Before time",
+    "links": ["valar", "maiar"]
+  },
+  {
+    "id": "fall-lamps",
+    "name": "The fall of the Lamps",
+    "gateway": "Two Lamps",
+    "aliases": ["Illuin", "Ormal", "Two Lamps"],
+    "kind": "Before the Sun",
+    "text": [
+      {"sources": ["S1"], "body": "Two great lamps stand on pillars in the north and south. Where their lights mingle, the Valar make their first home on an island in a lake. From his fortress of [utumno], Melkor strikes the pillars and spills fire across a world still taking shape."},
+      {"sources": ["S1"], "body": "The Valar save what they can. They withdraw into [aman], raise the Pelóri in defence and establish [valinor]. The first great source of light in their new home will be alive."}
+    ],
+    "when": "0-0010",
+    "date": "Days before the Trees",
+    "links": ["two-trees", "yavanna", "aule", "morgoth"]
+  },
+  {
+    "id": "awakening-elves",
+    "name": "The awakening at Cuiviénen",
+    "gateway": "Awakening of the Elves",
+    "aliases": ["Firstborn", "Awakening of the Elves"],
+    "kind": "Years of the Trees",
+    "text": [
+      {"sources": ["S3"], "body": "The first [elves/Elves] open their eyes beside the water under stars newly set by [varda/Varda]. Their earliest memories are of light in darkness, the sound of flowing water and the beginnings of speech."},
+      {"sources": ["S3"], "heading": "A rider in the night", "body": "[orome] hears them singing. Some run from his approach, for there have been stories of a dark horseman taking wanderers. His discovery prompts the Valar to make war on Melkor and invites a decision that will divide the Elves."}
+    ],
+    "when": "0-0020",
+    "date": "Years of the Trees",
+    "links": ["cuivienen", "great-journey"]
+  },
+  {
+    "id": "great-journey",
+    "name": "The Great Journey",
+    "gateway": "Great Journey",
+    "aliases": ["The Great March", "Westward Journey"],
+    "kind": "Years of the Trees",
+    "text": [
+      {"sources": ["S3", "S4", "S5"], "body": "Three ambassadors return from Aman to persuade their people to go west. Those who set out become the [eldar/Eldar]. [avari/Some] refuse the summons. Others begin gladly and then find a river, a mountain range or a missing leader reason enough to stay."},
+      {"sources": ["S3", "S5"], "heading": "The world left behind", "body": "The valleys of [river-anduin] keep a share of the [nandor/travellers]. In [beleriand] many of the Teleri stay by the sea or search for [thingol/Thingol]. For the last great crossing [ulmo] uses an island as a ship."}
+    ],
+    "when": "0-0030",
+    "date": "Years of the Trees",
+    "links": ["finwe", "olwe", "teleri", "sindar", "silvan-elves", "tol-eressea"]
+  },
+  {
+    "id": "darkening",
+    "name": "The Darkening of Valinor",
+    "gateway": "Darkening of Valinor",
+    "aliases": ["Death of the Two Trees"],
+    "kind": "Years of the Trees",
+    "text": [
+      {"sources": ["S8", "S9"], "body": "While the Valar and Eldar keep festival, [morgoth] and [ungoliant] approach the [two-trees] in a cloak of darkness. He wounds them and she drinks their sap, then drains the wells of Varda. Time measured by the flowering of the Trees comes to an end."},
+      {"sources": ["S9"], "heading": "A second disaster", "body": "[yavanna/Yavanna] asks for the light locked in the [silmarils/Silmarils] to restore the Trees. [feanor] refuses. Messengers arrive with news that makes his decision powerless. His father has been murdered and the jewels are already gone."}
+    ],
+    "when": "0-0040",
+    "date": "End of the Years of the Trees",
+    "links": ["finwe", "valinor"]
+  },
+  {
+    "id": "oath-feanor",
+    "name": "The Oath of Fëanor",
+    "gateway": "Oath of Fëanor",
+    "aliases": ["Oath of the Sons of Fëanor"],
+    "kind": "Years of the Trees",
+    "text": [
+      {"sources": ["S9"], "body": "In [tirion], [feanor] and his seven sons swear to pursue anyone who holds a Silmaril from them. They invoke Ilúvatar and call down darkness on themselves if they fail. The oath makes no allowance for the jewel being won by courage or handed down to a child."},
+      {"sources": ["S22", "S24"], "heading": "The enemy changes", "body": "It first turns them towards Morgoth. In later years it brings them against [dior/Dior] at Menegroth and then [elwing/Elwing] at the coast. Even after Morgoth’s fall the last two brothers still fear to leave the remaining jewels alone."}
+    ],
+    "when": "0-0050",
+    "date": "The flight of the Noldor",
+    "links": ["silmarils", "maedhros", "maglor", "second-kinslaying", "third-kinslaying"]
+  },
+  {
+    "id": "first-kinslaying",
+    "name": "The Kinslaying at Alqualondë",
+    "gateway": "Kinslaying at Alqualondë",
+    "aliases": ["First Kinslaying"],
+    "kind": "Flight of the Noldor",
+    "text": [
+      {"sources": ["S9"], "body": "Wanting ships to pursue Morgoth, [feanor] asks the Teleri to help. [olwe] refuses to give up the vessels his people have built. The attempt to seize them by force turns into the first killing of Elves by Elves."},
+      {"sources": ["S9"], "heading": "The road divides", "body": "The stolen ships carry the exiles north along the coast. After the warning of [mandos], [finarfin] turns back. Fëanor eventually takes his own followers across and burns the ships, leaving [fingolfin] to face the ice."}
+    ],
+    "when": "0-0060",
+    "date": "The flight of the Noldor",
+    "links": ["alqualonde", "helcaraxe", "noldor"]
+  },
+  {
+    "id": "battle-under-stars",
+    "name": "The Battle under Stars",
+    "gateway": "Dagor-nuin-Giliath",
+    "aliases": ["Dagor-nuin-Giliath"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S13"], "body": "The returning Noldor have barely made camp in Mithrim when Morgoth sends his army against them. They drive the attackers back. [feanor] lets the pursuit carry him far ahead, close to the gates of [angband]."},
+      {"sources": ["S13"], "body": "Balrogs surround him. His sons come up in time to carry him away, but he dies of his wounds within sight of the distant towers. In the hour of his death he understands the hopelessness of the war and still demands that his sons hold to their oath."}
+    ],
+    "when": "0-0070",
+    "date": "Before the first sunrise",
+    "links": ["gothmog-balrog", "maedhros", "oath-feanor"]
+  },
+  {
+    "id": "first-sunrise",
+    "gateway": "Sun",
+    "name": "The first sunrise",
+    "kind": "Elder Days",
+    "text": [
+      {"sources": ["S11", "S12", "S13"], "body": "The last flower and fruit of the Trees become the vessels of the Moon and Sun. As the Moon first rises the host of [fingolfin] comes out of the ice. As the Sun first rises, flowers spring up under the feet of the exiles."},
+      {"sources": ["S12"], "heading": "Far to the east", "body": "In Hildórien the first Men wake. The new light rises in the west and many of them set out towards it. Their descendants will reach the mountains above Beleriand to find the Elves already at war."}
+    ],
+    "when": "1-0001",
+    "date": "First rising of the Sun",
+    "links": ["men", "arien", "tilion", "helcaraxe"]
+  },
+  {
+    "id": "siege-angband",
+    "name": "The Siege of Angband",
+    "gateway": "Siege of Angband",
+    "aliases": ["Dagor Aglareb", "Glorious Battle"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S13", "S14"], "body": "In the Glorious Battle the forces of [fingolfin] and [maedhros] close on Morgoth’s army from opposite sides. A long watch begins outside the northern fortress. The siege can shut armies in more easily than spies. The mountains curve away to places the Elves cannot guard."},
+      {"sources": ["S13"], "body": "During the long peace a young [glaurung] comes out before his armour is fully grown. Mounted archers under [fingon/Fingon] drive him back. The next time he emerges the defenders face a very different creature."}
+    ],
+    "when": "1-0060",
+    "date": "First Age · The long siege",
+    "links": ["angband", "beleriand"]
+  },
+  {
+    "id": "bragollach",
+    "name": "The Battle of Sudden Flame",
+    "gateway": "Dagor Bragollach",
+    "aliases": ["Dagor Bragollach"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S18"], "body": "Rivers of fire pour down from Thangorodrim in winter. The grassland before Angband becomes a desert. [glaurung] leads the assault, the siege breaks and the northern defences of the sons of Finarfin collapse."},
+      {"sources": ["S18"], "heading": "Fates bound together", "body": "[barahir/Barahir] saves [finrod/Finrod] and receives a ring and an oath. [emeldir] takes refugees out of [dorthonion]. Believing the defeat complete, [fingolfin] rides alone to challenge Morgoth. The consequences of the battle will reach families far beyond the line of fire."}
+    ],
+    "when": "1-0455",
+    "date": "First Age · End of the siege",
+    "links": ["hador", "aegnor", "angrod", "ring-of-barahir"]
+  },
+  {
+    "id": "quest-silmaril",
+    "name": "The quest for a Silmaril",
+    "gateway": "Quest for the Silmaril",
+    "aliases": ["Beren and Lúthien"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S19"], "body": "A marriage price set by [thingol/Thingol] sends [beren/Beren] into the north. At every stage a relationship matters more than the strength of an army. Finrod keeps faith with the son of his rescuer. Huan deserts his master. Lúthien refuses to be left behind."},
+      {"sources": ["S19"], "heading": "At Morgoth’s feet", "body": "In the throne room of [angband], [luthien/Lúthien] brings sleep even to Morgoth. Beren cuts one jewel free. In trying for another he breaks the blade. He loses hand and jewel to [carcharoth], and the final part of the hunt takes place in Doriath itself."}
+    ],
+    "when": "1-0465",
+    "date": "First Age · After the Sudden Flame",
+    "links": ["silmarils", "huan", "finrod", "doriath"]
+  },
+  {
+    "id": "nirnaeth",
+    "name": "The Battle of Unnumbered Tears",
+    "gateway": "Nirnaeth Arnoediad",
+    "aliases": ["Nírnaeth Arnoediad", "Fifth Battle"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S20"], "body": "Encouraged by the recovery of one Silmaril, [maedhros] tries to unite the enemies of Morgoth. A delay in the east and a provocation in the west draw the two wings of his attack apart. Betrayal by the sons of Ulfang turns the battle."},
+      {"sources": ["S20"], "heading": "The last stand", "body": "[fingon/Fingon] falls. The Dwarves of [belegost] hold back the dragon. The men of Dor-lómin cover the retreat of [turgon] until only [hurin] is left. Morgoth now has a prisoner who knows the way to Gondolin."}
+    ],
+    "when": "1-0472",
+    "date": "First Age · The Fifth Battle",
+    "links": ["huor", "rian", "morwen", "glaurung"]
+  },
+  {
+    "id": "fall-nargothrond",
+    "name": "The fall of Nargothrond",
+    "gateway": "Battle of Tumhalad",
+    "aliases": ["Battle of Tumhalad"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S21", "UNarn"], "body": "The army of [orodreth] is broken at Tumhalad. The bridge built for swift attacks by the hidden city now carries the attackers straight to its doors. [glaurung] comes behind the fleeing Elves and takes the halls for his own."},
+      {"sources": ["S21"], "heading": "A cruel choice", "body": "Túrin returns in time to see the captives being led away but is held by the dragon’s gaze. Sent to rescue his family instead, he leaves [finduilas-elf] to her captors. His mother and sister have already escaped the home he sets out to save."}
+    ],
+    "when": "1-0495",
+    "date": "First Age · The dragon comes south",
+    "links": ["turin", "morwen", "nienor", "nargothrond"]
+  },
+  {
+    "id": "second-kinslaying",
+    "name": "The second sack of Doriath",
+    "gateway": "Second Kinslaying",
+    "aliases": ["Second Kinslaying", "Ruin of Doriath"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S22"], "body": "After the attack by the Dwarves of Nogrod, [dior/Dior] returns to the halls of his grandfather. The Silmaril comes to him at the death of his parents. Now it is the sons of Fëanor who come in winter to demand it."},
+      {"sources": ["S22"], "body": "Dior and [nimloth] are killed. Three sons of Fëanor also die. The two little princes are abandoned in the forest. [elwing/Elwing] escapes with the jewel and carries it to a new settlement of refugees by the sea."}
+    ],
+    "when": "1-0506",
+    "date": "First Age · After Thingol’s death",
+    "links": ["doriath", "menegroth", "oath-feanor", "maedhros"]
+  },
+  {
+    "id": "fall-gondolin",
+    "name": "The fall of Gondolin",
+    "gateway": "Fall of Gondolin",
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S23"], "body": "A feast to welcome the sunrise begins with a red glow in the north. [maeglin] has betrayed the way into [gondolin]. The defenders fight through the streets. [ecthelion-fountain] brings down the lord of Balrogs and dies with him."},
+      {"sources": ["S23"], "heading": "A way prepared in secret", "body": "[idril/Idril]’s tunnel leads survivors beyond the burning city. In a high pass [glorfindel] dies defending them against another Balrog. Among the children who escape with [tuor] is the boy whose voyage will change the course of the war."}
+    ],
+    "when": "1-0510",
+    "date": "First Age · The last hidden city",
+    "links": ["earendil", "turgon", "mouths-sirion"]
+  },
+  {
+    "id": "third-kinslaying",
+    "name": "The attack on the Havens of Sirion",
+    "gateway": "Third Kinslaying",
+    "aliases": ["Third Kinslaying"],
+    "kind": "Wars of Beleriand",
+    "text": [
+      {"sources": ["S24"], "body": "The survivors of Doriath and Gondolin live together at the mouths of Sirion. The Silmaril is thought to bring good fortune to their ships. When [earendil/Eärendil] is away at sea, the remaining sons of Fëanor descend on the settlement to claim it."},
+      {"sources": ["S24"], "body": "[elwing/Elwing] jumps into the water with the jewel. Her sons are taken, and [maglor] comes to love them. Ships from Balar arrive too late to prevent the destruction. The only way still open to the bearers of the jewel leads west."}
+    ],
+    "when": "1-0538",
+    "date": "First Age · The havens",
+    "links": ["mouths-sirion", "elrond", "elros", "oath-feanor"]
+  },
+  {
+    "id": "war-wrath",
+    "name": "The War of Wrath",
+    "gateway": "War of Wrath",
+    "aliases": ["Great Battle"],
+    "kind": "End of the First Age",
+    "text": [
+      {"sources": ["S24"], "body": "[earendil/Eärendil]’s appeal brings the host of the West across the sea. From [angband] Morgoth sends out winged dragons. The Mariner and the great birds meet them above the battle, and the fall of [ancalagon] breaks the towers of Thangorodrim."},
+      {"sources": ["S24"], "heading": "The cost can be seen on the map", "body": "Morgoth is taken and cast out of the world. Earth and sea are thrown into such turmoil that much of [beleriand] sinks. A traveller in later ages can still find the high places of that landscape as islands beyond Lindon."}
+    ],
+    "when": "1-0590",
+    "date": "End of the First Age",
+    "links": ["eonwe", "thorondor", "morgoth", "himling", "tol-fuin", "region-lindon"]
+  },
+  {
+    "id": "gift-island",
+    "name": "The Edain sail to Númenor",
+    "gateway": "Númenor",
+    "aliases": ["Foundation of Númenor"],
+    "kind": "Beginning of the Second Age",
+    "text": [
+      {"sources": ["Ak", "B2"], "body": "The survivors of the three houses of Men are offered a home between Middle-earth and the land of the Powers. They sail west under the star of [earendil/Eärendil]. Their king is the Mariner’s son [elros], who chose mortality when his brother chose the Elves."},
+      {"sources": ["Ak"], "heading": "The gift and its limit", "body": "Long life and a beautiful island come with a restriction on sailing too far west. From the highest point of [numenor], exceptionally keen eyes can sometimes see the place the ships may never visit."}
+    ],
+    "when": "2-0032",
+    "date": "32 · Second Age",
+    "links": ["edain", "meneltarma", "tol-eressea"]
+  },
+  {
+    "id": "return-ships",
+    "name": "Ships return to Middle-earth",
+    "gateway": "Vëantur",
+    "aliases": ["Vëantur’s voyage"],
+    "setting": "grey-havens",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["UAld", "B2"], "body": "Vëantur sails east from Númenor to [grey-havens] in spring and comes back the next autumn. Men of Eriador ask to meet the visitors. Long-separated branches of humankind look at one another in wonder, and find that they can still recognise something in one another’s speech."},
+      {"sources": ["UAld"], "body": "The captain has a grandson who will go to sea with him. The voyages of [aldarion] will change the shores on both sides of the ocean."}
+    ],
+    "when": "2-0600",
+    "date": "600 · Second Age",
+    "links": ["numenor", "region-eriador"]
+  },
+  {
+    "id": "found-eregion",
+    "name": "The smiths settle in Eregion",
+    "gateway": "Eregion",
+    "aliases": ["Foundation of Eregion"],
+    "setting": "region-eregion",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "UGal", "II4"], "body": "Noldorin craftsmen establish themselves west of the Misty Mountains, drawn by the metal found in [moria]. The friendship between the two peoples makes the [doors-of-durin] a working entrance to a neighbouring country."},
+      {"sources": ["II4"], "body": "One of the few surviving monuments to this period carries two signatures. [narvi] made the doors and [celebrimbor] drew the signs upon them."}
+    ],
+    "when": "2-0750",
+    "date": "About 750 · Second Age",
+    "links": ["mithril", "region-eregion", "ost-in-edhil"]
+  },
+  {
+    "id": "change-sceptre",
+    "name": "A mariner takes the sceptre",
+    "gateway": "Tar-Aldarion",
+    "aliases": ["Accession of Aldarion"],
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["UAld", "UKings"], "body": "A letter from [gil-galad] persuades [tar-meneldur] to yield the sceptre to his son. The years that looked so wasted to a father have given the heir knowledge of the coasts and of the danger growing in Middle-earth."},
+      {"sources": ["UAld"], "body": "In the Westlands [erendis] is already estranged from her husband. Concern for their daughter’s inheritance will lead to a change in the law that governs the island."}
+    ],
+    "when": "2-0883",
+    "date": "883 · Second Age",
+    "links": ["aldarion", "ancalime", "lond-daer"]
+  },
+  {
+    "id": "annatar",
+    "name": "The gifts of Annatar",
+    "gateway": "Annatar",
+    "aliases": ["Lord of Gifts", "Sauron among the Elves"],
+    "setting": "region-eregion",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["Rings", "B2"], "body": "In a fair form [sauron] offers knowledge to the Elves, appealing to their desire to preserve the beauty of Middle-earth. The lords of Lindon refuse to admit him. In [region-eregion] he finds listeners among the smiths."},
+      {"sources": ["UGal", "Rings"], "body": "The offered knowledge is real. So is the danger in putting it to use. The desire to keep the world from changing will give Sauron a means of reaching into the minds of its guardians."}
+    ],
+    "when": "2-1200",
+    "date": "About 1200 · Second Age",
+    "links": ["celebrimbor", "gil-galad", "elrond", "rings-of-power"]
+  },
+  {
+    "id": "forging-rings",
+    "name": "The forging of the Rings of Power",
+    "gateway": "Rings of Power",
+    "aliases": ["The making of the Rings"],
+    "setting": "region-eregion",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "Rings"], "body": "After centuries of instruction, the smiths of [region-eregion] begin the Great Rings. [celebrimbor] makes the last and most powerful of the Elven works alone. By about 1590 the Three are complete."},
+      {"sources": ["Rings"], "body": "The names of the Seven and Nine describe a distribution still to come. At this stage they are all works of the Elven craft. Their fate changes when their teacher reveals the purpose of his lessons."}
+    ],
+    "when": "2-1500",
+    "date": "About 1500–1590 · Second Age",
+    "links": ["three-rings", "seven-rings", "nine-rings", "annatar"]
+  },
+  {
+    "id": "forging-one",
+    "name": "The One is made in secret",
+    "gateway": "One Ring",
+    "aliases": ["Forging of the One Ring"],
+    "setting": "mount-doom",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "Rings"], "body": "In the fire of [mount-doom], [sauron] puts much of his own power into a ring that can govern the others. When he first wears it the Elves become aware of him. The intended seizure of their minds fails because they can take their rings off."},
+      {"sources": ["Rings", "II2"], "heading": "The hidden weakness", "body": "The power in the [one-ring/One Ring] remains his while it survives. Destroying it would bring down the works founded on that power, including the foundations of [barad-dur]."}
+    ],
+    "when": "2-1600",
+    "date": "About 1600 · Second Age",
+    "links": ["celebrimbor", "forging-rings", "ring-destroyed"]
+  },
+  {
+    "id": "war-eregion",
+    "name": "The fall of Eregion",
+    "gateway": "War of the Elves and Sauron",
+    "aliases": ["Sack of Eregion", "War of the Elves and Sauron"],
+    "setting": "ost-in-edhil",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "UGal"], "body": "War follows the discovery of the One. Sauron crosses into Eriador and [gil-galad] sends Elrond from Lindon. The relief force cannot reach [ost-in-edhil] in time. The city falls, [celebrimbor] is killed and the halls of the smiths are ransacked."},
+      {"sources": ["UGal"], "heading": "A refuge in the hills", "body": "An attack out of Khazad-dûm helps the survivors get away. [elrond/Elrond] withdraws north and establishes a refuge in a steep valley. The fall of one Elven settlement gives rise to [rivendell]."}
+    ],
+    "when": "2-1697",
+    "date": "1693–1697 · Second Age",
+    "links": ["region-eregion", "moria", "three-rings"]
+  },
+  {
+    "id": "battle-gwathlo",
+    "name": "The Battle of the Gwathló",
+    "gateway": "Battle of the Gwathló",
+    "aliases": ["Battle of the Greyflood"],
+    "setting": "river-gwathlo",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "UGal"], "body": "A fleet from Númenor reaches the Gulf of Lune in time to help [gil-galad]. Other ships sail south to the Greyflood. The old haven at [lond-daer] gives the Númenóreans a way to put troops behind the enemy."},
+      {"sources": ["UGal"], "body": "Pressed from both directions, Sauron suffers a crushing defeat by the [river-gwathlo]. He escapes with little more than a personal guard. The invaders are cleared from Eriador, but Eregion is never rebuilt as it was."}
+    ],
+    "when": "2-1701",
+    "date": "1700–1701 · Second Age",
+    "links": ["numenor", "tharbad", "region-eriador", "war-eregion"]
+  },
+  {
+    "id": "first-nazgul",
+    "name": "The first appearance of the Nazgûl",
+    "gateway": "Nazgûl",
+    "aliases": ["The Ringwraiths arise"],
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "Rings"], "body": "Men who took the [nine-rings/Nine Rings] have passed into the unseen world. What first looked like extraordinary life and power has brought their wills under the command of Sauron. The annals place the first appearance of the [nazgul/Nazgûl] in this period."},
+      {"sources": ["Ak", "Rings"], "body": "Three of their number were once great lords of Númenórean race. The record gives no date for each individual surrender to the Rings."}
+    ],
+    "when": "2-2251",
+    "date": "About 2251 · Second Age",
+    "links": ["witch-king", "numenor"]
+  },
+  {
+    "id": "prisoner-numenor",
+    "name": "Sauron surrenders at Umbar",
+    "gateway": "Ar-Pharazôn",
+    "aliases": ["Captivity of Sauron"],
+    "setting": "umbar",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["Ak", "B2"], "body": "[ar-pharazon] lands at [umbar] with an army so impressive that Sauron’s followers will not stand against it. The king takes the submission of his rival and carries him across the sea, intending to keep a dangerous enemy within sight."},
+      {"sources": ["Ak"], "body": "The prisoner has a different plan. Before long [sauron] is advising the king, turning the fear of death against the Valar and teaching the worship of Morgoth. His captivity lasts until the island falls."}
+    ],
+    "when": "2-3262",
+    "date": "3261–3262 · Second Age",
+    "links": ["numenor", "amandil"]
+  },
+  {
+    "id": "downfall-numenor",
+    "name": "The Downfall of Númenor",
+    "gateway": "Downfall of Númenor",
+    "aliases": ["Akallabêth", "Fall of Númenor", "The Change of the World"],
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["Ak"], "body": "The Great Armament sails west in search of deathlessness. When [ar-pharazon] sets foot in Aman, the Valar lay down their authority and appeal to [eru]. The seas open. The fleet and [numenor] vanish, and the shape of the world changes."},
+      {"sources": ["Ak", "Rings"], "heading": "What survives", "body": "Nine ships bearing [elendil], his sons and their followers escape to the east. Sauron loses his body and the power to take a beautiful shape. His spirit makes its way back to Mordor."},
+      {"sources": ["Ak"], "body": "Thereafter a mariner sailing west on ordinary seas can return from the east. The Elves can still find the [straight-road/Straight Road]."}
+    ],
+    "when": "2-3319",
+    "date": "3319 · Second Age",
+    "links": ["tar-miriel", "sauron", "aman", "faithful"]
+  },
+  {
+    "id": "realms-exile",
+    "name": "Arnor and Gondor are founded",
+    "gateway": "Realms in Exile",
+    "aliases": ["Foundation of Arnor", "Foundation of Gondor"],
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "Rings"], "body": "The sea casts [elendil] up in the north and his sons in the south. They find lands already familiar to Númenórean mariners. Arnor has its seat by Lake Evendim. Gondor has its capital on a bridge across Anduin."},
+      {"sources": ["Rings", "UPal"], "body": "The seven seeing stones let the rulers speak across mountain ranges. A seedling carried through the wreck of Númenor takes root in the court of Minas Ithil."}
+    ],
+    "when": "2-3320",
+    "date": "3320 · Second Age",
+    "links": ["annuminas", "osgiliath", "minas-morgul", "white-tree", "palantiri", "region-gondor"]
+  },
+  {
+    "id": "last-alliance",
+    "name": "The Last Alliance",
+    "gateway": "Last Alliance of Elves and Men",
+    "aliases": ["Last Alliance of Elves and Men"],
+    "setting": "rivendell",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["B2", "Rings"], "body": "Sauron has taken Minas Ithil and burned the White Tree. [isildur] escapes by ship with a seedling and goes north for help. [anarion] holds Osgiliath. [gil-galad] and [elendil] make common cause and gather their forces."},
+      {"sources": ["II2", "UGal"], "heading": "In the ranks", "body": "[elrond/Elrond] carries the banner of the Elven king. [oropher] and [amdir] bring the woodland forces. The memory of so many banners still moves Elrond when he describes the march thousands of years later."}
+    ],
+    "when": "2-3430",
+    "date": "3430 · Second Age",
+    "links": ["rivendell", "minas-morgul", "osgiliath"]
+  },
+  {
+    "id": "battle-dagorlad",
+    "name": "The Battle of Dagorlad",
+    "gateway": "Battle of Dagorlad",
+    "aliases": ["Battle Plain"],
+    "setting": "dagorlad",
+    "kind": "Second Age",
+    "text": [
+      {"sources": ["Rings", "B2", "UGal"], "body": "The armies of [last-alliance/the Last Alliance] defeat Sauron’s forces on the plain before Mordor. The woodland Elves pay heavily. [oropher] and the king of Lórien fall, leaving a much smaller army to come home after the war."},
+      {"sources": ["IV2"], "heading": "The battlefield moves", "body": "The marshes slowly spread east over the graves. When [gollum] leads two hobbits through them centuries later, lights and faces seen in the water recall the Men, Elves and Orcs who died here."}
+    ],
+    "when": "2-3434",
+    "date": "3434 · Second Age",
+    "links": ["amdir", "thranduil", "dagorlad", "dead-marshes"]
+  },
+  {
+    "id": "first-fall-sauron",
+    "name": "The siege of Barad-dûr ends",
+    "gateway": "Siege of Barad-dûr",
+    "aliases": ["The overthrow of Sauron"],
+    "setting": "mount-doom",
+    "kind": "End of the Second Age",
+    "text": [
+      {"sources": ["B2", "Rings"], "body": "After seven years of siege, and a year after the death of [anarion], Sauron comes out to fight. [gil-galad] and [elendil] bring him down and die in the struggle. Isildur uses the broken sword to cut the Ring from Sauron’s hand."},
+      {"sources": ["II2"], "heading": "The decision by the fire", "body": "[elrond/Elrond] and [cirdan/Círdan] counsel [isildur] to destroy the Ring. He refuses. The tower is dismantled, but its foundations survive. A new age begins with the source of the old enemy’s power still intact."}
+    ],
+    "when": "2-3441",
+    "date": "3441 · End of the Second Age",
+    "links": ["barad-dur", "mount-doom", "one-ring", "anduril", "sauron"]
+  },
+  {
+    "id": "disaster-gladden",
+    "name": "The Disaster of the Gladden Fields",
+    "gateway": "Disaster of the Gladden Fields",
+    "aliases": ["Death of Isildur"],
+    "setting": "gladden-fields",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "UGlad"], "body": "Orcs ambush [isildur] on the east side of Anduin as he marches north. One of the first people he sends away is Ohtar, carrying the shards of his father’s sword. All three of the king’s elder sons die in the fighting."},
+      {"sources": ["UGlad"], "heading": "The lost king", "body": "Isildur tries to cross the river unseen. The Ring slips from his finger and archers see him as he rises from the water. His youngest son, [valandil], is safe in Rivendell. The sword will reach him. The [one-ring/One Ring] will lie in the river for nearly two and a half thousand years."}
+    ],
+    "when": "3-0002-10",
+    "date": "October, 2 · Third Age",
+    "links": ["gladden-fields", "river-anduin", "elendilmir", "anduril"]
+  },
+  {
+    "id": "divide-arnor",
+    "name": "Arnor divides into three kingdoms",
+    "gateway": "Arnor",
+    "aliases": ["Division of Arnor"],
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A2", "A3"], "body": "After [earendur/Eärendur] dies, his sons dispute the succession. The northern kingdom splits into [region-arthedain], [region-cardolan] and [region-rhudaur]. The line of Isildur continues through the eldest son, Amlaith of Fornost."},
+      {"sources": ["A3"], "heading": "The stone in the tower", "body": "The boundary runs through the Weather Hills. What makes [weathertop] worth contesting is the powerful seeing stone in its tower. The three kingdoms share a problem with a neighbour that does not yet exist, Angmar."}
+    ],
+    "when": "3-0861",
+    "date": "861 · Third Age",
+    "links": ["fornost", "palantiri"]
+  },
+  {
+    "id": "wizards-arrive",
+    "name": "The Wizards come over the sea",
+    "gateway": "Wizards",
+    "aliases": ["Arrival of the Istari"],
+    "setting": "grey-havens",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "UIst"], "body": "The annals place the first appearance of the [istari/Wizards] around the time a shadow begins to fall on Greenwood. They arrive in bodies subject to hunger, fatigue and fear. Their task is to encourage resistance to Sauron without taking control of the people they help."},
+      {"sources": ["UIst", "Rings"], "body": "[cirdan/Círdan] sees the burden awaiting the last of the three best known in the West. At the harbour he gives [gandalf] the ring [narya] to help him kindle courage."}
+    ],
+    "when": "3-1000",
+    "date": "About 1000 · Third Age",
+    "note": "This follows the chronology of the appendices. A late account sends the two eastern Wizards much earlier.",
+    "links": ["grey-havens", "saruman", "radagast", "blue-wizards"]
+  },
+  {
+    "id": "hobbits-west",
+    "name": "Hobbits cross the mountains",
+    "gateway": "Hobbits",
+    "aliases": ["Wandering Days"],
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["Pro", "B3"], "body": "The first clear traces of [hobbits] in the western records appear as the [harfoots/Harfoots] cross into Eriador. [fallohides/Fallohides] come through the north and [stoors/Stoors] use the passes further south. Some settle near the [river-hoarwell], others in the angle between rivers."},
+      {"sources": ["Pro"], "body": "One place stays important after the wandering ends. [bree] is still home to both Big and Little Folk when [frodo/Frodo] walks through the gate centuries later."}
+    ],
+    "when": "3-1050",
+    "date": "About 1050–1150 · Third Age",
+    "links": ["region-vales-of-anduin", "region-eriador"]
+  },
+  {
+    "id": "angmar-rises",
+    "name": "The rise of Angmar",
+    "gateway": "Angmar",
+    "aliases": ["Witch-realm of Angmar"],
+    "setting": "region-angmar",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A3", "B3"], "body": "A lord gathers Orcs and Men in a northern kingdom on both sides of the mountains. His purpose is the destruction of the divided realm of Arnor. His identity as chief of the Ringwraiths will only become clear much later."},
+      {"sources": ["A3"], "heading": "One enemy within", "body": "The royal line has already failed in [region-rhudaur]. A lord of the Hill-men takes power there and makes common cause with Angmar, bringing the enemy right up against the Weather Hills."}
+    ],
+    "when": "3-1300",
+    "date": "About 1300 · Third Age",
+    "links": ["region-angmar", "witch-king", "carn-dum"]
+  },
+  {
+    "id": "found-shire",
+    "name": "The founding of the Shire",
+    "gateway": "The Shire",
+    "aliases": ["Settlement of the Shire"],
+    "setting": "brandywine-bridge",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["Pro", "B3"], "body": "With permission from the northern king [argeleb-ii/Argeleb II], [marcho-and-blanco] lead hobbits from Bree across the brown river. Their people settle the far bank. They are to maintain the roads and bridge, speed the king’s messengers and recognise his authority."},
+      {"sources": ["Pro", "D"], "heading": "Year one", "body": "The crossing becomes the beginning of [shire-calendar/Shire-reckoning]. To translate a later Shire year into the usual Third Age numbering, add 1600. Thus Bilbo’s party in 1401 falls in 3001."}
+    ],
+    "when": "3-1601",
+    "date": "1601 · Third Age",
+    "links": ["brandywine-bridge", "region-the-shire", "river-baranduin"]
+  },
+  {
+    "id": "kin-strife",
+    "name": "The Kin-strife",
+    "gateway": "Kin-strife",
+    "aliases": ["Civil war of Gondor", "Castamir the Usurper"],
+    "setting": "osgiliath",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A4", "B3"], "body": "Some of the great families of Gondor refuse a king whose mother came from the Northmen. [eldacar/Eldacar] loses [osgiliath] to [castamir/Castamir], captain of the ships. The city burns, its great stone is lost in the river and Castamir has Eldacar’s captured son [ornendil/Ornendil] put to death."},
+      {"sources": ["A4"], "heading": "A quarrel moves to sea", "body": "Ten years later Eldacar returns and kills Castamir at the [river-erui]. The rebels hold [pelargir] long enough to escape by sea to [umbar]. Their new base turns a succession dispute into a threat to the coast that lasts for generations."}
+    ],
+    "when": "3-1432",
+    "date": "1432–1448 · Third Age",
+    "links": ["corsairs", "palantiri", "region-gondor"]
+  },
+  {
+    "id": "great-plague",
+    "name": "The Great Plague",
+    "gateway": "The Great Plague",
+    "aliases": ["Dark Plague"],
+    "setting": "osgiliath",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "A4"], "body": "Sickness travels out of the east, through the southern kingdoms and north into Eriador. In [osgiliath] [telemnar/King Telemnar] and his children die. [tarondor/Tarondor], his nephew, moves his household to Minas Anor. The shortage of men brings an end to the close watch on Mordor."},
+      {"sources": ["A3"], "heading": "An emptier North", "body": "The last of the [dunedain/Dúnedain] of Cardolan perish. Soon after, evil spirits enter the tombs on the [barrow-downs]. The hobbits of the newly founded Shire suffer great loss too, though they survive as a people."}
+    ],
+    "when": "3-1635",
+    "date": "1635–1637 · Third Age",
+    "links": ["region-cardolan", "region-the-shire", "minas-tirith", "barrow-wights"]
+  },
+  {
+    "id": "battle-camp",
+    "name": "The Battle of the Camp",
+    "gateway": "Battle of the Camp",
+    "aliases": ["Defeat of the Wainriders"],
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A4", "UCir"], "body": "Enemies converge on Gondor from north and south. [ondoher/Ondoher] and both his sons die in the northern disaster. [earnil] wins in the south and gathers the survivors of the northern army. The [wainriders/Wainriders] are celebrating their victory when his men burst into their camp."},
+      {"sources": ["A4"], "heading": "The vacant throne", "body": "The victory preserves the kingdom. It also gives Gondor a candidate for the throne to set against [arvedui], husband of the dead king’s daughter [firiel]."}
+    ],
+    "when": "3-1944",
+    "date": "1944 · Third Age",
+    "links": ["dead-marshes", "region-ithilien"]
+  },
+  {
+    "id": "battle-fornost",
+    "name": "The Battle of Fornost",
+    "gateway": "Battle of Fornost",
+    "aliases": ["Fall of Angmar"],
+    "setting": "fornost",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A3", "A4", "B3"], "body": "The relief fleet of [earnur] comes too late for [arvedui]. With the Elves of Lindon, survivors of the North and a force from Rivendell, the southern army catches the host of Angmar on the plain west of [fornost]. A sweep of cavalry cuts off the retreat."},
+      {"sources": ["A4"], "heading": "The prophecy", "body": "The enemy captain escapes. [glorfindel] warns Eärnur against pursuit and speaks of a death beyond the power of a man to bring about. Nearly a thousand years later a hobbit and a woman meet the [witch-king/Witch-king of Angmar] before the walls of Gondor."}
+    ],
+    "when": "3-1975",
+    "date": "1975 · Third Age",
+    "links": ["region-angmar", "aranarth", "battle-pelennor"]
+  },
+  {
+    "id": "bane-awakes",
+    "name": "The Dwarves leave Khazad-dûm",
+    "gateway": "Durin's Bane",
+    "aliases": ["Fall of Khazad-dûm"],
+    "setting": "moria",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["AD", "B3"], "body": "Deep in the search for [mithril] the miners disturb a survivor of the First Age. Durin VI is killed in 1980. His son Náin I dies the next year. The Dwarves flee their great city and it comes to be known above all as the Black Pit."},
+      {"sources": ["UGal", "II6"], "heading": "The far side of the mountains", "body": "Terror spreads into the Golden Wood. [nimrodel-elf] leaves her river and [amroth] follows her towards the sea. The same disaster costs the Dwarves a king and the people of Lórien their king as well."}
+    ],
+    "when": "3-1980",
+    "date": "1980–1981 · Third Age",
+    "links": ["balrog", "moria", "region-lothlorien"]
+  },
+  {
+    "id": "minas-ithil-falls",
+    "name": "Minas Ithil becomes Minas Morgul",
+    "gateway": "Minas Morgul",
+    "aliases": ["Siege of Minas Ithil"],
+    "setting": "minas-morgul",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "A4", "UPal"], "body": "The [nazgul/Nazgûl] besiege the old city of Isildur for two years. When the fortress falls they take a prize almost as dangerous as the pass it commands, one of the seven [palantiri/palantíri]. The Stone of Ithil gives Sauron a means of meeting other users of the stones."},
+      {"sources": ["A4"], "body": "Names change on both sides of the river. The Tower of the Moon becomes the Tower of Sorcery. Minas Anor, facing it from the west, becomes [minas-tirith], the Tower of Guard."}
+    ],
+    "when": "3-2002",
+    "date": "2000–2002 · Third Age",
+    "links": ["minas-morgul", "denethor", "saruman"]
+  },
+  {
+    "id": "steward-rule",
+    "name": "The kingship falls silent",
+    "gateway": "Eärnur",
+    "aliases": ["Beginning of the Ruling Stewards"],
+    "setting": "minas-tirith",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A4"], "body": "Challenged by the [witch-king/Witch-king of Angmar] a second time, [earnur] leaves the crown in the houses of the dead and rides to [minas-morgul]. Neither king nor escort returns. No claimant can command agreement, and nobody can even prove that the king is dead."},
+      {"sources": ["A4"], "body": "[mardil/Mardil] governs until the king should return. The office passes to his descendants. A plain white rod replaces the sceptre in the hands of the ruler, and the throne above the Steward’s seat remains empty."}
+    ],
+    "when": "3-2050",
+    "date": "2050 · Third Age",
+    "links": ["stewards", "winged-crown", "rath-dinen"]
+  },
+  {
+    "id": "watchful-peace",
+    "name": "The Watchful Peace",
+    "gateway": "Watchful Peace",
+    "setting": "dol-guldur",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "Rings"], "body": "[gandalf] enters [dol-guldur] to discover the identity of the power there. Sauron withdraws east to avoid discovery. Nearly four centuries pass before he returns in greater strength."},
+      {"sources": ["B3"], "body": "The quiet is local and relative. The Nazgûl remain in Morgul. The peoples along Anduin have time to establish new homes and the Dwarves move in growing numbers to the Grey Mountains. When the peace ends, the need for common counsel becomes urgent."}
+    ],
+    "when": "3-2063",
+    "date": "2063–2460 · Third Age",
+    "links": ["white-council", "region-grey-mountains", "sauron"]
+  },
+  {
+    "id": "finding-ring",
+    "name": "A birthday beside the river",
+    "gateway": "Déagol",
+    "aliases": ["Déagol finds the Ring"],
+    "setting": "gladden-fields",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["I2", "B3"], "body": "A large fish drags [deagol] into the water near the [gladden-fields]. He comes up with a gold ring. Sméagol asks for it on the grounds that it is his birthday. Déagol has already given him a present. Sméagol kills him and hides his body."},
+      {"sources": ["I2"], "heading": "A story repeated", "body": "Over the years [gollum] turns the demand into the story of a gift. When Gandalf later hears Bilbo’s first account of winning the Ring, he recognises a similar need to make possession sound rightful."}
+    ],
+    "when": "3-2463",
+    "date": "About 2463 · Third Age",
+    "links": ["one-ring", "bilbo", "river-anduin"]
+  },
+  {
+    "id": "battle-celebrant",
+    "name": "The ride to the Field of Celebrant",
+    "gateway": "Battle of the Field of Celebrant",
+    "aliases": ["Battle of the Field of Celebrant", "Ride of Eorl"],
+    "setting": "river-limlight",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["UCir", "AR"], "body": "The army of Gondor is trapped against the Limlight. One messenger, [borondir/Borondir], has reached the horsemen in the far north. [eorl/Eorl] rides south with nearly all the strength he can spare. A strange white mist helps hide the riders as they pass the shadow of Dol Guldur."},
+      {"sources": ["UCir"], "body": "Coming out of the north, the riders strike the rear of the enemy. Gondor survives. [cirion] asks the young lord to meet him again in three months, when there will be time for a different kind of decision."}
+    ],
+    "when": "3-2510-04-15",
+    "date": "15 April 2510 · Third Age",
+    "links": ["river-limlight", "eotheod", "oath-cirion"]
+  },
+  {
+    "id": "oath-cirion",
+    "name": "The oaths of Cirion and Eorl",
+    "gateway": "Oath of Eorl",
+    "aliases": ["Oath of Eorl", "Gift of Calenardhon"],
+    "setting": "halifirien",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["UCir", "AR"], "body": "[cirion] offers the riders the land of Calenardhon. He leads [eorl/Eorl] up a wooded hill where the tomb of Elendil has long been a secret of the rulers of Gondor. There Eorl swears friendship on behalf of his people. Cirion answers with an oath that calls on a witness beyond the world."},
+      {"sources": ["UCir"], "heading": "The new border", "body": "The tomb is moved to Minas Tirith. The hill, [halifirien], stands at the boundary of two friends. Long afterwards the [red-arrow/Red Arrow] can still summon the heirs of the young horseman to the aid of the city."}
+    ],
+    "when": "3-2510-07",
+    "date": "2510 · Third Age",
+    "links": ["battle-celebrant", "region-rohan", "region-gondor"]
+  },
+  {
+    "id": "battle-greenfields",
+    "name": "The Battle of Greenfields",
+    "gateway": "Battle of Greenfields",
+    "aliases": ["Golfimbul’s invasion"],
+    "setting": "brockenborings",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["H1", "Pro", "B3"], "body": "Orcs come down from [mount-gram] into the Northfarthing. [bandobras] Took leads the hobbits who drive them out. The Shire will see no further battle within its borders until the return of the four travellers from the south."},
+      {"sources": ["H1"], "heading": "A tale told two ways", "body": "The annals record the victory. The version told at the start of Bilbo’s adventure adds a club, the head of the Orc leader Golfimbul, a rabbit hole and a wonderfully improbable origin for golf."}
+    ],
+    "when": "3-2747",
+    "date": "2747 · Third Age",
+    "links": ["brockenborings", "battle-bywater"]
+  },
+  {
+    "id": "long-winter",
+    "name": "The Long Winter",
+    "gateway": "Long Winter",
+    "aliases": ["Days of Dearth"],
+    "setting": "helms-deep",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["AR", "B3"], "body": "[wulf] takes Edoras. [helm] withdraws to the Hornburg and the snows close in. Hunger does what a siege alone might have failed to do. The king’s younger son disappears in a search for food and Helm is found frozen outside the fortress."},
+      {"sources": ["AR", "Pro"], "heading": "Across the mountains", "body": "Thaw brings [frealaf] down from Dunharrow to recover the hall. In the Shire the winter is followed by famine. [gandalf] helps the hobbits through the Days of Dearth, an earlier service almost forgotten by the time of Bilbo."}
+    ],
+    "when": "3-2758",
+    "date": "2758–2759 · Third Age",
+    "links": ["helms-deep", "edoras", "region-the-shire"]
+  },
+  {
+    "id": "smaug-arrives",
+    "name": "The dragon takes the Mountain",
+    "gateway": "Smaug",
+    "aliases": ["Sack of Erebor", "Destruction of Dale"],
+    "setting": "erebor",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["H1", "AD", "B3"], "body": "[smaug] comes out of the north, destroys [dale] and takes the treasure of [erebor]. [thror] and his son escape by a secret way. The young [thorin/Thorin], caught outside, survives beneath the open sky."},
+      {"sources": ["H14", "AD"], "heading": "Two families in exile", "body": "A child of [girion] escapes downriver. The Dwarves eventually make a home far to the west. It will take 171 years for the claims of the two families to meet again in front of the Mountain."}
+    ],
+    "when": "3-2770",
+    "date": "2770 · Third Age",
+    "links": ["thror-map", "bard", "lake-town"]
+  },
+  {
+    "id": "battle-azanulbizar",
+    "name": "The Battle of Azanulbizar",
+    "gateway": "Battle of Azanulbizar",
+    "aliases": ["Battle of Nanduhirion", "Battle of Dimrill Dale"],
+    "setting": "dimrill-dale",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["AD"], "body": "Nine years after the murder of [thror], the war between Dwarves and Orcs ends before the [east-gate]. [thorin/Thorin] earns the name Oakenshield. Fresh troops from the Iron Hills turn the battle. Young [dain] kills [azog] after seeing his father cut down."},
+      {"sources": ["AD"], "heading": "Victory without a home", "body": "Dáin sees a terror beyond the gate and refuses to go inside. The survivors are too few to hew tombs for all the dead. They burn them on great pyres, a departure from custom remembered as an honour by their descendants."}
+    ],
+    "when": "3-2799",
+    "date": "2799 · Third Age",
+    "links": ["dimrill-dale", "balrog", "frerin", "fundin", "nain"]
+  },
+  {
+    "id": "thrain-captured",
+    "name": "The last of the Seven is taken",
+    "gateway": "Thráin II",
+    "aliases": ["Capture of Thráin"],
+    "setting": "dol-guldur",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["AD", "B3"], "body": "In the dark of a wet night at the edge of Mirkwood, [thrain/Thráin] vanishes from the camp of his companions. His ring, the last of the Seven in Dwarf hands, is taken from him in [dol-guldur]."},
+      {"sources": ["B3", "UEr"], "body": "Five years later [gandalf] enters the fortress, establishes the identity of the Necromancer and finds a dying prisoner. What he carries out is a key and a map for a son whose name the prisoner has forgotten."}
+    ],
+    "when": "3-2845",
+    "date": "2845 · Third Age",
+    "links": ["seven-rings", "thror-map", "thorin", "sauron"]
+  },
+  {
+    "id": "fell-winter",
+    "name": "The Fell Winter",
+    "gateway": "Fell Winter (Third Age)",
+    "aliases": ["White wolves in the Shire"],
+    "setting": "tharbad",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "II3"], "body": "White wolves come over the frozen Brandywine. The memory lasts in the Shire, where a winter cold enough to let wolves cross the border becomes a natural measure of danger. [bilbo/Bilbo] was about twenty-one."},
+      {"sources": ["B3"], "heading": "What the thaw destroyed", "body": "Spring floods spread through Enedwaith and Minhiriath. [tharbad] is ruined and deserted. A winter remembered in one country for wolves can still be read in another in the broken crossing of the Greyflood."}
+    ],
+    "when": "3-2911",
+    "date": "2911–2912 · Third Age",
+    "links": ["river-baranduin", "river-gwathlo", "region-the-shire"]
+  },
+  {
+    "id": "unexpected-party",
+    "name": "An unexpected party",
+    "gateway": "An Unexpected Party",
+    "aliases": ["The unexpected party", "The dinner at Bag End"],
+    "setting": "bag-end",
+    "kind": "The Quest of Erebor",
+    "text": [
+      {"sources": ["H1", "UEr"], "body": "A meeting in [bree] brings a wizard worried about a dragon together with a Dwarf who wants his home back. In its wake [gandalf] visits a prosperous hobbit and leaves a sign on his green door. Thirteen guests, instruments and a mountain of washing-up follow."},
+      {"sources": ["H1", "H2"], "heading": "An agreement in writing", "body": "The Dwarves offer [bilbo/Bilbo] a share of the profits, travelling expenses and provision for a funeral if required. When he sets off for the [green-dragon] he has time to fetch very little else."}
+    ],
+    "when": "3-2941-04",
+    "date": "Spring 2941 · Third Age",
+    "links": ["thorin", "thorins-company", "bag-end", "journey-bilbo"]
+  },
+  {
+    "id": "riddles",
+    "name": "The riddle game",
+    "gateway": "Riddles in the Dark",
+    "aliases": ["Riddles in the Dark"],
+    "setting": "goblin-town",
+    "kind": "The Quest of Erebor",
+    "text": [
+      {"sources": ["H5"], "body": "In the dark under the mountains [bilbo/Bilbo] finds a small gold ring. Beside a lake he and [gollum] agree to exchange riddles with the hobbit’s life at stake. The question that decides the game is the one Bilbo never intended as a riddle."},
+      {"sources": ["H5", "Pro", "I2"], "heading": "Two versions of one night", "body": "Bilbo jumps over Gollum when he has the chance to kill him. What he first tells the Dwarves about the ring is less creditable. The prologue explains why a different account of how he won it circulated, and how the truth was preserved."}
+    ],
+    "when": "3-2941-07",
+    "date": "Summer 2941 · Third Age",
+    "links": ["goblin-town", "one-ring", "red-book"]
+  },
+  {
+    "id": "council-strikes",
+    "name": "The White Council attacks Dol Guldur",
+    "gateway": "White Council",
+    "aliases": ["Driving out the Necromancer"],
+    "setting": "dol-guldur",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["H7", "H19", "B3"], "body": "At the edge of Mirkwood [gandalf] leaves Bilbo and the Dwarves to go on without him. Only on the way back does Bilbo hear much about the wizard’s other errand. The [white-council/White Council] has at last decided to act against the Necromancer."},
+      {"sources": ["B3", "Rings"], "body": "[saruman] has reasons of his own for agreeing. Sauron’s agents are searching the river near the place where Isildur fell. Sauron has meanwhile prepared his withdrawal to Mordor. The victory empties the fortress for a time."}
+    ],
+    "when": "3-2941-08",
+    "date": "2941 · While Bilbo is in the wild",
+    "links": ["dol-guldur", "sauron", "gladden-fields", "forest-gate"]
+  },
+  {
+    "id": "death-smaug",
+    "name": "The last flight of Smaug",
+    "gateway": "Smaug",
+    "aliases": ["Destruction of Lake-town", "Death of Smaug"],
+    "setting": "lake-town",
+    "kind": "The Quest of Erebor",
+    "text": [
+      {"sources": ["H12", "H14"], "body": "Smaug reasons from the burglar’s riddling words that the people of [lake-town] helped the intruders. The town has time to cut the bridges and ready water. It has little defence against a dragon in the air."},
+      {"sources": ["H14", "H15"], "heading": "Word by wing", "body": "A [thrush/thrush] tells [bard/Bard] where the dragon is unprotected. The [black-arrow/Black Arrow] finds the spot. Smaug falls onto the town. It takes a second bird, [roac], to explain to the Dwarves that the venture for their lives has become a question of sharing the treasure."}
+    ],
+    "when": "3-2941-10",
+    "date": "Autumn 2941 · Third Age",
+    "links": ["smaug", "bilbo", "long-lake", "battle-five-armies"]
+  },
+  {
+    "id": "battle-five-armies",
+    "name": "The Battle of Five Armies",
+    "gateway": "Battle of Five Armies",
+    "aliases": ["Battle of the Five Armies"],
+    "setting": "erebor",
+    "kind": "The Quest of Erebor",
+    "text": [
+      {"sources": ["H16", "H17"], "body": "[bilbo/Bilbo]’s attempt to buy peace with the Arkenstone has nearly failed when a new army appears. Men, Elves and Dwarves turn together against the Goblins and Wargs of the north. These are the five armies. Eagles and a bear will also have their part."},
+      {"sources": ["H17", "H18"], "heading": "An open gate", "body": "[thorin/Thorin] breaks the wall he built against the besiegers and leads his companions out. His nephews [fili] and [kili] die defending him. [beorn] carries him from the fight and kills [bolg]. Bilbo, knocked unconscious, knows little of this until it is over."},
+      {"sources": ["H18"], "heading": "The settlement", "body": "[dain] honours the bargain with [bard/Bard]. Thorin is laid under the Mountain with the Arkenstone on his breast and [orcrist] on his tomb. The friendship between the rebuilt kingdoms will last into the next war."}
+    ],
+    "when": "3-2941-11",
+    "date": "Late autumn 2941 · Third Age",
+    "links": ["erebor", "ravenhill", "arkenstone", "thranduil", "wargs", "eagles"]
+  },
+  {
+    "id": "bilbo-homecoming",
+    "name": "The auction at Bag End",
+    "gateway": "The Last Stage",
+    "aliases": ["Bilbo’s homecoming"],
+    "setting": "bag-end",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["H19"], "body": "On his return [bilbo/Bilbo] finds his possessions being sold. He has been presumed dead. The relatives most interested in his home already have measurements for their furniture. A long spell of legal trouble follows, and he buys much of his own property back."},
+      {"sources": ["H19", "I1"], "body": "Not all the losses trouble him equally. His reputation for complete respectability is gone, and he no longer misses it. The fate of a collection of silver spoons will still be on his mind at his next great party."}
+    ],
+    "when": "3-2942-06-22",
+    "date": "22 June 2942 · Third Age",
+    "links": ["bag-end", "lobelia", "otho", "journey-bilbo-home"]
+  },
+  {
+    "id": "sauron-declares",
+    "name": "The Dark Tower rises again",
+    "gateway": "Barad-dûr",
+    "aliases": ["Sauron declares himself"],
+    "setting": "barad-dur",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "A5"], "body": "[sauron] declares himself openly, begins rebuilding [barad-dur] and sends three Nazgûl to reoccupy [dol-guldur]. In that same year, far away in Rivendell, the young man who has been living under the name Estel learns who he is."},
+      {"sources": ["A5"], "heading": "What Elrond gives him", "body": "[aragorn/Aragorn] receives the ring of Barahir and the pieces of Elendil’s sword. He must earn the sceptre. The following day he sees [arwen/Arwen] among the trees and mistakes her for someone out of a song."}
+    ],
+    "when": "3-2951",
+    "date": "2951 · Third Age",
+    "links": ["elrond", "rivendell", "anduril", "ring-of-barahir"]
+  },
+  {
+    "id": "pledge-lorien",
+    "name": "Aragorn and Arwen in Lórien",
+    "gateway": "Cerin Amroth",
+    "aliases": ["Betrothal of Aragorn and Arwen"],
+    "setting": "cerin-amroth",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["A5", "B3"], "body": "After service in Rohan and Gondor and years of wandering, [aragorn/Aragorn] comes to Lórien. [galadriel] clothes him in silver and white. [arwen/Arwen] sees him again, now a man of years and experience. On [cerin-amroth] they pledge themselves to one another."},
+      {"sources": ["A5", "II6"], "body": "He gives her the ring of Barahir. Her father will consent only if Aragorn becomes king of both the northern and southern realms. Nearly forty years later Frodo sees him on the same hill, speaking to someone who is no longer there."}
+    ],
+    "when": "3-2980",
+    "date": "Midsummer 2980 · Third Age",
+    "links": ["ring-of-barahir", "elrond", "region-lothlorien"]
+  },
+  {
+    "id": "balin-colony",
+    "name": "Balin’s colony in Moria",
+    "gateway": "Balin's colony",
+    "aliases": ["Recolonisation of Moria"],
+    "setting": "moria",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["B3", "II2", "II5"], "body": "Against the judgement of [dain], [balin] takes a company from Erebor to recover [moria]. News at first is good. They occupy halls, reopen workings and find treasures of their ancestors. Then the messages stop."},
+      {"sources": ["II5"], "heading": "Five years in a few pages", "body": "Balin dies beside [mirrormere]. Orcs take the bridge, water blocks the western door and the survivors retreat into the record chamber. The last pages of the [mazarbul-book] will wait twenty-five years for readers."}
+    ],
+    "when": "3-2989",
+    "date": "2989–2994 · Third Age",
+    "links": ["ori", "oin", "chamber-of-mazarbul"]
+  },
+  {
+    "id": "farewell-party",
+    "name": "Bilbo’s farewell party",
+    "gateway": "Bilbo's Farewell Party",
+    "aliases": ["A Long-expected Party", "Bilbo’s birthday"],
+    "setting": "hobbiton",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["I1", "C"], "body": "[bilbo/Bilbo] turns 111 on the day [frodo/Frodo] comes of age at 33. There are 144 guests at the special dinner, the sum of the hosts’ ages. After his speech Bilbo vanishes, very much as he intended."},
+      {"sources": ["I1"], "heading": "The difficult part", "body": "At [bag-end] he comes close to taking the Ring with him. [gandalf] helps him leave it behind. Among the mountains of presents, the one that most matters goes to a single heir in an envelope."}
+    ],
+    "when": "3-3001-09-22",
+    "date": "22 September 3001 · Third Age",
+    "links": ["one-ring", "hobbiton", "lobelia"]
+  },
+  {
+    "id": "gollum-hunt",
+    "name": "The capture and escape of Gollum",
+    "gateway": "Hunt for the Ring",
+    "aliases": ["Aragorn’s hunt"],
+    "setting": "dead-marshes",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["II2", "B3", "BW"], "body": "After long searching, [aragorn/Aragorn] catches [gollum] near the Dead Marshes. The long journey north ends in the keeping of Thranduil’s people. Gandalf questions him there and learns how much the Enemy may know about the name Baggins."},
+      {"sources": ["II2"], "heading": "A tree in the wood", "body": "The guards allow their prisoner air and exercise. One night he refuses to climb down from a favourite tree. Orcs attack and he escapes. [legolas] travels to Rivendell with the news."}
+    ],
+    "when": "3-3017",
+    "date": "3017–3018 · Third Age",
+    "links": ["dead-marshes", "elvenkings-halls", "gandalf"]
+  },
+  {
+    "id": "fire-test",
+    "name": "The writing in the fire",
+    "gateway": "The Shadow of the Past",
+    "aliases": ["Gandalf tests the Ring"],
+    "setting": "bag-end",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["I2", "II2"], "body": "After years of suspicion and a search through the records of Gondor, [gandalf] asks Frodo for the Ring. The test described in Isildur’s scroll brings fiery letters out of the plain surface. The little gold ring at [bag-end] is the one Sauron has lost."},
+      {"sources": ["I2"], "heading": "An unexpected companion", "body": "[frodo/Frodo] understands that he must leave. The first piece of the plan is settled when the wizard discovers [sam/Sam] listening outside the window. He will go too."}
+    ],
+    "when": "3-3018-04",
+    "date": "April 3018 · Third Age",
+    "links": ["one-ring", "isildur"]
+  },
+  {
+    "id": "gandalf-imprisoned",
+    "name": "The prisoner on Orthanc",
+    "gateway": "Orthanc",
+    "aliases": ["Betrayal of Saruman"],
+    "setting": "isengard",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II2", "BW"], "body": "A message carried by [radagast] brings Gandalf to [isengard]. [saruman] has abandoned the common cause. When Gandalf refuses to join him, he is shut on the summit of the tower he expected to enter as a guest."},
+      {"sources": ["II2"], "heading": "A message was already on its way", "body": "Before coming, Gandalf had asked Radagast to send news from birds and beasts. That is why the Eagle [gwaihir] comes to the tower and finds the prisoner. The race back to the Shire begins with a flight to Rohan."}
+    ],
+    "when": "3-3018-07-10",
+    "date": "10 July – 18 September 3018",
+    "links": ["gandalf", "journey-gandalf-the-grey"]
+  },
+  {
+    "id": "leaving-shire",
+    "name": "The last evening at Bag End",
+    "gateway": "Three is Company",
+    "aliases": ["Frodo leaves Bag End"],
+    "setting": "bag-end",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["I3", "BW"], "body": "The sale is complete and the furniture has gone ahead to Buckland. [frodo/Frodo], [sam/Sam] and [pippin/Pippin] walk quietly out of Hobbiton. A rider in black has been asking the gardener’s father about the departing owner."},
+      {"sources": ["I3", "I5"], "heading": "Two plans for a departure", "body": "Frodo thinks he is concealing his true intentions even from his friends. [merry/Merry] has already helped organise a conspiracy to prevent him from making the journey alone."}
+    ],
+    "when": "3-3018-09-23",
+    "date": "23 September 3018",
+    "links": ["bag-end", "crickhollow", "gaffer", "journey-fellowship"]
+  },
+  {
+    "id": "weathertop-attack",
+    "name": "The attack on Weathertop",
+    "gateway": "Weathertop",
+    "aliases": ["A Knife in the Dark"],
+    "setting": "weathertop",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["I11", "I12", "BW"], "body": "Five Riders come up the hill towards the hollow where the travellers have camped. [frodo/Frodo] puts on the Ring and sees their shapes clearly. He calls on Elbereth and strikes at the tallest figure. The answering blade pierces his shoulder."},
+      {"sources": ["I12", "II1"], "heading": "A race with a splinter", "body": "[aragorn/Aragorn] can slow the effect of the wound but part of the [morgul-knife] remains. The fragment is moving inward. It takes fourteen more days to reach the Ford and longer still for Elrond to find it."}
+    ],
+    "when": "3-3018-10-06",
+    "date": "6 October 3018",
+    "links": ["witch-king", "weathertop", "ford-of-bruinen"]
+  },
+  {
+    "id": "flight-ford",
+    "name": "The flight to the Ford",
+    "gateway": "Flight to the Ford",
+    "aliases": ["Flood of the Bruinen"],
+    "setting": "ford-of-bruinen",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["I12", "II1", "BW"], "body": "On [asfaloth], the white horse of [glorfindel], Frodo escapes the Nine across the [ford-of-bruinen]. He turns on the far bank and tries to defy them. The effort costs him the last of his strength."},
+      {"sources": ["II1"], "heading": "Fire and water", "body": "[elrond/Elrond] commands the flood. [gandalf] lends it the appearance of white horses. Those still on the near bank drive the remaining Riders into the water. The Nine lose their horses and visible shapes, buying the travellers precious time."}
+    ],
+    "when": "3-3018-10-20",
+    "date": "20 October 3018",
+    "links": ["frodo", "nazgul", "rivendell"]
+  },
+  {
+    "id": "council-of-elrond",
+    "name": "The Council of Elrond",
+    "gateway": "Council of Elrond",
+    "aliases": ["Council of Rivendell"],
+    "setting": "rivendell",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II2", "BW"], "body": "Visitors to [rivendell] bring apparently separate troubles. A messenger has offered Dáin a bargain. Gollum has escaped. A dream in Gondor speaks of a broken sword and a halfling. [elrond/Elrond] asks the visitors to hear the history of the Ring together."},
+      {"sources": ["II2"], "heading": "The choice", "body": "They consider hiding it, throwing it into the sea, sending it west and using it. Each course leaves Sauron a way to win or puts another tyrant in his place. The only way to unmake it leads into his own land."},
+      {"sources": ["II2"], "body": "In the silence [frodo/Frodo] offers to carry the Ring though he does not know the road. [sam/Sam] has been listening from a corner. The rest of the company is chosen later."}
+    ],
+    "when": "3-3018-10-25",
+    "date": "25 October 3018",
+    "links": ["one-ring", "gandalf", "boromir", "gloin", "legolas", "aragorn", "fellowship-of-the-ring"]
+  },
+  {
+    "id": "nine-leave",
+    "name": "Nine walkers leave Rivendell",
+    "gateway": "Fellowship of the Ring",
+    "aliases": ["Departure of the Fellowship"],
+    "setting": "rivendell",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II3", "BW"], "body": "Scouts have returned and Elrond names nine walkers against the nine Riders. [gandalf] argues that the two youngest hobbits should go with Frodo. The sword of Elendil is reforged and [bilbo/Bilbo] gives Frodo a coat of mail and a blade that has already travelled far."},
+      {"sources": ["II3"], "body": "The company slips out at dusk. Only the Ring-bearer is bound to continue all the way. The others go freely, with different hopes for where the road may lead."}
+    ],
+    "when": "3-3018-12-25",
+    "date": "25 December 3018",
+    "links": ["rivendell", "fellowship-of-the-ring", "journey-fellowship", "anduril", "sting", "mithril-coat"]
+  },
+  {
+    "id": "snow-caradhras",
+    "name": "Defeat on Caradhras",
+    "gateway": "Caradhras",
+    "aliases": ["The Redhorn Pass"],
+    "setting": "redhorn-gate",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II3", "BW"], "body": "Snow closes around the nine walkers on the [redhorn-gate]. The hobbits are close to freezing and Gandalf breaks concealment to light a fire. [boromir] and Aragorn force a passage back through the drift while Legolas runs lightly over it."},
+      {"sources": ["II3", "II4"], "heading": "A decision deferred", "body": "The company cannot tell for certain whose will, if any, lies behind the storm. The attack of wolves on the following night makes the underground way seem less desperate."}
+    ],
+    "when": "3-3019-01-11",
+    "date": "11–12 January 3019",
+    "links": ["caradhras", "moria", "journey-fellowship"]
+  },
+  {
+    "id": "bridge-of-khazad-dum",
+    "name": "The fall at the Bridge of Khazad-dûm",
+    "gateway": "The Bridge of Khazad-dûm",
+    "aliases": ["The Bridge of Khazad-dûm", "Fall of Gandalf"],
+    "setting": "moria",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II5", "BW"], "body": "The company leaves Balin’s tomb under attack. A spear thrust should have killed [frodo/Frodo]. The mail shirt under his clothes saves him. A far greater terror comes out of the fire behind the Orcs."},
+      {"sources": ["II5"], "heading": "The defence of one narrow span", "body": "The [balrog] cannot pass while [gandalf] holds the bridge. The wizard breaks the stone beneath it. A last stroke of the whip catches him by the knees and drags him down. [aragorn/Aragorn] leads eight survivors into the sunlight of [dimrill-dale]."}
+    ],
+    "when": "3-3019-01-15",
+    "date": "15 January 3019",
+    "links": ["chamber-of-mazarbul", "moria", "east-gate", "mithril-coat", "battle-peak"]
+  },
+  {
+    "id": "battle-peak",
+    "name": "The Battle of the Peak",
+    "gateway": "Battle of the Peak",
+    "aliases": ["Durin’s Tower"],
+    "setting": "celebdil",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III5", "BW"], "body": "The fall from the bridge ends in deep water. In the tunnels beneath Moria the [balrog] becomes Gandalf’s only guide. He follows it up the Endless Stair to Durin’s Tower on the peak of [celebdil]."},
+      {"sources": ["III5"], "body": "Those looking up might have taken the fighting for a storm. Gandalf casts down his enemy and dies. The tower and the head of the stair are destroyed. His companions in Lórien still think they lost him ten days earlier."}
+    ],
+    "when": "3-3019-01-25",
+    "date": "23–25 January 3019",
+    "links": ["gandalf", "moria", "bridge-of-khazad-dum"]
+  },
+  {
+    "id": "gandalf-returns",
+    "name": "Gandalf returns to life",
+    "gateway": "Gandalf",
+    "aliases": ["The return of Gandalf"],
+    "setting": "celebdil",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III5", "BW"], "body": "Sent back until his task is done, [gandalf] lies exposed on the high peak. Three days later [gwaihir] comes looking for him at Galadriel’s request. To the Eagle, the burden seems almost weightless."},
+      {"sources": ["III5"], "heading": "While they pass one another", "body": "The company has just left Lórien by river. Its lost guide is carried to the Golden Wood behind it, healed and clothed in white. He will next meet three companions on foot in Fangorn."}
+    ],
+    "when": "3-3019-02-14",
+    "date": "14–17 February 3019",
+    "links": ["galadriel", "celebdil", "region-lothlorien"]
+  },
+  {
+    "id": "farewell-lorien",
+    "name": "The gifts of Lórien",
+    "gateway": "Lothlórien",
+    "aliases": ["Farewell to Lórien"],
+    "setting": "the-naith",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II8", "BW"], "body": "The travellers leave in three boats. At the point where the Silverlode enters Anduin, [galadriel] and [celeborn] give them a last meal and gifts. [gimli], invited to name his own desire, asks for a single strand of the Lady’s hair. She gives him three."},
+      {"sources": ["II8", "VI9"], "heading": "The smallest parcels", "body": "Frodo carries away light for a place where there will be none. Sam’s box of earth and a single seed seem to belong to some unimaginable time when there will be gardening again."}
+    ],
+    "when": "3-3019-02-16",
+    "date": "16 February 3019",
+    "links": ["phial", "mallorn", "lembas", "the-naith", "river-anduin", "journey-fellowship"]
+  },
+  {
+    "id": "first-isen",
+    "name": "The first battle at the Fords of Isen",
+    "gateway": "First Battle of the Fords of Isen",
+    "aliases": ["Death of Théodred"],
+    "setting": "fords-of-isen",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["UIsen", "BW"], "body": "[theodred] strikes towards Isengard and has to fall back. He takes the islet in the middle of the crossing while [grimbold] holds the west bank. Attackers coming down the east side turn the defence into a fight for the prince himself."},
+      {"sources": ["UIsen"], "body": "[elfhelm] brings relief from the east. It is too late to save Théodred. In the account of the battle the single-minded pursuit of the king’s son explains why the enemy does not immediately exploit its advantage."}
+    ],
+    "when": "3-3019-02-25",
+    "date": "25 February 3019",
+    "links": ["fords-of-isen", "saruman", "theoden"]
+  },
+  {
+    "id": "breaking-fellowship",
+    "name": "The Breaking of the Fellowship",
+    "gateway": "Breaking of the Fellowship",
+    "aliases": ["Amon Hen", "Death of Boromir"],
+    "setting": "parth-galen",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["II10", "III1", "BW"], "body": "At [parth-galen] the companions have to choose between Gondor and the eastern road. [boromir] follows [frodo/Frodo] into the trees and tries to take the Ring. Frodo escapes, reaches the seat on Amon Hen and resolves to leave alone. Sam works that out just in time to go with him."},
+      {"sources": ["III1"], "heading": "Three roads", "body": "Orcs seize [merry/Merry] and [pippin/Pippin]. Boromir dies defending them after telling Aragorn what he did. The companions send his body over the falls. [aragorn/Aragorn] chooses pursuit of the captives over pursuit of the Ring."},
+      {"sources": ["III2", "IV1"], "body": "From here a single date in the annals can belong to events hundreds of miles apart. The western company will hear nothing certain of the two eastbound hobbits for nearly three weeks."}
+    ],
+    "when": "3-3019-02-26",
+    "date": "26 February 3019",
+    "links": ["sam", "amon-hen", "rauros", "three-hunters", "fellowship-of-the-ring", "journey-frodo-and-sam", "journey-merry-and-pippin"]
+  },
+  {
+    "id": "escape-orcs",
+    "name": "Two hobbits escape into Fangorn",
+    "gateway": "The Uruk-hai",
+    "aliases": ["Destruction of Uglúk’s band"],
+    "setting": "fangorn-eaves",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III3", "III4", "BW"], "body": "The Riders of Éomer surround the Orcs by the forest. [grishnakh] takes [merry/Merry] and [pippin/Pippin] aside, hoping to find what he thinks they carry. A Rider kills him before he can finish searching them. The hobbits crawl away under the horses."},
+      {"sources": ["III4"], "heading": "A meeting in the sunlight", "body": "In the forest they climb a rise and find themselves under examination by [treebeard]. Their account of the journey supplies a missing piece of his own understanding of what has been happening in Isengard."}
+    ],
+    "when": "3-3019-02-29",
+    "date": "29 February 3019",
+    "links": ["fangorn-eaves", "ugluk", "eomer", "journey-merry-and-pippin"]
+  },
+  {
+    "id": "taming-smeagol",
+    "name": "The oath of Sméagol",
+    "gateway": "The Taming of Sméagol",
+    "aliases": ["Frodo captures Gollum"],
+    "setting": "east-emyn-muil",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["IV1", "BW"], "body": "The hobbits have spent days going in circles among the eastern ridges. The figure creeping down the cliff behind them knows a way through. [sam/Sam] struggles with him and Frodo brings out Sting. A rope tied round his ankle causes [gollum] real distress."},
+      {"sources": ["IV1"], "body": "[frodo/Frodo] will not permit him to swear on the Ring. He allows him to swear by it. The distinction matters on the last climb to the fire, when Frodo reminds him how treacherously the Ring may hold him to his promise."}
+    ],
+    "when": "3-3019-02-29",
+    "date": "29 February 3019",
+    "links": ["east-emyn-muil", "elven-rope", "journey-frodo-and-sam"]
+  },
+  {
+    "id": "entmoot",
+    "name": "The Entmoot",
+    "gateway": "Entmoot",
+    "aliases": ["Gathering in Derndingle"],
+    "setting": "derndingle",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III4", "BW", "D"], "body": "Ents assemble in [derndingle]. [merry/Merry] and [pippin/Pippin] wait with [quickbeam] while the meeting works through its long business in Entish. When it ends, the decision is unmistakable. The trees are on the move."},
+      {"sources": ["III4"], "body": "Saruman’s cutting and burning have cost him the patience of a people who measure change in the lives of forests. [treebeard] carries the two messengers towards [isengard]."}
+    ],
+    "when": "3-3019-02-30",
+    "date": "30 February – 2 March 3019",
+    "note": "In the Shire calendar every month has thirty days. The date here follows the book’s own calendar.",
+    "links": ["ents", "shire-calendar"]
+  },
+  {
+    "id": "white-rider",
+    "name": "An old friend in white",
+    "gateway": "The White Rider",
+    "aliases": ["Gandalf meets the Three Hunters"],
+    "setting": "fangorn-eaves",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III5", "BW"], "body": "Tracking two hobbits, [aragorn/Aragorn], [legolas] and [gimli] find an old man in the forest. They have every reason to fear Saruman. Their weapons fail and the stranger’s grey cloak opens to show white beneath. Legolas is the first to call him by his old name."},
+      {"sources": ["III5"], "body": "[gandalf] brings messages from Galadriel and news that the captives have met someone entirely unexpected. The hunters can turn south. A whistle brings [shadowfax] and the two horses lent them by Éomer."}
+    ],
+    "when": "3-3019-03-01",
+    "date": "1 March 3019",
+    "links": ["fangorn-eaves", "three-hunters", "journey-three-hunters"]
+  },
+  {
+    "id": "theoden-rides",
+    "name": "Théoden takes up his sword",
+    "gateway": "The King of the Golden Hall",
+    "aliases": ["Healing of Théoden"],
+    "setting": "meduseld",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III6", "BW"], "body": "In the Golden Hall, [gandalf] silences the king’s counsellor and leads [theoden] into the open air. A sword feels good in his hand again. He releases [eomer], offers [grima] the choice of riding to war or going away and calls for his horse."},
+      {"sources": ["III6"], "heading": "A kingdom needs someone to stay", "body": "When the riders leave, Háma puts forward the member of the house the people already trust. [eowyn] receives a sword and armour before the doors of [meduseld]. Her charge is to lead those who must seek safety."}
+    ],
+    "when": "3-3019-03-02",
+    "date": "2 March 3019",
+    "links": ["hama", "edoras", "herugrim", "snowmane"]
+  },
+  {
+    "id": "second-isen",
+    "name": "The second battle at the Fords of Isen",
+    "gateway": "Second Battle of the Fords of Isen",
+    "aliases": ["Second Battle of Isenford"],
+    "setting": "fords-of-isen",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["UIsen", "BW"], "body": "[grimbold] and [elfhelm] choose different positions to meet Saruman’s next attack. Grimbold defends the crossing. Elfhelm watches the approaches east of the river. The enemy can now strike along both banks in overwhelming strength."},
+      {"sources": ["UIsen", "III7"], "body": "Grimbold gets his encircled men out under cover of darkness. The scattered companies are far from destroyed, but news of the broken defence turns Théoden away from the fords and towards the Hornburg."}
+    ],
+    "when": "3-3019-03-02",
+    "date": "2 March 3019",
+    "links": ["fords-of-isen", "erkenbrand", "helms-deep"]
+  },
+  {
+    "id": "fall-isengard",
+    "name": "The drowning of Isengard",
+    "gateway": "Battle of Isengard",
+    "aliases": ["Destruction of Isengard"],
+    "setting": "isengard",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III9", "BW"], "body": "The Ents watch Saruman’s great army march away. Then they attack the gates. Fire from below kills one of them, Beechbone, and the anger of the others tears apart walls and machinery. Orthanc itself stands fast."},
+      {"sources": ["III9"], "heading": "A river diverted", "body": "[treebeard] turns the upper Isen out of its course. Water pours into the pits and tunnels in clouds of steam. When the new guards of the gate rummage for supplies they find a surprising export from the Shire."}
+    ],
+    "when": "3-3019-03-02",
+    "date": "2–3 March 3019",
+    "links": ["isengard", "river-isen", "merry", "pippin", "pipe-weed", "ents"]
+  },
+  {
+    "id": "battle-hornburg",
+    "name": "The Battle of the Hornburg",
+    "gateway": "Battle of the Hornburg",
+    "aliases": ["Battle of Helm’s Deep"],
+    "setting": "helms-deep",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III7", "BW"], "body": "[theoden] reaches the fortress with the enemy at his heels. The defenders drive an attack back from the gates, but a blast tears open the Deeping Wall at the culvert. [gimli] is cut off with men who retreat to the caves."},
+      {"sources": ["III7", "III8"], "heading": "The forest at dawn", "body": "The king rides out as his horn sounds. A new forest fills the mouth of the valley. [gandalf] brings [erkenbrand] and men on foot down the slope. The Dunlendings surrender. The Orcs who run into the trees are never seen coming out."},
+      {"sources": ["III8", "UIsen"], "body": "The prisoners expect death and are astonished to be set to repair the walls. The strange trees leave overnight. Only the burial mounds and a new mound of stones record the scale of the defeat."}
+    ],
+    "when": "3-3019-03-03",
+    "date": "3–4 March 3019",
+    "links": ["helms-deep", "huorns", "dunlendings", "aragorn", "legolas", "saruman"]
+  },
+  {
+    "id": "saruman-voice",
+    "name": "The breaking of Saruman’s staff",
+    "gateway": "The Voice of Saruman",
+    "aliases": ["Parley at Orthanc"],
+    "setting": "isengard",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III10", "BW"], "body": "High above the flooded ring of [isengard], [saruman] tries to separate the visitors by offering each a different settlement. Théoden refuses peace on those terms. [gandalf] offers his old superior a way out, if he will surrender his staff and the keys."},
+      {"sources": ["III10", "III11"], "heading": "One thing does leave the tower", "body": "The offer is refused. Gandalf breaks the staff and removes Saruman from the order. [grima] throws a heavy globe from above. Of all the people present it is [pippin/Pippin] who runs to recover it."}
+    ],
+    "when": "3-3019-03-05",
+    "date": "5 March 3019",
+    "links": ["palantiri", "theoden"]
+  },
+  {
+    "id": "orthanc-stone",
+    "name": "Pippin looks into the stone",
+    "gateway": "Orthanc-stone",
+    "aliases": ["The palantír of Orthanc"],
+    "setting": "dol-baran",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["III11", "BW"], "body": "At [dol-baran] the sleeping wizard’s arm loosens. [pippin/Pippin] substitutes a stone for the dark globe and looks in. What looks back is Sauron. He takes the hobbit for a prisoner of Saruman and is too eager for the prize to question him closely."},
+      {"sources": ["III11"], "heading": "Two changes of custody", "body": "[aragorn/Aragorn] takes charge of the stone as its rightful owner. [gandalf] takes Pippin up on Shadowfax and sets out east. The sight of a winged messenger overhead gives their ride fresh urgency."}
+    ],
+    "when": "3-3019-03-05",
+    "date": "Night of 5 March 3019",
+    "links": ["palantiri", "journey-gandalf-and-pippin", "sauron"]
+  },
+  {
+    "id": "closed-gate",
+    "name": "The way into Mordor is closed",
+    "gateway": "The Black Gate is Closed",
+    "aliases": ["Frodo at the Morannon"],
+    "setting": "black-gate",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["IV3", "BW"], "body": "From a hollow near the [black-gate], [frodo/Frodo] and [sam/Sam] watch the armies of the East enter Mordor. There is no way through for two hobbits, yet Frodo prepares to try. Gollum begs him to stop."},
+      {"sources": ["IV3"], "heading": "The other way", "body": "[gollum] describes a path above the city of the Ringwraiths. He says too little about what guards it. Frodo decides to turn south and follow him into [region-ithilien]."}
+    ],
+    "when": "3-3019-03-05",
+    "date": "5 March 3019",
+    "links": ["minas-morgul", "cirith-ungol", "journey-frodo-and-sam"]
+  },
+  {
+    "id": "rangers-arrive",
+    "name": "The Rangers catch the king’s company",
+    "gateway": "Grey Company",
+    "aliases": ["The Grey Company arrives"],
+    "setting": "helms-deep",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V2", "BW"], "body": "Riders come up behind Théoden’s party on the road from the Isen. [halbarad] has brought thirty of Aragorn’s own people from the North and a standard made by [arwen/Arwen]. The sons of Elrond bring a warning about a road almost forgotten."},
+      {"sources": ["V2"], "heading": "A challenge across the miles", "body": "Back at the Hornburg, [aragorn/Aragorn] reveals himself to Sauron in the seeing stone. He gains control long enough to see a danger approaching the southern coast by sea. Now he knows why the short way through the mountains matters."}
+    ],
+    "when": "3-3019-03-06",
+    "date": "6 March 3019",
+    "links": ["grey-company-party", "helms-deep", "elrohir", "palantiri", "journey-grey-company"]
+  },
+  {
+    "id": "window-west",
+    "name": "A meeting in Ithilien",
+    "gateway": "The Window on the West",
+    "aliases": ["Faramir meets Frodo and Sam"],
+    "setting": "henneth-annun",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["IV4", "IV5", "BW"], "body": "[sam/Sam]’s cooking fire brings strangers to the hobbits. Rangers are waiting in ambush for a column moving north. Their captain has heard the riddle that sent Boromir to Rivendell and knows enough to wonder why the travellers are so far from the rest of the company."},
+      {"sources": ["IV5", "IV6"], "heading": "A promise kept before its meaning is known", "body": "In the cave behind the waterfall Sam gives away the secret of the Ring. [faramir] has already said what he would do with such a weapon. He keeps his word and lets [frodo/Frodo] continue, even sparing Gollum at Frodo’s request."}
+    ],
+    "when": "3-3019-03-07",
+    "date": "7 March 3019",
+    "links": ["henneth-annun", "rangers-ithilien", "boromir", "mumakil", "journey-frodo-and-sam"]
+  },
+  {
+    "id": "summons-erech",
+    "name": "The summons at the Black Stone",
+    "gateway": "Stone of Erech",
+    "aliases": ["The passing of the Grey Company"],
+    "setting": "erech",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V2", "BW"], "body": "At daybreak [aragorn/Aragorn] takes his people into the mountain. No attack comes in the dark, but a host follows. By evening the living riders reach [erech]. A silver horn sounds and the black standard is unfurled in darkness."},
+      {"sources": ["V2"], "heading": "The heir names his terms", "body": "The king of the dead acknowledges the summons. The oath made to Isildur can at last be fulfilled. Those who follow to [pelargir] and clear the south of the enemy will be released."}
+    ],
+    "when": "3-3019-03-08",
+    "date": "8 March 3019",
+    "links": ["oathbreakers", "paths-of-the-dead", "grey-company-party", "journey-grey-company"]
+  },
+  {
+    "id": "pippin-service",
+    "name": "A hobbit takes service in Gondor",
+    "gateway": "Minas Tirith",
+    "aliases": ["Pippin swears to Denethor"],
+    "setting": "minas-tirith",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V1", "BW"], "body": "After a long ride on Shadowfax, [pippin/Pippin] stands before the father of the man who died defending him. Hurt by the Steward’s manner and anxious to repay his debt, he offers his sword. [denethor/Denethor] accepts and hears his oath."},
+      {"sources": ["V1"], "heading": "The smallest guard", "body": "That same day Pippin meets [beregond] and his son [bergil]. Together they give him a place in the city outside the high, difficult world of the Citadel."}
+    ],
+    "when": "3-3019-03-09",
+    "date": "9 March 3019",
+    "links": ["minas-tirith", "boromir", "journey-gandalf-and-pippin"]
+  },
+  {
+    "id": "dawnless-day",
+    "name": "The Dawnless Day",
+    "gateway": "Dawnless Day",
+    "aliases": ["The Day without Dawn"],
+    "setting": "crossroads",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V3", "V4", "BW"], "body": "A darkness out of Mordor covers the lands beyond the mountains. The king of Rohan rides from [dunharrow]. In Gondor, Faramir returns under attack from the winged terror and [gandalf] goes out to meet him."},
+      {"sources": ["IV7", "IV8", "BW"], "heading": "Light on the broken king", "body": "At the [crossroads] the last light finds flowers growing round a fallen head. [frodo/Frodo] sees a king crowned again. Before the night is over he will watch an army march out of [minas-morgul] with the Lord of the Nazgûl at its head."}
+    ],
+    "when": "3-3019-03-10",
+    "date": "10 March 3019",
+    "links": ["theoden", "faramir", "witch-king", "journey-rohirrim"]
+  },
+  {
+    "id": "lorien-assaults",
+    "name": "Three assaults on Lórien",
+    "gateway": "Lothlórien",
+    "aliases": ["Siege of Lórien"],
+    "setting": "region-lothlorien",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["BW"], "body": "Three times in twelve days forces from [dol-guldur] strike across the river. The borders of the Golden Wood suffer heavily. The defenders hold, aided by a power within the land that the annals say only Sauron himself could have overcome."},
+      {"sources": ["BW"], "heading": "The direction of war reverses", "body": "After the fall of the Ring, [celeborn] leads his own people across Anduin. The end of the fortress in the forest will be the work of [galadriel]."}
+    ],
+    "when": "3-3019-03-11",
+    "date": "11, 15 and 22 March 3019",
+    "links": ["region-lothlorien", "river-anduin", "fall-dol-guldur"]
+  },
+  {
+    "id": "spider-attack",
+    "name": "Shelob strikes",
+    "gateway": "Shelob's Lair",
+    "aliases": ["Sam becomes Ring-bearer"],
+    "setting": "shelobs-lair",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["IV9", "IV10", "BW"], "body": "The travellers have escaped the tunnel when [shelob] catches Frodo in the open. [gollum] attacks Sam at the same moment. Sam breaks away and faces the spider with his master’s sword and the light from Lórien."},
+      {"sources": ["IV10"], "heading": "The choice of Master Samwise", "body": "Convinced Frodo is dead, [sam/Sam] takes the Ring to continue the journey. He hears two Orc captains discussing the body. Shelob’s victims are still alive when she stores them. Sam turns back and reaches a shut door."}
+    ],
+    "when": "3-3019-03-13",
+    "date": "13 March 3019",
+    "links": ["frodo", "sting", "phial", "shelobs-lair", "cirith-ungol", "gorbag", "shagrat"]
+  },
+  {
+    "id": "pelargir-fleet",
+    "name": "The ships at Pelargir",
+    "gateway": "Pelargir",
+    "aliases": ["Capture of the Corsair fleet"],
+    "setting": "pelargir",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V9", "BW"], "body": "At [pelargir] the sight of the approaching Dead breaks the resistance of the Corsairs. In Legolas’s recollection it is impossible to say whether any of their weapons can still wound. Terror alone empties the ships."},
+      {"sources": ["V9"], "heading": "Free men at the oars", "body": "[aragorn/Aragorn] declares the oath fulfilled. The shadow host disappears. Men of the southern fiefs and freed captives take the fleet upriver, with barely time to reach [minas-tirith] before the city falls."}
+    ],
+    "when": "3-3019-03-13",
+    "date": "13 March 3019",
+    "links": ["oathbreakers", "corsairs", "legolas", "gimli", "angbor", "journey-grey-company"]
+  },
+  {
+    "id": "retreat-gondor",
+    "name": "The retreat across the Pelennor",
+    "gateway": "Siege of Gondor",
+    "aliases": ["Faramir is wounded"],
+    "setting": "osgiliath",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V4", "BW"], "body": "The defence of the river and the causeway forts gives way. [faramir] stays with the rearguard. A sortie led by the Prince of Dol Amroth and the light of Gandalf’s intervention save men who would have been cut down within sight of the walls."},
+      {"sources": ["V4"], "body": "[imrahil/Imrahil] brings the wounded captain back to his father. The same sight that fills [denethor/Denethor] with despair raises a question for Pippin. Who will take charge if the Steward abandons the defence?"}
+    ],
+    "when": "3-3019-03-13",
+    "date": "13 March 3019",
+    "links": ["osgiliath", "pelennor-fields", "minas-tirith", "pippin"]
+  },
+  {
+    "id": "tower-rescue",
+    "name": "The rescue in the tower",
+    "gateway": "The Tower of Cirith Ungol",
+    "aliases": ["Sam finds Frodo"],
+    "setting": "cirith-ungol",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["VI1", "BW"], "body": "[sam/Sam] passes the Watchers with the light of the Phial. Inside [cirith-ungol] he finds the garrison almost entirely dead, the result of a fight over the prisoner’s possessions. He reaches the top of the stairs and still cannot find his master."},
+      {"sources": ["VI1"], "heading": "A voice beyond the wall", "body": "Sam begins to sing. A faint answer tells him there is another room above. Following an Orc up a ladder he finds [frodo/Frodo]. Giving back the Ring is harder, for a moment, than he had imagined."}
+    ],
+    "when": "3-3019-03-14",
+    "date": "14 March 3019",
+    "links": ["phial", "mithril-coat", "shagrat", "gorbag"]
+  },
+  {
+    "id": "ride-druadan",
+    "name": "A road through the wood",
+    "gateway": "Drúadan Forest",
+    "aliases": ["The hidden approach of the Rohirrim"],
+    "setting": "druadan-forest",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V5", "BW"], "body": "An enemy force blocks the main road. [ghan] offers to guide the riders along an old cart road through the woods. What he asks of [theoden] in return is that his people be allowed to live in peace and be hunted no more."},
+      {"sources": ["V5"], "body": "The riders emerge behind the enemy and find the dead messengers of Gondor. One still has the [red-arrow/Red Arrow]. The Steward cannot know his appeal was answered. The sound of horns must carry the message instead."}
+    ],
+    "when": "3-3019-03-14",
+    "date": "14 March 3019",
+    "links": ["druadan-forest", "grey-wood", "hirgon", "journey-rohirrim"]
+  },
+  {
+    "id": "battle-pelennor",
+    "name": "The Battle of the Pelennor Fields",
+    "gateway": "Battle of the Pelennor Fields",
+    "aliases": ["The ride of the Rohirrim", "Fall of the Witch-king"],
+    "setting": "pelennor-fields",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V4", "V5", "BW"], "body": "The ram [grond/Grond] breaks the Great Gate. As the [witch-king/Witch-king of Angmar] faces Gandalf, a cock crows and horns sound from the north. [theoden] has reached the outer wall unseen. His charge drives across the field as the wind changes."},
+      {"sources": ["V6"], "heading": "At the fallen horse", "body": "[snowmane] falls on the king. The rider called Dernhelm stands over him and names herself [eowyn]. A blade from the Barrow-downs in [merry/Merry]’s hand breaks the spell on their enemy’s sinews. Her stroke ends him."},
+      {"sources": ["V6"], "heading": "Black sails", "body": "[eomer] sees his sister lying still and charges in grief. The ships coming up the river appear to seal the army’s fate. Then a standard sewn by Arwen opens in the wind. [aragorn/Aragorn] has brought the men of the South. The fighting lasts until sunset."}
+    ],
+    "when": "3-3019-03-15",
+    "date": "15 March 3019",
+    "links": ["pelennor-fields", "minas-tirith", "barrow-blades", "journey-rohirrim", "journey-grey-company"]
+  },
+  {
+    "id": "pyre-denethor",
+    "name": "The pyre of Denethor",
+    "gateway": "The Pyre of Denethor",
+    "aliases": ["Death of the Steward"],
+    "setting": "rath-dinen",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V4", "V7", "BW"], "body": "While the city fights, [denethor/Denethor] orders a pyre for himself and the son he believes beyond saving. [pippin/Pippin] leaves to find Gandalf. He sends [beregond] ahead, and the guard breaks the law he has sworn to uphold in order to keep the torch away."},
+      {"sources": ["V7"], "heading": "The stone in his hands", "body": "[faramir] is carried out alive. Denethor reveals a seeing stone. He has seen the black fleet and thinks it confirms his despair. He dies holding the stone as the dome of the House of the Stewards collapses."}
+    ],
+    "when": "3-3019-03-15",
+    "date": "15 March 3019",
+    "links": ["rath-dinen", "fen-hollen", "palantiri", "gandalf"]
+  },
+  {
+    "id": "healing-king",
+    "name": "The hands of a healer",
+    "gateway": "The Houses of Healing",
+    "aliases": ["The king in the Houses of Healing"],
+    "setting": "minas-tirith",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V8", "BW"], "body": "[ioreth] remembers an old saying about the healing hands of a king. [gandalf] brings in a man who has carefully avoided claiming the city in the turmoil of battle. [aragorn/Aragorn] asks for a common herb that the learned keepers of remedies do not stock."},
+      {"sources": ["V8"], "heading": "Each return is different", "body": "Faramir wakes and recognises his king. Éowyn hears her brother calling. Merry wants food and his pipe. The scent of [athelas] and the news that the king has come spread through the city together."}
+    ],
+    "when": "3-3019-03-15",
+    "date": "Evening of 15 March 3019",
+    "links": ["houses-of-healing", "faramir", "eowyn", "merry", "minas-tirith"]
+  },
+  {
+    "id": "under-trees",
+    "name": "The battle under the trees",
+    "gateway": "Woodland Realm",
+    "aliases": ["Battle of Mirkwood"],
+    "setting": "region-mirkwood",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["BW"], "body": "On the day the Rohirrim charge across the fields before Minas Tirith, an army from Dol Guldur attacks the kingdom of [thranduil]. Fire spreads through the trees as the fighting goes on. The king’s people win after a long battle."},
+      {"sources": ["BW"], "body": "His son [legolas] is that day on the other battlefield, arriving by ship with Aragorn. Father and son take part in the same war at opposite ends of the map."}
+    ],
+    "when": "3-3019-03-15",
+    "date": "15 March 3019",
+    "links": ["region-mirkwood", "dol-guldur", "elvenkings-halls"]
+  },
+  {
+    "id": "escape-tower",
+    "name": "Two Orcs walk out of the pass",
+    "gateway": "The Land of Shadow",
+    "aliases": ["Escape from Cirith Ungol"],
+    "setting": "cirith-ungol",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["VI1", "VI2", "BW"], "body": "Dressed in the gear of Orcs, [frodo/Frodo] and [sam/Sam] force their way out past the Watchers. A cry goes up from the gate. A Nazgûl comes down on the tower while the fugitives struggle to put distance between themselves and the pass."},
+      {"sources": ["VI2"], "body": "From the far side of the mountains they can see what a direct journey would mean. The plain below is full of camps. They turn north along the trough behind the outer ridge, looking for water and a way round."}
+    ],
+    "when": "3-3019-03-15",
+    "date": "15 March 3019",
+    "links": ["cirith-ungol", "morgai", "journey-frodo-and-sam"]
+  },
+  {
+    "id": "last-debate",
+    "name": "The last debate",
+    "gateway": "The Last Debate",
+    "aliases": ["Council of the Captains"],
+    "setting": "pelennor-fields",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V9", "BW"], "body": "In the tents outside the city [gandalf] lays out a plan in which military victory is impossible. If they wait, Sauron can replace the army just defeated. If they march, he may keep his attention on the threat of a new Ring-lord."},
+      {"sources": ["V9"], "body": "[aragorn/Aragorn] agrees to make himself the apparent danger. The captains choose a force small enough to leave the city defended and large enough to draw the Enemy’s eye. They set out two days later."}
+    ],
+    "when": "3-3019-03-16",
+    "date": "16 March 3019",
+    "links": ["imrahil", "eomer", "elrohir", "journey-host-of-the-west"]
+  },
+  {
+    "id": "battle-dale",
+    "name": "The Battle of Dale",
+    "gateway": "Battle of Dale",
+    "aliases": ["Siege of Erebor"],
+    "setting": "dale",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["BW", "AD"], "body": "An army crosses the [river-carnen] and drives [brand] back towards the Mountain. The Dwarves come out to join him. After days of fighting, Brand falls at the gate. [dain] dies standing over him with his axe."},
+      {"sources": ["BW"], "body": "The two peoples shut themselves inside [erebor]. The enemy can surround the Mountain but cannot take it. On 27 March the sons of the two kings lead the sortie that drives the besiegers away."}
+    ],
+    "when": "3-3019-03-17",
+    "date": "14–17 March 3019",
+    "links": ["bard-ii", "thorin-stonehelm", "dale", "easterlings"]
+  },
+  {
+    "id": "forced-march",
+    "name": "Pressed into an Orc company",
+    "gateway": "The Land of Shadow",
+    "aliases": ["Forced march to the Isenmouthe"],
+    "setting": "isenmouthe",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["VI2", "BW"], "body": "The clothes that kept the fugitives hidden now trap them. An overseer takes [frodo/Frodo] and [sam/Sam] for deserters and drives them into line with a marching company. They have almost nothing left to give to the pace of the soldiers."},
+      {"sources": ["VI2"], "body": "A collision of columns in the dark near the [isenmouthe] lets them slip aside. The concentration of so many troops towards the north has given them one chance to cross the plain to [mount-doom]."}
+    ],
+    "when": "3-3019-03-18",
+    "date": "18–19 March 3019",
+    "links": ["morgai", "region-gorgoroth", "journey-frodo-and-sam"]
+  },
+  {
+    "id": "last-climb",
+    "name": "The last climb",
+    "gateway": "Mount Doom",
+    "aliases": ["The slopes of Orodruin"],
+    "setting": "mount-doom-foot",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["VI3", "BW"], "body": "On the last day of the crossing, Sam and Frodo reach the foot of the Mountain. Far to the north the host from Gondor camps in the desolation before the Black Gate. Neither party can tell how much time the other needs."},
+      {"sources": ["VI3"], "heading": "The final burden", "body": "In the morning [sam/Sam] lifts his master onto his back. He cannot bear the Ring in Frodo’s place but can still carry the person who bears it. On the road above, [gollum] attacks again. Sam has the chance to kill him and lets him go."}
+    ],
+    "when": "3-3019-03-24",
+    "date": "24–25 March 3019",
+    "links": ["frodo", "mount-doom-foot", "orodruin-road", "journey-frodo-and-sam"]
+  },
+  {
+    "id": "battle-morannon",
+    "name": "The Battle of the Morannon",
+    "gateway": "Battle of the Morannon",
+    "aliases": ["Battle of the Black Gate"],
+    "setting": "black-gate",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["V10", "BW"], "body": "The [mouth-of-sauron/Mouth of Sauron] shows the captains possessions taken from Frodo. Gandalf recognises the bluff in the terms he offers, though he cannot know how the coat or cloak came into the enemy’s hands. The army draws up on two low hills before the gate."},
+      {"sources": ["V10", "VI4"], "heading": "Two endings to a battle", "body": "[pippin/Pippin] brings down a troll and hears a cry about Eagles before the weight falls on him. By the time he can learn the outcome, the ground has opened before the gate and the mind directing the hosts of Mordor has gone."}
+    ],
+    "when": "3-3019-03-25",
+    "date": "25 March 3019",
+    "links": ["black-gate", "mithril-coat", "gandalf", "aragorn", "journey-host-of-the-west"]
+  },
+  {
+    "id": "ring-destroyed",
+    "name": "The destruction of the One Ring",
+    "gateway": "Downfall of Barad-dûr",
+    "aliases": ["The fall of Sauron", "The end of the Ring", "The Cracks of Doom"],
+    "setting": "mount-doom",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["VI3", "BW"], "body": "Inside the chamber of fire, [frodo/Frodo] claims the [one-ring/One Ring] and puts it on. [sauron] sees at last what the march on his northern gate has concealed. He calls the Nazgûl back. [gollum] reaches Frodo first."},
+      {"sources": ["VI3", "Letters246"], "heading": "The mercy behind the ending", "body": "Gollum bites off the finger that bears the Ring. Exulting in its recovery, he steps too far. Tolkien’s account of Frodo’s impossible last test in a letter to Eileen Elgar returns to the mercy that has allowed Gollum to be there at all."},
+      {"sources": ["VI4"], "body": "The tower falls. The Nine pass away. [sam/Sam] and Frodo lie on an outcrop surrounded by fire until Gandalf and the Eagles find them. On the far side of the mountains people will date the new year from this day."}
+    ],
+    "when": "3-3019-03-25",
+    "date": "25 March 3019",
+    "links": ["mount-doom", "barad-dur", "nazgul", "gwaihir", "landroval", "gandalf"]
+  },
+  {
+    "id": "watch-east",
+    "name": "On the walls of the city",
+    "gateway": "The Steward and the King",
+    "aliases": ["Éowyn and Faramir"],
+    "setting": "minas-tirith",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["VI5", "BW"], "body": "From the walls above the houses where they are recovering, [eowyn] and [faramir] watch the East. A darkness rises like a wave above the mountains. Faramir thinks of the terrible dream of Númenor that has haunted his people. They hold hands without knowing what the sight means."},
+      {"sources": ["VI5"], "heading": "The wind turns", "body": "The shadow passes and sunlight returns. A great Eagle brings word of victory. It will take more days of waiting and another talk on the walls before Éowyn can decide what she wants to do with the life she has been given."}
+    ],
+    "when": "3-3019-03-25",
+    "date": "25 March 3019",
+    "links": ["minas-tirith", "houses-of-healing", "downfall-numenor"]
+  },
+  {
+    "id": "fall-dol-guldur",
+    "name": "The overthrow of Dol Guldur",
+    "gateway": "Dol Guldur",
+    "aliases": ["Cleansing of Mirkwood"],
+    "setting": "dol-guldur",
+    "kind": "War of the Ring",
+    "text": [
+      {"sources": ["BW"], "body": "[celeborn] crosses Anduin with the host of Lórien. The fortress that has long poisoned the forest is taken. [galadriel] throws down its walls and opens the pits to the light. The annals give the date of the crossing but leave the work of destruction undated."},
+      {"sources": ["BW"], "heading": "A wood with a new name", "body": "On 6 April Celeborn meets [thranduil] in the forest. They call it Eryn Lasgalen, the Wood of Greenleaves. The north remains Thranduil’s and the south becomes East Lórien. The middle lands go to the Beornings and Woodmen."}
+    ],
+    "when": "3-3019-03-28",
+    "date": "28 March – 6 April 3019",
+    "links": ["dol-guldur", "region-mirkwood", "beornings", "lorien-assaults"]
+  },
+  {
+    "id": "honour-cormallen",
+    "name": "The feast at Cormallen",
+    "gateway": "The Field of Cormallen",
+    "aliases": ["Honours for the Ring-bearers"],
+    "setting": "field-of-cormallen",
+    "kind": "After the battle",
+    "text": [
+      {"sources": ["VI4", "BW"], "body": "[sam/Sam] wakes in a bed under the trees and sees a friend he believed dead in Moria. For the ceremony he and Frodo are asked to put on their worn travelling clothes again. The king bows to them before the assembled host."},
+      {"sources": ["VI4"], "heading": "A story they can hear", "body": "On the stairs above Minas Morgul, Sam wondered whether anyone would put their adventure into a tale. On the field in Ithilien a minstrel asks leave to sing it. At last the two hobbits can listen to their own story."}
+    ],
+    "when": "3-3019-04-08",
+    "date": "8 April 3019",
+    "links": ["field-of-cormallen", "frodo", "gandalf", "aragorn"]
+  },
+  {
+    "id": "coronation",
+    "name": "The crowning of Elessar",
+    "gateway": "The Steward and the King",
+    "aliases": ["Coronation of Aragorn", "Return of the King"],
+    "setting": "minas-tirith",
+    "kind": "Return of the King",
+    "text": [
+      {"sources": ["VI5", "BW"], "body": "At the gate [faramir] offers to surrender his office. [aragorn/Aragorn] gives him back the white rod, then waits for the people to accept him as king. The crown has come from the tombs. Frodo carries it forward and Gandalf sets it on the king’s head."},
+      {"sources": ["VI5"], "heading": "Judgements of a new reign", "body": "The guard [beregond] must leave the Citadel for shedding blood in the Hallows. He is appointed captain of the guard of the man he saved. The sentence sends him with Faramir to Ithilien."}
+    ],
+    "when": "3-3019-05-01",
+    "date": "1 May 3019",
+    "links": ["minas-tirith", "frodo", "gandalf", "winged-crown", "stewards"]
+  },
+  {
+    "id": "wedding-king",
+    "name": "The wedding of Aragorn and Arwen",
+    "gateway": "Arwen",
+    "aliases": ["The wedding of Elessar", "Midsummer wedding"],
+    "setting": "minas-tirith",
+    "kind": "Return of the King",
+    "text": [
+      {"sources": ["VI5", "BW", "A5"], "body": "On the eve of Midsummer a company from the North comes into the city. [elrond/Elrond] brings the last heirloom he withheld from the young Aragorn, the sceptre of Annúminas. His daughter has come to fulfil a promise made on a green hill nearly forty years earlier."},
+      {"sources": ["A5", "VI6"], "heading": "The price at the end of summer", "body": "At Midsummer [aragorn/Aragorn] and [arwen/Arwen] marry. The friendship of Elves and Men is renewed in the royal house. For Elrond the price becomes clear when he and Arwen take leave of one another in the hills beneath the mountains."}
+    ],
+    "when": "3-3019-06-30",
+    "date": "Midsummer 3019",
+    "links": ["sceptre", "minas-tirith", "pledge-lorien"]
+  },
+  {
+    "id": "theoden-burial",
+    "name": "The last mound of the second line",
+    "gateway": "Many Partings",
+    "aliases": ["Burial of Théoden"],
+    "setting": "barrowfield",
+    "kind": "The journey home",
+    "text": [
+      {"sources": ["VI6", "BW"], "body": "[theoden] comes home to Edoras on a golden bier. Riders pass round the new mound singing of their king. [merry/Merry] rides with them, weeps and makes his own farewell to the lord who received him as a son."},
+      {"sources": ["VI6"], "body": "At the feast [eomer] announces the betrothal of his sister [eowyn] to [faramir]. Before Merry goes, she gives him a silver horn from an older northern story. It will soon be heard far from Rohan."}
+    ],
+    "when": "3-3019-08-10",
+    "date": "10 August 3019",
+    "links": ["barrowfield", "edoras", "horn-of-mark", "journey-road-home"]
+  },
+  {
+    "id": "battle-bywater",
+    "name": "The Battle of Bywater",
+    "gateway": "Battle of Bywater",
+    "aliases": ["The Scouring of the Shire", "Sharkey’s End"],
+    "setting": "bywater",
+    "kind": "The journey home",
+    "text": [
+      {"sources": ["VI8", "BW"], "body": "The [horn-of-mark] has called the neighbourhood to arms. [merry/Merry] and [pippin/Pippin] organise a trap on the road. [frodo/Frodo] tries to prevent needless killing. When the fighting ends nineteen hobbits are dead. A new mound above [bywater] will be kept green."},
+      {"sources": ["VI8"], "heading": "One last chance to go free", "body": "At [bag-end], Frodo spares [saruman] even after an attempt on his life. [grima] kills his former master and falls to hobbit arrows. The war ends on the doorstep. Putting the Shire back together will take a different set of skills."}
+    ],
+    "when": "3-3019-11-03",
+    "date": "3 November 3019",
+    "links": ["tolman-cotton", "sam", "region-the-shire"]
+  },
+  {
+    "id": "year-plenty",
+    "name": "The year of plenty",
+    "gateway": "The Grey Havens",
+    "aliases": ["The restoration of the Shire", "The Great Year of Plenty"],
+    "setting": "hobbiton",
+    "kind": "Third Age",
+    "text": [
+      {"sources": ["VI9", "BW"], "body": "Sam spends the winter travelling the Shire planting trees. A grain of the [garden-box/earth Galadriel gave him] goes with each sapling. In the [party-field/Party Field] he plants the silver nut from the box. By spring a young [mallorn/mallorn] stands where the old tree was cut down."},
+      {"sources": ["VI9"], "heading": "A crowded house", "body": "On 1 May [sam/Sam] and [rose-cotton] marry. Frodo’s solution to Sam’s worry about having to leave him is simple. Both of them will come to live at [bag-end]. In the abundant year there are weddings and children all over the Shire."}
+    ],
+    "when": "3-3020",
+    "date": "3020 · Third Age",
+    "links": ["galadriel", "hobbiton", "frodo"]
+  },
+  {
+    "id": "departure-ringbearers",
+    "name": "The last riding of the Keepers",
+    "gateway": "Last Riding of the Keepers of the Rings",
+    "aliases": ["Departure of the Ring-bearers", "The White Ship"],
+    "setting": "grey-havens",
+    "kind": "End of the Third Age",
+    "text": [
+      {"sources": ["VI9", "BW"], "body": "At [grey-havens] the keepers of the Three can at last wear their rings openly. [gandalf], [galadriel] and [elrond/Elrond] sail with [bilbo/Bilbo] and [frodo/Frodo]. The road that began in the Shire ends for two Ring-bearers on the far side of the sea."},
+      {"sources": ["VI9"], "heading": "The return no one must make alone", "body": "Gandalf has sent word to Merry and Pippin. Three friends watch the ship dwindle and three ride home together. In time [sam/Sam] returns to the door where Rose puts their daughter into his arms."},
+      {"sources": ["D", "BA"], "heading": "Reckonings differ", "body": "The departure marks the end of the age in the great narrative. Gondor reckons the Fourth Age from the preceding 25 March. The Shire keeps its own numbering."}
+    ],
+    "when": "3-3021-09-29",
+    "date": "29 September 3021",
+    "links": ["cirdan", "merry", "pippin", "elanor", "three-rings", "straight-road", "journey-grey-havens"]
+  },
+  {
+    "id": "shire-protected",
+    "name": "The king stops at the Bridge",
+    "gateway": "Brandywine Bridge",
+    "aliases": ["The Shire under King Elessar"],
+    "setting": "region-the-shire",
+    "kind": "Fourth Age",
+    "text": [
+      {"sources": ["BA"], "body": "The king has made the Shire a free land under his protection and forbidden Men to enter. On a northern visit [aragorn/Aragorn] observes his own rule. His friends come out to meet him at the [brandywine-bridge]."},
+      {"sources": ["BA"], "heading": "A star and an invitation", "body": "The king gives [sam/Sam] the Star of the Dúnedain. [elanor/Elanor] becomes one of the maids of Queen Arwen. The daughter born the year Frodo sailed has a part in the life of the Reunited Kingdom."}
+    ],
+    "when": "4-0015",
+    "date": "Shire year 1436 · Fourth Age",
+    "links": ["arwen", "region-the-shire"]
+  },
+  {
+    "id": "westmarch",
+    "name": "A new western border",
+    "gateway": "Westmarch",
+    "aliases": ["The Westmarch is added to the Shire"],
+    "setting": "tower-hills",
+    "kind": "Fourth Age",
+    "text": [
+      {"sources": ["BA"], "body": "The king adds the land between the Far Downs and the [tower-hills] to the Shire. Ten years later, at Sam’s request, [pippin/Pippin] makes [fastred] Warden of the Westmarch. Fastred and [elanor/Elanor] move to Undertowers."},
+      {"sources": ["Pro", "BA"], "body": "The new western edge of the Shire becomes the home of the family who preserve the book from Bag End. It is also the place of a final parting, between a father and his daughter."}
+    ],
+    "when": "4-0031",
+    "date": "Shire years 1452–1462 · Fourth Age",
+    "links": ["red-book", "region-the-shire"]
+  },
+  {
+    "id": "sam-last-journey",
+    "name": "Sam’s last ride",
+    "gateway": "Samwise Gamgee",
+    "aliases": ["Departure of Samwise", "Last of the Ring-bearers"],
+    "setting": "grey-havens",
+    "kind": "Fourth Age",
+    "text": [
+      {"sources": ["BA"], "body": "[rose-cotton] dies at midsummer. On 22 September, the birthday shared by Bilbo and Frodo, [sam/Sam] rides out of [bag-end]. He is last seen by [elanor/Elanor] in the Westmarch. He leaves the [red-book/Red Book of Westmarch] with her."},
+      {"sources": ["BA"], "heading": "What the family believed", "body": "The Fairbairns kept the tradition that Sam went on past the towers, came down to [grey-havens] and crossed the sea as the last of the Ring-bearers. The annals distinguish the parting someone witnessed from the voyage remembered in the family."}
+    ],
+    "when": "4-0061",
+    "date": "Shire year 1482 · Fourth Age",
+    "links": ["tower-hills", "one-ring"]
+  },
+  {
+    "id": "last-riders",
+    "name": "Merry and Pippin ride south",
+    "gateway": "Meriadoc Brandybuck",
+    "aliases": ["The last ride to Rohan"],
+    "setting": "edoras",
+    "kind": "Fourth Age",
+    "text": [
+      {"sources": ["BA", "AR"], "body": "A message comes from [eomer], who wants to see [merry/Merry] again. Merry and [pippin/Pippin] hand on their goods and offices to their sons, cross the Brandywine by the old ford at Sarn and leave the Shire for the last time. They reach the king before he dies."},
+      {"sources": ["BA"], "body": "The friends go on to Gondor and spend their last years there. In the houses of the dead their beds will eventually stand beside that of the king whose return they had witnessed."}
+    ],
+    "when": "4-0063",
+    "date": "Shire year 1484 · Fourth Age",
+    "links": ["sarn-ford", "edoras", "rath-dinen", "faramir-took"]
+  },
+  {
+    "id": "passing-elessar",
+    "name": "The passing of King Elessar",
+    "gateway": "Aragorn",
+    "aliases": ["Death of Aragorn", "The last ship of Legolas"],
+    "setting": "rath-dinen",
+    "kind": "Fourth Age",
+    "text": [
+      {"sources": ["A5", "BA"], "body": "At the age of 210 [aragorn/Aragorn] gives crown and sceptre to [eldarion]. He says farewell to [arwen/Arwen] in the House of the Kings and accepts death while he still has command of his will. The beds of Merry and Pippin are set beside his."},
+      {"sources": ["A5"], "heading": "The lady on the hill", "body": "Arwen returns to Lórien, by then empty of the people she loved. She dies on [cerin-amroth], where she and Aragorn had promised themselves to each other."},
+      {"sources": ["BA"], "heading": "A ship in Ithilien", "body": "After the king’s death [legolas] builds a grey ship and sails down Anduin. The account tells of [gimli] going with him, a last act of friendship to set beside all their arguments about caves and forests."}
+    ],
+    "when": "4-0120",
+    "date": "120 · Fourth Age",
+    "links": ["rath-dinen", "river-anduin", "region-ithilien"]
+  },
+  {
+    "id": "outlands-arrive",
+    "name": "The captains of the Outlands",
+    "gateway": "Captains of the Outlands",
+    "aliases": ["Muster of Gondor", "Arrival of the southern companies", "Reinforcements for Minas Tirith"],
+    "setting": "minas-tirith",
+    "kind": "The defence of the City",
+    "text": [
+      {"sources": ["V1", "BW"], "body": "[bergil/Bergil] takes [pippin/Pippin] down to the gate to see the reinforcements. First comes [forlong/Forlong] with his axes, then [dervorin/Dervorin] and the bowmen of [duinhir/Duinhir]. The companies from the coast bring everything from the equipment of a lord’s household to the tools of a herdsman."},
+      {"sources": ["V1"], "heading": "What the crowd counts", "body": "[hirluin/Hirluin] leads the men in green. Last comes [imrahil/Imrahil] under the banner of the ship. Fewer than three thousand have arrived. A second war, up the rivers of the south, has kept thousands who might have come to the city at home."},
+      {"sources": ["V2", "V9", "BW"], "heading": "Across the mountains", "body": "On the same day [aragorn/Aragorn] and the [grey-company-party/Grey Company] ride through [lamedon/Lamedon]. They are on their way to the ships that have kept so many men from joining the defence."}
+    ],
+    "when": "3-3019-03-09",
+    "date": "9 March 3019",
+    "links": ["great-gate-minas-tirith", "minas-tirith", "golasgil", "pelargir-fleet", "battle-pelennor"]
+  }
+]

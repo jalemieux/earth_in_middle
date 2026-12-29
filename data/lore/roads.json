@@ -1,0 +1,920 @@
+[
+  {
+    "id": "road-great-east-road",
+    "gateway": "East Road",
+    "aliases": ["East Road", "Great Road", "Dwarf Road"],
+    "kind": "Ancient east–west road",
+    "text": [
+      {"sources": ["Road", "UGlad", "Map"], "body": "Long before there was a Shire, traffic between the [region-blue-mountains/Blue Mountains] and the passes of the Misty Mountains gave the Dwarves a reason to build a road across Eriador. The long route changed with the coasts and the kingdoms. In the Third Age its western end led to the ships of the [grey-havens]."},
+      {"sources": ["I3", "I5", "I9"], "heading": "The road everybody knows", "body": "It crosses the Brandywine at the Bridge, meets the [road-greenway/Greenway] by [bree] and goes on east past Weathertop. A good road is a poor place to hide. The hobbits keep away from it almost from the moment they leave Bag End."},
+      {"sources": ["I12", "H3", "H4"], "heading": "The narrowing world", "body": "Beyond the [last-bridge/Last Bridge] the highway enters the wooded hills and comes to the ford below Rivendell. The way over the mountains and on through Wilderland is harder to follow. A market road in the Shire becomes a matter for guides and armed companies."}
+    ],
+    "links": ["road-old-forest-path", "journey-bilbo"],
+    "note": "The atlas joins the long eastward stages into a single line. Parts of the ancient road were ruined or impassable by the time of the journeys.",
+    "facts": [
+      {"label": "Early travellers", "value": "The [dwarves/Dwarves], on the way east across the Misty Mountains", "sources": ["Road", "UGlad"]},
+      {"label": "In the west", "value": "Crosses the [brandywine-bridge/Brandywine Bridge] and meets the [road-greenway/Greenway] by Bree", "sources": ["I5", "I9"]},
+      {"label": "On the way to Rivendell", "value": "The [last-bridge] over the Hoarwell and the [ford-of-bruinen]", "sources": ["I12"]}
+    ]
+  },
+  {
+    "id": "road-greenway",
+    "gateway": "Greenway",
+    "aliases": ["North-South Road", "Old South Road", "King’s Road"],
+    "kind": "Highway between the kingdoms",
+    "text": [
+      {"sources": ["A3", "I9", "UGal"], "body": "A royal road once ran from [fornost] down through the land of Bree, across the Greyflood at [tharbad] and south towards Gondor. Grass has grown up over so much of the northern road that the Bree-folk call it the Greenway."},
+      {"sources": ["I9", "I10", "VI7"], "heading": "The strangers at the inn", "body": "By the autumn of 3018 the overgrown road is bringing people north again. Some are looking for homes beyond the reach of war. Others have business with [saruman]. In the common room of the [prancing-pony/Prancing Pony] there is little way to tell one from another."},
+      {"sources": ["II2", "UIsen"], "heading": "The broken middle", "body": "The bridge at Tharbad is gone. Beyond the wild lands of Enedwaith the traveller reaches the [fords-of-isen] and the road east below the White Mountains."}
+    ],
+    "links": ["road-great-west-road"],
+    "facts": [
+      {"label": "Old purpose", "value": "A road between [arnor] and [region-gondor/Gondor]", "sources": ["I9", "A3"]},
+      {"label": "Two junctions", "value": "The [road-great-east-road/East Road] at Bree and the crossing of the Greyflood at [tharbad]", "sources": ["I9", "UGal"]}
+    ]
+  },
+  {
+    "id": "road-great-west-road",
+    "gateway": "Great West Road",
+    "aliases": ["West Road", "Great Road of Rohan", "Horse-road"],
+    "kind": "Road of the two allies",
+    "text": [
+      {"sources": ["South", "UIsen"], "body": "From the [fords-of-isen] the horse-road runs below the White Mountains through the settled lands of Rohan. Beyond Edoras and the Mering Stream it crosses Anórien to the outer wall of the Pelennor. In peaceful times it is the obvious way between two courts."},
+      {"sources": ["III7", "V1", "V5"], "heading": "Three rides in March", "body": "[theoden/Théoden] takes the western stretch until news of defeat sends him towards Helm’s Deep. [shadowfax] flies east carrying Gandalf and Pippin towards the beacons. Days later Théoden follows that eastern road until news of an enemy blocking it forces him onto an old track through the trees."}
+    ],
+    "links": ["road-deeping-road", "grey-wood", "journey-rohirrim"],
+    "facts": [
+      {"label": "Kingdoms", "value": "The horse country of [region-rohan/Rohan] and the northern lands of Gondor", "sources": ["South"]},
+      {"label": "High above the road", "value": "The [beacons/signal fires] between [halifirien] and [amon-din]", "sources": ["V1", "V5"]}
+    ]
+  },
+  {
+    "id": "road-northway",
+    "gateway": "Northway",
+    "aliases": ["Northway of the Shire"],
+    "kind": "Shire road and northern extension",
+    "text": [
+      {"sources": ["Shire", "Distances"], "body": "A road runs north from the East Road towards [oatbarton]. The name Northway survives in working notes on the distances in [bilbo/Bilbo]’s journey. It belongs with other homely names that give directions from a point inside the Shire."},
+      {"sources": ["A3", "Map"], "heading": "Farther north", "body": "The great city north of the Shire was once [fornost], seat of the kings who gave the first settlers leave to cross the Brandywine. The old main road to it came through [bree]."}
+    ],
+    "note": "The connection from Oatbarton towards Fornost is an atlas extension. The name in the itinerary applies to the Shire road.",
+    "facts": [
+      {"label": "In the Shire", "value": "Towards [oatbarton] in the Northfarthing", "sources": ["Shire"]},
+      {"label": "Name preserved in", "value": "Notes for a later revision of Bilbo’s journey", "sources": ["Distances"]}
+    ]
+  },
+  {
+    "id": "road-stock-road",
+    "gateway": "Stock Road",
+    "aliases": ["Road to Stock"],
+    "kind": "Eastfarthing road",
+    "text": [
+      {"sources": ["Shire", "I3", "I4"], "body": "The way through the Green Hills and [woody-end] brings travellers down to [stock] by the Marish. [pippin/Pippin] has his eye on the inn at the end of the journey. The danger of meeting another black horse on the road changes the plan."},
+      {"sources": ["VI9"], "heading": "The last walk together", "body": "Years later [frodo/Frodo] and [sam/Sam] come back to this country. Where they once met Gildor’s Elves they find a company travelling west. This time Frodo will go with them and Sam must decide how far he can follow."}
+    ],
+    "links": ["journey-grey-havens"],
+    "facts": [
+      {"label": "Country", "value": "Green Hill Country and [woody-end/Woody End]", "sources": ["Shire"]},
+      {"label": "At Stock", "value": "The [golden-perch/Golden Perch], an inn [pippin/Pippin] hopes to reach", "sources": ["I4"]}
+    ]
+  },
+  {
+    "id": "road-bywater-road",
+    "gateway": "Bywater Road",
+    "aliases": ["Bywater Pool road"],
+    "kind": "Lane from the Hill to the East Road",
+    "text": [
+      {"sources": ["Shire", "VI8"], "body": "The road brings travellers from the highway up through [bywater] towards [hobbiton]. Tall banks and hedges make parts of the lane feel quite enclosed. There is hardly room for a large body of Men to turn round if it meets a barrier."},
+      {"sources": ["VI8"], "heading": "The trap in the lane", "body": "[merry/Merry] understands what those banks offer a short defender. Carts and wagons close the lane at both ends. On 3 November the last battle fought in the Shire takes place only a short walk from the [green-dragon]."}
+    ],
+    "links": ["battle-bywater"],
+    "facts": [
+      {"label": "Settlements", "value": "[bywater] and [hobbiton] beside the Water", "sources": ["Shire", "I1"]},
+      {"label": "Ambush", "value": "The high banks and hedges help the hobbits win the [battle-bywater/Battle of Bywater]", "sources": ["VI8"]}
+    ]
+  },
+  {
+    "id": "road-southfarthing-road",
+    "gateway": "Southfarthing",
+    "aliases": ["Way through the Southfarthing"],
+    "kind": "Southern Shire route",
+    "text": [
+      {"sources": ["Shire", "Map", "Pro"], "body": "South of [waymeet] the roads lead towards the warmest farming district of the Shire. The best-known cargo going out of the Southfarthing is [pipe-weed], including the varieties associated with [longbottom]."},
+      {"sources": ["III9", "VI8"], "heading": "An unexpected customer", "body": "Barrels with Shire markings turn up in Isengard. On his way home [merry/Merry] discovers that waggons of produce have also gone south while the Shire has been under the rule of the Chief."}
+    ],
+    "note": "The line connects the southern roads and river crossing for travel in the atlas. The route of an individual consignment is unknown.",
+    "links": ["bree", "sarn-ford"],
+    "facts": [
+      {"label": "District", "value": "South from [waymeet] towards the farms of the Southfarthing", "sources": ["Shire"]},
+      {"label": "Cargo", "value": "[pipe-weed] from [longbottom], some of it bound for Isengard", "sources": ["Pro", "III9"]}
+    ]
+  },
+  {
+    "id": "road-buckland-road",
+    "gateway": "Bucklebury",
+    "aliases": ["Road through Buckland"],
+    "kind": "East bank road",
+    "text": [
+      {"sources": ["I5", "Shire"], "body": "From [brandywine-bridge/Brandywine Bridge] Buckland runs in a narrow strip between the river and the High Hay. A track along its length serves the crowded household at [bucklebury] and the smaller settlements towards [haysend]."},
+      {"sources": ["I5", "I11"], "heading": "An alarm down the river", "body": "The distances are short enough that horns and voices can wake the district when a house is attacked. [fredegar/Fredegar] escapes from Crickhollow in time to warn his neighbours. The intruders find the country roused behind them."}
+    ],
+    "note": "The atlas joins the local ways along the east bank into a continuous route.",
+    "facts": [
+      {"label": "Boundary", "value": "The [high-hay/High Hay] to the east and the [river-baranduin/Brandywine] to the west", "sources": ["Shire", "I5"]},
+      {"label": "Household", "value": "[brandy-hall] at [bucklebury]", "sources": ["I5"]}
+    ]
+  },
+  {
+    "id": "road-bree-road",
+    "gateway": "Bree",
+    "aliases": ["Bree-land road"],
+    "kind": "Road between villages",
+    "text": [
+      {"sources": ["I9", "I11"], "body": "[bree] and [staddle] occupy different sides of the same hill. Farther on [combe] sits in a valley and [archet] among the trees. Travellers can take any of several plausible local directions without announcing a long journey east."},
+      {"sources": ["I11"], "heading": "Disappearing in plain sight", "body": "[aragorn/Strider] uses that advantage when he leads four very conspicuous guests away from the Prancing Pony and off towards the Chetwood."}
+    ],
+    "note": "This short connection follows the relative positions of the villages. The bends of a village road are illustrative.",
+    "facts": [
+      {"label": "Villages", "value": "[bree], [staddle], [combe] and [archet] in the Chetwood", "sources": ["I9"]},
+      {"label": "Guide", "value": "[aragorn/Strider], taking the hobbits off the obvious road", "sources": ["I11"]}
+    ]
+  },
+  {
+    "id": "road-forgotten-trail",
+    "gateway": "Eregion",
+    "aliases": ["South from Rivendell"],
+    "kind": "Reconstructed winter track",
+    "text": [
+      {"sources": ["II3", "BW"], "body": "Between [rivendell] and the holly country of [region-eregion/Eregion] [gandalf/Gandalf] leads the Company after dark, trying to stay out of sight. Winter winds blow off the mountains and the bed of a dry stream can be the best shelter available. A road fire would make them too easy to find."},
+      {"sources": ["II3", "II4"], "heading": "Two possible endings", "body": "At [hollin-ridge/Hollin] the plan is still to turn for the [redhorn-gate/Redhorn Pass]. Only after the mountain defeats them do they seek the older route by the Gate-stream."}
+    ],
+    "note": "The line gives the atlas a continuous approach to Moria. The travellers’ detour up the pass appears separately in the Fellowship journey.",
+    "facts": [
+      {"label": "Southbound", "value": "The [journey-fellowship/Company of the Ring] leaves [rivendell] on 25 December", "sources": ["II3", "BW"]},
+      {"label": "Next landmark", "value": "The holly trees of [region-eregion/Eregion], called Hollin", "sources": ["II3"]}
+    ]
+  },
+  {
+    "id": "road-redhorn-pass",
+    "gateway": "Redhorn Gate",
+    "aliases": ["Way over Caradhras"],
+    "kind": "Mountain crossing",
+    "text": [
+      {"sources": ["II3", "II6"], "body": "The pass from Hollin climbs below [caradhras] and descends towards the head of [dimrill-dale]. It offers a way to Lórien in the open air. Winter makes that advantage dangerous. There is little shelter from wind, falling stone or snow deep enough to bury a hobbit."},
+      {"sources": ["II3"], "heading": "Where the Company turned", "body": "[legolas] scouts the drifts and sees the way back to safety. The travellers come down the same side they went up. They will see the far end of the pass only after going through Moria."}
+    ],
+    "note": "The atlas shows the full crossing and the approach to Lórien. The Fellowship completed only the western climb.",
+    "facts": [
+      {"label": "High point", "value": "The [redhorn-gate/Redhorn Gate] below Caradhras", "sources": ["II3"]},
+      {"label": "Other way through", "value": "The [doors-of-durin/Doors of Durin] and the mines of [moria]", "sources": ["II3", "II4"]}
+    ]
+  },
+  {
+    "id": "road-old-forest-path",
+    "gateway": "Old Forest Road",
+    "aliases": ["Old Forest Road", "Dwarf Road through Mirkwood", "Men-i-Naugrim"],
+    "kind": "Old crossing of Mirkwood",
+    "text": [
+      {"sources": ["UGlad", "Road", "H7"], "body": "Long ago the Dwarves made an eastward route over the Anduin and into Greenwood. In the time of [bilbo/Bilbo] the ancient road is dangerous and its far end leads into marshes. [beorn] directs the travellers to a second path farther north."},
+      {"sources": ["H7", "H8"], "heading": "Two different forests", "body": "This is [region-mirkwood/Mirkwood] in Wilderland. The place called the [old-forest/Old Forest] beside Buckland lies on the far side of the Misty Mountains. The perilous path that Bilbo actually takes starts at [forest-gate/the Forest Gate]."}
+    ],
+    "links": ["road-elf-path"],
+    "note": "The atlas connects the river country with Lake-town. The old Dwarf Road crossed by the Old Ford, and late Third Age travellers could not count on following it the whole way.",
+    "facts": [
+      {"label": "Earlier use", "value": "A Dwarf road through the forest when it was still Greenwood", "sources": ["H7", "UGlad"]},
+      {"label": "Alternative", "value": "[beorn] advises the northern [road-elf-path/path] through Mirkwood instead", "sources": ["H7", "H8"]}
+    ]
+  },
+  {
+    "id": "road-road-to-dale",
+    "gateway": "Dale",
+    "aliases": ["Road from the Long Lake"],
+    "kind": "Approach to Erebor",
+    "text": [
+      {"sources": ["H10", "H11", "Wild"], "body": "Look north along [long-lake] and the Mountain commands the skyline. The ruined market town of [dale] stands between its spurs. When the Dwarves return there is no welcoming traffic coming out of the valley. Even the boatmen from Esgaroth are unwilling to go near the dragon’s door."},
+      {"sources": ["H11", "H18"], "heading": "The last approach", "body": "The company travels by water for part of the journey, then works round to the western slopes. A road to the Front Gate becomes useful again after the Mountain and the town are resettled."}
+    ],
+    "note": "The mapped line is an overland connection. [journey-bilbo/Bilbo’s itinerary] distinguishes the approach by boat from the search for the hidden door.",
+    "links": ["erebor"],
+    "facts": [
+      {"label": "Approach", "value": "From the [long-lake/Long Lake] to the valley below [erebor]", "sources": ["H10", "H11"]},
+      {"label": "In the ruins", "value": "[girion/Girion’s] city before the return of his heir [bard/Bard]", "sources": ["H1", "H14"]}
+    ]
+  },
+  {
+    "id": "road-north-road",
+    "gateway": "Vales of Anduin",
+    "aliases": ["Northern vale route"],
+    "kind": "Track in Wilderland",
+    "text": [
+      {"sources": ["Map", "H7"], "body": "Travel in the upper valley follows the great river between the forest and the high mountains. The land near [the-carrock/the Carrock] has a way across. On the eastern side stand the dwellings of [beorn] and, farther down the forest edge, [radagast]."},
+      {"sources": ["II1", "UCir"], "heading": "Changing guardians", "body": "In an earlier century the [eotheod/Éothéod] kept their herds far up this valley. After they left, it was the Beornings who became famous for the safety of the pass and ford."}
+    ],
+    "note": "North Road is a local label in this atlas for the joined paths of the valley.",
+    "facts": [
+      {"label": "District", "value": "The upper [region-vales-of-anduin/Vales of Anduin]", "sources": ["Map", "H7"]},
+      {"label": "At the ford", "value": "The rock of [the-carrock/the Carrock] in [beorn/Beorn’s] country", "sources": ["H7", "II1"]}
+    ]
+  },
+  {
+    "id": "road-south-road",
+    "gateway": "Rhovanion",
+    "aliases": ["Eastern plain road"],
+    "kind": "Track east of Mirkwood",
+    "text": [
+      {"sources": ["Map", "A4", "UCir"], "body": "Between the eastern eaves of Mirkwood and the inland sea lay the wide country once held by Northmen. From here a southward march led towards [dagorlad] and the northern approaches to Mordor. These plains feature in Gondor’s accounts of warfare with the [wainriders/Wainriders]."},
+      {"sources": ["V10"], "heading": "At the far end", "body": "An army coming to the [black-gate] from the west can be watched for miles. [sauron] can also draw reinforcements towards the same gate from the east."}
+    ],
+    "note": "This South Road is the atlas route through Wilderland. The road known by that name in Gondor led south from Minas Tirith to Pelargir.",
+    "links": ["region-rhovanion"],
+    "facts": [
+      {"label": "Country", "value": "Eastern [region-rhovanion/Rhovanion], beyond the forest", "sources": ["Map", "A4"]},
+      {"label": "Armies in the east", "value": "The [wainriders/Wainriders] and their allies fought Gondor here", "sources": ["A4", "UCir"]}
+    ]
+  },
+  {
+    "id": "road-road-to-isengard",
+    "gateway": "Isengard",
+    "aliases": ["Way to Orthanc"],
+    "kind": "Road up the Isen",
+    "text": [
+      {"sources": ["III8", "UIsen"], "body": "From the [fords-of-isen/Fords] a traveller can follow the river north into the Wizard’s Vale. Roads on both banks gave Saruman’s commanders a dangerous advantage. They could send troops towards either side of the crossings without first having to fight their way over the water."},
+      {"sources": ["III8", "III9"], "heading": "A welcoming committee", "body": "After the battle [theoden/Théoden] rides up through a country strangely emptied of its enemy. Outside the gates of [isengard] he finds two small figures at ease among the ruins, equipped with food, pipe-weed and elaborate good manners."}
+    ],
+    "links": ["merry", "pippin"],
+    "facts": [
+      {"label": "Valley", "value": "Up the [river-isen/Isen] into [nan-curunir/Nan Curunír]", "sources": ["III8", "UIsen"]},
+      {"label": "At the gate", "value": "[merry/Merry] and [pippin/Pippin] welcome the king of Rohan", "sources": ["III8"]}
+    ]
+  },
+  {
+    "id": "road-deeping-road",
+    "gateway": "Deeping-road",
+    "aliases": ["Deeping-coomb road", "Helm’s Dike"],
+    "kind": "Approach to the Hornburg",
+    "text": [
+      {"sources": ["III7", "South"], "body": "The Deeping-road turns from the main road up a narrowing valley towards [helms-deep]. A trench and rampart called Helm’s Dike run across the valley well before the Hornburg. A stream flowing out of the gorge follows the defending lines down towards the plain."},
+      {"sources": ["III7", "III8"], "heading": "A changed road", "body": "In the evening the retreating guard comes back up this way. In the morning the [theoden/King] rides out from the gate to find the lower valley filled with a forest that was nowhere in sight the day before."}
+    ],
+    "links": ["huorns", "road-great-west-road"],
+    "facts": [
+      {"label": "Follows", "value": "The valley of the Deeping-stream to the [hornburg/Hornburg]", "sources": ["III7"]},
+      {"label": "First defence", "value": "Helm’s Dike, below the fortress", "sources": ["III7"]}
+    ]
+  },
+  {
+    "id": "road-paths-of-the-dead",
+    "gateway": "Paths of the Dead",
+    "aliases": ["Road through the Haunted Mountain"],
+    "kind": "Passage to the Blackroot Vale",
+    "text": [
+      {"sources": ["V2", "South"], "body": "From [dunharrow] a line of stones leads into the trees and up to the Dark Door. A long underground descent brings the Grey Company out above the rushing [river-morthond/Blackroot]. What remains of the day and the first hours of night go into a desperate ride to [erech]."},
+      {"sources": ["V2"], "heading": "A measure of trust", "body": "The horses of the Rangers follow their masters into the dark. [aragorn/Aragorn] has to lead his own horse, Roheryn. [gimli] finds the thought of waiting alone outside more frightening than following the others in."}
+    ],
+    "links": ["paths-of-the-dead", "journey-grey-company"],
+    "note": "This line connects the entrances and the ride to the stone. The map cannot give an exact course for the underground passages.",
+    "facts": [
+      {"label": "On foot", "value": "The [grey-company-party/Grey Company] leads the horses through the [dimholt/Dark Door]", "sources": ["V2"]},
+      {"label": "Beyond the pass", "value": "The Blackroot Vale and the [stone-of-erech/Stone of Erech]", "sources": ["V2"]}
+    ]
+  },
+  {
+    "id": "road-gondor-road",
+    "gateway": "South Road",
+    "aliases": ["Southern fiefs road", "South Road of Gondor"],
+    "kind": "Road across the southern fiefs",
+    "text": [
+      {"sources": ["South", "V2", "V9"], "body": "Going east from [erech] means crossing a sequence of rivers coming down from the White Mountains. The fords by [calembel], the passage at [ethring] and the contested crossing at [linhir] mark the progress of Aragorn’s company as clearly as dates."},
+      {"sources": ["V9", "V6"], "heading": "Where the riders change course", "body": "The road can carry a traveller on through Lebennin towards Minas Tirith. [aragorn/Aragorn] has another plan. At [pelargir] he takes ships for the last leg. [angbor] leads men on foot to reinforce the city behind him."}
+    ],
+    "links": ["journey-grey-company", "river-erui"],
+    "note": "Gondor Road joins several stretches of the southern road network under one atlas name.",
+    "facts": [
+      {"label": "Crossings", "value": "The [river-ciril/Ciril], the [river-ringlo/Ringló] and the [river-gilrain/Gilrain]", "sources": ["South", "V2", "V9"]},
+      {"label": "Goal of the pursuit", "value": "The [corsairs/Corsairs’] fleet at [pelargir]", "sources": ["V9"]}
+    ]
+  },
+  {
+    "id": "road-coast-road",
+    "gateway": "Belfalas",
+    "aliases": ["Way to Dol Amroth"],
+    "kind": "Coastal way",
+    "text": [
+      {"sources": ["South", "V1"], "body": "Between the Gilrain and [dol-amroth] the land reaches out into the bay. Soldiers from the Prince’s household must come east towards the crossings to join the defence of Minas Tirith. To see the difficulties of that journey, follow the rivers north from the coast to their sources."},
+      {"sources": ["V9"], "heading": "Why the crossing mattered", "body": "At [linhir] ships from Umbar and Harad have brought men up the waterways. Defenders from Lamedon are already fighting them before the appearance of the Dead."}
+    ],
+    "links": ["imrahil", "region-belfalas"],
+    "note": "The line is an overland route through the fief. The precise march of the swan-knights is unrecorded.",
+    "facts": [
+      {"label": "Coast", "value": "The headland of [region-belfalas/Belfalas] by the Bay", "sources": ["South"]},
+      {"label": "Princely seat", "value": "[dol-amroth], home of [imrahil]", "sources": ["V1"]}
+    ]
+  },
+  {
+    "id": "road-crossroads",
+    "gateway": "Morgul-road",
+    "aliases": ["Morgul-road", "Morgul-way", "Wraith-road", "Road to Minas Ithil"],
+    "kind": "Eastward road of Gondor",
+    "text": [
+      {"sources": ["IV7", "IV8", "South"], "body": "Long before the Nazgûl took Minas Ithil the two sons of [elendil/Elendil] needed a road between their towers. The route from Minas Anor crossed the river city of [osgiliath] and climbed to the Tower of the Moon. The great [crossroads/Crossroads] in Ithilien preserves the memory of a road once safe enough for a king’s statue."},
+      {"sources": ["V4", "V10"], "heading": "An army in either direction", "body": "The [witch-king/Witch-king] descends this road towards the siege. Days later the army of the West approaches the same valley from Osgiliath. It destroys the bridge leading to [minas-morgul] and turns north to the Morannon."}
+    ],
+    "links": ["road-harad-road", "cirith-ungol"],
+    "note": "The atlas extends the route to the high pass. The stairs and Shelob’s tunnel branch away from the main road.",
+    "facts": [
+      {"label": "Junction", "value": "The way east from [osgiliath] meets the [road-harad-road/Harad Road]", "sources": ["South", "IV7"]},
+      {"label": "Landmark", "value": "The broken king at the [crossroads/Crossroads], later restored", "sources": ["IV7", "V10"]}
+    ]
+  },
+  {
+    "id": "road-harad-road",
+    "gateway": "Harad Road",
+    "aliases": ["Southward Road", "Great South Road", "Road to Harad"],
+    "kind": "North–south road in Ithilien",
+    "text": [
+      {"sources": ["IV3", "IV4", "IV7"], "body": "This long road links the country of the [black-gate] with the crossings of the Poros and Harnen. [gollum] leads the hobbits south near it, careful to keep them hidden. Companies from Harad are marching the opposite way. One of them runs into [faramir/Faramir’s] ambush."},
+      {"sources": ["V10"], "heading": "A deliberate announcement", "body": "On the way back north the captains of the West have heralds sound trumpets and proclaim the return of the King. Each day they announce their whereabouts to the enemy to give two unseen travellers a little more room to move."}
+    ],
+    "links": ["crossroads", "north-ithilien", "crossings-of-harnen"],
+    "note": "The map joins the roads on either side of the Crossroads. The course through the southern lands becomes increasingly approximate.",
+    "facts": [
+      {"label": "Northern reach", "value": "From the [black-gate/Black Gate] towards the woods of [region-ithilien/Ithilien]", "sources": ["IV3", "IV4"]},
+      {"label": "Southern crossings", "value": "The [river-poros/Poros] and the [river-harnen/Harnen]", "sources": ["A4", "South"]}
+    ]
+  },
+  {
+    "id": "road-road-to-umbar",
+    "gateway": "Umbar",
+    "aliases": ["Southern haven road"],
+    "kind": "Coastal link in Harad",
+    "text": [
+      {"sources": ["Map", "A4"], "body": "A traveller coming from the [river-harnen/Harnen] towards [umbar] would leave the exposed frontier country for a great sheltered inlet. Whoever could hold the haven could keep a fleet within striking distance of the southern coast of Gondor."},
+      {"sources": ["A4", "V9"], "heading": "A journey by sea", "body": "The [corsairs/Corsairs] made their attacks along the shore and up the rivers. It was the danger to their homes from that direction that prevented so many of Gondor’s soldiers from answering the first call to Minas Tirith."}
+    ],
+    "links": ["region-harad", "corsairs"],
+    "note": "This inland approach connects the atlas road network to Umbar. There is no detailed itinerary through the intervening country.",
+    "facts": [
+      {"label": "District", "value": "The coast of [region-harad/Harad] beyond the Harnen", "sources": ["Map", "A4"]},
+      {"label": "Haven", "value": "[umbar], a base of the [corsairs/Corsairs]", "sources": ["A4", "V9"]}
+    ]
+  },
+  {
+    "id": "road-road-of-sauron",
+    "gateway": "Carach Angren",
+    "aliases": ["Road from the Morannon", "Mordor highway"],
+    "kind": "Military highway",
+    "text": [
+      {"sources": ["VI2", "South"], "body": "The route from [black-gate/the Black Gate] passes through the guarded bowl of Udûn, clears the [isenmouthe/Isenmouthe] and runs below the Ash Mountains towards [barad-dur]. Where the roads converge, discipline matters as much as defences. A traffic jam can stop a marching column in its tracks."},
+      {"sources": ["VI2", "VI3"], "heading": "Going against the traffic", "body": "The summons to the north empties much of the road running east towards the Tower. [sam/Sam] and [frodo/Frodo] use it to get within reach of the Mountain, then strike south over the rough ground."}
+    ],
+    "links": ["orodruin-road"],
+    "note": "In the book the road most closely associated with Sauron himself is the separate ascent from the Tower to the fire-chambers.",
+    "facts": [
+      {"label": "Strongpoints", "value": "The [black-gate/Black Gate], the [isenmouthe/Isenmouthe] and [barad-dur]", "sources": ["VI2", "South"]},
+      {"label": "On the road", "value": "[frodo/Frodo] and [sam/Sam] escape from a [forced-march/column of Orcs]", "sources": ["VI2", "BW"]}
+    ]
+  },
+  {
+    "id": "road-road-to-orodruin",
+    "gateway": "Sauron's Road",
+    "aliases": ["Sauron’s Road", "Mountain road to the Sammath Naur"],
+    "kind": "Road to the fire",
+    "text": [
+      {"sources": ["VI3", "South"], "body": "A road runs west from the Dark Tower, approaches the Mountain over its eastern slopes and winds round the cone. It gives [sauron] access to the [mount-doom/Sammath Naur]. Eruptions destroy it over and over. Gangs of Orcs clear and rebuild it with rubble and ash."},
+      {"sources": ["VI3"], "heading": "Help from an enemy", "body": "[sam/Sam] sees the cut edge of the road above him when he is nearly done carrying Frodo. Once he has got them onto it the grade is kinder. One last turn brings them within reach of the door, and of [gollum]."}
+    ],
+    "links": ["mount-doom-foot"],
+    "facts": [
+      {"label": "Purpose", "value": "Access from [barad-dur] to the [sammath-naur/Chambers of Fire]", "sources": ["VI3"]},
+      {"label": "Hazard", "value": "The eruptions of [mount-doom/Orodruin] repeatedly break the road", "sources": ["VI3"]}
+    ]
+  },
+  {
+    "id": "road-nurn-road",
+    "gateway": "Nurn",
+    "aliases": ["Southern supply road"],
+    "kind": "Supply route in Mordor",
+    "text": [
+      {"sources": ["VI2", "South"], "body": "So many camps in the north and so little growing around them puzzle [sam/Sam]. Part of the answer lies along the roads leading south. Around the [sea-of-nurnen/Sea of Núrnen] great fields are worked under compulsion. Food travels up to the hungry armies of Mordor."},
+      {"sources": ["VI5"], "heading": "Who owns the fields", "body": "After the war the freed inhabitants receive the lands they had worked. The only law the narrative records for this distant part of Mordor is the one that ends their servitude."}
+    ],
+    "links": ["region-nurn", "region-gorgoroth"],
+    "note": "A supply route is inferred from the description of traffic. The books do not name a single Núrn Road or fix the course shown here.",
+    "facts": [
+      {"label": "District", "value": "The farming lands around the [sea-of-nurnen]", "sources": ["VI2", "South"]},
+      {"label": "Traffic", "value": "Supplies for the garrisons and armies of northern [region-mordor/Mordor]", "sources": ["VI2"]}
+    ]
+  },
+  {
+    "id": "road-elf-path",
+    "gateway": "Elf-path",
+    "aliases": ["Woodland trail", "Elven-path"],
+    "kind": "Northern path through Mirkwood",
+    "text": [
+      {"sources": ["H7", "H8", "Wild"], "body": "Two leaning trees form a gate at the start of the narrow way through the forest. [beorn] recommends this path because the old road farther south is unsafe. Soon even [bilbo/Bilbo], climbing above the canopy to look for an end to the trees, has little idea how far they have come."},
+      {"sources": ["H8"], "heading": "The danger of a short detour", "body": "An [enchanted-stream/enchanted stream] crosses the trail. On the far side come the sights and sounds of a feast. Once the travellers leave the path to ask for food they are quite unable to find it in the dark. From here the way to the [elvenkings-halls/Elvenking’s Halls] will be a guard’s choice."}
+    ],
+    "links": ["forest-gate", "woodland-glade", "road-old-forest-path"],
+    "facts": [
+      {"label": "Entrance", "value": "The [forest-gate/Forest Gate] on the western eaves", "sources": ["H7", "H8"]},
+      {"label": "Crossing", "value": "A black [enchanted-stream/stream] with a small boat and a broken crossing", "sources": ["H8"]}
+    ]
+  },
+  {
+    "id": "road-northfarthing-lane",
+    "gateway": "Oatbarton",
+    "aliases": ["Northern Shire lane"],
+    "kind": "Local atlas route",
+    "text": [
+      {"sources": ["Shire"], "body": "Start at [hobbiton] and turn north towards [oatbarton]. Beyond the Hill the country is much less familiar to readers than the East Road. The map gives woods and scattered settlements, with the open Northfarthing reaching towards the distant hills of Evendim."},
+      {"sources": ["I2"], "heading": "News from the moors", "body": "A hunting trip up here is the source of the tale [sam/Sam] tells in the Green Dragon about a man as tall as a tree. The eyewitness is his cousin Hal from [overhill]."}
+    ],
+    "note": "This lane connects the two villages in the atlas. The story does not give Hal’s itinerary.",
+    "facts": [
+      {"label": "Direction", "value": "From [hobbiton] towards [oatbarton]", "sources": ["Shire"]},
+      {"label": "A northern rumour", "value": "Hal of [overhill] reports seeing a walking giant", "sources": ["I2"]}
+    ]
+  },
+  {
+    "id": "road-westfarthing-lane",
+    "gateway": "Waymeet",
+    "aliases": ["Western approach to Waymeet"],
+    "kind": "Local atlas route",
+    "text": [
+      {"sources": ["Shire", "Pro"], "body": "From [michel-delving] the roads lead down out of the White Downs towards [waymeet]. For a visitor travelling to the Free Fair at Midsummer, the westward journey leads to a rare occasion when hobbits from many districts take part in the same piece of public business."},
+      {"sources": ["Pro"], "heading": "A long term of office", "body": "The Mayor is elected every seven years at the Fair. [sam/Sam] wins election seven times, an unusually long career for a gardener who once got into trouble for listening at a window."}
+    ],
+    "note": "This route follows the link between the towns. The principal thoroughfare here is the East Road.",
+    "facts": [
+      {"label": "District", "value": "The White Downs of the [region-the-shire/Shire]", "sources": ["Shire"]},
+      {"label": "Westward destination", "value": "[michel-delving], home of the [lithedays/Free Fair]", "sources": ["Shire", "Pro"]}
+    ]
+  },
+  {
+    "id": "road-hill-lane",
+    "gateway": "Bagshot Row",
+    "aliases": ["Bagshot Row", "The Hill"],
+    "kind": "Lane at Hobbiton",
+    "text": [
+      {"sources": ["I1", "I3"], "body": "A few steps separate the grand door of [bag-end] from the homes in Bagshot Row below. On the evening [frodo/Frodo] leaves the Hill, he hears the [gaffer/Gaffer] sending a persistent stranger away. Only later does it become clear how close the search has come."},
+      {"sources": ["VI8", "VI9"], "heading": "New neighbours", "body": "On the travellers’ return the old holes have been dug out. Improved homes take their place. The new row receives a name in memory of the battle and a second, more cheerful name in everyday speech, New Row."}
+    ],
+    "note": "Hill Lane is the short walk in the atlas. Bagshot Row is the named row of homes alongside the way.",
+    "facts": [
+      {"label": "Neighbours", "value": "The Baggins family at [bag-end] and the Gamgees below", "sources": ["I1", "I3"]},
+      {"label": "After the war", "value": "New Row, also called Sharkey’s End, replaces [bagshot-row]", "sources": ["VI9"]}
+    ]
+  },
+  {
+    "id": "road-bywater-lane",
+    "gateway": "Bywater",
+    "aliases": ["Lane to the Green Dragon"],
+    "kind": "Village lane",
+    "text": [
+      {"sources": ["H2", "Shire"], "body": "The [green-dragon] stands on the side of [bywater] nearest Hobbiton. When Gandalf sends [bilbo/Bilbo] running to meet the Dwarves, a few minutes on this road decide whether the expedition will have a burglar."},
+      {"sources": ["I2"], "heading": "A meeting place", "body": "People from both villages use the inn. A traveller listening in might hear news from the northern moors, rumours of Elves going west and an argument between a gardener and a miller’s son."}
+    ],
+    "note": "The short lane locates the inn within the village in the atlas.",
+    "facts": [
+      {"label": "Destination", "value": "The [green-dragon] at Bywater", "sources": ["Shire", "H2"]},
+      {"label": "An urgent errand", "value": "[bilbo/Bilbo] runs to join [thorins-company/Thorin’s company] without a handkerchief", "sources": ["H2"]}
+    ]
+  },
+  {
+    "id": "road-bucklebury-lane",
+    "gateway": "Crickhollow",
+    "aliases": ["Lane to Crickhollow"],
+    "kind": "Lane in Buckland",
+    "text": [
+      {"sources": ["I5"], "body": "[merry/Merry] takes the newly arrived hobbits along the lanes of Buckland to a house tucked out of sight behind a screen of trees. Everything about [crickhollow], from the furniture to the supper, suggests [frodo/Frodo] may be settling in for a comfortable autumn."},
+      {"sources": ["I5", "I6"], "heading": "One night at home", "body": "The friends have other arrangements. Their luggage is ready and there are ponies for the early ride to the Hedge. The only member of the party who will be staying is [fredegar/Fredegar Bolger]."}
+    ],
+    "links": ["bucklebury"],
+    "note": "The house is described in relation to Brandy Hall. Its exact lane is reconstructed.",
+    "facts": [
+      {"label": "District", "value": "[buckland], beyond the Brandywine", "sources": ["I5"]},
+      {"label": "Safe house", "value": "[crickhollow], with a bath, a supper and a few surprises from [merry/Merry]", "sources": ["I5", "I6"]}
+    ]
+  },
+  {
+    "id": "road-ferry-lane",
+    "gateway": "Bucklebury Ferry",
+    "aliases": ["Causeway in the Marish"],
+    "kind": "Road in the Marish",
+    "text": [
+      {"sources": ["Shire", "I4"], "body": "In the low country of the Marish the road is raised above the neighbouring fields. From the Causeway a lane turns east towards [bucklebury-ferry]. A cart coming out of the mist on the evening of 25 September carries the visitors from [bamfurlong]."},
+      {"sources": ["I4", "I5"], "heading": "A rider in the mist", "body": "[farmer-maggot/Farmer Maggot] gets down with a lantern to face a rider blocking the way. He has every reason to be brave. Fortunately this rider is a wet and anxious hobbit looking for his friends."}
+    ],
+    "links": ["stock", "merry"],
+    "note": "The atlas groups part of the Causeway with the final lane to the landing.",
+    "facts": [
+      {"label": "District", "value": "The wet fields of the [marish/Marish]", "sources": ["Shire", "I4"]},
+      {"label": "Next crossing", "value": "[bucklebury-ferry], where the hobbits leave a Rider on the wrong bank", "sources": ["I4", "I5"]}
+    ]
+  },
+  {
+    "id": "road-carrock-track",
+    "gateway": "Carrock",
+    "aliases": ["Ford of the Carrock"],
+    "kind": "Path in the upper valley",
+    "text": [
+      {"sources": ["H7"], "body": "The first stage of the journey away from [the-carrock/the Carrock] is down a flight of steps cut by Beorn himself. A ford leads over the eastern channel to dry land. Looking for shelter after their flight, the Dwarves hear about an unusual neighbour and the importance of introducing themselves a few at a time."},
+      {"sources": ["II1"], "heading": "A toll in later days", "body": "[gloin/Glóin] will later report that the land is safer under the protection of the Beornings, if a little expensive for a traveller."}
+    ],
+    "links": ["beorns-hall", "river-anduin"],
+    "note": "This line represents the approach to the crossing in the upper valley.",
+    "facts": [
+      {"label": "First steps", "value": "Down from [the-carrock/the Carrock] by the stair cut in the rock", "sources": ["H7"]},
+      {"label": "Host nearby", "value": "[beorn], who lends the company ponies and provisions", "sources": ["H7"]}
+    ]
+  },
+  {
+    "id": "road-dimrill-stair",
+    "gateway": "Dimrill Dale",
+    "aliases": ["Path from the East-gate"],
+    "kind": "Mountain descent",
+    "text": [
+      {"sources": ["II5", "II6"], "body": "The survivors run from the [east-gate/eastern gates] into sunshine, cross a little stream and descend towards the valley road. At [mirrormere], [gimli] takes a short detour to show the hobbits the place where Durin first saw his crown."},
+      {"sources": ["II6"], "heading": "The stair above", "body": "High at the head of the dale, waterfalls come down beside the route from the Redhorn Pass. If the snow had allowed a crossing, the Company might have reached these same waters with all nine members alive."}
+    ],
+    "note": "The atlas uses Dimrill Stair for its playable descent to the lake. The stair from the mountain pass lies higher up the dale.",
+    "facts": [
+      {"label": "Valley", "value": "[dimrill-dale], or Azanulbizar, on the eastern side of Moria", "sources": ["II5", "II6"]},
+      {"label": "Pause on the way", "value": "[gimli] takes Frodo to look into [mirrormere]", "sources": ["II6"]}
+    ]
+  },
+  {
+    "id": "road-way-to-the-naith",
+    "gateway": "Naith",
+    "aliases": ["Farewell to Lórien"],
+    "kind": "Riverbank path",
+    "text": [
+      {"sources": ["II8"], "body": "From [caras-galadhon] the companions go down to the banks of the [river-silverlode/Silverlode]. The Galadhrim bring the supplies and three boats that will carry them out of the forest. [sam/Sam] is delighted by good rope and almost as interested in learning how it was made as in taking some away."},
+      {"sources": ["II8"], "heading": "The last shore", "body": "At [the-naith/the meeting of the rivers] a swan-shaped boat overtakes them. There is still time for one last shared meal and the distribution of Galadriel’s gifts."}
+    ],
+    "note": "The route joins the city with the farewell point. The final part of the journey is made afloat.",
+    "facts": [
+      {"label": "Departure", "value": "From [caras-galadhon] to the banks of the [river-silverlode/Silverlode]", "sources": ["II8"]},
+      {"label": "Equipment", "value": "Three light boats, ropes, cloaks and [lembas] from the Galadhrim", "sources": ["II8"]}
+    ]
+  },
+  {
+    "id": "road-harlond-way",
+    "gateway": "Harlond (Gondor)",
+    "aliases": ["Road to the quays"],
+    "kind": "Road across the Pelennor",
+    "text": [
+      {"sources": ["South", "V6"], "body": "The [harlond-gondor/Harlond] is the river port of [minas-tirith]. The way back to the city crosses the townlands inside the outer defences. Anyone landing a large force there can reach the southern part of the battlefield without first attacking the great wall."},
+      {"sources": ["V6", "V9"], "heading": "A new front", "body": "When [aragorn/Aragorn] unfurls his banner, his men come ashore to a field on which their allies have been fighting since daybreak. The black ships have carried relief past the very forces they were meant to reinforce."}
+    ],
+    "note": "The line traces a practical approach to the city. The troops spread across the field after landing.",
+    "facts": [
+      {"label": "Between", "value": "The quays of [harlond-gondor/the Harlond] and [minas-tirith]", "sources": ["V1", "South"]},
+      {"label": "Arrival", "value": "The southern forces land from the [pelargir-fleet/captured fleet]", "sources": ["V6", "V9"]}
+    ]
+  },
+  {
+    "id": "road-morgai-track",
+    "gateway": "Morgai",
+    "aliases": ["Way north inside Mordor"],
+    "kind": "Mountain valley trail",
+    "text": [
+      {"sources": ["VI2"], "body": "The valley beside [morgai/the Morgai] offers a difficult road north from [cirith-ungol]. Low thorn bushes and trickles of water take on an importance [sam/Sam] could hardly have imagined at home. Over the ridge the enemy’s camps close off a direct way east."},
+      {"sources": ["VI2"], "heading": "A change of company", "body": "The hobbits are mistaken for deserters and forced to march with troops from Durthang. Only the confusion outside the [isenmouthe/Isenmouthe] lets them escape and get back to their own errand."}
+    ],
+    "note": "The atlas connects successive stages. The hobbits repeatedly leave visible paths to avoid the troops.",
+    "facts": [
+      {"label": "Concealment", "value": "The valley between the [morgai/Morgai] and the Mountains of Shadow", "sources": ["VI2"]},
+      {"label": "Danger ahead", "value": "The military road from [durthang] to the [isenmouthe/Isenmouthe]", "sources": ["VI2", "BW"]}
+    ]
+  },
+  {
+    "id": "road-mountain-track",
+    "gateway": "Mount Doom",
+    "aliases": ["Final climb", "Ascent of Mount Doom"],
+    "kind": "Volcanic approach",
+    "text": [
+      {"sources": ["VI3"], "body": "At the foot of [mount-doom] the hobbits have no packs to set down and almost nothing to drink. There is no proper path up the loose slope ahead of [sam/Sam]. What he can see from below is a line cut across the face of the mountain."},
+      {"sources": ["VI3"], "heading": "The road above", "body": "The line belongs to [road-road-to-orodruin/Sauron’s road]. Getting [frodo/Frodo] onto it turns a nearly impossible scramble into one last climb on a firm surface. The last ambush is still ahead."}
+    ],
+    "note": "This track approximates the scramble from the plain up to the engineered road.",
+    "facts": [
+      {"label": "Slope", "value": "The last ascent from the [mount-doom-foot/foot of Mount Doom]", "sources": ["VI3"]},
+      {"label": "Climbers", "value": "[sam/Sam] and [frodo/Frodo], followed by [gollum], on 25 March 3019", "sources": ["VI3", "BW"]}
+    ]
+  },
+  {
+    "id": "road-road-to-the-gap",
+    "gateway": "Gap of Rohan",
+    "aliases": ["Gap approach"],
+    "kind": "Link in the Westfold",
+    "text": [
+      {"sources": ["Map", "III8"], "body": "Near the [gap-of-rohan] the line of the hills opens out. The traveller has a choice of roads towards the Fords of Isen, the settled lands of Rohan and the entrance to the Wizard’s Vale. [saruman] could watch the principal approaches from one tower."},
+      {"sources": ["III11"], "heading": "The camp in the heather", "body": "On the way back down from Orthanc the royal company makes camp by [dol-baran]. [pippin/Pippin]’s stolen look into a [palantiri/stone] sends two of the travellers racing for Gondor before the camp wakes."}
+    ],
+    "links": ["isengard"],
+    "note": "The short connection closes a gap between atlas roads. The books name the surrounding landmarks.",
+    "facts": [
+      {"label": "District", "value": "Between the [gap-of-rohan/Gap of Rohan] and the valley of the Isen", "sources": ["Map", "III8"]},
+      {"label": "Night camp", "value": "[dol-baran], at the southern end of the Misty Mountains", "sources": ["III11"]}
+    ]
+  },
+  {
+    "id": "road-aldburg-road",
+    "gateway": "Aldburg",
+    "aliases": ["East-mark road"],
+    "kind": "Route to the muster",
+    "text": [
+      {"sources": ["AR", "UIsen"], "body": "[aldburg] remained a centre of the eastern muster after the royal household moved to [edoras]. The roads into this country mattered to the Marshals responsible for calling out mounted companies from widely separated homes."},
+      {"sources": ["III2", "III6"], "heading": "A difficult choice", "body": "While the King’s counsellors press for inaction, [eomer/Éomer] leads his own men after an Orc band. He knows that protecting the herds in the north may cost him his command when he returns to the King."}
+    ],
+    "note": "This spur connects Aldburg to the wider road system. It is not a recorded march by Éomer.",
+    "facts": [
+      {"label": "District", "value": "The Folde, east of [edoras]", "sources": ["AR", "UIsen"]},
+      {"label": "Eastern muster", "value": "[aldburg/Aldburg], the base of [eomer/Éomer’s] command", "sources": ["UIsen"]}
+    ]
+  },
+  {
+    "id": "road-lake-road",
+    "gateway": "Annúminas",
+    "aliases": ["Road to Lake Evendim"],
+    "kind": "Northern atlas route",
+    "text": [
+      {"sources": ["A3", "Map"], "body": "The route joins two capitals of the North. [annuminas/Annúminas] stands on Lake Evendim. [fornost] was the later royal seat at the end of the North Downs. The intervening land was the scene of the battle that broke the power of Angmar."},
+      {"sources": ["A3", "BA"], "heading": "A new household", "body": "In the Fourth Age [aragorn/Aragorn] returns to spend time beside the lake. The restoration of the old kingdom begins to change what it means for a traveller to go north out of the Shire."}
+    ],
+    "note": "The two royal seats are recorded. This connection between them is reconstructed.",
+    "facts": [
+      {"label": "The lake", "value": "[annuminas], seat of [elendil] on Lake Evendim", "sources": ["A3", "Map"]},
+      {"label": "The downs", "value": "[fornost], seat of the later kings in the North", "sources": ["A3", "Map"]}
+    ]
+  },
+  {
+    "id": "road-stock-lane",
+    "gateway": "Stock",
+    "aliases": ["Eastfarthing link"],
+    "kind": "Shire lane",
+    "text": [
+      {"sources": ["Shire", "I4", "VI8"], "body": "A traveller leaving the East Road at [frogmorton] for [stock] is also moving between two of the Shire’s inns. The Floating Log is known to travellers on the highway. The Golden Perch is the prize Pippin hopes for after a walk through the Green Hills."},
+      {"sources": ["I4"], "heading": "An alternative to the hills", "body": "The companions trying to avoid the Riders reach the Marish from the west. [farmer-maggot/Farmer Maggot] gives them supper before they ever reach the taproom at Stock."}
+    ],
+    "note": "The link is provided for local travel. It is separate from the route taken by Frodo’s party.",
+    "facts": [
+      {"label": "District", "value": "The Eastfarthing, towards the [marish/Marish]", "sources": ["Shire"]},
+      {"label": "A choice near Stock", "value": "The inn at the [golden-perch/Golden Perch] or the ferry over the Brandywine", "sources": ["I4"]}
+    ]
+  },
+  {
+    "id": "road-road-to-the-dale-gate",
+    "gateway": "Back Door",
+    "aliases": ["Western spur of Erebor"],
+    "kind": "Trail on the Lonely Mountain",
+    "text": [
+      {"sources": ["H11", "H13"], "body": "A guard post on [ravenhill] looks down towards the ruins of Dale. On the Mountain above, the company searches among ledges and grassy shelves for the [erebor-hidden-door/hidden door]. They need a place where the last light of the setting sun can reach the wall."},
+      {"sources": ["H12", "H13"], "heading": "A path cut off", "body": "When [smaug] attacks the ledge he cuts off the very retreat the Dwarves were counting on. They reach Ravenhill again only after crossing the Mountain from the inside."}
+    ],
+    "note": "The atlas supplies an exterior trail on the spur. The books describe separate parts of the search and escape.",
+    "facts": [
+      {"label": "Above the valley", "value": "[ravenhill] and the western spur of the Lonely Mountain", "sources": ["H11", "H13"]},
+      {"label": "Two entrances", "value": "The [erebor-hidden-door/hidden door] and the Front Gate above [dale]", "sources": ["H12", "H13"]}
+    ]
+  },
+  {
+    "id": "road-road-to-dunharrow",
+    "gateway": "Dunharrow",
+    "aliases": ["Road up Harrowdale"],
+    "kind": "Road into the mountains",
+    "text": [
+      {"sources": ["V2", "V3"], "body": "From [edoras] the route follows the [river-snowbourn/Snowbourn] upstream into Harrowdale. Where there seems to be no way up the cliff a series of turns climbs to a wide shelf. Each bend brings the traveller face to face with a seated stone figure."},
+      {"sources": ["V3"], "heading": "Two directions at the top", "body": "The people who seek safety stop at the green fields of [dunharrow]. Beyond them lines of standing stones point straight into the dark wood. The Grey Company has already taken that road when [merry/Merry] arrives."}
+    ],
+    "links": ["paths-of-the-dead"],
+    "note": "The line follows the valley approach. The individual bends of the ancient ascent are interpretive.",
+    "facts": [
+      {"label": "Valley", "value": "Up the [river-snowbourn/Snowbourn] through Harrowdale", "sources": ["V3"]},
+      {"label": "At the turns", "value": "The Púkel-men, ancient stone figures guarding the climb", "sources": ["V3"]}
+    ]
+  },
+  {
+    "id": "road-hollin-way",
+    "gateway": "Eregion",
+    "aliases": ["Road through Eregion"],
+    "kind": "Hillside route",
+    "text": [
+      {"sources": ["II3", "II4"], "body": "The broken lands between the upper valleys of Eregion and the country under the walls of Moria preserve pieces of old roads. On a winter walk holly trees, the skyline of the three mountains and the courses of streams make better guides than signs of habitation."},
+      {"sources": ["II4"], "heading": "A road the stones remember", "body": "For [celebrimbor/Celebrimbor] and the other smiths of [ost-in-edhil] the important destination was the western door of Khazad-dûm. The road reached it by the [river-sirannon/Gate-stream]. Its last stretch lies underwater by the time the Fellowship arrives."}
+    ],
+    "links": ["hollin-ridge"],
+    "note": "This route provides a way across Hollin in the atlas. Only fragments of the earlier highway are described.",
+    "facts": [
+      {"label": "High country", "value": "The three summits above [moria] can be seen from Hollin", "sources": ["II3"]},
+      {"label": "Lower road", "value": "The course of the [river-sirannon/Sirannon] leads towards the West-gate", "sources": ["II4"]}
+    ]
+  },
+  {
+    "id": "road-west-bank-trail",
+    "gateway": "Anduin",
+    "aliases": ["Trail south of Lórien"],
+    "kind": "Western vale route",
+    "text": [
+      {"sources": ["II8", "II9", "Map"], "body": "Below [region-lothlorien/Lórien] a traveller staying on the west side of the Great River must cross tributaries and open country long exposed to observation. [boromir] hopes to lead the Company towards Minas Tirith. He welcomes the chance to travel part of the way by water."},
+      {"sources": ["II9", "III2"], "heading": "The country seen from the boats", "body": "Rohan lies to the right of the travellers on their way south. [aragorn/Aragorn], [legolas] and [gimli] eventually come into this country from the hills above Rauros on a very different errand."}
+    ],
+    "links": ["aldburg"],
+    "note": "The overland trail connects the Golden Wood with Rohan. The Company on the river did not use it.",
+    "facts": [
+      {"label": "River", "value": "West side of the [river-anduin/Anduin], below Lórien", "sources": ["II9", "Map"]},
+      {"label": "Obstacle on the water", "value": "The rapids of [sarn-gebir], with a carrying path on the west bank", "sources": ["II9"]}
+    ]
+  },
+  {
+    "id": "road-forest-eaves-track",
+    "gateway": "Fangorn Forest",
+    "aliases": ["Trail across the Eastemnet"],
+    "kind": "Grassland route",
+    "text": [
+      {"sources": ["III2", "III3", "Map"], "body": "A route between [the-wold/the Wold] and [edoras] crosses the country patrolled by Éomer’s riders. Their skill lies as much in reading the long grass and recognising distant movements as in the speed of their horses."},
+      {"sources": ["III2"], "heading": "What a stranger must explain", "body": "The three travellers on foot have to explain why they are out on the plain, armed and without the King’s leave. [eomer/Éomer] risks more than he admits when he gives them horses and lets them go on to Fangorn."}
+    ],
+    "links": ["eastemnet"],
+    "note": "This is a link across the riding country. The books follow the pursuit of the captives farther west.",
+    "facts": [
+      {"label": "District", "value": "The grasslands of [region-rohan/Rohan], near [region-fangorn/Fangorn]", "sources": ["III2", "Map"]},
+      {"label": "Patrol", "value": "The riders of [eomer/Éomer], returning after the fight beneath the trees", "sources": ["III2", "III3"]}
+    ]
+  },
+  {
+    "id": "road-anduin-vale-trail",
+    "gateway": "Vales of Anduin",
+    "aliases": ["Western Anduin track"],
+    "kind": "Valley trail",
+    "text": [
+      {"sources": ["Map", "UGlad"], "body": "The long valley between the Misty Mountains and the Great River connects the passes in the north with the country of [region-lothlorien/Lórien]. The greatest interruptions are the mountain streams and the wide marshes where the [river-gladden/Gladden] reaches the river."},
+      {"sources": ["UGlad"], "heading": "Why a king rode on the other bank", "body": "When [isildur] went north after the war he led his company up the eastern side of the Anduin. There, near the Gladden Fields, a journey towards Rivendell became a disaster for the northern realm."}
+    ],
+    "links": ["cerin-amroth", "high-pass"],
+    "note": "The track offers a western route through the atlas. The historical journey of Isildur lay across the river.",
+    "facts": [
+      {"label": "Northbound traveller", "value": "[isildur] on his way from Gondor to Rivendell", "sources": ["UGlad"]},
+      {"label": "Site of the ambush", "value": "Near the [gladden-fields/Gladden Fields] on the eastern side of the Anduin", "sources": ["UGlad"]}
+    ]
+  },
+  {
+    "id": "road-golden-wood-path",
+    "gateway": "Lothlórien",
+    "aliases": ["Path through the Naith"],
+    "kind": "Woodland path",
+    "text": [
+      {"sources": ["II6", "II7"], "body": "When the blindfolds come off the companions discover [cerin-amroth], a hill bright with winter flowers. The way from there to the walled hill of [caras-galadhon] is one of the few stages of their journey when daylight and darkness hold little danger for them."},
+      {"sources": ["II7"], "heading": "At the city", "body": "A broad path circles a deep ditch before it reaches the bridge and the southern gate. The next part of the walk is upward through the trees."}
+    ],
+    "links": ["haldir"],
+    "note": "This woodland path links the two hills. Their approaches are described more closely than the ground in between.",
+    "facts": [
+      {"label": "Viewpoint", "value": "[cerin-amroth], where Aragorn remembers Arwen", "sources": ["II6"]},
+      {"label": "Destination", "value": "The gates of [caras-galadhon] behind a deep ditch", "sources": ["II7"]}
+    ]
+  },
+  {
+    "id": "road-hillside-path",
+    "gateway": "Weathertop",
+    "aliases": ["Path in the Weather Hills"],
+    "kind": "Ridge path",
+    "text": [
+      {"sources": ["I11"], "body": "The [weathertop/Weather Hills] hide an old path that cleverly keeps to folds of ground where a traveller will be hard to see from below. [aragorn/Aragorn] knows that the walls and banks are the remains of work done in a time of war between the northern kingdoms."},
+      {"sources": ["I11"], "heading": "The exposed summit", "body": "The concealment ends on the flat top of Amon Sûl. Looking down at the little black figures on the road, the companions realise too late how plainly their own heads must have shown against the sky."}
+    ],
+    "links": ["region-arthedain"],
+    "note": "The mapped spur marks the approach to Weathertop. The hidden path of the narrative winds through the hills from the north.",
+    "facts": [
+      {"label": "Country", "value": "The Weather Hills, above the East Road", "sources": ["I11"]},
+      {"label": "Guide", "value": "[aragorn/Strider] on the approach to [weathertop]", "sources": ["I11"]}
+    ]
+  },
+  {
+    "id": "road-osgiliath-road",
+    "gateway": "Ithilien",
+    "aliases": ["Northern approach to Osgiliath"],
+    "kind": "Track in northern Ithilien",
+    "text": [
+      {"sources": ["IV5", "IV7", "V4"], "body": "Between the ruins of [osgiliath] and the hidden camps of northern Ithilien, Gondor’s Rangers have to pass unseen. Their captain knows the old roads well enough to predict the movements of the enemy and the tracks well enough to get his own men away."},
+      {"sources": ["IV6", "V4"], "heading": "A different errand", "body": "[faramir] parts from the hobbits with a warning about the pass above Minas Morgul. His own course will lead him back over the river to his father and then out again to defend the crossings."}
+    ],
+    "links": ["north-ithilien"],
+    "note": "The track joins the city to the northern woods. It is separate from the old eastward road to Minas Ithil.",
+    "facts": [
+      {"label": "District", "value": "Between the old capital and [north-ithilien]", "sources": ["IV5", "V4"]},
+      {"label": "Patrol", "value": "[faramir] and the Rangers of Ithilien", "sources": ["IV5", "IV6"]}
+    ]
+  },
+  {
+    "id": "road-river-road",
+    "gateway": "Harlond (Gondor)",
+    "aliases": ["Pelennor riverside road"],
+    "kind": "West bank of Anduin",
+    "text": [
+      {"sources": ["South", "V1", "V4"], "body": "Between [osgiliath] and the [harlond-gondor/Harlond] the river curves past the farmland enclosed by the [rammas-echor/Rammas Echor]. A traveller following the western bank passes the approaches to the Causeway Forts and the reach below the city where ships can unload."},
+      {"sources": ["V4", "V6"], "heading": "Opposite fortunes", "body": "The loss of the crossing upstream is the beginning of the siege. The arrival of [aragorn/Aragorn]’s ships at the southern end is one of the events that breaks it."}
+    ],
+    "links": ["pelennor-fields"],
+    "note": "The atlas connects two landing places. The riverbank route is an interpretation of the ground shown on the map.",
+    "facts": [
+      {"label": "Bank", "value": "The [pelennor-fields/Pelennor], west of the Anduin", "sources": ["South", "V1"]},
+      {"label": "Two fronts", "value": "The retreat from [osgiliath] and the landing at [harlond-gondor/the Harlond]", "sources": ["V4", "V6"]}
+    ]
+  },
+  {
+    "id": "road-southward-trail",
+    "gateway": "Anórien",
+    "aliases": ["South from the Wold"],
+    "kind": "Overland route to Anórien",
+    "text": [
+      {"sources": ["Map", "South", "V5"], "body": "A journey south from [the-wold/the Wold] brings a rider towards the streams and marshes where the [river-entwash/Entwash] spreads out. Farther on the foothills of Anórien offer a way to the great road running below the line of beacons."},
+      {"sources": ["V5"], "heading": "A guide in the trees", "body": "The principal obstacle on [theoden/Théoden]’s actual ride is an army waiting across the highway. The people living under [eilenach] know how to get a host past the watchers without losing its order."}
+    ],
+    "links": ["journey-rohirrim"],
+    "note": "This route joins the northern plain to the foothills. The ride of the Rohirrim begins farther west and has its own itinerary.",
+    "facts": [
+      {"label": "Terrain", "value": "The Eastemnet and the lower [river-entwash/Entwash]", "sources": ["South", "V5"]},
+      {"label": "Obstacle for riders", "value": "Marshes near the many mouths of the river", "sources": ["V5"]}
+    ]
+  },
+  {
+    "id": "road-dale-track",
+    "gateway": "Dale",
+    "aliases": ["Way from the Woodland Realm"],
+    "kind": "Eastern forest approach",
+    "text": [
+      {"sources": ["H14", "H15", "Wild"], "body": "News of Smaug’s fall brings the people of the [elvenkings-halls/Woodland Realm] out of the forest. [thranduil] has an interest in the treasure at the Mountain. When messages reach him from the survivors by the lake, food and shelter have to come first."},
+      {"sources": ["H15", "H17"], "heading": "An unlikely alliance", "body": "Elves and Lake-men go on together to the valley of [dale]. The travellers will face a choice at the gates of the Mountain when an army appears from the north."}
+    ],
+    "links": ["lake-town"],
+    "note": "This direct woodland link is useful for exploring the area. The relief expedition went to the lake first.",
+    "facts": [
+      {"label": "Relief expedition", "value": "[thranduil/The Elvenking] sends aid to the survivors of [lake-town]", "sources": ["H14", "H15"]},
+      {"label": "Allies at the Mountain", "value": "The Elves and [bard/Bard’s] men before the [battle-five-armies/Battle of Five Armies]", "sources": ["H15", "H17"]}
+    ]
+  },
+  {
+    "id": "road-forlindon-track",
+    "gateway": "Forlond",
+    "aliases": ["Northern shore of Lindon"],
+    "kind": "Estimated shore route",
+    "text": [
+      {"sources": ["Map", "A3"], "body": "The north side of the gulf links [forlond] to the [grey-havens]. The whole harbour system was needed to land the army [earnur/Eärnur] brought to the aid of the North-kingdom. Men in Eriador still remembered the number and size of its horses long afterwards."},
+      {"sources": ["A3", "A4"], "heading": "Inland from the ships", "body": "The campaign that followed took the allies across the Lhûn towards the northern downs. The final battle took place on the plain beyond Lake Evendim."}
+    ],
+    "links": ["fornost"],
+    "note": "The ports and the expedition are recorded. This overland connection follows a possible route along the shore.",
+    "facts": [
+      {"label": "Coast", "value": "North shore of the [region-gulf-of-lhun/Gulf of Lune]", "sources": ["Map"]},
+      {"label": "Allies", "value": "The Elves of [region-lindon/Lindon] and the Men who fight against [region-angmar/Angmar]", "sources": ["A3", "A4"]}
+    ]
+  },
+  {
+    "id": "road-harlond-track",
+    "gateway": "Harlond (Lindon)",
+    "aliases": ["Southern shore of Lindon"],
+    "kind": "Estimated shore route",
+    "text": [
+      {"sources": ["Map", "A3"], "body": "South of the gulf a sheltered inlet holds [harlond]. To reach the [grey-havens] from here by land a traveller would keep the gulf to the north and the flanks of the Blue Mountains close on the inland side."},
+      {"sources": ["Rings", "A3"], "heading": "Ships at home and abroad", "body": "[cirdan/Círdan] is remembered for ships carrying passengers west. An expedition from Lindon also went north to rescue [arvedui] from the ice, and a southern fleet once filled this harbour with reinforcements from Gondor."}
+    ],
+    "note": "There is no detailed shore itinerary. The atlas estimates a land route between the two harbours.",
+    "facts": [
+      {"label": "Coast", "value": "Harlindon, south of the [region-gulf-of-lhun/Gulf of Lune]", "sources": ["Map"]},
+      {"label": "Havens", "value": "[harlond] and [grey-havens/Mithlond]", "sources": ["Map"]}
+    ]
+  },
+  {
+    "id": "road-belfalas-shore-path",
+    "gateway": "Edhellond",
+    "aliases": ["Coast near the haven"],
+    "kind": "Estimated shore route",
+    "text": [
+      {"sources": ["UGal", "South"], "body": "The [edhellond/old haven] and the [dol-amroth/princely seat of Dol Amroth] lie on the same stretch of coast. A traveller leaving the river mouths for the high headland crosses a small part of the country that kept the story of [amroth] alive."},
+      {"sources": ["II6", "UGal"], "heading": "Two views of the sea", "body": "The song Legolas knows begins beside a mountain stream. The people at this end of the story remember a ship driven out to sea and a lone figure swimming back towards the shore."}
+    ],
+    "note": "The path links the two places associated with the legend. Where Amroth’s swim ended remains unknown.",
+    "facts": [
+      {"label": "Setting", "value": "The coast of [region-belfalas/Belfalas] in southern Gondor", "sources": ["South", "UGal"]},
+      {"label": "A haven in song", "value": "[edhellond], the destination of [amroth] and [nimrodel-elf/Nimrodel]", "sources": ["II6", "UGal"]}
+    ]
+  },
+  {
+    "id": "road-greyflood-track",
+    "gateway": "Lond Daer",
+    "aliases": ["Way through Minhiriath"],
+    "kind": "Estimated coastal approach",
+    "text": [
+      {"sources": ["Map", "UGal"], "body": "The country between the southern Shire and the [river-gwathlo/Greyflood] once supplied timber to the mariners working out of [lond-daer]. Roads and clearings opened in what had been great forests. The timber trade left lasting hostility between settlers on the rivers and people driven back into the woods."},
+      {"sources": ["A3"], "heading": "An empty country", "body": "War, plague and the long decline of the northern kingdom left little traffic on the routes to the coast. By [frodo/Frodo]’s time the old port is a memory of the sea-kings."}
+    ],
+    "links": ["region-minhiriath", "sarn-ford"],
+    "note": "The line is an atlas connection to the old haven. The surviving accounts give no continuous route from the Shire.",
+    "facts": [
+      {"label": "District", "value": "[region-minhiriath/Minhiriath], between Brandywine and Greyflood", "sources": ["Map", "UGal"]},
+      {"label": "Shipyards", "value": "The Númenórean haven of [lond-daer] at the estuary", "sources": ["UGal"]}
+    ]
+  }
+]

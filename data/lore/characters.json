@@ -1,0 +1,747 @@
+[
+  {
+    "id": "frodo",
+    "name": "Frodo Baggins",
+    "gateway": "Frodo Baggins",
+    "aliases": ["Frodo", "Mr Underhill", "Maura Labingi", "Iorhael", "Ring-bearer", "Nine-fingered"],
+    "kind": "Hobbit of the Shire",
+    "text": [
+      {"sources": ["I1", "C"], "body": "Frodo and [bilbo/Bilbo] share a birthday, 22 September, but they grew up on opposite sides of the Shire. After [drogo] and [primula] drowned in a boating accident, their son lived among the crowded rooms of [brandy-hall/Brandy Hall]. He was twenty-one when Bilbo brought him to [bag-end] as his heir."},
+      {"sources": ["I2", "I3", "I5"], "heading": "The move that fooled almost everyone", "body": "Seventeen years pass between [farewell-party/Bilbo’s party] and [leaving-shire/Frodo’s departure] in Third Age 3018. A public sale of Bag End and the purchase of a house at [crickhollow] give him a perfectly ordinary reason to travel east. His closest friends have already worked out much of the secret. Their conspiracy is to make sure he cannot go alone."},
+      {"sources": ["II2", "II10"], "heading": "Two decisions to go on", "body": "At [rivendell], Frodo volunteers to take the [one-ring/One Ring] south even though he does not know the road. At [amon-hen] he makes a harder choice. Seeing what the Ring can do to a companion, he slips away with a boat. [sam/Sam] works out his plan and nearly drowns trying to catch him."},
+      {"sources": ["I2", "IV1", "VI3"], "heading": "The life he spares", "body": "In the Shire Frodo wished Bilbo had killed [gollum]. In the rocky hills above the marshes he sees the creature for himself. He insists on treating him as someone who can make a promise. At [mount-doom] Frodo claims the Ring. Gollum takes it from him and falls into the fire. The mercy of both hobbits has made an ending possible that neither could have planned."},
+      {"sources": ["VI8", "VI9", "Letters246"], "heading": "What he brings home", "body": "Frodo works to prevent revenge during the liberation of the Shire. His wounds and memories return on particular days, even in the safety of home. On 29 September 3021 he leaves the [red-book/Red Book] with Sam and sails from the [grey-havens]. The journey offers healing. It does not turn a mortal hobbit into an immortal."},
+      {"sources": ["Names", "F", "Nomen", "I9"], "heading": "Maura and Mr Underhill", "body": "In Tolkien’s notes on the [westron/Common Speech], the name behind Frodo Baggins is Maura Labingi. Both Maura and Frodo suggest wisdom learned by experience. The name he borrows on the road is a much simpler joke. A Mr Underhill could hardly have a better address than [bag-end/Bag End], under the Hill."}
+    ],
+    "bonds": [{"id": "bilbo", "label": "Older cousin, guardian and fellow author"}, {"id": "sam", "label": "Gardener, companion and heir"}, {"id": "gollum", "label": "Guide and fellow bearer of the Ring"}],
+    "links": ["merry", "pippin", "weathertop", "shelobs-lair", "orcs", "fellowship-of-the-ring"],
+    "facts": [
+      {"label": "Born", "value": "22 September 2968, Third Age", "sources": ["I1", "C"]},
+      {"label": "Home", "value": "[bag-end], [hobbiton]", "sources": ["I1"]},
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+    ]
+  },
+  {
+    "id": "sam",
+    "name": "Samwise Gamgee",
+    "gateway": "Samwise Gamgee",
+    "aliases": ["Sam", "Samwise the Brave", "Sam Gardner", "Banazîr"],
+    "kind": "Gardener and mayor",
+    "text": [
+      {"sources": ["I2", "I3", "I7"], "body": "Sam’s first expedition begins under a window. He is trimming the grass outside [bag-end] when [gandalf/Gandalf] catches him listening. The supposed punishment is to accompany [frodo/Frodo] out of the Shire. Sam’s delight at the chance to see Elves soon gives way to a practical problem. Someone will have to pack."},
+      {"sources": ["II8", "IV4", "IV8"], "heading": "A gardener on the road", "body": "[galadriel] understands why Sam is reluctant to leave his garden. Her [garden-box/little box of earth] travels all the way to Mordor. Sam carries his cooking gear nearly as far. In [region-ithilien/Ithilien] he recognises herbs and stews rabbits while armies move along the road below. On the stairs of Cirith Ungol he wonders who will tell their story to children."},
+      {"sources": ["IV10", "VI1"], "heading": "A short time as Ring-bearer", "body": "Believing Frodo dead after [shelob/Shelob’s] attack, Sam takes [sting] and the Ring to finish the errand. He overhears two Orc captains and learns Frodo is alive. The Ring offers him the power to turn a whole land into a garden. What he actually wants is a plot he can tend with his own hands."},
+      {"sources": ["VI3", "VI9", "BA", "C"], "heading": "The work of many years", "body": "On the last slope of [mount-doom], Sam carries Frodo himself. At home he puts the [year-plenty/dust from Lórien] to use throughout the Shire. He marries [rose-cotton/Rose Cotton], raises thirteen children and serves seven terms as mayor. After Rose dies he gives the [red-book/Red Book of Westmarch] to [elanor/Elanor]. His family remembers that he went on to the Havens. The book leaves that last crossing as their tradition."},
+      {"sources": ["F", "Names", "I2", "IV10"], "heading": "The gardener’s short name", "body": "An old sense of Samwise is only half wise. It carries over a joke in the [westron/Common Speech] name Banazîr. The short form Ban becomes Sam. [bilbo/Bilbo] taught him to read, and long before the end of the journey the reader has had plenty of chances to judge how much sense the gardener actually has."}
+    ],
+    "bonds": [{"id": "frodo", "label": "Companion and master of Bag End"}, {"id": "rose-cotton", "label": "Wife and partner at Bag End"}, {"id": "elanor", "label": "Eldest daughter and keeper of the book"}],
+    "links": ["hobbiton", "bywater", "cirith-ungol", "gollum", "bill-the-pony"],
+    "facts": [
+      {"label": "Born", "value": "1380, Shire-reckoning", "sources": ["C"]},
+      {"label": "Trade", "value": "Gardener at [bag-end]", "sources": ["I2"]},
+      {"label": "Office", "value": "Mayor of [michel-delving] for seven terms", "sources": ["BA"]},
+      {"label": "Last journey", "value": "Left for the Havens in Shire year 1482", "sources": ["BA"]}
+    ]
+  },
+  {
+    "id": "bilbo",
+    "name": "Bilbo Baggins",
+    "gateway": "Bilbo Baggins",
+    "aliases": ["Bilbo", "Burglar", "Barrel-rider", "Elf-friend"],
+    "kind": "Hobbit, traveller and translator",
+    "text": [
+      {"sources": ["H1", "C"], "body": "The front hall of [bag-end] belonged to a Baggins family that valued predictability. It also belonged to the son of [belladonna]. When [gandalf] sends thirteen Dwarves to tea, that second family inheritance begins to matter. The travellers need a burglar, and Bilbo surprises himself by taking the job."},
+      {"sources": ["H5", "Pro"], "heading": "Two accounts of a riddle game", "body": "Deep under the mountains Bilbo finds a [one-ring/plain ring] before he meets [gollum]. The first version he tells his friends makes it sound as though he won the treasure fairly. The prologue to The Lord of the Rings preserves the contradiction. It gives a reason for two different accounts of the encounter to survive in the same family library."},
+      {"sources": ["H8", "H9", "H12"], "heading": "A name earned in the dark", "body": "Bilbo names his sword [sting] after fighting a [spiders/spider] alone. He goes on to free his companions from the Elvenking’s cells, fit them into barrels and talk his way through an interview with [smaug]. One of the ingenious names he gives himself, Barrel-rider, also gives the dragon a dangerous clue about [lake-town]."},
+      {"sources": ["H16", "H17", "H18"], "heading": "Breaking a bargain to keep the peace", "body": "As armies gather outside [erebor], Bilbo gives the [arkenstone/Arkenstone] to [bard/Bard] and the Elvenking as a bargaining piece. He then returns to face [thorin/Thorin]. Their quarrel almost costs him his life. The two make peace before Thorin dies."},
+      {"sources": ["I1", "II1", "VI6", "VI9", "Pro"], "heading": "The other adventure", "body": "On his [farewell-party/111th birthday] Bilbo leaves the Ring behind. At [rivendell] he turns to the older stories of the Elves. His three volumes of translations join his own memoir in the history of the [red-book/Red Book of Westmarch]. He is 131 when he sails west with Frodo."}
+    ],
+    "bonds": [{"id": "frodo", "label": "Cousin and adopted heir"}, {"id": "thorin", "label": "Leader of the expedition"}, {"id": "balin", "label": "Friend who later visits the Shire"}],
+    "links": ["region-the-shire", "green-dragon", "troll-clearing", "one-ring", "dwarves"],
+    "facts": [
+      {"label": "Born", "value": "22 September 2890, Third Age", "sources": ["I1", "C"]},
+      {"label": "Homes", "value": "[bag-end] and [rivendell]", "sources": ["I1", "II1"]},
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+    ]
+  },
+  {
+    "id": "gandalf",
+    "name": "Gandalf",
+    "gateway": "Gandalf",
+    "aliases": ["Gandalf the Grey", "Gandalf the White", "Mithrandir", "Olórin", "Tharkûn", "Incánus", "White Rider", "Grey Pilgrim"],
+    "kind": "One of the Istari",
+    "text": [
+      {"sources": ["Vala", "UIst"], "body": "Long before hobbits knew him for fireworks, the Maia Olórin went among the Elves, sometimes unseen. He learned pity and patience from Nienna. When he came to Middle-earth as one of the [istari/Wizards], he accepted the limits of an old body. He could tire, suffer and be afraid."},
+      {"sources": ["Rings", "UIst", "II2"], "heading": "A ring at the harbour", "body": "[cirdan/Círdan] saw something in the last of the arriving Wizards that the others did not. He gave Gandalf [narya], the Ring of Fire. Its gift suited the work ahead, sustaining courage in people who would have to resist [sauron] for themselves. In Gondor the name Mithrandir remembers the grey traveller they saw on their roads."},
+      {"sources": ["UEr", "H1", "II2"], "heading": "Why a hobbit and a dragon mattered", "body": "A meeting with [thorin/Thorin] at [bree] brought two worries together. The Dwarf wanted his home back. Gandalf feared what a dragon in the North might do if Sauron drew it into a war. His choice of [bilbo/Bilbo] for the company linked the fate of [erebor] to a much smaller home in the Shire."},
+      {"sources": ["I2", "II2", "III9"], "heading": "The test of fire", "body": "Gandalf spends years pursuing the history of Bilbo’s ring. In the archives of [minas-tirith] he finds a description written by [isildur]. Heating the Ring in Frodo’s hearth brings out the writing Isildur saw. Later, [saruman/Saruman’s] offer of partnership shows how dangerous the desire to control such a weapon has become."},
+      {"sources": ["II5", "III5", "III6"], "heading": "The return", "body": "The battle with [balrog/Durin’s Bane] continues far below the bridge of [moria] and up the Endless Stair to [celebdil]. Gandalf dies and is sent back. When he meets the hunters in Fangorn his familiar voice is easier to recognise than his white clothes. His first urgent errand is to bring [theoden/Théoden] back into the affairs of his kingdom."},
+      {"sources": ["VI7", "VI9"], "heading": "Leaving the work to others", "body": "On the road home Gandalf parts from the hobbits to visit [tom/Tom Bombadil]. They must put the Shire right themselves. At the [grey-havens] the keeper of Narya can at last wear it openly. The work of the Three is finished."},
+      {"sources": ["IV5", "UIst", "V1"], "heading": "The names Faramir remembers", "body": "[faramir] remembers the visitor to his father’s archive listing his names. The list took him from Olórin in the West to Tharkûn among the [dwarves/Dwarves] and Incánus in the south. In the North, where the hobbits first met him, he was Gandalf. Hearing Mithrandir on the lips of a captain of Gondor gives [frodo/Frodo] a friend in unexpected country."}
+    ],
+    "bonds": [{"id": "cirdan", "label": "Entrusted him with the Ring of Fire"}, {"id": "saruman", "label": "Fellow Wizard and rival"}, {"id": "shadowfax", "label": "Companion on the roads of Rohan and Gondor"}],
+    "links": ["glamdring", "radagast", "gwaihir", "white-council", "pippin"],
+    "facts": [
+      {"label": "Order", "value": "[istari/The Istari]", "sources": ["UIst"]},
+      {"label": "Returned", "value": "14 February 3019, Third Age", "sources": ["BW", "III5"]},
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+    ]
+  },
+  {
+    "id": "aragorn",
+    "name": "Aragorn II",
+    "gateway": "Aragorn",
+    "aliases": ["Aragorn", "Strider", "Elessar", "Estel", "Thorongil", "Telcontar", "Longshanks", "Elfstone", "Wingfoot"],
+    "kind": "Chieftain of the Dúnedain",
+    "text": [
+      {"sources": ["A5", "A3"], "body": "When [arathorn/Arathorn] died, his son was two. [elrond/Elrond] fostered the boy at [rivendell] under the name Estel, meaning hope. At twenty he learned his true name and received two heirlooms, the [ring-of-barahir/Ring of Barahir] and the shards of [anduril/Narsil]. A third, the [sceptre/sceptre of the North], had to wait."},
+      {"sources": ["A4", "A5"], "heading": "A captain without a country", "body": "As Thorongil, Aragorn served both [thengel/Thengel of Rohan] and [ecthelion/Ecthelion of Gondor]. He led a raid against the fleet at [umbar], then disappeared at the height of his reputation. On [cerin-amroth] he and [arwen/Arwen] pledged themselves to one another. Elrond would consent only if Aragorn became king of both the northern and southern realms."},
+      {"sources": ["I10", "I11", "II2"], "heading": "Strider at the inn", "body": "At the [prancing-pony/Prancing Pony] the hobbits have good reason to distrust an unknown Ranger. A delayed letter from [gandalf/Gandalf] helps to establish his identity. The broken sword he carries into the inn is reforged at Rivendell. He names it Andúril, Flame of the West."},
+      {"sources": ["V2", "V8", "V9"], "heading": "Three ways to recognise a king", "body": "The [oathbreakers/oathbreakers] of the [paths-of-the-dead] answer him as [isildur/Isildur]’s heir. In the [houses-of-healing/Houses of Healing] it is the smell of [athelas] and the awakening of the sick that spread word of his return. At the [last-debate/last debate] he offers to risk the army he might soon inherit, hoping to draw Sauron’s attention from the Ring-bearer."},
+      {"sources": ["VI5", "A5", "BA"], "heading": "The house of Strider", "body": "At his [coronation/coronation] [faramir] presents the crown. Aragorn asks Frodo to bring it and Gandalf to set it on his head. He marries Arwen at Midsummer and gives his house the name Telcontar, a translation of Strider. In Fourth Age 120 he hands on the crown and sceptre to [eldarion] and freely accepts the [gift-men/end of his life]."},
+      {"sources": ["I10", "V8", "VI5"], "heading": "How Strider became a royal name", "body": "At the [prancing-pony/Pony], Strider is the name of a rough-looking man the landlord would rather his guests avoided. In the [houses-of-healing/Houses of Healing], [pippin/Pippin] uses it in front of people who have just recognised a king. Aragorn likes the idea so much that he takes its [quenya/Quenya] equivalent, Telcontar, for the name of his house."}
+    ],
+    "bonds": [{"id": "arwen", "label": "Wife and queen of the Reunited Kingdom"}, {"id": "elrond", "label": "Foster father"}, {"id": "halbarad", "label": "Kinsman and bearer of his standard"}],
+    "links": ["region-gondor", "dunedain", "one-ring", "boromir", "legolas", "gimli", "grey-company-party"],
+    "facts": [
+      {"label": "Born", "value": "1 March 2931, Third Age", "sources": ["B3", "A5"]},
+      {"label": "Crowned", "value": "1 May 3019 at [minas-tirith]", "sources": ["BW", "VI5"]},
+      {"label": "Died", "value": "1 March 120, Fourth Age", "sources": ["BA", "A5"]}
+    ]
+  },
+  {
+    "id": "merry",
+    "name": "Meriadoc Brandybuck",
+    "gateway": "Meriadoc Brandybuck",
+    "aliases": ["Merry", "Holdwine", "Meriadoc the Magnificent", "Kalimac Brandagamba"],
+    "kind": "Hobbit of Buckland",
+    "text": [
+      {"sources": ["I5", "I6", "I8"], "body": "Merry comes from a part of the Shire where children grow up around boats and a locked gate leads straight into a dangerous forest. He organises Frodo’s move to [crickhollow], arranges for a friend to keep up appearances there and leads the party out through the hedge. Beyond the gate even his local knowledge has limits."},
+      {"sources": ["III3", "III4", "III9"], "heading": "A lasting change in Fangorn", "body": "After escaping from the Orcs, Merry and [pippin/Pippin] tell [treebeard] what Saruman has been doing. The Ent takes them to a meeting of his people. The drinks at [wellinghall] have an unexpected consequence. The two friends eventually become the tallest hobbits in the Shire’s records."},
+      {"sources": ["V2", "V3", "V6"], "heading": "The king’s small sword-bearer", "body": "[theoden] accepts Merry into his service, but leaves him behind on the ride to Gondor. A rider called Dernhelm takes him up in secret. When the [witch-king/Witch-king] attacks the fallen king, Merry strikes from behind with a blade made long ago in the North. Its old enemy is vulnerable at last. Dernhelm, revealed as [eowyn/Éowyn], strikes the final blow."},
+      {"sources": ["Pro", "VI8", "BA"], "heading": "What the Master wrote", "body": "Merry brings military experience home to [bywater]. As Master of Buckland he also becomes a scholar, writing on pipe-weed, old words and the calendars of the Shire. Late in life he rides back to Rohan to see [eomer/Éomer] one last time. He and Pippin end their days in Gondor."},
+      {"sources": ["F", "Names", "I5"], "heading": "Starting with a nickname", "body": "What matters in the [shire-speech/Shire] name Kalimac is what his friends call him. Kali suggests a cheerful person. In English the joke needs a boy called Merry, so Tolkien worked backwards from the nickname to find a suitably grand full name for the future [master-buckland/Master of Buckland]."}
+    ],
+    "bonds": [{"id": "pippin", "label": "Younger cousin and travelling companion"}, {"id": "theoden", "label": "King to whom he pledges service"}, {"id": "eowyn", "label": "Secret companion on the ride to Gondor"}],
+    "links": ["bucklebury", "barrow-downs", "barrow-blades", "region-fangorn", "pelennor-fields", "hobbits"],
+    "facts": [
+      {"label": "Born", "value": "2982, Third Age", "sources": ["B3", "C"]},
+      {"label": "Office", "value": "Master of Buckland from Shire year 1432", "sources": ["BA"]},
+      {"label": "Last journey", "value": "To Rohan and Gondor in 1484, Shire-reckoning", "sources": ["BA"]}
+    ]
+  },
+  {
+    "id": "pippin",
+    "name": "Peregrin Took",
+    "gateway": "Peregrin Took",
+    "aliases": ["Pippin", "Razanur Tûk", "Razar", "Ernil i Pheriannath", "Guard of the Citadel"],
+    "kind": "Hobbit of the Tookland",
+    "text": [
+      {"sources": ["C", "I1", "II3"], "body": "Pippin is twenty-eight when the four hobbits leave the Shire. A hobbit comes of age at thirty-three, which makes the son of Thain Paladin the youngest walker by a comfortable margin. [elrond/Elrond] would like to send him home with a warning. [gandalf] thinks his friendship with Frodo counts for more than a strong companion chosen for him."},
+      {"sources": ["II4", "III2", "III3"], "heading": "A stone and a brooch", "body": "At a well in [moria], Pippin lets a stone fall just to hear how deep it goes. Something answers. Later, a prisoner of the Orcs on the plains of Rohan, he drops something quite deliberately. [aragorn/Aragorn] finds the leaf-shaped brooch from Lórien and knows a captive is alive and thinking about rescue."},
+      {"sources": ["III11", "V1"], "heading": "A dangerous conversation", "body": "The globe thrown from Orthanc fills him with curiosity. In the dark he substitutes another stone and looks into the [palantiri/seeing-stone]. [sauron] mistakes him for a captive. The enemy has caught sight of a hobbit but drawn the wrong conclusion about where to find the Ring."},
+      {"sources": ["V1", "V7", "V10", "VI4"], "heading": "Repaying Boromir", "body": "Pippin swears service to [denethor/Denethor] in memory of his son. He befriends [beregond] and enlists his help in saving [faramir]. At the Black Gate Pippin fights a troll to protect Beregond. It is [gimli] who later spots a hobbit foot beneath the bodies and gets him out."},
+      {"sources": ["C", "BA"], "heading": "Thain of the Shire", "body": "He marries Diamond of Long Cleeve and names their son Faramir. As Thain he becomes a counsellor of the North-kingdom. His last great journey is with Merry, to Rohan and Gondor."},
+      {"sources": ["Names", "F", "V1"], "heading": "Two names for a traveller", "body": "In the [shire-speech/Shire] notes, Razanur is the name of an old traveller in story. Its short form Razar has a more homely association with a small red apple. Peregrin and Pippin make much the same pair in English. By the time he reaches [minas-tirith], a whole city is trying to work out who this young traveller is."}
+    ],
+    "bonds": [{"id": "merry", "label": "Cousin and fellow captive"}, {"id": "boromir", "label": "Defender at Parth Galen"}, {"id": "beregond", "label": "Friend in the Guard"}],
+    "links": ["tuckborough", "minas-tirith", "treebeard", "isengard", "hobbits"],
+    "facts": [
+      {"label": "Born", "value": "2990, Third Age", "sources": ["B3", "C"]},
+      {"label": "Office", "value": "Thain of the Shire from Shire year 1434", "sources": ["BA"]},
+      {"label": "Last journey", "value": "To Rohan and Gondor in 1484, Shire-reckoning", "sources": ["BA"]}
+    ]
+  },
+  {
+    "id": "legolas",
+    "name": "Legolas",
+    "gateway": "Legolas",
+    "aliases": ["Greenleaf", "Legolas Greenleaf", "Laicolassë"],
+    "kind": "Elf of the Woodland Realm",
+    "text": [
+      {"sources": ["II2", "IV1"], "body": "The son of [thranduil] arrives in [rivendell] with bad news. His people allowed their prisoner [gollum] to climb a favourite tree under guard. During an attack the guards were killed or taken, and Gollum vanished. Legolas has come to report a failure of the very kindness the Woodland Elves had shown their captive."},
+      {"sources": ["II3", "II6", "II9"], "heading": "What an Elf can do", "body": "On [caradhras], where the others are sinking deep in snow, Legolas runs lightly across its surface. On the Anduin he brings down a great winged shape in the dark with the bow he received in Lórien. His sharpest disagreement with [gimli] concerns a blindfold. He objects loudly when asked to share the indignity required of the Dwarf."},
+      {"sources": ["III7", "III8", "VI6"], "heading": "An exchange of wonders", "body": "At Helm’s Deep their rivalry becomes a competition to count enemies. Afterwards they make a more interesting bargain. Legolas will go underground to see the Glittering Caves with Gimli if the Dwarf will enter [region-fangorn/Fangorn] with him. On the long return journey both keep their word."},
+      {"sources": ["III5", "V9", "BA"], "heading": "The gulls at Pelargir", "body": "Galadriel warns him to beware the sea. The sound of gulls near [pelargir] starts a longing that no forest can satisfy. After the war he brings Elves to [region-ithilien/Ithilien]. Only after Aragorn’s death does he build a grey ship and sail down the Anduin. Tradition gives him a most unusual passenger."},
+      {"sources": ["III5", "V9", "BA"], "heading": "A name said twice", "body": "When [gandalf] passes on the Lady’s warning, he calls the Elf Legolas Greenleaf. The second half gives an English listener the sense of the first. There is a particular sadness in addressing a son of the [region-mirkwood/woodland] this way just before telling him what the call of gulls may do to him."}
+    ],
+    "bonds": [{"id": "thranduil", "label": "Father and king of the Woodland Realm"}, {"id": "gimli", "label": "Friend and, by tradition, shipmate"}, {"id": "aragorn", "label": "Fellow hunter and later neighbour in Gondor"}],
+    "links": ["elvenkings-halls", "region-mirkwood", "helms-deep", "river-anduin", "elves"],
+    "facts": [
+      {"label": "Home", "value": "The [elvenkings-halls] in [region-mirkwood]", "sources": ["II2", "H9"]},
+      {"label": "Company", "value": "[fellowship-of-the-ring/The Nine Walkers]", "sources": ["II3"]},
+      {"label": "Sailed West", "value": "After the death of Aragorn in 120, Fourth Age", "sources": ["BA"]}
+    ]
+  },
+  {
+    "id": "gimli",
+    "name": "Gimli",
+    "gateway": "Gimli",
+    "aliases": ["Lockbearer", "Elf-friend", "Lord of the Glittering Caves"],
+    "kind": "Dwarf of Durin’s Folk",
+    "text": [
+      {"sources": ["AD", "II1", "II2"], "body": "Gimli was born in Third Age 2879, sixty-two years before his father [gloin/Glóin] set out with Thorin. Father and son travel together to [rivendell] when a messenger from Mordor tries to buy news of Bilbo. Gimli is chosen to represent the Dwarves among the Nine Walkers."},
+      {"sources": ["II4", "II5", "II6"], "heading": "His people’s oldest home", "body": "Where the others see empty darkness in [moria], Gimli can describe a living city. In the [chamber-of-mazarbul] he kneels by [balin/Balin’s] tomb. Outside, despite the danger of pursuit, he takes Frodo to [mirrormere] to look for the stars that Durin saw in daylight."},
+      {"sources": ["II7", "II8"], "heading": "A gift requested reluctantly", "body": "[galadriel] greets him with names from the Dwarves’ own language. When she asks what gift he wants, he finally admits that he would treasure one hair from her head. She gives him three. He intends to set them in imperishable crystal as a pledge of goodwill between the Mountain and the Wood."},
+      {"sources": ["III8", "VI6", "AD"], "heading": "A craftsman’s idea of care", "body": "Gimli’s account of the Glittering Caves under [helms-deep] startles [legolas]. He wants generations of careful work there, perhaps one small stroke in a whole day. After the war he becomes their lord. His people help repair Gondor and forge new gates of steel and [mithril] for [minas-tirith]."},
+      {"sources": ["BA", "AD"], "heading": "A tradition of the West", "body": "The Red Book preserves an extraordinary report that Gimli went over the Sea with Legolas. The narrator is candid about how little is known. Even among the Elves such a voyage for a Dwarf would have needed special grace."}
+    ],
+    "bonds": [{"id": "gloin", "label": "Father, one of Thorin’s companions"}, {"id": "legolas", "label": "Friend who kept a promise about caves"}, {"id": "galadriel", "label": "Gave him three strands of her hair"}],
+    "links": ["region-lothlorien", "dwarves", "durin"],
+    "facts": [
+      {"label": "Born", "value": "2879, Third Age", "sources": ["AD"]},
+      {"label": "Lordship", "value": "The Glittering Caves at [helms-deep]", "sources": ["AD", "III8"]},
+      {"label": "Last voyage", "value": "Tradition says he sailed with [legolas]", "sources": ["AD", "BA"]}
+    ]
+  },
+  {
+    "id": "boromir",
+    "name": "Boromir",
+    "gateway": "Boromir",
+    "aliases": ["Boromir of Gondor", "Captain of the White Tower"],
+    "kind": "Elder son of the Steward",
+    "text": [
+      {"sources": ["A4", "II2"], "body": "Boromir grows up expecting to defend a city that other people remember chiefly in songs. When Sauron attacks [osgiliath], he and his brother [faramir] are among the four defenders of the last bridge who swim back alive. The ruined capital is only a few miles from their home in [minas-tirith]."},
+      {"sources": ["II2", "II3"], "heading": "A dream and a winter pass", "body": "A dream comes repeatedly to Faramir and once to Boromir. The elder brother claims the dangerous journey to find Imladris. At the Council he wants the [one-ring/Ring] used to defend Gondor. On [caradhras], his foresight about carrying firewood and his strength in the snow help save the very company that has rejected his advice."},
+      {"sources": ["II10", "III1"], "heading": "The horn on the hillside", "body": "At [amon-hen] Boromir tries to take the Ring. Once Frodo disappears, Boromir understands what he has done. He fights to defend Merry and Pippin, calls for help with his horn and tells [aragorn/Aragorn] both what he did wrong and what has happened to the hobbits. Aragorn keeps the first part of the confession to himself."},
+      {"sources": ["III1", "IV5", "V1"], "heading": "Two messages downriver", "body": "His companions lay him in a boat with his sword, broken horn and the weapons of his enemies. Faramir later sees the funeral boat pass in a strange light. The two pieces of the Horn of Gondor are found separately and reach [denethor/Denethor] before he knows the whole story."}
+    ],
+    "bonds": [{"id": "faramir", "label": "Younger brother, whom he protected from childhood"}, {"id": "denethor", "label": "Father and ruling Steward"}, {"id": "pippin", "label": "A hobbit who remembers his last defence"}],
+    "links": ["parth-galen", "rauros", "river-anduin", "fellowship-of-the-ring"],
+    "facts": [
+      {"label": "Born", "value": "2978, Third Age", "sources": ["B3"]},
+      {"label": "Office", "value": "Captain of the White Tower", "sources": ["II2", "III1"]},
+      {"label": "Fell in battle", "value": "26 February 3019 at [parth-galen]", "sources": ["III1", "BW"]}
+    ]
+  },
+  {
+    "id": "thorin",
+    "name": "Thorin Oakenshield",
+    "gateway": "Thorin",
+    "aliases": ["Thorin II", "King under the Mountain", "Oakenshield"],
+    "kind": "Heir of Durin",
+    "text": [
+      {"sources": ["H1", "AD"], "body": "Thorin remembers [erebor] before the dragon came. He is still young when [smaug] drives his family out. Years of exile follow. At the Battle of Azanulbizar outside [moria], his shield splits and he uses a cut branch of oak to ward off blows. The improvised shield gives him the name he will keep."},
+      {"sources": ["AD", "UEr", "H1"], "heading": "A map comes home", "body": "His father [thrain/Thráin] disappears on a journey east. Much later a chance encounter with [gandalf] near Bree gives Thorin an unexpected way to recover what he has lost. Gandalf has already met the dying Thráin in [dol-guldur] and received a map and key, though the prisoner could no longer tell him his own name."},
+      {"sources": ["H3", "H11", "H12"], "heading": "The small entrance", "body": "The map discloses its secret in moonlight. The [erebor-hidden-door/door] itself demands a particular sunset. Thorin rewards [bilbo/Bilbo] for his work inside with a small mail coat. Made of [mithril], it will be worth more than anyone at the Mountain yet understands."},
+      {"sources": ["H15", "H16", "H17", "H18"], "heading": "What the treasure costs", "body": "Thorin refuses to bargain with an armed host at his gate. His anger turns on Bilbo when the [arkenstone/Arkenstone] appears in the hands of his opponents. In battle Thorin leads the company out through their own barricade. Mortally wounded, he calls for the burglar and makes peace. The stone lies on his breast in his tomb, with Orcrist above it."}
+    ],
+    "bonds": [{"id": "thrain", "label": "Father and last bearer of the Ring of Thrór"}, {"id": "fili", "label": "Nephew and companion"}, {"id": "kili", "label": "Nephew and companion"}, {"id": "dain", "label": "Kinsman and successor as king"}],
+    "links": ["region-blue-mountains", "balin", "great-chamber", "lake-town", "orcrist"],
+    "facts": [
+      {"label": "Born", "value": "2746, Third Age", "sources": ["AD"]},
+      {"label": "Line", "value": "Heir of [thrain/Thráin] and [thror]", "sources": ["AD"]},
+      {"label": "Died", "value": "2941 at [erebor]", "sources": ["AD", "H18"]}
+    ]
+  },
+  {
+    "id": "balin",
+    "name": "Balin",
+    "gateway": "Balin",
+    "aliases": ["Lord of Moria"],
+    "kind": "Dwarf of Durin’s Folk",
+    "text": [
+      {"sources": ["H1", "H6", "H19"], "body": "The elderly Dwarf in the scarlet hood is a particularly good lookout. When [bilbo/Bilbo] manages to walk past him unseen after the escape from the tunnels, Balin is the most convincingly impressed. He is also the Dwarf who comes back to [bag-end] with Gandalf years later to bring news of the rebuilt towns."},
+      {"sources": ["AD", "H11", "H13"], "heading": "A memory of the Mountain", "body": "Balin was a child when [smaug] took Erebor. He can remember the valley before the desolation, and he recognises old landmarks as the company approaches. He and Thorin have both lived through the wars of the Dwarves and Orcs. Finding another way into an old kingdom has particular appeal to him."},
+      {"sources": ["II2", "II5", "B3"], "heading": "A second expedition", "body": "In Third Age 2989 he leaves [erebor] with [ori], [oin/Óin] and many others. [dain/Dáin] gives permission reluctantly. For a while messages from [moria] speak of success. Then news stops. The book found in the chamber of records explains the silence. An Orc killed Balin when he went to look in [mirrormere] on 10 November 2994."},
+      {"sources": ["II4", "II5"], "heading": "Two scripts on a tomb", "body": "The companions find his name and his father Fundin’s name on the white slab. The inscription gives him the title Lord of Moria. The monument survives in the archive where the last members of his colony tried to hold the doors."}
+    ],
+    "bonds": [{"id": "dwalin", "label": "Younger brother"}, {"id": "bilbo", "label": "Old friend and fellow traveller"}, {"id": "ori", "label": "One of the writers of the colony’s record"}],
+    "links": ["chamber-of-mazarbul", "dimrill-dale", "dwarves"],
+    "facts": [
+      {"label": "Born", "value": "2763, Third Age", "sources": ["AD"]},
+      {"label": "Led a colony", "value": "2989, to [moria]", "sources": ["B3", "II2"]},
+      {"label": "Died", "value": "10 November 2994 at [mirrormere]", "sources": ["II5", "B3"]}
+    ]
+  },
+  {
+    "id": "theoden",
+    "name": "Théoden",
+    "gateway": "Théoden",
+    "aliases": ["Théoden Ednew", "Son of Thengel", "Lord of the Mark"],
+    "kind": "Seventeenth king of Rohan",
+    "text": [
+      {"sources": ["AR", "III6"], "body": "Théoden is born in Gondor while his father [thengel/Thengel] is living there. As king he raises [theodwyn/his sister]’s orphaned children, [eomer/Éomer] and [eowyn/Éowyn], beside his own son [theodred/Théodred]. When Théodred falls at the [fords-of-isen], the news reaches a court where [grima/Gríma] has taught the king to distrust the people most willing to fight for him."},
+      {"sources": ["III6", "III7"], "heading": "The sword outside the hall", "body": "[gandalf] leads him out of [meduseld] to look into the distance. Éomer offers his own sword. The king takes it, then asks for his old blade Herugrim. The man who kept it locked up was his adviser [grima/Gríma]. By the end of the day Théoden is riding west at the head of his host."},
+      {"sources": ["III8", "V3", "V5"], "heading": "An old obligation", "body": "At the ruins of Isengard Théoden takes a particular interest in two small strangers and their pipes. He takes [merry/Merry] into his service. When Gondor sends the Red Arrow, the king faces a decision larger than the fate of his household. He honours the old alliance and brings six thousand riders to the aid of the besieged city."},
+      {"sources": ["V6", "VI6"], "heading": "The last mound of a line", "body": "At dawn the king breaks the enemy’s ranks. His horse Snowmane falls on him when the [witch-king/Witch-king] descends. Théoden names Éomer to succeed him. At the funeral in [edoras] a new mound completes the second row of royal barrows. The next burial will begin another line."},
+      {"sources": ["AR", "III6", "III7"], "heading": "A king twice remembered", "body": "In the line of kings, the word Ednew follows Théoden’s name. It remembers his renewal. In the hall at [edoras] he has to ask for his sword. Only a few days later at the [battle-hornburg/Hornburg] the old king is leading a charge out through the gate at sunrise."}
+    ],
+    "bonds": [{"id": "eowyn", "label": "Niece and protector on the battlefield"}, {"id": "eomer", "label": "Nephew and chosen heir"}, {"id": "theodred", "label": "Only son"}],
+    "links": ["region-rohan", "barrowfield", "pelennor-fields", "rohirrim"],
+    "facts": [
+      {"label": "Born", "value": "2948, Third Age", "sources": ["AR"]},
+      {"label": "Became king", "value": "2980, Third Age", "sources": ["AR"]},
+      {"label": "Fell in battle", "value": "15 March 3019, on the [pelennor-fields]", "sources": ["V6", "BW"]}
+    ]
+  },
+  {
+    "id": "eowyn",
+    "name": "Éowyn",
+    "gateway": "Éowyn",
+    "aliases": ["Dernhelm", "White Lady of Rohan", "Lady of the Shield-arm"],
+    "kind": "Shieldmaiden of Rohan",
+    "text": [
+      {"sources": ["AR", "III6", "V2"], "body": "After both parents die, Éowyn and her brother [eomer/Éomer] grow up in their uncle’s hall. The king’s illness gives her years of work that few riders see. When asked who should govern the people left behind in a crisis, [hama/Háma] names her. She receives a sword and mail as the person the people trust to lead them."},
+      {"sources": ["V2", "V3"], "heading": "A rider without a name", "body": "At [dunharrow] she asks to follow Aragorn into the mountains. He refuses. She later joins the muster in disguise as Dernhelm. [merry/Merry], another person ordered to stay behind, accepts a place on her horse Windfola. He knows only that his silent companion looks like someone riding towards death."},
+      {"sources": ["V6", "V8", "A3"], "heading": "Two unexpected opponents", "body": "Beside the fallen [theoden/Théoden], Éowyn cuts down the winged mount of the [witch-king/Witch-king]. His mace breaks her shield and arm. Merry strikes from behind and she drives her sword into the space beneath the crown. Centuries earlier [glorfindel] had foreseen that no man would bring about this enemy’s fall."},
+      {"sources": ["V8", "VI5", "F"], "heading": "Something worth growing", "body": "The wounds that bring Éowyn to the Houses of Healing have more than one cause. Her long despair survives the first healing. She and [faramir] walk on the walls while the armies are away. When she imagines a life with him, she also chooses work of her own, caring for living things in [region-ithilien/Ithilien]."},
+      {"sources": ["AR", "III6", "V3", "V6"], "heading": "The names she carries", "body": "Hear the beginning of her father’s name, [eomund/Éomund], and the ending of her mother’s, [theodwyn/Théodwyn], in Éowyn. In the company of the Riders she has to set that familiar name aside. To [merry/Merry] the slight, silent soldier who offers him a place on [windfola] is Dernhelm."}
+    ],
+    "bonds": [{"id": "theoden", "label": "Uncle and foster father"}, {"id": "eomer", "label": "Brother and later king"}, {"id": "faramir", "label": "Husband and Prince of Ithilien"}, {"id": "merry", "label": "Companion on Windfola"}],
+    "links": ["meduseld", "pelennor-fields", "rohirrim"],
+    "facts": [
+      {"label": "Born", "value": "2995, Third Age", "sources": ["AR"]},
+      {"label": "Disguise", "value": "Dernhelm, a Rider of the Mark", "sources": ["V3", "V6"]},
+      {"label": "Wedding", "value": "To [faramir] after the War of the Ring", "sources": ["AR", "VI6"]}
+    ]
+  },
+  {
+    "id": "eomer",
+    "name": "Éomer",
+    "gateway": "Éomer",
+    "aliases": ["Éomer Éadig", "Third Marshal of the Mark", "Lord of the Mark"],
+    "kind": "Rider and king of Rohan",
+    "text": [
+      {"sources": ["AR", "UIsen"], "body": "Éomer’s father Éomund was killed pursuing Orcs near the hills of the east. Years later the son commands the East-mark from [aldburg]. His first important decision in the story is a dangerous one. He takes his riders north without leave to overtake a band of Orcs crossing [eastemnet]."},
+      {"sources": ["III2", "III6"], "heading": "Three strangers on foot", "body": "The strangers claim that two tiny prisoners travelled with the band he has just destroyed. Éomer has seen no such captives. He still trusts [aragorn/Aragorn] enough to lend him horses. Back in [edoras] his disobedience and open quarrel with [grima/Gríma] land him under arrest. His uncle’s return to authority releases him."},
+      {"sources": ["III7", "III8", "V6"], "heading": "From the Deeping Wall to the Pelennor", "body": "At [helms-deep] Éomer fights in the defence alongside Aragorn. It is [erkenbrand] who arrives with Gandalf and the Westfold men. At the Pelennor Éomer inherits the kingship and almost throws his life away when he finds his sister apparently dead. The unexpected arrival of Aragorn’s ships changes the battle."},
+      {"sources": ["AR", "VI6", "BA"], "heading": "A new line", "body": "Éomer marries [lothiriel/Lothíriel] of Dol Amroth and begins the third line of the kings of the Mark. His friendship with Aragorn continues in campaigns far to the east and south. As an old man he asks to see Merry again. The two hobbits reach him before he dies in Fourth Age 63."},
+      {"sources": ["AR", "III2", "VI6"], "heading": "A name earned in peace", "body": "The long reign that follows the war gives Éomer a second name, Éadig, the fortunate. At the beginning of his story he has ridden out against orders on [firefoot]. During his reign the herds of the Mark multiply and his people are at peace in their own land. He still rides to war at the side of [aragorn/Aragorn] in distant countries."}
+    ],
+    "bonds": [{"id": "eowyn", "label": "Younger sister"}, {"id": "theoden", "label": "Uncle and predecessor"}, {"id": "lothiriel", "label": "Wife and queen of Rohan"}],
+    "links": ["region-rohan", "rohirrim", "pelennor-fields", "gimli"],
+    "facts": [
+      {"label": "Born", "value": "2991, Third Age", "sources": ["AR"]},
+      {"label": "Became king", "value": "15 March 3019, Third Age", "sources": ["V6", "BW"]},
+      {"label": "Died", "value": "63, Fourth Age", "sources": ["AR", "BA"]}
+    ]
+  },
+  {
+    "id": "faramir",
+    "name": "Faramir",
+    "gateway": "Faramir",
+    "aliases": ["Captain of the White Tower", "Prince of Ithilien", "Lord of Emyn Arnen"],
+    "kind": "Captain of the Rangers of Ithilien",
+    "text": [
+      {"sources": ["A4", "IV5", "V1"], "body": "The younger son of [denethor/Denethor] and [finduilas/Finduilas] loves old histories. As a boy he listens eagerly to [gandalf] whenever the wizard visits the city. His father notices. A dream that might have taken Faramir to Rivendell instead takes his elder brother [boromir] away from him for good."},
+      {"sources": ["IV4", "IV5"], "heading": "An interrogation in the woods", "body": "In [region-ithilien/Ithilien] Faramir asks Frodo about a companion who has died without first revealing how much he knows. He has seen Boromir in a funeral boat. Over supper at [henneth-annun], Sam accidentally reveals the secret of the errand. An earlier promise to leave a powerful weapon lying where he found it is suddenly a real test."},
+      {"sources": ["IV6", "V4"], "heading": "Two difficult orders", "body": "The law of the hidden refuge would cost Gollum his life. Faramir allows Frodo to take the creature away under his protection and warns him about the pass above Minas Morgul. Back at home he obeys an order to hold the river crossings against overwhelming odds, though he thinks the attempt unwise."},
+      {"sources": ["V7", "V8", "VI5"], "heading": "Giving up a white rod", "body": "Pippin, [beregond] and Gandalf save the feverish Faramir from his father’s funeral pyre. [aragorn/Aragorn] calls him back to consciousness. As the new Steward he asks the people to acclaim their king and offers to surrender his office. Aragorn returns the rod to him. The office of Steward will continue under the king."},
+      {"sources": ["VI5", "VI6", "F"], "heading": "A home to the east", "body": "In the Houses of Healing he meets [eowyn/Éowyn]. They plan a home in the hills of Emyn Arnen, looking west across the Anduin. The country in which he commanded an ambush is now his responsibility to restore."}
+    ],
+    "bonds": [{"id": "boromir", "label": "Older brother and protector"}, {"id": "denethor", "label": "Father and predecessor as Steward"}, {"id": "eowyn", "label": "Wife and Lady of Ithilien"}],
+    "links": ["minas-tirith", "osgiliath", "north-ithilien", "field-of-cormallen"],
+    "facts": [
+      {"label": "Born", "value": "2983, Third Age", "sources": ["B3"]},
+      {"label": "Office", "value": "Steward of Gondor and Prince of [region-ithilien]", "sources": ["A4", "VI5"]},
+      {"label": "Wedding", "value": "To [eowyn] after the War of the Ring", "sources": ["AR", "VI6"]}
+    ]
+  },
+  {
+    "id": "shadowfax",
+    "name": "Shadowfax",
+    "gateway": "Shadowfax",
+    "aliases": ["Lord of horses", "Chief of the Mearas"],
+    "kind": "Horse of Rohan",
+    "text": [
+      {"sources": ["II2", "AR"], "body": "The kings of Rohan claim descent for their finest horses from Felaróf, the horse of [eorl/Eorl]. These are the Mearas. [theoden] offers Gandalf the choice of a horse when he wants the wizard out of his court. He is furious to learn which horse Gandalf has chosen."},
+      {"sources": ["II2", "III5", "III6"], "heading": "A meeting of wills", "body": "For days [gandalf] follows Shadowfax before the horse permits him to come near. He rides without saddle or bridle. The horse can return to Rohan on his own and come again at a call. In a different mood after the recovery of his strength, Théoden makes a formal gift of him."},
+      {"sources": ["III11", "V1", "BW"], "heading": "Two riders in the night", "body": "After [pippin/Pippin] looks into the seeing-stone, Shadowfax carries them both towards Gondor. The beacons on the mountains kindle as they pass. Pippin’s view of the country comes in fragments between spells of sleep. The speed of this journey is one reason Gandalf is already in [minas-tirith] when the news from Ithilien arrives."},
+      {"sources": ["VI9", "Letters268"], "heading": "At the end of the road", "body": "The tale of the last ride to the [grey-havens] names the horse but does not describe his boarding a ship. In a later letter Tolkien thought it very likely that Shadowfax went with Gandalf. The distinction is worth keeping."}
+    ],
+    "bonds": [{"id": "gandalf", "label": "Rider and friend"}, {"id": "theoden", "label": "King who gave him to Gandalf"}],
+    "links": ["region-rohan", "rohirrim"],
+    "facts": [
+      {"label": "Line", "value": "[mearas/The Mearas] of Rohan", "sources": ["II2", "III5"]},
+      {"label": "Rider", "value": "[gandalf]", "sources": ["III5"]},
+      {"label": "Last sighting", "value": "At the [grey-havens] in 3021, Third Age", "sources": ["VI9"]}
+    ]
+  },
+  {
+    "id": "treebeard",
+    "name": "Treebeard",
+    "gateway": "Treebeard",
+    "aliases": ["Fangorn", "Shepherd of the Trees"],
+    "kind": "Ent of Fangorn Forest",
+    "text": [
+      {"sources": ["III4", "II2"], "body": "The forest and its oldest shepherd share a name. When [merry/Merry] and [pippin/Pippin] meet Treebeard, he has to find a place for hobbits in the old list of living creatures. They in turn have trouble deciding whether his face belongs to a tree or a person."},
+      {"sources": ["III4", "S2"], "heading": "The woods he remembers", "body": "At [wellinghall] he sings of walking in forests whose names belong on a map of drowned Beleriand. He tells of the Entwives, who preferred ordered gardens and grain to the wandering woods. Their gardens east of the Anduin were laid waste. He still asks travellers for news of them."},
+      {"sources": ["III4", "III8", "III9"], "heading": "A slow decision made in time", "body": "Treebeard has watched the destruction of the trees along his western borders. The hobbits bring him news that helps him act. At [derndingle] the [ents] take days to deliberate. Once decided, they cover the ground to [isengard] quickly. They break the stone ring and turn the waters of the Isen into Saruman’s works."},
+      {"sources": ["III10", "VI6"], "heading": "An unguarded prisoner", "body": "After keeping [saruman] in Orthanc for months, Treebeard lets him leave. Gandalf thinks the prisoner has found a weakness in the old shepherd’s dislike of keeping any living thing caged. The consequences will be felt a long way from Fangorn."}
+    ],
+    "bonds": [{"id": "merry", "label": "Guest and messenger"}, {"id": "pippin", "label": "Helped him add hobbits to the old list"}, {"id": "saruman", "label": "Neighbour and later prisoner"}],
+    "links": ["region-fangorn", "fangorn-eaves", "river-isen", "river-entwash", "quickbeam"],
+    "facts": [
+      {"label": "Kind", "value": "[ents/Ent] of [region-fangorn]", "sources": ["III4"]},
+      {"label": "Home", "value": "[wellinghall]", "sources": ["III4"]},
+      {"label": "Lost companion", "value": "Fimbrethil, one of the [entwives/Entwives]", "sources": ["III4"]}
+    ]
+  },
+  {
+    "id": "radagast",
+    "name": "Radagast",
+    "gateway": "Radagast",
+    "aliases": ["Radagast the Brown", "Aiwendil"],
+    "kind": "One of the Istari",
+    "text": [
+      {"sources": ["H7", "UIst"], "body": "Bilbo first hears of Radagast through an introduction. Gandalf mentions his fellow Wizard to [beorn], who knows him and considers him a decent enough sort. His dwelling [rhosgobel] lies near the edge of [region-mirkwood/Mirkwood]. A later account gives his name in the West as Aiwendil, a friend of birds."},
+      {"sources": ["II2"], "heading": "A warning with two meanings", "body": "Near [bree] Radagast reports that the Nine Riders are abroad and that [saruman] offers help. He does not know he is delivering a message designed to draw Gandalf into captivity. At Gandalf’s request he has birds and beasts gather news and carry it to Orthanc."},
+      {"sources": ["II2", "II3", "UIst"], "heading": "The part the plotter missed", "body": "One of the messengers is [gwaihir]. The Eagle finds a prisoner on the tower and carries him away. Scouts sent from Rivendell later find Radagast’s home empty. The account of the Wizards questions how far he kept to their original purpose. It gives no certain account of his end."}
+    ],
+    "bonds": [{"id": "gandalf", "label": "Fellow Wizard whom he unwittingly helps rescue"}, {"id": "gwaihir", "label": "Messenger who reaches Orthanc"}],
+    "links": ["istari", "isengard"],
+    "facts": [
+      {"label": "Order", "value": "[istari/The Istari]", "sources": ["UIst"]},
+      {"label": "Home", "value": "[rhosgobel], near [region-mirkwood]", "sources": ["II2", "H7"]},
+      {"label": "Vala", "value": "Chosen by [yavanna/Yavanna]", "sources": ["UIst"]}
+    ]
+  },
+  {
+    "id": "beorn",
+    "name": "Beorn",
+    "gateway": "Beorn",
+    "aliases": ["Skin-changer"],
+    "kind": "Guardian of the Anduin vale",
+    "text": [
+      {"sources": ["H7"], "body": "The man who keeps bees in the valley of the upper [river-anduin/Anduin] can also take the shape of a huge black bear. [gandalf] knows stories about his ancestry but cannot settle the question. The surest way into his good graces is a good story, told slowly enough to introduce fourteen hungry guests a few at a time."},
+      {"sources": ["H7", "H8"], "heading": "Terms of hospitality", "body": "At [beorns-hall] animals understand their keeper and help serve the meal. Beorn goes out at night to check the travellers’ story. Convinced that they are enemies of the goblins, he lends them ponies as far as the forest, gives them food and warns them not to drink from the [enchanted-stream]."},
+      {"sources": ["H18", "II1"], "heading": "The bear at the Mountain", "body": "Beorn arrives in bear shape at the Battle of Five Armies. He carries the wounded [thorin/Thorin] out of the fighting and defeats [bolg]. Long afterwards his son Grimbeorn and the Beornings keep open the [high-pass] and the crossing of the river. Glóin is grateful for the protection, though less enthusiastic about the tolls."}
+    ],
+    "bonds": [{"id": "grimbeorn", "label": "Son and successor"}, {"id": "gandalf", "label": "Visitor who knew how to hold his attention"}],
+    "links": ["the-carrock", "beornings", "erebor"],
+    "facts": [
+      {"label": "Home", "value": "[beorns-hall], east of the [river-anduin/Anduin]", "sources": ["H7"]},
+      {"label": "People", "value": "[beornings/The Beornings]", "sources": ["H18", "II1"]},
+      {"label": "Heir", "value": "[grimbeorn]", "sources": ["II1"]}
+    ]
+  },
+  {
+    "id": "smaug",
+    "name": "Smaug",
+    "gateway": "Smaug",
+    "aliases": ["Smaug the Golden", "Smaug the Magnificent", "The Worm", "The Dragon"],
+    "kind": "Fire-drake",
+    "text": [
+      {"sources": ["H1", "AD", "B3"], "body": "When Smaug came down from the north in Third Age 2770, [dale] was a wealthy town and the bells of [erebor] could be heard in the valley. The Dwarves who were out of doors had the best chance of escape. [thorin/Thorin] survived there. His father [thrain/Thráin] and grandfather [thror/Thrór] got out by a door whose existence the dragon never discovered."},
+      {"sources": ["H11", "H12"], "heading": "An inventory by scent and memory", "body": "After more than a century and a half on the hoard, Smaug can tell that one cup is missing. He smells a stranger on the stair. [bilbo/Bilbo], invisible but far from silent, keeps him guessing with riddling descriptions of himself. One of them gives away a connection with the barrels of [lake-town]."},
+      {"sources": ["H12", "H14"], "heading": "The danger of flattery", "body": "Bilbo asks whether the stories of the dragon’s armour are true. Smaug rolls over to display the jewels embedded in his belly. There is a hollow on his left breast. A thrush outside the door hears the report and flies to the one archer in town with the old gift of understanding it."},
+      {"sources": ["H14", "H15"], "heading": "The cost of killing him", "body": "[bard/Bard] brings him down with his last arrow. Smaug falls on the town he has set alight. Long afterwards people can see the bones through the shallow water, and no treasure hunter cares to dive for the stones."},
+      {"sources": ["Letters25", "H11", "H12"], "heading": "The joke in the dragon’s name", "body": "A reader of The Hobbit sent a question to a newspaper. In his reply Tolkien explained how he had made a dragon out of the past tense of an old Germanic verb for squeezing through a hole. At the [erebor-hidden-door/hidden door] the burglar can go down the tunnel and back again. The dragon can send flames up it, but he cannot follow them."}
+    ],
+    "bonds": [{"id": "bard", "label": "Killed him over Long Lake"}, {"id": "bilbo", "label": "Stole a cup and found his weakness"}],
+    "links": ["great-chamber", "erebor-hidden-door", "black-arrow", "glaurung"],
+    "facts": [
+      {"label": "Kind", "value": "Fire-breathing [dragons/dragon]", "sources": ["H1", "H12"]},
+      {"label": "Seized Erebor", "value": "2770, Third Age", "sources": ["B3"]},
+      {"label": "Slain", "value": "2941 above [lake-town]", "sources": ["H14", "B3"]}
+    ]
+  },
+  {
+    "id": "gollum",
+    "name": "Gollum",
+    "gateway": "Gollum",
+    "aliases": ["Sméagol", "Smeagol", "Stinker", "Slinker", "Trahald"],
+    "kind": "Hobbit of Stoor ancestry",
+    "text": [
+      {"sources": ["I2", "UGlad"], "body": "Sméagol lived with his grandmother’s prosperous family near the [gladden-fields]. While fishing on his birthday, his friend [deagol/Déagol] found a gold ring in the river. Sméagol killed him for it. He was eventually driven out, and carried his account of a birthday present into the darkness under the mountains."},
+      {"sources": ["H5", "I2"], "heading": "A riddle with an answer in a pocket", "body": "The [one-ring/Ring] gives him centuries of life. By the time [bilbo/Bilbo] reaches the underground lake, Gollum keeps it on his island and uses it to hunt. He has just lost it. Only when he goes back to look does he understand why the stranger down at the water’s edge kept asking about a pocket."},
+      {"sources": ["II2", "UHunt"], "heading": "The long hunt", "body": "Gollum traces Bilbo as far as [dale], then turns south. In Mordor his captors learn two dangerous names, Baggins and Shire. [aragorn/Aragorn] eventually brings him to the Wood-elves. [legolas] has come to [rivendell] to report that their prisoner escaped during an attack."},
+      {"sources": ["IV1", "IV6", "IV8", "Letters246"], "heading": "A hand on Frodo’s knee", "body": "[frodo/Frodo] calls him Sméagol and trusts him as a guide. At the Forbidden Pool, Frodo has to betray that trust to save his life. Later Gollum returns from [shelob] to find the hobbits asleep on the stairs. For a moment he touches Frodo almost tenderly. [sam/Sam] wakes and scolds him. In a letter Tolkien wondered how much might have changed in that instant."},
+      {"sources": ["VI3"], "heading": "The last claim", "body": "At [mount-doom], Frodo claims the Ring. Gollum takes it from him with a bite and, rejoicing on the brink, falls. Frodo’s first concern afterwards is that Sam should forgive him."},
+      {"sources": ["I2", "IV1", "F", "Names"], "heading": "The name beneath the noise", "body": "Tolkien’s notes on the [westron/Common Speech] preserve another form of Sméagol, Trahald, with the suggestion of burrowing. Gollum is the noise in his throat that became a nickname. When [frodo/Frodo] calls him Sméagol, he speaks to someone who had a life in a household long before he went under the mountains."}
+    ],
+    "bonds": [{"id": "deagol", "label": "His fishing companion"}, {"id": "frodo", "label": "Master, rival and fellow Ring-bearer"}],
+    "links": ["goblin-town", "dead-marshes", "cirith-ungol"],
+    "facts": [
+      {"label": "Found the Ring", "value": "About 2463, near the [gladden-fields]", "sources": ["B3", "I2"]},
+      {"label": "Lost the Ring", "value": "2941, beneath the [region-misty-mountains]", "sources": ["H5", "B3"]},
+      {"label": "Died", "value": "25 March 3019 at [mount-doom]", "sources": ["VI3", "BW"]}
+    ]
+  },
+  {
+    "id": "galadriel",
+    "name": "Galadriel",
+    "gateway": "Galadriel",
+    "aliases": ["Artanis", "Nerwen", "Alatáriel", "Lady of the Golden Wood", "Lady of Lórien", "White Lady"],
+    "kind": "Noldorin Elf",
+    "text": [
+      {"sources": ["S5", "S9", "S15", "UGal"], "body": "A daughter of [finarfin/Finarfin] and [earwen/Eärwen], Galadriel grew up in [aman] in the light of the [two-trees/Two Trees]. In the published Silmarillion she crosses the grinding ice into Middle-earth. In [doriath] she learns from [melian] and meets [celeborn]. Their daughter [celebrian/Celebrían] will become the mother of [arwen/Arwen]."},
+      {"sources": ["UGal", "Rings", "II7"], "heading": "The keeper of water", "body": "Galadriel wears [nenya], a ring with a white stone. In [region-lothlorien/Lórien] it helps her preserve something of the older world. When [frodo/Frodo] offers her the [one-ring/One Ring], he offers a way out of a terrible dilemma. Destroying it will end the power of the Three as surely as a victory for Sauron would put their bearers in his hands."},
+      {"sources": ["II7", "II8", "VI9"], "heading": "What the companions take away", "body": "After refusing the Ring, she chooses unusually personal gifts. [sam/Sam] gets [garden-box/earth for his garden]. [gimli] asks for one hair and receives three. For Frodo she catches the light of [earendil/Eärendil] in water. The [phial/Phial of Galadriel] will shine in places where she herself has never set foot."},
+      {"sources": ["BW", "VI6", "VI9"], "heading": "The end of the Golden Wood", "body": "After the fall of Sauron the Elves cross the Anduin. Galadriel throws down the walls of [dol-guldur]. Two years later she sails from the [grey-havens]. Celeborn remains in Middle-earth for a time, and the wood slowly empties."},
+      {"sources": ["Shib", "UGal", "II8"], "heading": "A father, a mother and a lover", "body": "[finarfin] called his daughter Artanis, a noble woman. Her mother [earwen] chose Nerwen, a name recalling her remarkable strength and stature. The name she preferred came from [celeborn/Celeborn]. It pictures the light of her hair gathered like a crown. Far away in another age [gimli] will ask for a single strand of that hair."}
+    ],
+    "bonds": [{"id": "celeborn", "label": "Husband and joint ruler of Lórien"}, {"id": "finrod", "label": "Brother and lord of Nargothrond"}, {"id": "celebrian", "label": "Daughter who sailed before her"}],
+    "links": ["mirror-of-galadriel", "caras-galadhon"],
+    "note": "Tolkien wrote several different accounts of her departure from Aman and her meeting with Celeborn. Unfinished Tales sets the alternatives beside one another.",
+    "facts": [
+      {"label": "Birthplace", "value": "[valinor] in the light of the [two-trees/Two Trees]", "sources": ["S5", "UGal"]},
+      {"label": "Ring", "value": "[nenya], the Ring of Adamant", "sources": ["II7"]},
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+    ]
+  },
+  {
+    "id": "sauron",
+    "name": "Sauron",
+    "gateway": "Sauron",
+    "aliases": ["Mairon", "Gorthaur", "Annatar", "The Necromancer", "Dark Lord", "The Enemy", "The Eye", "Lord of Gifts", "The Lord of the Rings"],
+    "kind": "Maia",
+    "text": [
+      {"sources": ["Vala", "S19"], "body": "Sauron begins among the people of [aule/Aulë], the great maker. He carries his skill into the service of [morgoth]. In the First Age he captures an island fortress and holds [beren/Beren] there. [luthien/Lúthien] and the hound Huan force him to surrender it. He escapes in the form of a vampire."},
+      {"sources": ["Rings", "B2"], "heading": "A gift with a hidden purpose", "body": "In the Second Age Sauron takes an attractive form and calls himself Annatar. The smiths of [region-eregion/Eregion] learn from him. When he puts on the [one-ring/One Ring] in Mordor, the Elves perceive his design and take off their own rings. He goes to war to recover them."},
+      {"sources": ["Ak", "Rings"], "heading": "The captive who conquered his captor", "body": "The army of [ar-pharazon/Ar-Pharazôn] is so great that Sauron lets himself be taken to [numenor/Númenor]. He becomes the King’s adviser and encourages an assault on the Undying Lands. The island sinks. Sauron survives, permanently deprived of the power to appear fair."},
+      {"sources": ["Rings", "II2"], "heading": "Two fortresses", "body": "[isildur] cuts the Ring from his hand after the last combat of the [last-alliance/Last Alliance]. Much later the power gathering at [dol-guldur] is known as the Necromancer. [gandalf] enters in disguise and discovers who has returned. Sauron has already prepared a retreat to [barad-dur]."},
+      {"sources": ["V9", "VI3"], "heading": "The possibility he overlooks", "body": "Sauron expects anyone powerful enough to challenge him to use the Ring. [aragorn/Aragorn] gives him precisely such a challenger. Only when Frodo claims the Ring inside [mount-doom] does he understand why a small army has marched to his gate."},
+      {"sources": ["S19", "Rings", "H1", "II2"], "heading": "An enemy with many names", "body": "In the story of [beren] and [luthien/Lúthien] he is the lord of an island of werewolves. To the smiths of [region-eregion/Eregion] he offers gifts as [annatar/Annatar]. When [bilbo/Bilbo] first hears of a dangerous power in Mirkwood it is the Necromancer. Thousands of years stand between these encounters with the same being."}
+    ],
+    "bonds": [{"id": "morgoth", "label": "His first master"}, {"id": "celebrimbor", "label": "Once accepted his teaching"}, {"id": "witch-king", "label": "Captain of his Ringwraiths"}],
+    "links": ["palantiri", "black-gate"],
+    "facts": [
+      {"label": "Order", "value": "[maiar], originally of [aule/Aulë]’s people", "sources": ["Vala"]},
+      {"label": "Made the Ring", "value": "About 1600, Second Age", "sources": ["B2"]},
+      {"label": "Final defeat", "value": "25 March 3019, Third Age", "sources": ["VI3", "BW"]}
+    ]
+  },
+  {
+    "id": "saruman",
+    "name": "Saruman",
+    "gateway": "Saruman",
+    "aliases": ["Curumo", "Curunír", "Sharkey", "Saruman the White", "Saruman of Many Colours", "The White Hand"],
+    "kind": "Wizard",
+    "text": [
+      {"sources": ["UIst", "II2", "B3"], "body": "Like [sauron], Saruman belonged to the people of Aulë. He arrives in the West as one of the [istari/Wizards] and becomes head of the [white-council/White Council]. His special study is the making of rings. When Gandalf urges action against [dol-guldur], Saruman has a private reason for delay. He hopes the Ring may reveal itself to him."},
+      {"sources": ["II2", "UHunt", "III11"], "heading": "The view from Orthanc", "body": "Gondor once gave him the keys of [isengard]. Behind its walls Saruman builds an army and dares to use the tower’s [palantiri/seeing-stone]. He can look far beyond the Gap of Rohan. The master of a second stone in Mordor can also look back."},
+      {"sources": ["III9", "III10"], "heading": "An audience on the stairs", "body": "Even after the [ents] have ruined his workshops, Saruman can make his enemies feel unreasonable for opposing him. [theoden] hears him out and names the people his armies have killed. [gandalf] offers him a last chance to leave freely. Refused, he breaks Saruman’s staff."},
+      {"sources": ["VI6", "VI8"], "heading": "A smaller domain", "body": "The trail of pipe-weed from [region-the-shire/the Shire] to Isengard turns out to run both ways. The hobbits return to find Saruman living at [bag-end] and directing the ruin of their home. Frodo lets him go. On the doorstep [grima/Gríma], driven past endurance by his master, kills him."},
+      {"sources": ["UIst", "II2", "III9", "VI8"], "heading": "What the servants call him", "body": "Curunír is a name for a man of craft. The machinery and workshops inside [isengard] put that talent on display. On the long road home the hobbits hear a new name, Sharkey. It takes them all the way to [bag-end] to discover who their neighbours mean by the boss."}
+    ],
+    "bonds": [{"id": "grima", "label": "Spy in Edoras and last companion"}, {"id": "gandalf", "label": "Prisoner at Orthanc and successor as the White"}],
+    "links": ["radagast", "treebeard", "longbottom"],
+    "facts": [
+      {"label": "Order", "value": "[istari/The Istari]", "sources": ["UIst"]},
+      {"label": "Seat", "value": "[isengard] from 2759, Third Age", "sources": ["B3"]},
+      {"label": "Killed", "value": "3 November 3019 at [bag-end]", "sources": ["VI8", "BW"]}
+    ]
+  },
+  {
+    "id": "arwen",
+    "name": "Arwen Undómiel",
+    "gateway": "Arwen",
+    "aliases": ["Arwen", "Evenstar", "Undomiel", "Evenstar of her people"],
+    "kind": "Half-elven",
+    "text": [
+      {"sources": ["II1", "A5", "B3"], "body": "Arwen is the youngest child of [elrond/Elrond] and [celebrian/Celebrían]. She spends long periods in the country of her mother’s parents, [region-lothlorien/Lórien]. That is how [aragorn/Aragorn], raised in her father’s house, comes to be twenty before he first sees her. He is singing of [luthien/Lúthien] and calls her by that name."},
+      {"sources": ["A5", "II6"], "heading": "A meeting on a green hill", "body": "Twenty-nine years later Aragorn comes to Lórien from journeys in distant lands. On [cerin-amroth] the two promise themselves to each other. Their marriage depends on his becoming king of both Gondor and Arnor. Her own choice means that when her father sails she must stay behind."},
+      {"sources": ["V2", "V6", "VI5"], "heading": "A gift carried into battle", "body": "For years Arwen works secretly on a standard. [halbarad] carries it through the [paths-of-the-dead], wrapped in black. At the arrival of the ships at the [harlond-gondor/Harlond] the wind reveals the White Tree, the stars and the crown. On Midsummer’s Day she and Aragorn marry in [minas-tirith]."},
+      {"sources": ["VI6", "A5"], "heading": "Two partings", "body": "She gives [frodo/Frodo] a white jewel to wear against troubling memories and speaks of a passage west in her place. Years later, after Aragorn’s death, she takes leave of [eldarion] and her daughters and returns to a deserted Lórien. She lies down on the hill where they plighted their troth."},
+      {"sources": ["II1", "A5", "VI5"], "heading": "The Evenstar", "body": "[aragorn/Aragorn] first calls her Tinúviel, the name that [beren/Beren] gave to [luthien/Lúthien]. At Elrond’s table [frodo/Frodo] learns a different name, Undómiel, the Evenstar. On Midsummer’s Eve he sees her coming to the gates of [minas-tirith]. Only then does he understand what [aragorn/Aragorn] has been waiting for."}
+    ],
+    "bonds": [{"id": "aragorn", "label": "Husband and king"}, {"id": "elladan", "label": "One of her twin brothers"}, {"id": "elrohir", "label": "One of her twin brothers"}, {"id": "galadriel", "label": "Her mother’s mother"}],
+    "links": ["ring-of-barahir"],
+    "facts": [
+      {"label": "Born", "value": "241, Third Age", "sources": ["B3"]},
+      {"label": "Wedding", "value": "Midsummer 3019 at [minas-tirith]", "sources": ["VI5", "BW"]},
+      {"label": "Died", "value": "The winter after Aragorn, at [cerin-amroth]", "sources": ["A5"]}
+    ]
+  },
+  {
+    "id": "balrog",
+    "name": "Durin’s Bane",
+    "gateway": "Durin's Bane",
+    "aliases": ["Balrog", "Balrog of Moria", "Flame of Udûn", "Valarauko"],
+    "kind": "Balrog of Morgoth",
+    "text": [
+      {"sources": ["Vala", "S24", "AD"], "body": "The Eldar knew the Balrogs as spirits drawn into the service of [morgoth] in the earliest days. When his power fell, a few escaped underground. One hid so deep beneath [caradhras] that whole kingdoms rose and fell before anyone met it again."},
+      {"sources": ["AD", "B3"], "heading": "Two kings in two years", "body": "The Dwarves of Khazad-dûm were following veins of [mithril] ever deeper. In Third Age 1980 something came out of the depths and killed Durin VI. His son Náin I died the following year. The survivors fled. For centuries the name Durin’s Bane recorded what the creature had done without saying what it was."},
+      {"sources": ["AD", "II5"], "heading": "A glimpse at the threshold", "body": "After the battle outside the [east-gate] in 2799, [dain/Dáin] looked into the shadow beyond the gate. He refused to lead his people back in. In the Company that finally confronts the creature on the bridge it is [legolas] who first gives it a name and [gimli] who knows what that name means for his people."},
+      {"sources": ["II5", "III5", "BW"], "heading": "A fight through the mountain", "body": "[gandalf] breaks the bridge under it and is dragged down by its whip. Their fall ends in water. The creature knows a road through the dark, and Gandalf follows it up the Endless Stair to the summit of [celebdil]. From the valley below, the last battle might have looked like a storm."}
+    ],
+    "links": ["dimrill-dale", "moria", "durin"],
+    "facts": [
+      {"label": "Kind", "value": "One of the [balrogs/Balrogs] of Morgoth", "sources": ["S3", "AD"]},
+      {"label": "Awakened", "value": "1980, Third Age", "sources": ["B3"]},
+      {"label": "Defeated", "value": "25 January 3019 on [celebdil]", "sources": ["BW", "III5"]}
+    ]
+  },
+  {
+    "id": "witch-king",
+    "name": "The Witch-king of Angmar",
+    "gateway": "Witch-king",
+    "aliases": ["Black Captain", "Lord of the Nazgûl", "Witch King", "Lord of Morgul", "Captain of Despair"],
+    "kind": "Ringwraith",
+    "text": [
+      {"sources": ["Rings", "B2", "A3"], "body": "The names of most of the Men who accepted the Nine Rings have been lost. Their chief appears in northern histories as the ruler who founded [region-angmar/Angmar] while the heirs of Isildur were divided against one another. From [carn-dum] his armies could strike at their kingdoms in turn."},
+      {"sources": ["A3", "A4"], "heading": "The prophecy at Fornost", "body": "The Witch-king captures [fornost] and ends the last northern kingdom. In the next year an army from Gondor helps drive him out. Prince [earnur/Eärnur] wants to give chase after his horse bolts at the Witch-king’s approach. [glorfindel] holds him back and foretells a death far in the future."},
+      {"sources": ["A4", "B3"], "heading": "A challenge answered", "body": "The Nazgûl capture Minas Ithil and make it [minas-morgul]. Twice their captain challenges Eärnur, now king of Gondor, to single combat. On the second occasion he rides out with a handful of knights. No word of them returns. The line of the Ruling Stewards begins."},
+      {"sources": ["I11", "V4", "V6"], "heading": "How the North reaches the Pelennor", "body": "The blade that wounds Frodo at [weathertop] is meant to bring him into the wraith-world. Months later a different blade, forged long ago by the Witch-king’s enemies in the North, enters his own knee. [merry/Merry] strikes from behind, giving [eowyn/Éowyn] her moment to drive a sword between crown and mantle."}
+    ],
+    "bonds": [{"id": "sauron", "label": "Master of the Nine"}, {"id": "eowyn", "label": "Stood between him and the fallen king"}],
+    "links": ["merry", "nazgul", "barrow-blades"],
+    "facts": [
+      {"label": "Rank", "value": "Chief of the [nazgul/Nazgûl]", "sources": ["II2"]},
+      {"label": "Strongholds", "value": "[carn-dum] and [minas-morgul]", "sources": ["A3", "A4"]},
+      {"label": "Overthrown", "value": "15 March 3019, on the [pelennor-fields]", "sources": ["V6", "BW"]}
+    ]
+  },
+  {
+    "id": "elrond",
+    "name": "Elrond Half-elven",
+    "gateway": "Elrond",
+    "aliases": ["Elrond", "Peredhel", "Master of Rivendell", "Elrond Halfelven"],
+    "kind": "Lord of Imladris",
+    "text": [
+      {"sources": ["S24", "A1"], "body": "Elrond and his twin [elros] were children of [earendil/Eärendil] and [elwing/Elwing], descended from two unions of Elves and Men. Driven from their home at the mouths of Sirion, they found an unlikely protector in [maglor], one of its attackers. The brothers were granted a choice of kindreds. Elros chose mortality and became the first king of Númenor."},
+      {"sources": ["Rings", "B2", "UGal"], "heading": "A house built in wartime", "body": "[gil-galad] sent Elrond to help [region-eregion/Eregion] against Sauron. Too late to save the smiths, he gathered survivors and made a refuge at [rivendell]. At the end of the age he stood beside Gil-galad as herald in the war of the [last-alliance/Last Alliance]. He saw Isildur walk away with the Ring."},
+      {"sources": ["B3", "A5"], "heading": "A foster father", "body": "Elrond and [celebrian/Celebrían] have twin sons and a daughter. After Celebrían sails, their household continues to shelter the heirs of Isildur. One child grows up there without knowing he is descended from Elrond’s own brother. He knows himself simply as Estel until Elrond gives him his name, [aragorn/Aragorn]."},
+      {"sources": ["H3", "II1", "II2"], "heading": "Reading the past", "body": "Elrond can read the moon-letters on Thorin’s map. He can also recognise in a hobbit’s wound the splinter of a Morgul blade working towards his heart. At his council people from widely separated lands bring pieces of another puzzle, the path of the One Ring."},
+      {"sources": ["A5", "VI6", "VI9"], "heading": "One parting among many", "body": "The words Elrond and [arwen/Arwen] exchange in the hills on their last journey together go unrecorded. She stays in Middle-earth. Her father takes [vilya], the Ring of Air, over the sea."},
+      {"sources": ["Index", "S24", "A1"], "heading": "Two names under the stars", "body": "In one account of their names, the first syllable of Elrond and [elros/Elros] is the same star. The rest of one name brings to mind a vaulted sky, the other the foam of the sea. The twins’ father [earendil/Eärendil] is a mariner whose ship can be seen among the stars."}
+    ],
+    "bonds": [{"id": "elros", "label": "Twin brother and first king of Númenor"}, {"id": "elladan", "label": "Son and companion of the Rangers"}, {"id": "elrohir", "label": "Son who carried a warning to Aragorn"}, {"id": "arwen", "label": "Daughter who chose a mortal life"}],
+    "links": ["celebrian", "council-of-elrond"],
+    "facts": [
+      {"label": "Born", "value": "First Age, near the [mouths-sirion/Mouths of Sirion]", "sources": ["S24"]},
+      {"label": "Founded", "value": "[rivendell] in 1697, Second Age", "sources": ["B2"]},
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+    ]
+  },
+  {
+    "id": "shelob",
+    "name": "Shelob",
+    "gateway": "Shelob",
+    "aliases": ["She", "Her Ladyship", "Last child of Ungoliant"],
+    "kind": "Great spider",
+    "text": [
+      {"sources": ["IV9", "S8", "S9"], "body": "Shelob inhabited the pass above [minas-morgul] before Sauron settled in Mordor. She is the last child of [ungoliant] still troubling the world in these tales. Many of the [spiders/spiders] in the dark places of Middle-earth, including the forest of [region-mirkwood/Mirkwood], are her descendants."},
+      {"sources": ["IV8", "IV9"], "heading": "An arrangement without loyalty", "body": "Sauron finds a use for a creature that eats trespassers and sometimes sends her prisoners. She has no interest in his war. [gollum] has been here before. If she kills the two hobbits and throws away what she cannot eat, he hopes to search their remains."},
+      {"sources": ["IV9", "IV10"], "heading": "How Sam wounds her", "body": "Light from the [phial/Phial of Galadriel] forces Shelob back in the tunnel. Outside she takes a side way and comes upon [frodo/Frodo] in the open. When [sam/Sam] gets underneath her with [sting], even his two hands cannot deliver a fatal stroke. Her own weight drives the point home as she drops to crush him."},
+      {"sources": ["IV10"], "heading": "A trail leading inward", "body": "Shelob retreats into her tunnels. The two Orc captains who find Frodo know from experience that her victims can be carried away alive. The story leaves open whether Shelob herself will recover enough to hunt again."},
+      {"sources": ["Letters144", "Nomen", "IV9"], "heading": "An ordinary word in a monstrous place", "body": "There is a spider in her name. Lob is an English dialect word for one. Put she before it and the word is complete. The name of the pass above her works in another language. The second word of [cirith-ungol] gives us a spider in [sindarin/Sindarin]."}
+    ],
+    "bonds": [{"id": "ungoliant", "label": "Mother and devourer of light"}],
+    "links": ["cirith-ungol", "shelobs-lair"],
+    "facts": [
+      {"label": "Kin", "value": "Child of [ungoliant]", "sources": ["IV9"]},
+      {"label": "Lair", "value": "[shelobs-lair], beneath [cirith-ungol]", "sources": ["IV9"]},
+      {"label": "Last encounter", "value": "March 3019, wounded by [sam/Sam]", "sources": ["IV10", "BW"]}
+    ]
+  },
+  {
+    "id": "bard",
+    "name": "Bard the Bowman",
+    "gateway": "Bard",
+    "aliases": ["Bard", "Bard I", "Dragon-slayer"],
+    "kind": "Man of Dale",
+    "text": [
+      {"sources": ["H14"], "body": "Bard is descended from [girion], the last lord of [dale] before the dragon came. In [lake-town] his habit of predicting trouble has made him unpopular. On the night the mountain lights up it is his insistence on preparing the town for fire that gives the people a chance."},
+      {"sources": ["H12", "H14"], "heading": "The thrush and the arrow", "body": "Bard stays with the last company of archers. A thrush alights by his ear. Being of the old line of Dale, he can understand its report of the bare patch [bilbo/Bilbo] found on Smaug’s breast. He has a single arrow left, the [black-arrow/Black Arrow], an heirloom he has always recovered after shooting."},
+      {"sources": ["H15", "H16", "H17"], "heading": "A claim on the hoard", "body": "After the town burns, its people want to make Bard king. Instead he gets to work finding them shelter and sends for help from [thranduil]. At [erebor] he asks for the treasure that came from Dale and help for the people who fed Thorin’s company. Bilbo gives him the [arkenstone/Arkenstone] to bargain with."},
+      {"sources": ["H18", "B3", "AD"], "heading": "Two towns to rebuild", "body": "Bard lays the stone on Thorin’s breast at his burial. [dain/Dáin] gives him a fourteenth share of the treasure. Some goes to the rebuilding of Lake-town. By 2944 Bard has re-established Dale. His grandson [brand] will defend it beside Dáin."}
+    ],
+    "bonds": [{"id": "girion", "label": "Ancestor whose people escaped by river"}, {"id": "smaug", "label": "The dragon he killed over the lake"}],
+    "links": ["long-lake", "battle-five-armies"],
+    "facts": [
+      {"label": "Home", "value": "[lake-town], later [dale]", "sources": ["H14", "H19"]},
+      {"label": "Weapon", "value": "The [black-arrow/Black Arrow]", "sources": ["H14"]},
+      {"label": "Died", "value": "2977, Third Age", "sources": ["B3"]}
+    ]
+  },
+  {
+    "id": "gwaihir",
+    "name": "Gwaihir",
+    "gateway": "Gwaihir",
+    "aliases": ["Windlord", "Wind-lord", "Gwaehir"],
+    "kind": "Great Eagle",
+    "text": [
+      {"sources": ["II2"], "body": "When [radagast] sends out birds to gather news of the Enemy, Gwaihir carries a report to [isengard]. Instead of finding the two Wizards in conference, he finds [gandalf] imprisoned on the roof of Orthanc. He has come as a messenger and can carry a passenger only so far. [edoras] will do."},
+      {"sources": ["III5", "BW"], "heading": "A very light burden", "body": "Sent by [galadriel] to look for Gandalf, Gwaihir finds him on [celebdil] after the fight with [balrog/Durin’s Bane]. He remembers the weight of the Grey Wizard. This time he feels almost as though his passenger might float away. He takes him to Lórien."},
+      {"sources": ["VI4"], "heading": "A third journey", "body": "As the [black-gate] falls, Gwaihir turns from the battle and carries Gandalf into Mordor. With his brother [landroval/Landroval] and young Meneldor he reaches the two hobbits on a little hill surrounded by the eruptions of [mount-doom]."}
+    ],
+    "bonds": [{"id": "gandalf", "label": "Passenger on all three rescues"}],
+    "links": ["eagles-eyrie", "eagles"],
+    "note": "The Hobbit calls Bilbo’s rescuer the Lord of the Eagles. That book does not give him the name Gwaihir.",
+    "facts": [
+      {"label": "Kind", "value": "One of the great [eagles/Eagles]", "sources": ["II2"]},
+      {"label": "Title", "value": "Windlord", "sources": ["III5"]},
+      {"label": "Rescue", "value": "From [mount-doom] on 25 March 3019", "sources": ["VI4", "BW"]}
+    ]
+  },
+  {
+    "id": "tom",
+    "name": "Tom Bombadil",
+    "gateway": "Tom Bombadil",
+    "aliases": ["Iarwain Ben-adar", "Forn", "Orald", "Eldest", "Master Tom"],
+    "kind": "Master of wood, water and hill",
+    "text": [
+      {"sources": ["I6", "I7", "II2"], "body": "The hobbits meet Tom by accident because [goldberry] likes water-lilies. He is carrying the last of the season home along the [river-withywindle/Withywindle] when he hears cries from the roots of [old-man-willow]. He has lived here so long that Elves, Dwarves and northern Men have different old names for him."},
+      {"sources": ["I7"], "heading": "An alarming trick at supper", "body": "[frodo/Frodo] hands over the [one-ring/One Ring] almost without thinking. Tom slips it on and stays perfectly visible. For a moment he even makes the Ring itself vanish. Frodo puts it on in secret to make sure he has the genuine article. Tom sees him stealing towards the door."},
+      {"sources": ["I8"], "heading": "The treasure he keeps", "body": "Tom breaks open the barrow where the hobbits are trapped. He spreads the hoard in the sunlight and gives each hobbit a [barrow-blades/blade]. For himself he chooses a brooch set with blue stones. He remembers its first owner. Now it will go to Goldberry."},
+      {"sources": ["II2", "VI7", "Letters144"], "heading": "Why the Ring cannot stay with him", "body": "At the Council, the very quality that makes Tom immune to temptation makes him an impossible guardian. He might simply forget the Ring. Gandalf has a different reason to visit after the war. After all his own travels he wants a long talk with someone who has stayed in one small country."},
+      {"sources": ["II2", "F"], "heading": "Three peoples remember him", "body": "At the [council-of-elrond/Council] the tale of the hobbits’ journey raises an unexpected possibility. Could the Ring be entrusted to a neighbour of the Shire? The Dwarves know Forn, the northern Men Orald and [elrond/Elrond] remembers Iarwain Ben-adar. On one point they agree. Even in their earliest memories, Tom is old."}
+    ],
+    "bonds": [{"id": "goldberry", "label": "His wife, the River-daughter"}],
+    "links": ["house-by-the-withywindle", "old-forest", "barrow-downs"],
+    "note": "Tolkien deliberately left Tom’s nature a mystery. Names and hints about his age leave room for several readings.",
+    "facts": [
+      {"label": "Home", "value": "[house-by-the-withywindle], by the [old-forest]", "sources": ["I7"]},
+      {"label": "Household", "value": "[goldberry], the River-woman’s daughter", "sources": ["I7"]},
+      {"label": "Other name", "value": "Iarwain Ben-adar among the Elves", "sources": ["II2"]}
+    ]
+  },
+  {
+    "id": "goldberry",
+    "name": "Goldberry",
+    "gateway": "Goldberry",
+    "aliases": ["The River-daughter", "River-woman’s daughter"],
+    "kind": "Lady of the house by the Withywindle",
+    "text": [
+      {"sources": ["Bomb", "I6", "I7"], "body": "A poem known to the hobbits tells how the River-woman’s daughter caught [tom/Tom Bombadil] by his beard and pulled him into the [river-withywindle/Withywindle]. In the story Frodo knows her first as a voice answering Tom’s song from a house on the edge of the [old-forest]."},
+      {"sources": ["I7"], "heading": "A room full of lilies", "body": "Water-lilies in earthenware bowls surround Goldberry’s chair. She welcomes the travellers and laughs at the idea that Tom owns all the country he knows so well. Its living things belong to themselves. It is the first time since leaving home that Frodo feels safe enough to make up a song."},
+      {"sources": ["I7", "I8"], "heading": "A washing day", "body": "On a day of deep rain the hobbits hear singing above them while Tom tells stories of the wood. In the morning Frodo turns back for a farewell. Goldberry stands above the house and shows him the line of the hills before he sets out for the [barrow-downs]."}
+    ],
+    "bonds": [{"id": "tom", "label": "Brings her lilies before the winter"}],
+    "links": ["house-by-the-withywindle"],
+    "facts": [
+      {"label": "Kin", "value": "River-woman’s daughter", "sources": ["I7"]},
+      {"label": "Home", "value": "[house-by-the-withywindle]", "sources": ["I7"]},
+      {"label": "Season", "value": "Autumn rain marks her washing day", "sources": ["I7"]}
+    ]
+  },
+  {
+    "id": "glorfindel",
+    "name": "Glorfindel",
+    "gateway": "Glorfindel",
+    "aliases": ["Glorfindel of Rivendell", "Glorfindel of Gondolin", "Laurefindelë"],
+    "kind": "Elf-lord",
+    "text": [
+      {"sources": ["S23", "Glo"], "body": "At the fall of [gondolin], an Elf called Glorfindel fights a Balrog on a narrow pass to protect the escaping families. Both fall into the abyss. The Eagles recover his body. In late writings Tolkien explained how the same Elf could appear thousands of years later, restored to life in the West and sent back across the sea."},
+      {"sources": ["A3"], "heading": "A warning to a prince", "body": "At [fornost], Glorfindel rides from Rivendell to help the armies of Gondor and Lindon. He advises [earnur/Eärnur] against pursuing the [witch-king/Witch-king of Angmar] and foresees that the enemy’s end will come from an unexpected quarter."},
+      {"sources": ["I12", "II1"], "heading": "The stone on the bridge", "body": "When the Black Riders close in on the roads to [rivendell], Glorfindel scatters some of them and leaves a green stone on the [last-bridge] as a sign that the road ahead is clear. [aragorn/Aragorn] takes the chance. A few days later the sound of bells announces the rider himself."},
+      {"sources": ["I12", "II1", "II3"], "heading": "Why a hobbit rides his horse", "body": "Glorfindel puts the wounded [frodo/Frodo] on Asfaloth. At his command the horse races for the [ford-of-bruinen]. The terror of the pursuit gives Frodo a glimpse of his rescuer as a figure of light. When Elrond later considers whom to send on a journey that depends on secrecy, that kind of power offers little advantage."}
+    ],
+    "links": ["elrond", "gandalf"],
+    "facts": [
+      {"label": "Home", "value": "[rivendell], in the Third Age", "sources": ["II1"]},
+      {"label": "Horse", "value": "[asfaloth]", "sources": ["I12"]},
+      {"label": "Rode to help", "value": "In October 3018, on the eastern road", "sources": ["I12", "BW"]}
+    ]
+  },
+  {
+    "id": "great-goblin",
+    "name": "The Great Goblin",
+    "gateway": "Great Goblin",
+    "aliases": ["Goblin king", "Great Goblin of the Misty Mountains"],
+    "kind": "Goblin chieftain",
+    "text": [
+      {"sources": ["H4"], "body": "Below the [high-pass] the Great Goblin presides over a cavern lit by a huge red fire. His people have brought him travellers, ponies and a collection of confiscated baggage. [thorin/Thorin] tries to persuade him they came to the mountains for shelter and have no quarrel with the goblins."},
+      {"sources": ["H3", "H4"], "heading": "A sword with a reputation", "body": "The guards produce [orcrist]. To the Dwarves it is a recent find from a troll-hoard. To their captors it is the feared blade of an enemy in the wars of [gondolin]. A second sword of the same kind appears in the darkness when [gandalf] puts out the fire. [glamdring] kills the Great Goblin."},
+      {"sources": ["H6", "H7", "H17"], "heading": "News travels two ways", "body": "The story helps persuade [beorn] to take the travellers in. It also spreads through the mountains. When word of Smaug’s death arrives, the goblins already have a grievance and an army assembling under [bolg]."}
+    ],
+    "links": ["goblin-town", "orcs"],
+    "facts": [
+      {"label": "Stronghold", "value": "[goblin-town], below the [high-pass]", "sources": ["H4"]},
+      {"label": "Slain", "value": "2941, by [gandalf]", "sources": ["H4", "B3"]}
+    ]
+  }
+]

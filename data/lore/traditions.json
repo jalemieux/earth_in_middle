@@ -1,0 +1,307 @@
+[
+  {
+    "id": "durins-day",
+    "name": "Durin’s Day",
+    "gateway": "Durin's Day",
+    "aliases": ["Dwarves’ New Year"],
+    "kind": "Calendar of Durin’s Folk",
+    "text": [
+      {"sources": ["H3"], "body": "[thorin/Thorin] explains the rule at [rivendell]. His people reckon the new year from the last new moon of autumn, at the threshold of winter. When Sun and Moon are both visible on that first day, it is Durin’s Day. Knowing the rule is easier than predicting the day."},
+      {"sources": ["H11"], "heading": "A keyhole at sunset", "body": "A [thrush/thrush] cracks a snail against a stone. Bilbo sees the thin Moon above the sunset and calls the others up. The last light of the Sun touches the wall, stone flakes away and Thorin has just enough time to put in the key."}
+    ],
+    "note": "The adventure gives the signs by which the day can be recognised. A fixed modern calendar date for any given year requires extra assumptions about the lunar cycle.",
+    "links": ["moon-letters", "thror-map", "erebor-hidden-door", "thrush"]
+  },
+  {
+    "id": "shire-calendar",
+    "name": "The Shire calendar",
+    "gateway": "Shire Calendar",
+    "aliases": ["Shire-reckoning", "Shire Reckoning", "Lithe", "Yule", "Overlithe", "Midyear’s Day", "Shire dates"],
+    "kind": "Calendar and chronology",
+    "text": [
+      {"sources": ["D", "Pro"], "body": "The [found-shire/crossing of the Brandywine] in Third Age 1601 is year 1 in the Shire. For dates in the Third Age subtract 1600 to find the local year. The Shire keeps counting after the coming of the Fourth Age. Its year 1422 is the first full one after the departure of the Ring-bearers."},
+      {"sources": ["D"], "heading": "Where the extra days go", "body": "Twelve months of thirty days make 360. Two [yuledays/Yule days] lie at the turn of the year and three days lie between June and July. In a leap year another day, Overlithe, joins the [lithedays/summer holidays]. Midyear’s Day and Overlithe stand outside the weekly cycle."},
+      {"sources": ["D", "BW"], "heading": "Why February has a thirtieth", "body": "The Red Book dates are rendered with familiar month names. The underlying months still have thirty days. The [entmoot/Entmoot] really does meet on 30 February. Translating that into a modern calendar requires more than matching the words on a page."}
+    ],
+    "links": ["found-shire", "entmoot", "farewell-party", "red-book"]
+  },
+  {
+    "id": "beacons",
+    "name": "The beacons of Gondor",
+    "gateway": "Warning beacons of Gondor",
+    "aliases": ["Warning beacons", "Beacon-hills of Anórien", "Seven beacons"],
+    "kind": "Signals and messengers",
+    "text": [
+      {"sources": ["V1", "Hills"], "body": "A line of guarded heights carries a warning west from the city. Read from east to west the northern line runs [amon-din], [eilenach], [nardol], [erelas], [min-rimmon], [calenhad] and [halifirien]. Together the hills follow the northern side of the White Mountains towards Rohan."},
+      {"sources": ["V1", "V3"], "heading": "Two different messages", "body": "Fire can carry an alarm across the dark in minutes. It cannot tell a lord how many men are wanted or where to send them. For a formal appeal to [theoden/Théoden] the Steward sends [hirgon] with the [red-arrow/Red Arrow]."},
+      {"sources": ["Hills", "UCir"], "body": "The history of the last hill reaches further back than the chain of fires. An old tomb and the meeting of [cirion/Cirion] and [eorl/Eorl] make the wooded summit on the border sacred to both countries."}
+    ],
+    "links": ["region-anorien", "minas-tirith", "oath-cirion"]
+  },
+  {
+    "id": "houses-of-healing",
+    "name": "The Houses of Healing",
+    "gateway": "Houses of Healing",
+    "aliases": ["Houses of the Healers"],
+    "kind": "Care in the White City",
+    "text": [
+      {"sources": ["V7", "V8"], "body": "High in the sixth circle of Minas Tirith, the Houses have gardens and a view towards the river. The healers know a great deal about wounds. After the Pelennor, men and women whose outward injuries need very different treatment begin to fall into the same cold, hopeless sleep."},
+      {"sources": ["V8"], "heading": "A king and a common weed", "body": "[ioreth]’s memory brings Gandalf to Aragorn. A herb-master can supply the old names of [athelas] and a rhyme, yet it takes runners to find some actual leaves. The three patients wake to voices they know."},
+      {"sources": ["VI5"], "heading": "After the army leaves", "body": "[faramir] and [eowyn] can walk in the garden even while the war continues beyond their sight. Their conversations on the wall carry a second story of recovery beyond the first night’s emergency."}
+    ],
+    "links": ["minas-tirith", "healing-king", "watch-east", "black-breath"]
+  },
+  {
+    "id": "black-breath",
+    "name": "The Black Breath",
+    "gateway": "Black Breath",
+    "aliases": ["Black Shadow"],
+    "kind": "The sickness of the Nazgûl",
+    "text": [
+      {"sources": ["I10", "V8"], "body": "[merry/Merry] first feels the power of the Riders when he follows a shadow in Bree. His ordinary senses fail him and he falls into a dreadful dream. Much later, after the death of their captain, a deeper shadow falls on the people who have faced the [nazgul/Nazgûl] in battle."},
+      {"sources": ["V8"], "heading": "The wound no bandage can reach", "body": "The patients grow cold and sink into sleep. Aragorn has to call each one back. The effects of terror, weariness and despair can compound an injury, as in the case of Faramir, already sick with worry over his father."}
+    ],
+    "links": ["athelas", "houses-of-healing", "eowyn", "faramir"]
+  },
+  {
+    "id": "westron",
+    "name": "Westron",
+    "gateway": "Westron",
+    "aliases": ["Common Speech", "Common Tongue", "Adûni"],
+    "kind": "Language of the western lands",
+    "text": [
+      {"sources": ["F"], "body": "The speech of the western [numenor/Númenórean] settlements developed among people who needed to trade and live with their neighbours. Strengthened by the kingdoms in exile and enriched with Elvish words, it spread far beyond the lands those kingdoms ruled."},
+      {"sources": ["F", "I9"], "heading": "Why hobbits and strangers can talk", "body": "By the time of the journey, hobbits have given up their older language for the Common Speech. At the [prancing-pony/inn in Bree] this gets them through the door. Their accents and turns of phrase can still give them away."},
+      {"sources": ["F", "Names", "Nomen"], "heading": "A translation inside a story", "body": "English represents Westron in the books. The [rohirric/language of Rohan] is represented by an older relative of English to suggest a similar relationship between the languages of the story. Many familiar hobbit names have been translated too."}
+    ],
+    "links": ["prancing-pony", "rohirric", "hobbits", "numenor"]
+  },
+  {
+    "id": "quenya",
+    "name": "Quenya",
+    "gateway": "Quenya",
+    "aliases": ["High-elven", "High Speech", "Elven-latin"],
+    "kind": "Language of the Eldar",
+    "text": [
+      {"sources": ["F", "S15"], "body": "The language brought back by the Noldor from Aman survived in Middle-earth as a language of learning, ceremony and song. Thingol’s ban after the news from Alqualondë hastened the use of the speech of the Grey-elves in daily life."},
+      {"sources": ["II8", "VI5"], "heading": "Where a traveller hears it", "body": "The song [galadriel] sings from the swan-ship as the boats leave Lórien is in Quenya. At the coronation of Aragorn, words first spoken by Elendil on reaching Middle-earth give the renewed kingdom a voice from the Second Age."},
+      {"sources": ["E"], "heading": "A script and a language", "body": "Quenya can be written in the letters of Fëanor. Those letters can write other languages too. The appearance of a line of writing alone tells a traveller very little about what it says."}
+    ],
+    "links": ["sindarin", "tengwar", "alqualonde"]
+  },
+  {
+    "id": "sindarin",
+    "name": "Sindarin",
+    "gateway": "Sindarin",
+    "aliases": ["Grey-elven", "Sindarin Elvish"],
+    "kind": "Language of the Grey-elves",
+    "text": [
+      {"sources": ["F", "S15"], "body": "The speech of the [sindar/Elves who remained in Beleriand] changed while their kin lived across the sea. By the time the exiles returned they had to learn it. The tongue of Thingol’s people became the everyday Elvish language of much of the West."},
+      {"sources": ["F", "IV4"], "heading": "Beyond the Elves", "body": "The [faithful/Faithful] carried it into their homes in Númenor. Thousands of years later [sam/Sam] hears [rangers-ithilien/Rangers] in Ithilien speaking a language he recognises as Elvish among themselves. The place-names of Gondor preserve it everywhere."},
+      {"sources": ["II4"], "body": "At the [doors-of-durin/West-gate] a word in this language, the ordinary word for friend, opens a road through a kingdom of Dwarves."}
+    ],
+    "links": ["doors-of-durin", "rangers-ithilien", "dunedain", "quenya"]
+  },
+  {
+    "id": "khuzdul",
+    "name": "Khuzdul",
+    "gateway": "Khuzdul",
+    "aliases": ["Dwarvish", "Secret tongue of the Dwarves"],
+    "kind": "Language of the Dwarves",
+    "text": [
+      {"sources": ["F", "Banks"], "body": "The [dwarves/Dwarves] traced their language to [aule/their Maker] and guarded it as one of their great possessions. Their everyday dealings with neighbours were often in other languages. Some outsiders learned Khuzdul through friendship, but the inner names of individual Dwarves were a closer secret."},
+      {"sources": ["II4", "II5", "II7"], "heading": "A traveller’s exceptions", "body": "Gandalf names the three mountains of Moria in the tongue of the Dwarves. The inscription on [chamber-of-mazarbul/Balin’s tomb] gives a rare written example. When [galadriel] speaks to [gimli] of his people’s lost country, she uses its own names for the peaks and the lake."}
+    ],
+    "links": ["gimli", "galadriel", "cirth", "mirrormere", "chamber-of-mazarbul"]
+  },
+  {
+    "id": "black-speech",
+    "name": "The Black Speech",
+    "gateway": "Black Speech",
+    "aliases": ["Speech of Mordor"],
+    "kind": "Language of Mordor",
+    "text": [
+      {"sources": ["F", "II2"], "body": "[sauron] attempted to impose a single language on his servants. The effort had limited success. Orcs of different strongholds often fell back on the Common Speech. With Sauron’s return the language was again used at the centre of his power."},
+      {"sources": ["I2", "II2"], "heading": "What the letters conceal", "body": "The writing on the Ring is in Elvish letters. The language is quite different. Gandalf will translate it at Bag End, but waits until the Council to speak it aloud. Even in Rivendell the sound seems to alter the light of the morning."}
+    ],
+    "links": ["one-ring", "tengwar", "orcs", "council-of-elrond"]
+  },
+  {
+    "id": "entish",
+    "name": "Entish",
+    "gateway": "Entish",
+    "aliases": ["Old Entish"],
+    "kind": "Language of the tree-herds",
+    "text": [
+      {"sources": ["III4", "F"], "body": "One word may carry a whole story of the thing it names. Differences of pitch, quantity and sound occur together on a scale that defeats ordinary attempts to write the language down. [treebeard] can give the hobbits a quick name for himself in their tongue. His real one is another matter."},
+      {"sources": ["III4"], "heading": "Borrowed speech", "body": "The [ents/Ents] also know Elvish and the speech of their neighbours. Even when speaking more quickly they have a habit of putting words together to approach a meaning from several sides at once."}
+    ],
+    "links": ["treebeard", "quickbeam", "entmoot"]
+  },
+  {
+    "id": "rohirric",
+    "name": "The speech of Rohan",
+    "gateway": "Rohirric",
+    "aliases": ["Rohirric", "Rohanese", "Language of the Mark"],
+    "kind": "Language of the Northmen",
+    "text": [
+      {"sources": ["F", "III2", "III6"], "body": "The riders have a language of their own. The English of an earlier period stands for it in the books, reflecting its kinship to [westron]. A name such as [theoden/Théoden] therefore belongs to the translator’s way of presenting the history of the Mark."},
+      {"sources": ["F"], "heading": "A familiar sound", "body": "The hobbits once lived close to the northern ancestors of the riders. The Shire word kuduk and the longer form kûd-dûkan preserved in Rohan both refer to hobbits. To let an English reader hear the kinship, Tolkien pairs the familiar word hobbit with the Old English form holbytla, a builder of holes."}
+    ],
+    "links": ["rohirrim", "westron", "merry", "hobbits"]
+  },
+  {
+    "id": "tengwar",
+    "name": "The Tengwar",
+    "gateway": "Tengwar",
+    "aliases": ["Fëanorian letters", "Tengwa", "Tehtar"],
+    "kind": "Writing system",
+    "text": [
+      {"sources": ["E"], "body": "Fëanor’s letters are built from related shapes. The position and length of a stem and the side and number of bows can be arranged to express relationships between sounds. The exact values depend on the mode, the set of conventions used for a language."},
+      {"sources": ["E", "I2", "II4"], "heading": "Vowels and the traveller", "body": "In some modes vowels use signs placed above other letters. In others they have letters of their own. Compare the writing on the [one-ring/One Ring] and on the [doors-of-durin]. The alphabet can serve both a word of welcome and the language of Mordor."}
+    ],
+    "links": ["feanor", "quenya", "sindarin", "black-speech", "cirth"]
+  },
+  {
+    "id": "cirth",
+    "name": "The Cirth",
+    "gateway": "Cirth",
+    "aliases": ["Certar", "Runes", "Angerthas", "Certh"],
+    "kind": "Runic writing",
+    "text": [
+      {"sources": ["E", "S10"], "body": "Short straight strokes are convenient when the writing tool is a knife and the page is wood or stone. The Sindar developed runes in Beleriand and their long arrangement was associated with [daeron], minstrel of Thingol. The Dwarves adopted them and made changes of their own."},
+      {"sources": ["E", "II5"], "heading": "What Gimli can read", "body": "On Balin’s tomb in Moria the upper lines use Dwarvish language. A line below gives the sense for readers of the Common Speech. In the record beside it, several hands and more than one system of writing survive."}
+    ],
+    "links": ["chamber-of-mazarbul", "mazarbul-book", "khuzdul", "tengwar"]
+  },
+  {
+    "id": "smials",
+    "name": "Smials",
+    "gateway": "Smials",
+    "aliases": ["Smial", "Hobbit-holes", "Hobbit holes"],
+    "kind": "Building in the Shire",
+    "text": [
+      {"sources": ["Pro", "H1"], "body": "The [bag-end/most famous hobbit-hole] has a polished brass knob in the very middle of a green door. At the other end of the scale a poor family might dig a burrow with a single window, or none at all. Both kinds of home still exist in [region-the-shire/the Shire] in [bilbo/Bilbo]’s day."},
+      {"sources": ["Pro", "I5"], "heading": "Where to put the windows", "body": "A bank with a sunny face gives a builder a long run of rooms with windows and space behind for pantries and cellars. A whole clan could extend a good hillside over generations. At [brandy-hall] the number of doors outside gives very little idea of the number of people inside."},
+      {"sources": ["Pro"], "heading": "When the ground is flat", "body": "The river flats in the [marish/Marish] offer very few banks suitable for tunnelling. Houses above ground became common there. Even on level ground, builders liked round doors and windows, and the habit of living on one floor lingered."}
+    ],
+    "links": ["bag-end", "bagshot-row", "great-smials", "harfoots", "stoors"]
+  },
+  {
+    "id": "mathoms",
+    "name": "Mathoms",
+    "gateway": "Mathom",
+    "aliases": ["Mathom", "Birthday presents", "Hobbit birthdays"],
+    "kind": "Hobbit custom",
+    "text": [
+      {"sources": ["Pro", "I1"], "body": "A mathom is a possession which has outlived its usefulness but still seems too good to throw away. A hobbit cupboard can hold generations of them. An object with a long history in the family might reappear at a birthday in immaculate wrapping."},
+      {"sources": ["I1"], "heading": "The traffic in presents", "body": "The person having the birthday gives presents. Where relations are numerous and fond of parties, an old possession can travel surprisingly far. [bilbo/Bilbo] has more original ideas. The presents left behind after his departure include a wastepaper basket for a writer of long letters and a set of spoons for [lobelia/Lobelia]."},
+      {"sources": ["Pro", "II3"], "heading": "When a treasure becomes a mathom", "body": "The [mathom-house/Mathom-house] at Michel Delving provides a public home for odds and ends. Even the little shirt of [mithril] spends time there. A shirt fit for a prince can be thoroughly impractical for a gentleman living quietly in Hobbiton."}
+    ],
+    "links": ["dora", "farewell-party", "mithril-coat"]
+  },
+  {
+    "id": "lithedays",
+    "name": "The Lithedays",
+    "gateway": "Lithedays",
+    "aliases": ["Lithe", "Overlithe", "Midsummer", "Summerdays", "Midyear’s Day", "The Free Fair"],
+    "kind": "Shire calendar",
+    "text": [
+      {"sources": ["D", "Pro"], "body": "The [shire-calendar/Shire calendar] makes room for a holiday between its sixth and seventh months. First Lithe ends a week. Midyear’s Day belongs to no week at all. Second Lithe begins the next one. A leap year adds Overlithe, another day outside the weekly count."},
+      {"sources": ["Pro", "VI9"], "heading": "A fair and an election", "body": "On the White Downs outside [michel-delving] the Free Fair brings together hobbits from the different Farthings. Every seven years the visitors choose a [mayor-shire/Mayor]. In the summer of 1420, with the country recovering rapidly from the occupation, [frodo/Frodo] hands back his deputy’s duties at the fair."},
+      {"sources": ["D", "VI5"], "heading": "Two celebrations at once", "body": "In the year of the war, the Lithedays pass in the Shire while the King holds his [wedding-king/wedding] at midsummer in Minas Tirith. The calendar in the Red Book lets a reader put the two scenes alongside each other."}
+    ],
+    "links": ["yuledays", "region-the-shire", "year-plenty"]
+  },
+  {
+    "id": "yuledays",
+    "name": "The Yuledays",
+    "gateway": "Yuledays",
+    "aliases": ["Yule", "Yule-tide", "Midwinter"],
+    "kind": "Shire calendar",
+    "text": [
+      {"sources": ["D"], "body": "In the [shire-calendar/Shire calendar] the last day of one year and the first day of the next have the same name. Both stand outside the months. The surrounding season includes a longer holiday, six days in all."},
+      {"sources": ["H18"], "heading": "Winter at Beorn’s", "body": "[bilbo/Bilbo] comes to midwinter a very long way from home. Safe on the westward road with Gandalf after the fighting at Erebor, he spends Yule at [beorns-hall/Beorn’s house]. Men have come from all around for the feast. Spring comes before the two travellers leave."},
+      {"sources": ["II3", "BW"], "heading": "The road south", "body": "The Fellowship sets out from Rivendell on 25 December in the reckoning used in the tale. There are still five ordinary days of the month to come before the first of the two Yuledays."}
+    ],
+    "links": ["lithedays", "journey-bilbo-home", "journey-fellowship"]
+  },
+  {
+    "id": "thain",
+    "name": "Thain of the Shire",
+    "gateway": "Thain",
+    "aliases": ["Thain", "Thainship", "Shire-thain", "Shire-moot", "Shire-muster"],
+    "kind": "Office of the Shire",
+    "text": [
+      {"sources": ["Pro", "A3", "B3"], "body": "Hobbits kept the idea of a king long after there was anyone to give them orders from [fornost]. They chose Bucca of the Marish to stand in for him in Third Age 1979. The Thain presided over the assembly of the Shire and could call out its forces."},
+      {"sources": ["Pro", "I5", "B3"], "heading": "From Oldbucks to Tooks", "body": "When [gorhendad/Gorhendad Oldbuck] led his people across the Brandywine, the office passed to the Tooks. They made the [great-smials/Great Smials] a centre of family power. In quiet times the title mostly gave its holder precedence."},
+      {"sources": ["VI8", "BA"], "heading": "When authority matters", "body": "[paladin/Paladin] has the means to keep the Chief’s men out of Tookland. After the war his son [pippin/Pippin] becomes Thain in Shire year 1434. The King gives him, the Mayor and the Master of Buckland a standing place among his northern counsellors."}
+    ],
+    "links": ["master-buckland", "mayor-shire", "bandobras", "gerontius"]
+  },
+  {
+    "id": "mayor-shire",
+    "name": "Mayor of Michel Delving",
+    "gateway": "Mayor of Michel Delving",
+    "aliases": ["Mayor of the Shire", "Mayor", "Postmaster", "First Shirriff"],
+    "kind": "Office of the Shire",
+    "text": [
+      {"sources": ["Pro"], "body": "Presiding at banquets sounds like a modest occupation. The Mayor is also Postmaster and head of the [watch-shire/Watch]. Since hobbits write endless letters to relations, the office has work even in years when the Shirriffs can find very little to do."},
+      {"sources": ["VI8", "VI9"], "heading": "Two mayors and a deputy", "body": "[will-whitfoot/Will Whitfoot] sets out to protest against the new order and ends up in the [lockholes/Lockholes]. After his release [frodo/Frodo] deputises for him. Much of the work consists of putting back the few arrangements that served the country before all the new rules."},
+      {"sources": ["BA"], "heading": "Seven elections", "body": "In Shire year 1427 [sam/Samwise Gamgee] wins his first election. In 1476 he gives up office after seven terms. The old gardener’s son has served as Mayor for almost as long as Frodo had lived when he first left Bag End with the Ring."}
+    ],
+    "links": ["lithedays", "shire-protected", "thain", "master-buckland"]
+  },
+  {
+    "id": "master-buckland",
+    "name": "Master of Buckland",
+    "gateway": "Master of Buckland",
+    "aliases": ["Master of the Hall", "Master of Brandy Hall"],
+    "kind": "Office of Buckland",
+    "text": [
+      {"sources": ["I5", "Pro"], "body": "A title that sounds like a household appointment carries influence beyond the walls of [brandy-hall]. The head of the Brandybuck family is acknowledged up and down [buckland] and even by farmers across the river in the Marish."},
+      {"sources": ["I1", "I5", "C"], "heading": "Hosts of a large family", "body": "[gorbadoc/Gorbadoc Broadbelt] is remembered for his table. His grandson [saradoc/Saradoc] presides over the Hall when Frodo buys a small house at Crickhollow. In a country knit together by family visits a furnished house among relatives makes an excellent cover for a journey."},
+      {"sources": ["BA", "Pro"], "heading": "A scholar at the Hall", "body": "[merry/Meriadoc] becomes Master in 1432 by Shire-reckoning. His connections with Rohan and Rivendell show up in the books he leaves behind, on such matters as the names of plants and the reckoning of time."}
+    ],
+    "links": ["gorhendad", "rorimac", "thain", "mayor-shire"]
+  },
+  {
+    "id": "watch-shire",
+    "name": "The Shire Watch",
+    "gateway": "The Watch",
+    "aliases": ["Shirriffs", "Shirriff", "Bounders", "The Watch", "First Shirriff"],
+    "kind": "Customs of the Shire",
+    "text": [
+      {"sources": ["Pro"], "body": "In ordinary times the internal Watch has just three Shirriffs in each of the four Farthings. A feather in a cap is enough to mark one out. A stray animal is a more likely cause of trouble than a neighbour."},
+      {"sources": ["Pro", "I1"], "heading": "At the bounds", "body": "The Bounders watch the borders. Their numbers can rise when strange travellers are about. Their work overlaps in purpose with the hidden guard of the [rangers-north/Rangers], though most hobbits know very little about the latter."},
+      {"sources": ["VI8", "VI9"], "heading": "An arrest by agreement", "body": "Under the Chief the number of officials grows. [robin-smallburrow] has orders to arrest old friends. They agree to go along for a while and then ride off too fast to follow. One of Frodo’s first acts as deputy is to cut the force back to its old size."}
+    ],
+    "links": ["mayor-shire", "frogmorton", "hob-hayward", "brandywine-bridge"]
+  },
+  {
+    "id": "shire-speech",
+    "name": "The speech of the Shire",
+    "gateway": "Hobbitish",
+    "aliases": ["Hobbitish", "Shire-speech", "Hobbit-speech", "Kuduk", "Holbytla"],
+    "kind": "Languages of Middle-earth",
+    "text": [
+      {"sources": ["F", "Names"], "body": "The [hobbits/hobbits] of the west speak a variety of [westron]. Some of their older words survived a change of language. A word like mathom could sound strange to people who had no difficulty understanding the rest of a hobbit’s conversation."},
+      {"sources": ["F", "III8"], "heading": "A name recognised in Rohan", "body": "The Rohirrim have stories of a small people who live in holes. Their word holbytla gives the hobbits an unexpected link to the northern lands they left long ago. The translator of the Red Book uses the connection to explain the English form hobbit."},
+      {"sources": ["F", "Names"], "heading": "Familiar names in another language", "body": "The long and short forms of [sam/Sam’s] name illustrate the translator’s method. Banazîr and Ban belonged to the original speech. Samwise and Sam reproduce the relation of a longer, meaningful personal name to an everyday nickname."}
+    ],
+    "links": ["mathoms", "rohirric", "red-book", "stoors"]
+  },
+  {
+    "id": "gift-men",
+    "name": "The Gift of Men",
+    "gateway": "Gift of Men",
+    "aliases": ["Gift of Ilúvatar", "Mortality", "Doom of Men", "Gift of Death"],
+    "kind": "The fate of mortals",
+    "text": [
+      {"sources": ["S1", "S12"], "body": "Death has a different meaning for each of the two kindreds. The lives of [elves/Elves] are bound to the life of the world. Even when they are slain their spirits remain within it. [men/Men] leave it after a brief stay. Where they go is a question beyond the knowledge of the Elves who tell the story."},
+      {"sources": ["Ak"], "heading": "A gift received with fear", "body": "The people of [numenor/Númenor] had long lives and a clear view, on certain days, of a distant shore where the deathless lived. It was easy to believe that landing on that shore would put an end to death. The messengers of the Valar told them that they had mistaken the reason for its name."},
+      {"sources": ["A5"], "heading": "The last parting", "body": "[aragorn/Aragorn] chooses the time to give up his life while he can still make the choice. [arwen/Arwen], who accepted mortality long before, comes to understand the fear that moved the people of Númenor. The ancient debate ends for them in a room in [rath-dinen/Rath Dínen]."}
+    ],
+    "links": ["eru", "half-elven", "elros", "tar-miriel", "passing-elessar"]
+  }
+]

@@ -1,0 +1,113 @@
+/* Keep the controls inside the dialog's focus trap, or above the illustrated
+   guide on its own pages. The main article can still scroll independently. */
+.narrator {
+  --voice-ink: #fcf0d3;
+  --voice-gold: #f0cb85;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto 16px;
+  gap: 1px 20px;
+  align-items: center;
+  min-width: 0;
+  color: var(--voice-ink);
+  color-scheme: dark;
+  background: linear-gradient(105deg,#243d3c,#14282c 85%);
+  border-top: 1px solid #ead7a84d;
+  padding: 11px 22px 6px;
+  box-shadow: 0 -8px 32px #07100f22;
+  font: 500 14px/1.35 Inter, sans-serif;
+  pointer-events: auto;
+}
+body > .narrator {
+  position: fixed;
+  z-index: 24;
+  bottom: max(15px,env(safe-area-inset-bottom));
+  inset-inline: 12px;
+  max-width: 812px;
+  margin: 0 auto;
+  border: 1px solid #ead7a84d;
+  border-radius: 16px;
+  box-shadow: 0 8px 50px #020b0e88;
+}
+html.narrating-guide {scroll-padding-bottom: 128px}
+.narrating-guide body {padding-bottom: 128px}
+#lore-reader > .narrator {grid-row: 3}
+#lore-reader:has(.narrator) > output {bottom: 99px}
+:is(body, #lore-reader) .narrator-text {display:block; min-width:0; padding:0; text-align:left; font:inherit; color:inherit; border:0; background:transparent; cursor:pointer}
+:is(body, #lore-reader) .narrator-text:hover:enabled .narrator-line {text-decoration:underline; text-underline-offset:3px}
+.narrator-text:disabled {cursor:default}
+.narrator-heading {display: flex; gap: 7px; align-items: center; color: var(--voice-gold)}
+.narrator-heading strong {font-weight: 600; font-size: 13px}
+.narrator-heading .voice-source {color: #bed3cc; border: 1px solid #bbd2ca55; font: 500 11px/1.4 Inter,sans-serif; border-radius: 5px; padding: 0 5px}
+.narrator-heading small {margin-left: 4px; color: #bed3cc; font-size: 12px; font-variant-numeric: tabular-nums}
+.narrator-line {display:block; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; margin-top: 2px; font-size: 14px}
+.narrator-buttons {display: flex; align-items: center; gap: 7px}
+:is(body,#lore-reader) .narrator-buttons :is(button,select) {
+  display: grid;
+  place-items: center;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  min-width: 40px;
+  height: 40px;
+  color: var(--voice-ink);
+  background: transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 0;
+}
+:is(body,#lore-reader) .narrator-buttons select {
+  font: 550 13px/1 Inter, sans-serif;
+  text-align: center;
+  text-align-last: center;
+  width: 58px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px #bdd1cb44;
+}
+.narrator-buttons select option {background: #14282c; color: var(--voice-ink)}
+:is(body,#lore-reader) .narrator-buttons :is(button,select):hover:enabled {background: #ffffff19}
+:is(body,#lore-reader) .narrator-buttons [data-voice=pause] {background: var(--voice-gold); color: #152425}
+:is(body,#lore-reader) .narrator-buttons [data-voice=pause]:hover:enabled {background: #ffe6a7}
+:is(body,#lore-reader) .narrator-buttons [data-voice=pause] svg {fill: currentColor}
+:is(body,#lore-reader) .narrator-buttons button:disabled {opacity: .38; cursor: default}
+:is(body,#lore-reader) .narrator input[type=range] {
+  grid-column: 1/-1;
+  min-width: 0;
+  appearance: none;
+  width: 100%;
+  margin: 0;
+  height: 18px;
+  background: linear-gradient(to right,var(--voice-gold) var(--played),#bdd1cb44 var(--played)) center/100% 3px no-repeat;
+  cursor: pointer;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  touch-action: pan-y;
+}
+.narrator input::-webkit-slider-thumb {appearance: none; width: 12px; height: 12px; border-radius: 50%; background: var(--voice-gold)}
+.narrator input::-moz-range-thumb {width: 12px; height: 12px; border-radius: 50%; background: var(--voice-gold); border: 0}
+.narrator :is(button,input,select):focus-visible {outline: 2px solid var(--voice-gold); outline-offset: 2px}
+.speaking-now {background-color: #edcb8a12; outline: 5px solid #edcb8a12; border-radius: 3px}
+#lore-reader .lr-kindred .speaking-now {box-shadow: 0 0 0 2px #edcb8a}
+#lore-reader .lr-story p.speaking-now {box-shadow: -7px 0 #182727, -9px 0 #edcb8a; color: #fff3da}
+@media (min-width:621px) and (max-width:720px), (max-width:350px) {
+  .narrator-heading {gap:4px}
+  .narrator-heading strong {font-size:12px}
+  .narrator-heading .voice-source {font-size:10px; padding:0 3px}
+}
+@media (max-width: 620px) {
+  .narrator {grid-template-columns: minmax(0,1fr); grid-template-rows: auto 20px auto; padding: 10px 15px max(9px,env(safe-area-inset-bottom)); gap: 0}
+  body > .narrator {inset-inline: 0; bottom: 0; border-radius: 15px 15px 0 0}
+  .narrator-buttons {justify-content: space-between; gap: 4px; max-width: 364px; width: 100%; margin: auto; grid-row: 3}
+  .narrator-heading small {margin-left: auto}
+  .narrator-line {font-size: 13px}
+  .narrating-guide body {padding-bottom: 155px}
+  html.narrating-guide {scroll-padding-bottom: 155px}
+  #lore-reader:has(.narrator) > output {bottom: 151px}
+}
+@media (max-height: 460px) {
+  .narrator .narrator-text {display: none}
+  .narrator {grid-template-columns: 1fr; grid-template-rows: 40px 17px; padding-block: 5px}
+  .narrator-buttons {grid-row: 1; margin: auto}
+}

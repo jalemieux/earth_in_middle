@@ -1,0 +1,70 @@
+.pocket { padding: 24px 0 60px; max-width: 1150px }
+.pocket .page-nav { margin-bottom: 26px }
+.map-tabs { display: flex; gap: 12px }
+.map-tabs .topic { padding: 0 22px }
+.place-list, .journey-list {
+  display: grid; gap: 18px; margin-top: 28px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+}
+.place-list .place { min-height: 188px; padding: 80px 15px 16px }
+.place-list h2 { font-size: 1.85rem; text-shadow: 0 2px 6px #0008 }
+.journey-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)) }
+.journey-list a { padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--jade) }
+.journey-list a:hover { border-color: var(--gilding) }
+.journey-list a svg { color: var(--gold) }
+.pocket-spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4vw; align-items: start }
+.pocket-spread h1 { margin: 8px 0 13px; font-size: clamp(2.6rem, 4vw, 3.6rem) }
+.pocket-spread section > p, .stop p { font-size: 1.08rem; color: #ebeee2 }
+.pocket-map { margin: 0 }
+.pocket-map > svg, .postcard > img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--gilding) }
+.pocket-map text {
+  font: 600 84px/1 Garamond, serif; fill: #fff5d3; stroke: #181909c7; stroke-width: 14px;
+  paint-order: stroke; text-anchor: middle; stroke-linejoin: round;
+}
+.pocket-map polyline { stroke-linejoin: round; stroke-linecap: round; fill: none }
+.pocket-map figcaption { font-size: .78rem; margin-top: 12px; color: var(--faded); line-height: 1.4 }
+.pocket-map figcaption a { text-decoration: underline; text-underline-offset: .18em }
+.map-3d { margin-top: 12px; width: 100%; color: var(--highlight) }
+.postcard > img { aspect-ratio: 2.22; margin-bottom: 22px }
+.pocket .locals { display: flex; gap: 14px; margin: 22px 0; flex-wrap: wrap }
+.pocket .locals a { flex: none; border: 1px solid var(--line); border-radius: 44px; padding: 5px 12px 5px 5px; gap: 10px }
+.pocket .locals a:hover { border-color: var(--gilding) }
+.pocket .locals img { width: 45px; height: 45px }
+.map-tools { display: flex; align-items: center; justify-content: space-between; gap: 6px }
+.map-tools .listen { flex: none; min-height: 40px; padding-inline: 12px; font-size: .86rem }
+.visit-place { font: 600 1.65rem/1.1 var(--serif); text-shadow: 0 1px 5px #000 }
+.stop { padding: 20px; margin: 24px 0; background: #263d394f; border: 1px solid var(--gilding); border-radius: 14px }
+.stop h2:focus { outline: none }
+.stop h2 { margin: 5px 0 8px; font-size: 2rem }
+.stop .actions { margin-top: 20px }
+.stop .actions a { padding-inline: 18px }
+@media (max-width: 775px) {
+  .pocket-spread { grid-template-columns: 1fr; gap: 24px }
+  .pocket-map { width: min(100%, 540px); justify-self: center }
+  .pocket { padding-top: 11px }
+  .travel { gap: 15px }
+  .travel section, .travel .pocket-map { display: contents }
+  .journey-title { order: -2 }
+  .journey-title .kicker { display: none }
+  .journey-title h1 { font-size: clamp(1.75rem, 7.6vw, 2.4rem); line-height: 1.04; margin: 0 }
+  .travel .pocket-map > svg { order: -1; max-width: 440px; justify-self: center }
+  .journey-intro { order: 1 }
+  .travel .pocket-map figcaption { order: 2; margin-top: 0 }
+  .travel .map-3d { margin-top: 0; padding-inline: 8px; font-size: .92rem }
+  .map-tools .kicker { letter-spacing: .09em; font-size: .67rem; gap: 6px }
+  .map-tools .listen { font-size: .82rem; padding-inline: 10px; gap: 6px }
+  .map-tabs .topic { min-width: 0; padding-inline: 13px; font-size: .92rem }
+  .map-tabs { gap: 7px }
+  .pocket .page-nav { gap: 6px; margin-bottom: 18px }
+  .pocket .locals { margin-bottom: 0; gap: 10px }
+  .stop { padding: 12px 15px 15px; margin: 0; scroll-margin: 10px }
+  .stop p { font-size: 1rem }
+  .stop .actions { margin-top: 15px; flex-wrap: wrap; gap: 10px }
+  .stop .actions a { font-size: .9rem; padding-inline: 12px }
+  .stop .actions .gold { margin-left: auto }
+  .stop .actions .outline { padding-inline: 11px }
+}
+@media (max-width: 395px) {
+  .map-tabs .topic { padding-inline: 12px }
+  .map-tabs .topic svg { display: none }
+}

@@ -1,0 +1,708 @@
+[
+  {
+    "id": "region-eriador",
+    "gateway": "Eriador",
+    "aliases": ["Arnor", "North-kingdom", "Northern Kingdom"],
+    "kind": "Western lands",
+    "text": [
+      {"sources": ["Map", "A3"], "body": "Stand between the [region-blue-mountains/Blue Mountains] and the [region-misty-mountains/Misty Mountains] and most of the country in sight belongs to Eriador. [arnor] was the kingdom [elendil] founded over much of it. Even when the realm is gone, the rivers, towns and old roads of Eriador keep their names."},
+      {"sources": ["A3", "B3"], "heading": "The division of Arnor", "body": "After the death of Eärendur in 861 of the Third Age his sons divided the kingdom. [region-arthedain/Arthedain] kept the elder line of kings, [region-cardolan/Cardolan] held the lands to the south and [region-rhudaur/Rhudaur] lay in the east. Possession of the tower on [weathertop] became a cause of strife. A new enemy in the north profited from every quarrel."},
+      {"sources": ["I9", "II2", "A3"], "heading": "The appearance of emptiness", "body": "By the time of the hobbits’ journey the great roads are grassy and the best-known town is [bree]. Yet the heirs of the northern kings still guard the crossings and watch the ways into the [region-the-shire/Shire]. One of the people most often suspected of bringing trouble to the district is its rightful king."}
+    ],
+    "links": ["aragorn", "dunedain", "region-angmar"],
+    "facts": [
+      {"label": "Extent", "value": "The land between the [region-blue-mountains/Blue Mountains] and the [region-misty-mountains/Misty Mountains]", "sources": ["Map", "A3"]},
+      {"label": "Former kingdom", "value": "[arnor] and its successors, Arthedain, Cardolan and Rhudaur", "sources": ["A3"]}
+    ]
+  },
+  {
+    "id": "region-the-shire",
+    "gateway": "The Shire",
+    "aliases": ["Shire", "Sûza", "Four Farthings", "Buckland", "Westmarch"],
+    "kind": "Homeland of the Shire-hobbits",
+    "text": [
+      {"sources": ["Pro", "A3", "B3"], "body": "The Shire began with permission to cross a bridge. In Third Age 1601 [marcho-and-blanco/Marcho and Blanco] led settlers out of Bree into the little-used lands west of the [river-baranduin/Baranduin]. They owed the King the care of the roads and bridges, a welcome for his messengers and acknowledgement of his rule. They counted that first year as the beginning of a calendar of their own."},
+      {"sources": ["Pro", "I5"], "heading": "Four quarters and a fifth country", "body": "The Three-Farthing Stone stands near the meeting of the West, East and South Farthings. Farther north is the Northfarthing. Across the Brandywine the Brandybucks established [bucklebury/Brandy Hall] and the narrow land of Buckland, tucked between river and forest."},
+      {"sources": ["Pro", "VI8"], "heading": "A very small government", "body": "A Thain in [tuckborough], a Master in Buckland and an elected Mayor in [michel-delving] share what little public business there is. The postal service keeps busy. A dozen Shirriffs ordinarily see to internal order. The multiplication of officials is one of the first signs to the returning travellers of how badly things have gone wrong."},
+      {"sources": ["VI9", "BA"], "heading": "An extraordinary growing season", "body": "After the [battle-bywater/Battle of Bywater] the lost trees trouble [sam/Sam] most. He puts the gift of [galadriel] to work village by village. The year 1420 becomes a standard against which the quality of beer and harvests is judged for generations."},
+      {"sources": ["Pro", "Nomen", "I1"], "heading": "How to divide a Shire", "body": "The word farthing here means a fourth part. At the [three-farthing-stone/Three-Farthing Stone] a walker can stand at the junction of three quarters of the country. The fourth, the Northfarthing, is some way off. [buckland/Buckland], across the river, has its own Master and belongs to none of the four."}
+    ],
+    "links": ["hobbits", "shire-calendar", "hobbiton"],
+    "facts": [
+      {"label": "Settlement", "value": "[found-shire/Third Age 1601], year one of [shire-calendar/Shire-reckoning]", "sources": ["Pro", "B3"]},
+      {"label": "Extent in the Prologue", "value": "Forty leagues from the Far Downs to the [brandywine-bridge/Brandywine Bridge] and fifty from north to south", "sources": ["Pro"]},
+      {"label": "Local offices", "value": "[thain/Thain], [master-buckland/Master of Buckland] and [mayor-shire/Mayor of Michel Delving]", "sources": ["Pro"]}
+    ]
+  },
+  {
+    "id": "region-lindon",
+    "gateway": "Lindon",
+    "aliases": ["Forlindon", "Harlindon", "Ossiriand"],
+    "kind": "Coast of the Eldar",
+    "text": [
+      {"sources": ["S14", "S24", "B2", "Map"], "body": "In the First Age Lindon was a name of the country of the Green-elves east of the river Gelion. When much of [beleriand] went under the sea, land survived along the [region-blue-mountains/Blue Mountains]. The new gulf divided the country into Forlindon on the north and Harlindon on the south."},
+      {"sources": ["Rings", "UGal"], "heading": "Last of the High Kings", "body": "[gil-galad] ruled from this coast. He distrusted the stranger who offered instruction to the Elves of Eregion. When Sauron’s armies at last reached the river Lhûn, ships from Númenor came to his aid. His own last march from Lindon took him all the way to Mordor."},
+      {"sources": ["B3", "Rings"], "heading": "The keeper of the shore", "body": "No successor took up the High Kingship after Gil-galad fell. [cirdan/Círdan] remained to build and keep ships for those who would leave Middle-earth. Many who crossed Eriador westward in the Third Age were making their last journey through familiar lands."}
+    ],
+    "links": ["grey-havens", "forlond", "harlond"],
+    "facts": [
+      {"label": "Earlier landscape", "value": "A remnant of [beleriand] west of the Blue Mountains", "sources": ["S14", "S24"]},
+      {"label": "Rulers", "value": "[gil-galad], and [cirdan/Círdan] at the [grey-havens/Grey Havens]", "sources": ["B2", "Rings"]}
+    ]
+  },
+  {
+    "id": "region-blue-mountains",
+    "gateway": "Blue Mountains",
+    "aliases": ["Ered Luin", "Ered Lindon", "Mountains of Lune"],
+    "kind": "Western mountain chain",
+    "text": [
+      {"sources": ["S10", "S14", "Beleriand"], "body": "When the Grey-elves of Beleriand first met the [dwarves] coming over the mountains, each people had things to teach the other. In the east of the range were the Dwarf cities of [belegost] and [nogrod]. Their craftsmen built, armed and traded with some of the greatest houses of the Elves."},
+      {"sources": ["S24", "B2", "Map"], "heading": "A gap where there was a range", "body": "Compare the map of Beleriand with the country of [region-lindon/Lindon]. The Gulf of Lhûn now cuts through the chain. Many Dwarves of the ruined cities went east and added their skills and numbers to the wealth of [moria/Khazad-dûm]."},
+      {"sources": ["AD", "H1"], "heading": "A home in exile", "body": "Centuries after Smaug took Erebor, [thrain/Thráin] and [thorin/Thorin] established new halls in these mountains. Here Thorin gathered enough of his people to make a living again. Roads east from their workshops ran straight through the Shire."}
+    ],
+    "links": ["river-lhun", "road-great-east-road"],
+    "facts": [
+      {"label": "Ancient cities", "value": "[belegost] and [nogrod], of the Dwarves", "sources": ["S10", "S14"]},
+      {"label": "In exile", "value": "[thrain/Thráin] and [thorin/Thorin] make a new home in these mountains", "sources": ["AD"]}
+    ]
+  },
+  {
+    "id": "region-angmar",
+    "gateway": "Angmar",
+    "aliases": ["Iron Home", "Witch-realm"],
+    "kind": "Northern realm",
+    "text": [
+      {"sources": ["A3", "B3"], "body": "Around Third Age 1300 a kingdom appeared on both sides of the northern mountains. Its ruler established his seat at [carn-dum] and gathered Men, Orcs and other creatures. The survivors of Arnor knew him as a sorcerer long before they understood which of Sauron’s servants had come north."},
+      {"sources": ["A3"], "heading": "Three enemies, one at a time", "body": "The hill-men of [region-rhudaur/Rhudaur] became his allies. In 1409 his forces broke the defenders of [region-cardolan/Cardolan] and destroyed the great tower at [weathertop]. [region-arthedain/Arthedain] held on for more than five hundred years after that."},
+      {"sources": ["A3", "A4"], "heading": "A victory that came too late", "body": "An army from Gondor, Elves of Lindon and Rivendell and the remnants of the North-kingdom defeated Angmar in 1975. The kingdom of the [witch-king/Witch-king of Angmar] was destroyed, but so was the line of kings ruling from Fornost. The victor in that much longer contest was Sauron."}
+    ],
+    "links": ["fornost", "arvedui"],
+    "facts": [
+      {"label": "Rise", "value": "About 1300, Third Age, under the [witch-king/Witch-king]", "sources": ["A3", "B3"]},
+      {"label": "Defeat", "value": "The [battle-fornost/Battle of Fornost], 1975", "sources": ["A3", "B3"]}
+    ]
+  },
+  {
+    "id": "region-arthedain",
+    "gateway": "Arthedain",
+    "aliases": ["Kingdom of the Northern Dúnedain"],
+    "kind": "Successor of Arnor",
+    "text": [
+      {"sources": ["A3"], "body": "Of the three realms formed when Arnor divided, Arthedain kept its capital at [fornost] and the direct line of Isildur through the eldest son. When the other royal lines failed, [argeleb-i/Argeleb I] claimed authority over all Arnor. His neighbours in Rhudaur answered with war."},
+      {"sources": ["Pro", "A3"], "heading": "Land for the hobbits", "body": "The King who let the hobbits settle in the Shire was [argeleb-ii/Argeleb II]. The green country beyond the Brandywine had once been part of the royal domain. A hobbit tradition holds that their bowmen went to the last battle at Fornost, though the surviving records of Men say nothing about them."},
+      {"sources": ["A3"], "heading": "What passed to the Rangers", "body": "When [arvedui] died in the north his son [aranarth] took the title of Chieftain. Elrond kept the heirlooms at [rivendell]. The next time an heir held the sceptre as king he was also ruler of Gondor."}
+    ],
+    "links": ["region-the-shire", "region-angmar"],
+    "facts": [
+      {"label": "Division of the realm", "value": "Third Age 861, after the death of Eärendur of [arnor]", "sources": ["A3", "B3"]},
+      {"label": "Capital", "value": "[fornost], on the North Downs", "sources": ["A3"]},
+      {"label": "Last king", "value": "[arvedui], father of [aranarth]", "sources": ["A3"]}
+    ]
+  },
+  {
+    "id": "region-rhudaur",
+    "gateway": "Rhudaur",
+    "aliases": ["The Angle", "Ettenmoors"],
+    "kind": "Eastern kingdom of old Arnor",
+    "text": [
+      {"sources": ["A3", "Map"], "body": "The eastern kingdom included the wooded country towards the Misty Mountains and the Angle between the [river-hoarwell/Hoarwell] and the [river-bruinen/Loudwater]. The [dunedain/Dúnedain] were few here. When the royal line died out a lord of the hill-men took power and made a secret alliance with Angmar."},
+      {"sources": ["A3", "I12"], "heading": "The land after the kings", "body": "The Dúnedain who survived were driven out. Long afterwards the travellers east of the Last Bridge glimpse walls and towers high on the ridges. [aragorn/Aragorn] knows what sort of people once lived in those hills and is careful about where to lead his companions."},
+      {"sources": ["Pro", "A3"], "heading": "A hobbit road", "body": "Some of the Stoors once settled in the Angle. War and fear of Angmar drove many away again. One group went back over the mountains to the [region-vales-of-anduin/Anduin], where a much later family would include [gollum/Sméagol]."}
+    ],
+    "links": ["region-trollshaws"],
+    "facts": [
+      {"label": "Position", "value": "Between the Weather Hills, the Ettenmoors and the [region-misty-mountains/Misty Mountains]", "sources": ["A3"]},
+      {"label": "A disputed tower", "value": "[weathertop/Amon Sûl], claimed by all three successor kingdoms", "sources": ["A3"]}
+    ]
+  },
+  {
+    "id": "region-cardolan",
+    "gateway": "Cardolan",
+    "kind": "Southern kingdom of old Arnor",
+    "text": [
+      {"sources": ["A3", "Map"], "body": "The country between the Brandywine, the Greyflood and the Great East Road became Cardolan when Arnor divided. Its kings disputed the possession of [weathertop], where the great seeing-stone gave its keeper a reason to look well beyond the neighbouring hills."},
+      {"sources": ["A3"], "heading": "A prince without a name", "body": "The last prince fell in the war of 1409. A remnant of his people held out among the ancient tombs of the [barrow-downs] and some took refuge in the [old-forest]. Centuries later the Great Plague emptied much of the surviving country."},
+      {"sources": ["A3", "I8"], "heading": "A long afterlife", "body": "The spirits that entered the tombs made even the roads close by a cause for unease. Yet a blade made by a smith of this old northern world would reach the Pelennor in the hand of a hobbit from across the river."}
+    ],
+    "links": ["region-minhiriath", "merry", "barrow-blades"],
+    "facts": [
+      {"label": "Borders", "value": "South of the East Road, between the [river-baranduin/Brandywine] and the [river-gwathlo/Greyflood]", "sources": ["A3"]},
+      {"label": "Last defences", "value": "The [barrow-downs/Barrow-downs] and the [old-forest/Old Forest]", "sources": ["A3"]}
+    ]
+  },
+  {
+    "id": "region-trollshaws",
+    "gateway": "Trollshaws",
+    "aliases": ["Troll woods"],
+    "kind": "Upland woods",
+    "text": [
+      {"sources": ["H2", "I12"], "body": "East of the [last-bridge] the road climbs through wooded ridges cut by narrow valleys. A shaw is a wood. The name tells a traveller which of the local inhabitants to fear most, but the broken towers and overgrown walls on the heights tell of an earlier danger."},
+      {"sources": ["H2", "H3"], "heading": "Treasure at the edge of the road", "body": "In a cave here three trolls have accumulated the spoils of unrecorded thefts. Among the swords are weapons from [gondolin], a city lost in the First Age far to the west. Even Elrond can only suggest how they travelled so far from the place where they were forged."},
+      {"sources": ["I12"], "heading": "The cost of leaving the road", "body": "[aragorn/Aragorn] takes the wounded Frodo into these hills to avoid a more dangerous enemy. The country forces slow detours. A path beaten out long ago by the trolls finally takes the travellers towards familiar ground and the [troll-clearing/stone figures] Bilbo left behind."}
+    ],
+    "links": ["region-rhudaur"],
+    "facts": [
+      {"label": "Road", "value": "Between the [last-bridge] and the [ford-of-bruinen]", "sources": ["Map", "I12"]},
+      {"label": "Seen on two journeys", "value": "The stone [trolls] in a [troll-clearing/woodland clearing]", "sources": ["H2", "I12"]}
+    ]
+  },
+  {
+    "id": "region-eregion",
+    "gateway": "Eregion",
+    "aliases": ["Hollin", "Land of Holly"],
+    "kind": "Realm of the Elven-smiths",
+    "text": [
+      {"sources": ["B2", "UGal", "II3"], "body": "The holly trees that gave this country its name long outlived its towns. Elves settled here about Second Age 750, close to the [mithril] of Khazad-dûm. Friendship with the neighbouring Dwarves helped make [ost-in-edhil] a centre of craft. [celebrimbor] came from a family whose work had already changed the history of the world."},
+      {"sources": ["Rings", "UGal"], "heading": "A school for making rings", "body": "The smiths learned from a visiting teacher calling himself Annatar. Their greatest work was the [three-rings/Three Rings], made by Celebrimbor himself. When [sauron] revealed the purpose of his instruction, the smiths tried to save what they had made from the hand of its intended master."},
+      {"sources": ["B2", "UGal"], "heading": "Two refuges", "body": "While the Dwarves struck at Sauron’s rear and then shut the western doors, [elrond/Elrond] led many of the survivors north to found [rivendell]. Those two places of refuge would still stand on either side of the path followed many centuries later by the Ring-bearer."}
+    ],
+    "links": ["doors-of-durin", "hollin-ridge"],
+    "facts": [
+      {"label": "Settlement", "value": "Founded by the [noldor/Noldor] in Second Age 750", "sources": ["B2"]},
+      {"label": "City", "value": "[ost-in-edhil], home of the Elven-smiths", "sources": ["UGal", "Rings"]},
+      {"label": "Fall", "value": "[war-eregion/Second Age 1697], leading to the foundation of Rivendell", "sources": ["B2"]}
+    ]
+  },
+  {
+    "id": "region-minhiriath",
+    "gateway": "Minhiriath",
+    "aliases": ["Land between the rivers", "Eryn Vorn"],
+    "kind": "Woodlands of the western coast",
+    "text": [
+      {"sources": ["Map", "UGal"], "body": "The name describes the country between the [river-baranduin/Baranduin] and [river-gwathlo/Gwathló]. In the Second Age a traveller crossing the rivers would have found forests nearly unbroken for a great distance on either side. That abundance brought shipbuilders from Númenor and made the woods a battleground."},
+      {"sources": ["UGal"], "heading": "A forest pushed back to the cape", "body": "The inhabitants fought to keep their trees. Some sided with [sauron/Sauron] against the settlers and the Elves. Logging and war together left the middle country open. On the coast the dark woods of Eryn Vorn survived, a refuge for people who had retreated from the river."},
+      {"sources": ["A3", "B3"], "heading": "After the plague", "body": "The Great Plague and the slow loss of the northern kingdom left few settled communities. [tharbad] outlasted most of them, until floods took even that crossing."}
+    ],
+    "links": ["region-cardolan", "lond-daer"],
+    "facts": [
+      {"label": "Between rivers", "value": "The [river-baranduin/Brandywine] and the [river-gwathlo/Greyflood]", "sources": ["Map", "UGal"]},
+      {"label": "Older realm", "value": "Part of [region-cardolan/Cardolan], south of the East Road", "sources": ["A3"]}
+    ]
+  },
+  {
+    "id": "region-enedwaith",
+    "gateway": "Enedwaith",
+    "aliases": ["Middle-folk", "Middle lands"],
+    "kind": "Between the kingdoms",
+    "text": [
+      {"sources": ["UGal", "Map"], "body": "South of the Greyflood and north of the Isen lies the country between the old kingdoms of Arnor and Gondor. A great road crossed it. Neither king established a settled rule over the whole region. The maintenance of the bridge and approaches at [tharbad] was a shared undertaking."},
+      {"sources": ["UGal"], "heading": "Where the forest went", "body": "Timber from both sides of the river went to the shipyards of [lond-daer]. The conflict with the seafarers drove some of the forest people towards the mountains. Their descendants in the eastern uplands became known to the Riders as the [dunlendings/Dunlendings]."},
+      {"sources": ["VI6"], "heading": "An encounter on the homeward road", "body": "On the long way back towards Rivendell, the returning travellers overtake a shabby pair walking north, [saruman] and [grima/Gríma]. The Wizard has much farther to go than the company suspects."}
+    ],
+    "links": ["region-dunland", "road-greenway"],
+    "facts": [
+      {"label": "Extent", "value": "From the [river-gwathlo/Greyflood] to the [river-isen/Isen]", "sources": ["Map", "UGal"]},
+      {"label": "Coastal settlement", "value": "[lond-daer] at the mouth of the Greyflood", "sources": ["UGal", "Map"]}
+    ]
+  },
+  {
+    "id": "region-dunland",
+    "gateway": "Dunland",
+    "aliases": ["Land of the Dunlendings"],
+    "kind": "Hill country",
+    "text": [
+      {"sources": ["Map", "UGal", "AR"], "body": "The foothills on the western side of the southern Misty Mountains shelter a people with a long memory of dispossession. Their ancestors had lived in lands that later belonged to Gondor. They saw the Riders settle on the other side of the [river-isen/Isen] and resented the giving of land they still considered theirs."},
+      {"sources": ["AR"], "heading": "A king for one winter", "body": "An insult at court ended in the death of Freca at the hand of [helm/Helm Hammerhand]. His son [wulf] allied with enemies of Rohan and took the throne at [edoras]. The Long Winter helped him conquer the country and made it almost impossible to hold."},
+      {"sources": ["III7", "III8"], "heading": "What Saruman told the prisoners", "body": "After [helms-deep] the Dunlendings expect to be burned alive by their captors. Instead they help bury the dead and repair the damage. In exchange for their release they swear to return home and never again march in arms across the fords."}
+    ],
+    "links": ["gap-of-rohan", "dunlendings"],
+    "facts": [
+      {"label": "Setting", "value": "Western slopes of the southern Misty Mountains, north of the Isen", "sources": ["Map", "AR"]},
+      {"label": "Royal claimant", "value": "[wulf], son of Freca, takes [edoras] in the [long-winter/Long Winter]", "sources": ["AR"]}
+    ]
+  },
+  {
+    "id": "region-misty-mountains",
+    "gateway": "Misty Mountains",
+    "aliases": ["Hithaeglir", "Mountains of Mist"],
+    "kind": "Range dividing east and west",
+    "text": [
+      {"sources": ["S3", "Map"], "body": "An old account of the first journey of the Elves says that [morgoth/Melkor] raised this range to hinder the riding of [orome/Oromë]. Looking up at the heights, some of the Elves lost heart and went south along the Great River. The split in their company helped shape the languages and peoples on both sides of the mountains."},
+      {"sources": ["H4", "H5", "II3", "II4"], "heading": "Three ways through", "body": "From Rivendell [bilbo/Bilbo] attempts the [high-pass] and goes much of the way underground. The Fellowship tries the higher [redhorn-gate] above Hollin. Below that road another way lies through the halls of [moria]. A fourth choice, to go round the southern end, brings a traveller within reach of Isengard."},
+      {"sources": ["AD", "Banks"], "heading": "A road through a history", "body": "[mount-gundabad] in the north and [mirrormere] farther south mark the beginning and the destination of [durin/Durin’s] wandering. Dwarves, Orcs and far older things have occupied the dark between the peaks. A journey into the mountains can suddenly become an encounter with a vanished age."},
+      {"sources": ["Index", "Map", "II3"], "heading": "Naming individual peaks", "body": "Hithaeglir takes in a whole line of misty summits. [gimli] can narrow the view to three and give each its name in the speech of his people. Barazinbar is [caradhras], Zirakzigil is [celebdil] and Bundushathûr is [fanuidhol]. The three rise over the same underground city, [moria]."}
+    ],
+    "links": ["region-eriador", "region-vales-of-anduin"],
+    "facts": [
+      {"label": "Extent", "value": "From [mount-gundabad] to [methedras] above Isengard", "sources": ["Map"]},
+      {"label": "Crossings", "value": "The [high-pass], [redhorn-gate] and the halls of [moria]", "sources": ["H4", "II3", "II4"]}
+    ]
+  },
+  {
+    "id": "region-grey-mountains",
+    "gateway": "Grey Mountains",
+    "aliases": ["Ered Mithrin"],
+    "kind": "Northern mountain chain",
+    "text": [
+      {"sources": ["Map", "AD"], "body": "From near [mount-gundabad] the Grey Mountains run east above the forests of Wilderland. After the abandonment of Moria many of [durin/Durin’s] people made their homes in this mineral-rich range. For a time their kings left Erebor to live among the greater number of their people here."},
+      {"sources": ["AD", "B3"], "heading": "The return of dragons", "body": "Dragons multiplied among the northern wastes. In Third Age 2589 a cold-drake killed King Dáin I and his son Frór outside the doors of their hall. The surviving sons divided their people between [erebor] and the [iron-hills]. The kinship between those settlements would decide the future of the North."},
+      {"sources": ["H18", "Map"], "heading": "Along the foothills", "body": "Between the mountains and the eaves of Mirkwood runs the long way home taken by [bilbo/Bilbo] after the Battle of Five Armies."}
+    ],
+    "links": ["region-withered-heath", "north-mirkwood"],
+    "facts": [
+      {"label": "Dwarven settlers", "value": "Most of [durin/Durin’s] people gather here under Thorin I", "sources": ["AD"]},
+      {"label": "Great migration", "value": "In 2590 [thror/Thrór] goes to Erebor and [gror/Grór] to the Iron Hills", "sources": ["AD", "B3"]}
+    ]
+  },
+  {
+    "id": "region-mirkwood",
+    "gateway": "Mirkwood",
+    "aliases": ["Greenwood the Great", "Eryn Galen", "Eryn Lasgalen", "Taur e-Ndaedelos", "Wood of Greenleaves"],
+    "kind": "Great forest of Wilderland",
+    "text": [
+      {"sources": ["UGal", "B3"], "body": "Once called Greenwood the Great, the forest sheltered [silvan-elves/Silvan Elves] from the early journeys of their people. Their rulers moved north in stages. Around Third Age 1050 a shadow spread from a bare hill in the south, [dol-guldur]. The name by which outsiders knew the forest changed with it."},
+      {"sources": ["H7", "H8", "H9"], "heading": "Two paths and a river", "body": "The old eastward road had grown dangerous and its far end was lost among the marshes. [beorn] directs Thorin’s company to the narrower [road-elf-path/Elf-path] in the north. It leads across a stream of sleep, close to the hunting grounds of giant spiders and towards the halls of [thranduil]. A river running out beneath those halls offers an unorthodox exit."},
+      {"sources": ["B3", "II2"], "heading": "Two prisoners", "body": "In the south [gandalf] finds the father of Thorin dying in Sauron’s dungeons. Nearly seventy years after Bilbo crosses the wood, [gollum] escapes the custody of the Elves in the north. [legolas] travels far from home to report the loss."},
+      {"sources": ["BW"], "heading": "A new name in spring", "body": "After the fall of Sauron the victors rename the forest Eryn Lasgalen, the Wood of Greenleaves. Thranduil keeps the north and [celeborn] takes the south. Between them the Woodmen and [beornings/Beornings] receive the middle country."}
+    ],
+    "links": ["elvenkings-halls", "rhosgobel"],
+    "facts": [
+      {"label": "Earlier name", "value": "Greenwood the Great, darkened about Third Age 1050", "sources": ["B3"]},
+      {"label": "Two strongholds", "value": "[elvenkings-halls/The Elvenking’s Halls] in the north and [dol-guldur] in the south", "sources": ["H9", "B3"]},
+      {"label": "New name", "value": "Eryn Lasgalen, the Wood of Greenleaves, in 3019", "sources": ["BW"]}
+    ]
+  },
+  {
+    "id": "region-lothlorien",
+    "gateway": "Lothlórien",
+    "aliases": ["Lórien", "Laurelindórenan", "Lindórinand", "Dwimordene", "Golden Wood"],
+    "kind": "Land of the Galadhrim",
+    "text": [
+      {"sources": ["UGal", "II6"], "body": "A woodland people lived beside the [river-silverlode/Silverlode] long before [galadriel] and [celeborn] became their guardians. The earlier kings went to war against Sauron. The tragedy of the last of them, [amroth], is remembered in a hill, a song and the name of a haven far away by the sea."},
+      {"sources": ["II6", "II7"], "heading": "The trees in winter", "body": "When the Company arrives in January the [mallorn/mallorns] carry golden leaves. They will hold them until the new green leaves come in spring. The platforms in the branches begin as a way to watch the border. At [caras-galadhon] an entire city lives in the trees."},
+      {"sources": ["II7", "II8", "II9"], "heading": "The problem with counting days", "body": "[sam/Sam] thinks only a little time has gone by until he sees the moon on the river. [legolas] tries to explain how slowly things change for the Elves even as the days run away from them. For Galadriel, who wears [nenya], the end of the quest means the end of the power that helped preserve this land."},
+      {"sources": ["BW", "A5"], "heading": "The forest after the Ring", "body": "Three assaults from Dol Guldur fail. The wood survives the war. When [arwen/Arwen] comes back after her husband’s death, it is the people who have gone."}
+    ],
+    "links": ["the-naith", "cerin-amroth"],
+    "facts": [
+      {"label": "People", "value": "The Galadhrim under [celeborn] and [galadriel]", "sources": ["II6", "UGal"]},
+      {"label": "City", "value": "[caras-galadhon], among the [mallorn/mallorn trees]", "sources": ["II6", "II7"]},
+      {"label": "War in the wood", "value": "[lorien-assaults/Three assaults] from Dol Guldur in March 3019", "sources": ["BW"]}
+    ]
+  },
+  {
+    "id": "region-fangorn",
+    "gateway": "Fangorn Forest",
+    "aliases": ["Fangorn", "Entwood", "Tauremorna"],
+    "kind": "Forest of the Ents",
+    "text": [
+      {"sources": ["III4", "II2"], "body": "[treebeard] and his country share a name. The wood under the last peaks of the Misty Mountains is a remnant of a much larger forest. In old songs the Ent remembers walking among trees in places that now lie under the sea. Even some of these surviving valleys are old and dangerous to him."},
+      {"sources": ["III4"], "heading": "A shepherd’s problem", "body": "Some trees are waking up. Some of the [ents] are growing so still and rooted that they can hardly be distinguished from trees. [merry/Merry] and [pippin/Pippin] discover a wide range of temperaments between the two. [quickbeam] seems positively hasty by the standards of the assembly at [derndingle]."},
+      {"sources": ["III4", "III8", "III9"], "heading": "When the trees move", "body": "Saruman has been felling the trees nearest his works. The answer comes in two parts. The Ents march to [isengard]. The darker host of the [huorns] goes on to the valley below Helm’s Deep. By morning an army that counted on an open way home is trapped against a forest."},
+      {"sources": ["VI6"], "heading": "An exchange between friends", "body": "[legolas] makes good his part of a bargain after the war. He brings [gimli] into Fangorn, having first gone underground with him to see the Glittering Caves."}
+    ],
+    "links": ["wellinghall", "river-entwash"],
+    "facts": [
+      {"label": "Namesake", "value": "[treebeard], whose name in Sindarin is Fangorn", "sources": ["III4"]},
+      {"label": "River", "value": "The upper [river-entwash/Entwash] runs out of the forest", "sources": ["Map", "III4"]},
+      {"label": "Assembly place", "value": "[derndingle], where the Ents decide on war", "sources": ["III4"]}
+    ]
+  },
+  {
+    "id": "region-rhovanion",
+    "gateway": "Rhovanion",
+    "aliases": ["Wilderland", "Kingdom of Rhovanion"],
+    "kind": "Lands east of the mountains",
+    "text": [
+      {"sources": ["Map", "Wild", "A4"], "body": "The name Wilderland on [bilbo/Bilbo]’s map takes in the [region-vales-of-anduin/valleys of the Anduin], Mirkwood and the roads to Dale. Gondor’s chroniclers often use Rhovanion more narrowly for the open lands east of the forest where the Northmen raised horses and lived under kings of their own."},
+      {"sources": ["A4", "UCir"], "heading": "A northern queen in Gondor", "body": "The southern prince [valacar/Valacar] served as ambassador to King [vidugavia/Vidugavia]. He married the king’s daughter [vidumavi/Vidumavi]. Their son, called Vinitharya in his mother’s country and [eldacar/Eldacar] in Gondor, would have to fight for a throne his enemies claimed his northern blood disqualified him from holding."},
+      {"sources": ["UCir", "AR"], "heading": "A people scattered", "body": "The [wainriders/Wainriders] broke the power of the Northmen in the east. Some fled south, others joined kin by the Anduin. From survivors who gathered in the river valleys came the [eotheod/Éothéod], the horse people who would eventually settle Rohan."}
+    ],
+    "links": ["dale", "region-rhun"],
+    "facts": [
+      {"label": "Common Speech", "value": "Wilderland, east of the [region-misty-mountains/Misty Mountains]", "sources": ["Map", "Wild"]},
+      {"label": "Peoples", "value": "Northmen, including the ancestors of the [rohirrim/Riders of Rohan]", "sources": ["A4", "UCir"]}
+    ]
+  },
+  {
+    "id": "region-vales-of-anduin",
+    "gateway": "Vales of Anduin",
+    "aliases": ["Anduin Vale", "Vales of the Great River"],
+    "kind": "River valleys",
+    "text": [
+      {"sources": ["Map", "Pro"], "body": "A long strip of habitable land lies between the forests of Wilderland and the eastern foothills of the Misty Mountains. The headwaters of the [river-anduin/Anduin] come together in the north. South of them old routes across the mountains meet fords and ferrying places."},
+      {"sources": ["Pro", "I2", "UCir"], "heading": "Two peoples before their better-known homes", "body": "Stories of the [hobbits] begin in these valleys long before they settled the Shire. One family of Stoors remained near the [gladden-fields]. Centuries later [eorl/Eorl] led a host downriver from the far north. The names and language of the Riders kept traces of the old neighbourhood the hobbits had forgotten."},
+      {"sources": ["H7", "II1", "BW"], "heading": "Who guards the road", "body": "[beorn] keeps an eye on the country round the Carrock. By the War of the Ring his people and their neighbours are strong enough to guard journeys between east and west. After the war the Woodmen and [beornings/Beornings] receive land in the middle of the recovered forest."}
+    ],
+    "links": ["framsburg", "the-carrock"],
+    "facts": [
+      {"label": "River", "value": "The [river-anduin/Great River] between the Misty Mountains and Mirkwood", "sources": ["Map"]},
+      {"label": "Early inhabitants", "value": "The [hobbits/hobbits], including the [stoors/Stoors] of the river country", "sources": ["Pro", "I2"]}
+    ]
+  },
+  {
+    "id": "region-withered-heath",
+    "gateway": "Withered Heath",
+    "aliases": ["Dragon country"],
+    "kind": "Northern heath",
+    "text": [
+      {"sources": ["Wild", "H1"], "body": "Look for the place where the eastern end of the [region-grey-mountains/Grey Mountains] forks on the map of Wilderland. In the long valley between the arms lies the Withered Heath. The Dwarves know it as a place where dragons breed. A dragon on a map is much less worrying than one with an accurate report of the wealth of a neighbouring kingdom."},
+      {"sources": ["H1", "AD"], "heading": "What comes out of the North", "body": "The deaths of Dáin I and his son drove their people towards Erebor and the Iron Hills. Generations later [smaug] came down from the north to the richest of those settlements. [thorin/Thorin] remembers the noise of the trees breaking and a mountain lit by fire."}
+    ],
+    "links": ["erebor"],
+    "note": "The heath is associated with dragons as a people. The account of Smaug’s attack gives no precise starting point for his flight.",
+    "facts": [
+      {"label": "Setting", "value": "East among the spurs of the [region-grey-mountains/Grey Mountains]", "sources": ["Wild", "H1"]},
+      {"label": "Peril of the North", "value": "Breeding ground of [dragons]", "sources": ["H1", "AD"]}
+    ]
+  },
+  {
+    "id": "region-rohan",
+    "gateway": "Rohan",
+    "aliases": ["Riddermark", "The Mark", "Calenardhon", "Land of the Horse-lords", "Rochand"],
+    "kind": "Kingdom of the Riders",
+    "text": [
+      {"sources": ["UCir", "AR"], "body": "The green province of Calenardhon once belonged to Gondor. Plague and war had emptied much of it by the time [cirion] sent north for help. In Third Age 2510 the riders of [eorl/Eorl] arrived at the Field of Celebrant in time to save his army. A grant of land and a sworn alliance brought their families south."},
+      {"sources": ["AR", "Map"], "heading": "How to read the Mark", "body": "Start at [edoras]. The hills below the White Mountains are the settled heart of the country. West lies the Westfold with its refuge at [helms-deep]. East lies the road towards Gondor. North of the settled lands the [river-entwash/Entwash] cuts the grass plains into the Eastemnet and Westemnet."},
+      {"sources": ["AR", "III6"], "heading": "Three lines of kings", "body": "Twice the crown passes through a king’s sister when no son survives to inherit. After the Long Winter Fréaláf succeeds Helm. At the Pelennor [theoden/Théoden] names [eomer/Éomer] as his successor. The royal graves beside the road into Edoras make the first two lines easy to count."},
+      {"sources": ["F", "III2"], "heading": "A people heard through translation", "body": "The Riders call their land the Mark and themselves the Eorlingas. The forms of Old English in the book represent an older relative of the Common Speech. They let an English reader hear something like the half-familiar sounds the hobbits hear."}
+    ],
+    "links": ["rohirrim", "barrowfield", "oath-cirion"],
+    "facts": [
+      {"label": "Founded", "value": "Third Age 2510, after the [battle-celebrant/Battle of the Field of Celebrant]", "sources": ["AR", "UCir"]},
+      {"label": "Original name", "value": "Calenardhon, formerly a province of [region-gondor/Gondor]", "sources": ["AR", "UCir"]},
+      {"label": "First king", "value": "[eorl/Eorl the Young], founder of the House of Eorl", "sources": ["AR"]}
+    ]
+  },
+  {
+    "id": "region-white-mountains",
+    "gateway": "White Mountains",
+    "aliases": ["Ered Nimrais", "Mountains of the White Horns"],
+    "kind": "Mountain chain",
+    "text": [
+      {"sources": ["South", "V1"], "body": "The range runs from near the [gap-of-rohan] in the west to [mindolluin] above Minas Tirith in the east. The north side overlooks the wide grasslands of Rohan and Anórien. On the south the valleys of many rivers open into the populated country between the mountains and the sea."},
+      {"sources": ["V2", "V3"], "heading": "Two ends of an ancient road", "body": "At [dunharrow/Dunharrow] the [paths-of-the-dead/old road] enters the Haunted Mountain, Dwimorberg. South of the watershed it emerges above the dark springs of the [river-morthond/Morthond], with a long descent still to go before the hill of [erech]. The peoples on both sides know that the dead guard the way."},
+      {"sources": ["V1", "V5"], "heading": "Two ways to send a message", "body": "The line of [beacons/beacons] on the northern foothills can pass a warning quickly west. In the woods beneath one of the signal stations the drums of the [druedain/Drúedain] carry reports far more precise than the lighting of a fire."}
+    ],
+    "links": ["paths-of-the-dead", "dol-amroth"],
+    "facts": [
+      {"label": "Sindarin name", "value": "Ered Nimrais", "sources": ["Map"]},
+      {"label": "Across the range", "value": "The [paths-of-the-dead/Paths of the Dead] link Harrowdale with the Blackroot Vale", "sources": ["Map", "V2"]},
+      {"label": "Northern foothills", "value": "The line of [beacons/beacons] from Minas Tirith to the border of Rohan", "sources": ["V1", "V5"]}
+    ]
+  },
+  {
+    "id": "region-gondor",
+    "gateway": "Gondor",
+    "aliases": ["South Kingdom", "Land of Stone", "Stoningland"],
+    "kind": "Southern realm of the Dúnedain",
+    "text": [
+      {"sources": ["Rings", "A1", "A4"], "body": "When the ships escaping [numenor/Númenor] came ashore the survivors found settlements of their own people already on the coast. [isildur] and [anarion/Anárion] founded the southern kingdom in 3320 of the Second Age. Their father [elendil] kept the High Kingship in Arnor. The brothers had separate strongholds and shared a throne room at [osgiliath]."},
+      {"sources": ["A4"], "heading": "The reach of the sea-kings", "body": "For centuries the fortunes of Gondor followed its fleets. In the days of [hyarmendacil/Hyarmendacil I] the King held Umbar and claimed authority far into the east and south. A dispute over the right of Eldacar to inherit the crown shattered that power. The victors of the [kin-strife/Kin-strife] regained the capital and lost much of the fleet."},
+      {"sources": ["A4", "B3"], "heading": "A realm without a king", "body": "Plague, invasions and the capture of Minas Ithil gradually brought the frontier to the river beside the capital. When [earnur/Eärnur] rode away and never returned, his Steward governed in the King’s name. For nearly a thousand years each successor took the same oath and left the throne empty."},
+      {"sources": ["V1", "V6", "VI5"], "heading": "The people beyond the walls", "body": "The arrival of soldiers from the [region-anfalas/Langstrand], the Ringló Vale, [dol-amroth] and the mountain valleys gives [pippin/Pippin] his first idea of the size of the realm. Many more have stayed home to meet the Corsairs. The great stroke of the returning king is to bring those defenders to the battle in the enemy’s own ships."},
+      {"sources": ["Index", "Nomen", "III6", "V5"], "heading": "What the Riders call it", "body": "A rider speaking of Stoningland and an Elf speaking of Gondor mean the same land of stone. Across the [river-mering-stream/Mering Stream] in the country of the horse-lords, the great city itself has a different name. Mundburg is [minas-tirith]."}
+    ],
+    "links": ["stewards", "minas-tirith", "aragorn"],
+    "facts": [
+      {"label": "Founded", "value": "Second Age 3320 by [isildur] and [anarion] in the south", "sources": ["A2", "B2"]},
+      {"label": "Capitals", "value": "[osgiliath], then Minas Anor, later known as [minas-tirith]", "sources": ["A4", "Rings"]},
+      {"label": "Rule restored", "value": "[coronation/1 May 3019], after the rule of the [stewards/Stewards]", "sources": ["A4", "VI5"]}
+    ]
+  },
+  {
+    "id": "region-emyn-muil",
+    "gateway": "Emyn Muil",
+    "aliases": ["Drear Hills", "East Wall of Rohan"],
+    "kind": "Hills of the Anduin",
+    "text": [
+      {"sources": ["South", "II9"], "body": "The Anduin cuts through a mass of ridged and broken country. At the northern entrance to the lake the men of Gondor once carved the [argonath]. At its southern end they built watch-seats on the heights. Between them a company on the water might travel for hours scarcely able to see what lies either side."},
+      {"sources": ["III2", "III3", "IV1"], "heading": "Two escapes from the same trap", "body": "On the west a band of Orcs forces a way through the gullies to the open [eastemnet/Eastemnet]. On the east [frodo/Frodo] and [sam/Sam] struggle for days to get off a series of ledges above the [dead-marshes]. The fortunes of almost everyone who left Rivendell together turn on finding a way out of these hills."}
+    ],
+    "links": ["nen-hithoel", "amon-hen", "east-emyn-muil"],
+    "facts": [
+      {"label": "Waters", "value": "The [river-anduin/Anduin] and the lake of [nen-hithoel] divide the hills", "sources": ["II9", "South"]},
+      {"label": "Opposite ways", "value": "[three-hunters/The Three Hunters] go west while [journey-frodo-and-sam/Frodo and Sam] descend the eastern cliffs", "sources": ["III2", "IV1"]}
+    ]
+  },
+  {
+    "id": "region-ithilien",
+    "gateway": "Ithilien",
+    "aliases": ["Land of the Moon", "Garden of Gondor", "Emyn Arnen"],
+    "kind": "Eastern province of Gondor",
+    "text": [
+      {"sources": ["A4", "Rings", "South"], "body": "Between the Great River and the [region-mountains-of-shadow/Mountains of Shadow] lies the country once ruled by Isildur from the Tower of the Moon. The road east from Osgiliath divides North and South Ithilien. The hills of Emyn Arnen look back across the water towards the White City."},
+      {"sources": ["B3", "IV4", "IV5"], "heading": "Gardens without gardeners", "body": "Raids and the spreading dread of [minas-morgul/Minas Morgul] drove the last families out. Herbs from their gardens still grow wild. [faramir] and the [rangers-ithilien/Rangers] are descendants of the people who lived here. In their hands a waterfall becomes a door and a terrace of old trees a place of ambush."},
+      {"sources": ["VI5", "VI6"], "heading": "A place to begin again", "body": "The King makes Faramir Prince of Ithilien. [eowyn/Éowyn] looks forward to living there and learning to heal. [legolas] later brings some of his people from the Woodland Realm. For a country known in wartime through a few stolen days in the woods, it is a remarkable new company of gardeners."}
+    ],
+    "links": ["henneth-annun", "north-ithilien"],
+    "facts": [
+      {"label": "Setting", "value": "Between the [river-anduin/Anduin] and the [region-mountains-of-shadow/Mountains of Shadow]", "sources": ["South"]},
+      {"label": "Garrison", "value": "[rangers-ithilien/The Rangers] at [henneth-annun]", "sources": ["IV5"]},
+      {"label": "New prince", "value": "[faramir], appointed by King Elessar", "sources": ["VI5"]}
+    ]
+  },
+  {
+    "id": "region-anorien",
+    "gateway": "Anórien",
+    "aliases": ["Sunlending", "Land of the Sun"],
+    "kind": "Province of Gondor",
+    "text": [
+      {"sources": ["A4", "UCir", "South"], "body": "The land of [anarion/Anárion] lay beneath the Tower of the Sun, opposite his brother’s country of [region-ithilien/Ithilien]. Its western arm runs between the White Mountains and the Anduin towards the border of Rohan. The Riders call this country Sunlending."},
+      {"sources": ["V1", "V5"], "heading": "Three lines of communication", "body": "The [road-great-west-road/Great West Road] runs beneath the foothills. Above it a chain of [beacons/beacons] carries warnings. Within the woods an older way once used by wains bringing stone can still admit a mounted army. When the road is blocked by troops from [cair-andros], [ghan/Ghân-buri-Ghân] shows the Riders how to use the old track to reach Gondor."}
+    ],
+    "links": ["druadan-forest", "river-mering-stream"],
+    "facts": [
+      {"label": "Position", "value": "North of the White Mountains, west of the [river-anduin/Anduin]", "sources": ["A4", "South"]},
+      {"label": "Road to the city", "value": "The [road-great-west-road/Great West Road] beneath the [beacons/beacons]", "sources": ["V1", "V5"]}
+    ]
+  },
+  {
+    "id": "region-lebennin",
+    "gateway": "Lebennin",
+    "aliases": ["Land of Five Rivers"],
+    "kind": "Southern province",
+    "text": [
+      {"sources": ["Hills", "South"], "body": "The name recalls five waters running out of the mountains. Trace the [river-erui/Erui], the [river-sirith/Sirith] and its tributary the Celos, then the Serni and the [river-gilrain/Gilrain] in the west. Their valleys feed the fertile country around the lower Anduin. The great harbour of [pelargir] connects its people to the sea."},
+      {"sources": ["V1", "V9"], "heading": "The missing soldiers", "body": "When the contingents of Gondor file into the city the onlookers ask where the men of Lebennin are. Ships from [umbar] threaten their own homes. Once the fleet is taken, men from the rivers and the coast help [aragorn/Aragorn] bring it up the Anduin to the relief of Minas Tirith."}
+    ],
+    "links": ["linhir"],
+    "facts": [
+      {"label": "Five rivers", "value": "The [river-erui/Erui], [river-sirith/Sirith], Celos, Serni and [river-gilrain/Gilrain]", "sources": ["Hills", "South"]},
+      {"label": "Port", "value": "[pelargir] on the Anduin", "sources": ["A4", "V9"]}
+    ]
+  },
+  {
+    "id": "region-belfalas",
+    "gateway": "Belfalas",
+    "aliases": ["Dor-en-Ernil", "Land of the Prince"],
+    "kind": "Coastal fief",
+    "text": [
+      {"sources": ["South", "UGal"], "body": "A great headland separates the mouths of the Morthond and Ringló from the country of the Gilrain. The princely house of [dol-amroth] holds these shores. They were known to Elven mariners long before the last ship sailed out of the little haven of [edhellond]."},
+      {"sources": ["UGal", "V9"], "heading": "A sea story in a family tree", "body": "The people of the coast tell how a companion of [nimrodel-elf/Nimrodel] went astray among the hills. According to the family story she married a lord of Númenórean descent and had two children before disappearing. The princes traced their line through their son Galador."},
+      {"sources": ["V1", "V6"], "heading": "Blue and silver", "body": "[imrahil/Imrahil] rides to the city with his knights and a company of men on foot. On a field dark with smoke the swan-ship on their blue banner makes a welcome sign of help."}
+    ],
+    "links": ["region-bay-of-belfalas"],
+    "facts": [
+      {"label": "Lord in the war", "value": "[imrahil/Prince Imrahil] of [dol-amroth]", "sources": ["V1", "UGal"]},
+      {"label": "Older haven", "value": "[edhellond], from which Elven ships sailed west", "sources": ["UGal"]}
+    ]
+  },
+  {
+    "id": "region-anfalas",
+    "gateway": "Anfalas",
+    "aliases": ["Langstrand", "Pinnath Gelin coast"],
+    "kind": "Long shore of Gondor",
+    "text": [
+      {"sources": ["South", "Map"], "body": "The Langstrand stretches along the coast beneath the [pinnath-gelin/Green Hills], from the [river-lefnui/Lefnui] in the west towards the mouths of the Blackroot and Ringló in the east. A traveller going by land from the western end has many rivers to cross before reaching [minas-tirith]."},
+      {"sources": ["V1"], "heading": "What a distant coast can send", "body": "[golasgil], lord of Anfalas, brings a long mixed company of hunters, herdsmen and villagers to the defence of the city. His household has fighting gear. Most of the men behind them have little. The contrast with the ordered knights from farther east is plain even to a hobbit watching from the street."}
+    ],
+    "links": ["region-belfalas", "region-gondor"],
+    "facts": [
+      {"label": "Another name", "value": "The Langstrand, a long stretch of the coast of [region-gondor/Gondor]", "sources": ["Map"]},
+      {"label": "Lord", "value": "Golasgil, who brings herdsmen, hunters and villagers to the defence of [minas-tirith]", "sources": ["V1"]}
+    ]
+  },
+  {
+    "id": "region-mordor",
+    "gateway": "Mordor",
+    "aliases": ["Black Land", "Land of Shadow", "Land of the Enemy"],
+    "kind": "Realm of Sauron",
+    "text": [
+      {"sources": ["Rings", "B2", "South"], "body": "[sauron] chose a country behind long walls of mountains and near the fire of [mount-doom/Orodruin]. He began [barad-dur] about a thousand years into the Second Age. Here he could make one ring to govern the others and assemble armies behind a frontier with very few entrances from the west."},
+      {"sources": ["A4", "B3"], "heading": "The watch that failed", "body": "After the victory of the Last Alliance, Gondor built towers to watch for any return. Plague and war carried the guards away. The same works in enemy hands now made it harder to enter Mordor. The tower at [cirith-ungol] is one of the clearest examples."},
+      {"sources": ["VI2", "South"], "heading": "Two landscapes", "body": "The country the hobbits see is mostly [region-gorgoroth/Gorgoroth], a high waste full of roads, pits and military camps. To the south there is water, fertile land and an enslaved population forced to grow food. The country is also open to roads from the East and South that bring tribute and soldiers."},
+      {"sources": ["VI3", "VI5"], "heading": "The end of a government", "body": "The destruction of the Ring tears down the Tower and breaks the will directing the armies. What to do with the survivors is a separate question. [aragorn/Aragorn] releases the captives of Mordor and gives them the lands of [region-nurn/Nurn] to hold for themselves."},
+      {"sources": ["Index", "IV3", "VI2"], "heading": "A word at the gate", "body": "The dark first syllable of Mordor, the Black Land, turns up again at the [black-gate/Black Gate], Morannon. The other half of the country’s name is easier to see beside [region-gondor/Gondor], where the land takes its name from stone. Even the words on the map put the two countries side by side."}
+    ],
+    "links": ["black-gate"],
+    "facts": [
+      {"label": "Fortress", "value": "[barad-dur], begun about Second Age 1000", "sources": ["B2", "Rings"]},
+      {"label": "North gate", "value": "The [black-gate/Morannon] at the entrance to [udun/Udûn]", "sources": ["South", "IV3"]},
+      {"label": "Two landscapes", "value": "The volcanic plain of [region-gorgoroth/Gorgoroth] and the cultivated south in [region-nurn/Núrn]", "sources": ["VI2", "VI5"]}
+    ]
+  },
+  {
+    "id": "region-gorgoroth",
+    "gateway": "Plateau of Gorgoroth",
+    "aliases": ["Plateau of Gorgoroth", "Plain of Gorgoroth"],
+    "kind": "Volcanic plateau",
+    "text": [
+      {"sources": ["VI2", "South"], "body": "Between [morgai/the Morgai] and the long spur that bears the Dark Tower lies the high plain surrounding [mount-doom]. Through the haze the hobbits see tented camps, industrial pits, smoke and long lines of traffic. What at first looks like an empty waste is crowded with people and works."},
+      {"sources": ["VI2", "VI3"], "heading": "A map dictated by water", "body": "[sam/Sam] can see roughly where they must go. His harder problem is reckoning how far they can get between one trickle of drinkable water and the next. They follow the inner ridge, get swept into a march and finally cross the open ground when the armies have been summoned to the [black-gate]."}
+    ],
+    "links": ["barad-dur", "isenmouthe"],
+    "facts": [
+      {"label": "Above the plain", "value": "[mount-doom] and the Dark Tower of [barad-dur]", "sources": ["VI2", "South"]},
+      {"label": "Last crossing", "value": "[journey-frodo-and-sam/Frodo and Sam] leave the road and strike south across the ash", "sources": ["VI2", "VI3"]}
+    ]
+  },
+  {
+    "id": "region-ash-mountains",
+    "gateway": "Ered Lithui",
+    "aliases": ["Ered Lithui", "Mountains of Ash"],
+    "kind": "Northern wall of Mordor",
+    "text": [
+      {"sources": ["South", "Map"], "body": "From the [black-gate] the Ash Mountains run east along the northern edge of Mordor. A long spur reaching south into the high plain provides the foundation for [barad-dur]. Beyond the main range lie the roads between [region-rhun/Rhûn] and the battlefield of [dagorlad]."},
+      {"sources": ["VI2", "VI3"], "heading": "The country below the peaks", "body": "Near their western end the spurs of the two great ranges almost touch. Supplies and troops crowd the roads below them. Farther east a road leads from the Tower out towards the restless cone of Orodruin, where even the works of [sauron/Sauron] need frequent repair."},
+      {"sources": ["Index", "Map", "South"], "heading": "Reading a range", "body": "Ered is the plural of the word for a mountain. Follow it across the map from Ered Lithui, the ashen range, to the [region-white-mountains/Ered Nimrais] in Gondor and on to the [region-blue-mountains/Ered Luin] in the far west. On the plain just below this range a single peak keeps the singular form in its name, [mount-doom/Orodruin]."}
+    ],
+    "links": ["udun", "region-gorgoroth"],
+    "facts": [
+      {"label": "Sindarin name", "value": "Ered Lithui", "sources": ["Map", "South"]},
+      {"label": "Boundary", "value": "Mordor’s northern wall, meeting the western range by the [black-gate/Black Gate]", "sources": ["Map", "IV3"]}
+    ]
+  },
+  {
+    "id": "region-mountains-of-shadow",
+    "gateway": "Ephel Dúath",
+    "aliases": ["Ephel Dúath", "Shadow Mountains", "Fence of Shadow"],
+    "kind": "Western and southern wall of Mordor",
+    "text": [
+      {"sources": ["South", "IV3", "IV8"], "body": "The western range separates the gardens of Ithilien from the plain of [region-gorgoroth/Gorgoroth]. In the south the mountains bend east and continue along the lower edge of the Black Land. There are two very different approaches from the west, a gate between mountain ranges and a high pass above a captured city."},
+      {"sources": ["IV8", "IV9", "VI2"], "heading": "The mountain inside the mountain", "body": "[gollum] leads the hobbits up the stairs beside the Morgul Vale and into the lair of [shelob]. On the far side there is still another obstacle. A long inner ridge, [morgai/the Morgai], runs alongside the main range. The cramped valley between gives the travellers both concealment and water."},
+      {"sources": ["Index", "South", "IV8"], "heading": "An enclosure of shadow", "body": "The [sindarin/Sindarin] name Ephel Dúath suggests a fence. Trace it south from the [black-gate/Black Gate] and follow the great bend to the east. What looks from [region-ithilien/Ithilien] like a single high wall wraps around the corner of Mordor and forms much of its southern boundary."}
+    ],
+    "links": ["cirith-ungol", "black-gate"],
+    "facts": [
+      {"label": "Sindarin name", "value": "Ephel Dúath", "sources": ["IV8", "South"]},
+      {"label": "Pass", "value": "[cirith-ungol], over the valley of [minas-morgul]", "sources": ["IV8", "IV9"]},
+      {"label": "Inner ridge", "value": "The [morgai/Morgai], separated from the main range by a narrow valley", "sources": ["VI2"]}
+    ]
+  },
+  {
+    "id": "region-nurn",
+    "gateway": "Nurn",
+    "aliases": ["Núrn", "Lands of Núrnen"],
+    "kind": "Southern Mordor",
+    "text": [
+      {"sources": ["South", "VI2"], "body": "Several rivers drain from the mountains into the [sea-of-nurnen/Sea of Núrnen]. The farmland round the water supplies the armies concentrated far to the north at the gates and on the plateau. An account of immense fields worked by enslaved people is almost the only glimpse the narrative gives us of their lives."},
+      {"sources": ["VI5"], "heading": "After the fall of the Tower", "body": "When the kingdom in the West is restored, its business includes the future of these people. They are set free and receive the land round the lake. The account leaves open who they were before their captivity and how they chose to govern their new country."}
+    ],
+    "links": ["region-mordor"],
+    "note": "The shape of the lake and its tributaries comes from the map. Farm boundaries and population centres are not recorded.",
+    "facts": [
+      {"label": "Lake", "value": "The [sea-of-nurnen] in southern Mordor", "sources": ["Map", "South"]},
+      {"label": "After the war", "value": "[aragorn/Elessar] gives the land to the people once enslaved on the farms", "sources": ["VI2", "VI5"]}
+    ]
+  },
+  {
+    "id": "region-harondor",
+    "gateway": "South Gondor",
+    "aliases": ["South Gondor"],
+    "kind": "Contested frontier",
+    "text": [
+      {"sources": ["Map", "A4"], "body": "South of the [river-poros/Poros] the road passes into a strip of country claimed at different times by Gondor and by its southern neighbours. The land runs down towards the [river-harnen/Harnen]. The map calls it South Gondor and marks it as a deserted and disputed country."},
+      {"sources": ["A4", "AR"], "heading": "Fighting at the crossings", "body": "In the days of the sea-kings the armies of Gondor marched far beyond the Harnen. Centuries later a Steward needed help from Rohan to hold even the crossings of the Poros. The sons of King [folcwine/Folcwine] fell there and were buried together near the river."}
+    ],
+    "links": ["region-harad", "crossings-of-harnen"],
+    "facts": [
+      {"label": "Older name", "value": "South Gondor", "sources": ["Map"]},
+      {"label": "Bounds", "value": "The [river-poros/Poros] in the north, the [river-harnen/Harnen] in the south", "sources": ["Map", "A4"]}
+    ]
+  },
+  {
+    "id": "region-khand",
+    "gateway": "Khand",
+    "aliases": ["Land of the Variags"],
+    "kind": "Land south-east of Mordor",
+    "text": [
+      {"sources": ["Map", "UCir"], "body": "At the south-eastern end of the mountains of Mordor the map gives a name to the country beyond them. The accounts in Gondor know Khand largely through encounters with its people, the Variags. One of those accounts describes a startling reversal of old hostilities."},
+      {"sources": ["UCir", "A4"], "heading": "A war on two fronts", "body": "The [wainriders/Wainriders] passing south of Mordor made terms with their old enemies in Khand and with people of Near Harad. In 1944 their combined movements forced Gondor to split its armies. The commander in the south, [earnil/Eärnil], won his battle and hurried north to attack the victorious eastern army in its camp."},
+      {"sources": ["V6"], "heading": "At the Pelennor", "body": "Variags appear among the many forces on the field outside Minas Tirith. The tale gives no view of that long journey from their side."}
+    ],
+    "links": ["region-rhun", "region-harad"],
+    "note": "The name is mapped. The limits, settlements and internal government of Khand are unknown.",
+    "facts": [
+      {"label": "Position", "value": "South-east of [region-mordor/Mordor]", "sources": ["Map"]},
+      {"label": "People named in the chronicles", "value": "The Variags, also present at the [battle-pelennor/Battle of the Pelennor Fields]", "sources": ["UCir", "V6"]}
+    ]
+  },
+  {
+    "id": "region-rhun",
+    "gateway": "Rhûn",
+    "aliases": ["The East", "Eastern lands"],
+    "kind": "Lands of the East",
+    "text": [
+      {"sources": ["Map", "S3", "S17"], "body": "Rhûn is the Sindarin word for east. On the map the [sea-of-rhun/Sea of Rhûn] gives a fixed point to a name that can refer to a far wider world. The oldest stories of both Elves and Men begin east of the country in which the Red Book was written."},
+      {"sources": ["A4", "UCir"], "heading": "Several peoples over many centuries", "body": "The word [easterlings/Easterlings] covers different peoples in the chronicles of Gondor. The great wagon armies of one century and the horsemen called Balchoth in another had different histories. They faced different neighbours too, from the Northmen of Rhovanion to the descendants of the sea-kings."},
+      {"sources": ["A5", "UIst"], "heading": "Journeys without maps", "body": "[aragorn/Aragorn] travelled into Rhûn in the years before he met the hobbits. The two [blue-wizards/Blue Wizards] also went into the East. The stories of these journeys are tantalisingly short, and the surviving accounts of the Wizards’ purpose differ."}
+    ],
+    "links": ["dorwinion", "region-rhovanion"],
+    "note": "The atlas continues the terrain to the edge of the mapped country. The position of ancient places much farther east cannot be recovered from this map.",
+    "facts": [
+      {"label": "Meaning", "value": "The East, a broad name for lands beyond [region-rhovanion/Rhovanion]", "sources": ["Map", "Index"]},
+      {"label": "Landmark", "value": "The [sea-of-rhun], fed by the [river-celduin/River Running]", "sources": ["Wild", "Map"]}
+    ]
+  },
+  {
+    "id": "region-harad",
+    "gateway": "Harad",
+    "aliases": ["Haradwaith", "Near Harad", "Far Harad", "Southlands"],
+    "kind": "Lands of the South",
+    "text": [
+      {"sources": ["Map", "A4"], "body": "From the point of view of the people of Gondor Harad means the South. The [river-harnen/Harnen] marks the nearer approach. On the coast lies the great harbour of [umbar]. Farther away the chronicles speak of many peoples and rulers who had very different histories of dealings with the North."},
+      {"sources": ["A4"], "heading": "A costly relationship", "body": "Kings of Gondor once demanded tribute and hostages from the southern kings. In later ages attacks came up the same roads in the other direction. After the loss of Umbar the threat of ships landing behind the lines kept men at home in the southern provinces of Gondor."},
+      {"sources": ["IV4", "V6", "VI5"], "heading": "The soldier on the road", "body": "For [sam/Sam] the South has meant a rhyme about an animal. When he actually sees a [mumakil/mûmak], he has just seen a young man from that country die and wondered whether he had come willingly. After the war the new King receives embassies and makes peace with the people of Harad."}
+    ],
+    "links": ["haradrim", "road-harad-road"],
+    "facts": [
+      {"label": "Northern approach", "value": "The [road-harad-road/Harad Road], crossing the river [river-harnen]", "sources": ["Map", "A4"]},
+      {"label": "Seen in battle", "value": "Great [mumakil/mûmakil] carrying towers and companies of archers", "sources": ["IV4", "V6"]}
+    ]
+  },
+  {
+    "id": "region-forodwaith",
+    "gateway": "Northern Waste",
+    "aliases": ["Northern Waste", "Forochel", "Bay of Forochel"],
+    "kind": "Lands of the far North",
+    "text": [
+      {"sources": ["Map", "A3"], "body": "Beyond the northern kingdoms ice closes over the great bay of Forochel. People in the West remembered this cold as a legacy of the ancient fortress of Morgoth. The [lossoth/Lossoth], or Snowmen of Forochel, knew how to live on the ice and travel over it when horses were helpless."},
+      {"sources": ["A3"], "heading": "The warning Arvedui ignored", "body": "After the fall of [fornost] the last king of Arthedain took refuge among them. A ship from [cirdan/Círdan] came to rescue him. His hosts advised him to wait for the thaw. He gave their chief his ring and went aboard. The ship was crushed in a storm, taking two of the [palantiri/seeing-stones] down with it."},
+      {"sources": ["A3"], "heading": "A ring comes south", "body": "The heirs of [arvedui] redeemed the [ring-of-barahir/Ring of Barahir]. It would reach another heir in a valley far to the south when the young man named Estel was told that he was Aragorn."}
+    ],
+    "links": ["region-angmar"],
+    "facts": [
+      {"label": "Coast", "value": "The ice bay of Forochel in the far north", "sources": ["Map", "A3"]},
+      {"label": "People", "value": "The [lossoth/Lossoth], who shelter [arvedui/Arvedui] after the fall of Fornost", "sources": ["A3"]}
+    ]
+  },
+  {
+    "id": "region-belegaer",
+    "gateway": "Belegaer",
+    "aliases": ["Great Sea", "Sundering Seas", "Western Sea"],
+    "kind": "Ocean of the West",
+    "text": [
+      {"sources": ["S5", "S9", "S24"], "body": "For the Elves journeying west, the sea was once a road. [ulmo] moved an island like a ship to carry them across. For the Exiles who returned east it became a barrier. When [earendil/Eärendil] finally crossed it with a Silmaril, he carried an appeal for both Elves and Men."},
+      {"sources": ["Ak", "B2"], "heading": "The world changes", "body": "The island of [numenor/Númenor] once lay out in this sea. After its downfall a mortal ship sailing continually west could come round again to the lands it had left. The Eldar still had a way to reach the ancient West on the [straight-road/Straight Road]."},
+      {"sources": ["VI9", "Pro"], "heading": "The last glimpse", "body": "At the [grey-havens] three friends watch a ship dwindle into the evening. The story allows a final glimpse beyond the rain for one of the travellers on board. What becomes of the Ring-bearers after their arrival lies beyond the reach of the records kept in the Shire."}
+    ],
+    "links": ["aman", "tol-eressea"],
+    "facts": [
+      {"label": "Other name", "value": "The Great Sea between Middle-earth and [aman]", "sources": ["S5", "Map"]},
+      {"label": "Lost island", "value": "[numenor/Númenor], destroyed in the [downfall-numenor/Downfall]", "sources": ["Ak"]}
+    ]
+  },
+  {
+    "id": "region-bay-of-belfalas",
+    "gateway": "Bay of Belfalas",
+    "aliases": ["Great Bay"],
+    "kind": "Southern waters",
+    "text": [
+      {"sources": ["Map", "South", "UCir"], "body": "From the long coast of [region-anfalas/Anfalas] the shore curves towards the mouths of the Anduin and then south towards Umbar. The Downfall of Númenor changed the coastline here. Land rose where water had been and the Great River found new outlets past the island of [tolfalas]."},
+      {"sources": ["UGal", "II6"], "heading": "A song from the shore", "body": "Beside the bay, near the haven of [edhellond], the last ship of the Wood-elves broke from its moorings in a storm. The story of an Elven king swimming back towards land survived among people who lived far inland beside a mountain stream."},
+      {"sources": ["V1", "V9"], "heading": "The approach from the sea", "body": "The coast has enough river mouths for the [corsairs/Corsairs] to strike inland at several points. That is why the lord of Lamedon has to fight at [linhir] while a second and much greater force gathers at [pelargir]."}
+    ],
+    "links": ["amroth", "dol-amroth"],
+    "facts": [
+      {"label": "Major river", "value": "The [river-anduin/Anduin], entering the sea opposite [tolfalas]", "sources": ["Map", "South"]},
+      {"label": "Havens", "value": "[edhellond] and [dol-amroth] on the western side of the headland", "sources": ["UGal", "V1"]}
+    ]
+  },
+  {
+    "id": "region-gulf-of-lhun",
+    "gateway": "Gulf of Lune",
+    "aliases": ["Gulf of Lune", "Gulf of Lhûn"],
+    "kind": "Western inlet",
+    "text": [
+      {"sources": ["Beleriand", "Map", "B2"], "body": "The long gulf running through the Blue Mountains is one of the great changes in the coastline after the First Age. The [river-lhun/Lhûn] enters at its head, close to the twin shores of [grey-havens/Mithlond]. The gulf divides Lindon into northern and southern lands."},
+      {"sources": ["A3", "A4"], "heading": "A place of arrivals", "body": "Two more harbours lie farther out, [forlond] and [harlond]. In the war against Angmar [earnur/Eärnur]’s expedition from Gondor needed the whole system of ports to land its horses and men. Ships bearing help once came this way from beyond the sea as well."},
+      {"sources": ["VI9"], "heading": "A place of departures", "body": "High on the [tower-hills/Tower Hills] the Elves built towers from which the sea could be seen. From the land the gulf was the last stage of a road west that began, for some travellers, at a round door on the Hill."}
+    ],
+    "links": ["region-lindon"],
+    "facts": [
+      {"label": "River", "value": "The [river-lhun/Lhûn], called the Lune in the Common Speech", "sources": ["Map"]},
+      {"label": "Harbours", "value": "[forlond], [harlond] and the [grey-havens/Grey Havens] at the head of the gulf", "sources": ["Map", "B2"]}
+    ]
+  }
+]

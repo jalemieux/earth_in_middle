@@ -1,0 +1,6 @@
+[
+  {"name":"Mines of Moria","kind":"passage","points":["doors-of-durin",[1706,2158.5],[1711,2153.2],"moria",[1726,2149.4],[1744,2140.3],[1758,2139.6],[1771,2137.7],"east-gate"]},
+  {"name":"Bucklebury Ferry","kind":"ferry","points":["bucklebury-ferry",[1106.44,1948.19],[1106.68,1948.19]]},
+  {"name":"Cair Andros crossing","kind":"ferry","estimated":true,"points":[[2276.8,2684.6],[2277.49,2684.2],"cair-andros",[2278.55,2683.81],[2279.2,2683.5]]},
+  {"name":"Cobas Haven by boat","kind":"ferry","estimated":true,"points":["edhellond",[1697.3,2908.55],[1695.6,2911.7],[1695.3,2915.9],[1696.1,2920.2],[1698.7,2924.35],[1702.73,2927.26],"dol-amroth"]}
+]

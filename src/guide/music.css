@@ -1,0 +1,73 @@
+.mast-tools { display: flex; align-items: center; justify-content: flex-end; gap: clamp(10px, 1.6vw, 28px) }
+#guide-music {
+  color: var(--ivory); min-width: 44px; min-height: 44px; font-size: .92rem; font-weight: 550; gap: 7px;
+}
+#guide-music svg { color: var(--gold) }
+#guide-music.active, #guide-music:hover { color: var(--gold) }
+#guide-music.active svg { stroke-width: 2.4 }
+#song-panel {
+  position: fixed; width: min(430px, 94vw); margin: 0; inset: 12px var(--edge) auto auto;
+  max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px);
+  overscroll-behavior: contain; padding: 12px 18px 17px; color: var(--ivory); background: #102325;
+  border: 1px solid var(--gilding); box-shadow: 0 12px 52px #040906ad; border-radius: 18px;
+}
+#song-panel::backdrop { background: #040f1260 }
+#song-panel button { min-width: 44px; min-height: 44px; font-weight: 560; font-size: .94rem; border-radius: 9px }
+#song-panel button:hover { background-color: #eacea11b }
+.song-head, .song-buttons, .song-volume, [data-song=follow], .songs button {
+  display: flex; align-items: center; gap: 10px; justify-content: space-between;
+}
+.song-head h2 { font-size: 1.92rem }
+.song-head button { padding: 0 10px; color: var(--gold) }
+.song-current { position: relative; isolation: isolate; padding: 15px; margin: 8px 0 12px; border-radius: 12px; overflow: hidden }
+.song-current img, .song-current::before { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100% }
+.song-current::before { content: ''; z-index: -1; background: linear-gradient(90deg,#061617e6, #081517aa 65%, #10202340) }
+.song-current h3 { margin-top: 4px; font-size: 1.65rem; text-shadow: 0 2px 5px #010b0e }
+.song-current small { color: var(--highlight); font-weight: 580 }
+.song-buttons { justify-content: center; gap: 23px }
+#song-panel [data-song=play] {
+  width: 125px; color: #16211a; min-height: 47px; background: linear-gradient(112deg,#ffda91,#ebb966);
+}
+#song-panel [data-song=play]:hover { background: var(--highlight) }
+.song-volume { padding: 3px 0 }
+.song-volume input { min-height: 44px; flex: 1; margin: 0; min-width: 50px; accent-color: var(--gold); cursor: pointer }
+.song-volume span { color: var(--soft); min-width: 44px; text-align: center; font-size: .88rem; font-variant-numeric: tabular-nums }
+#song-panel [role=alert] { color: #ffdeab; font-size: .9rem; padding: 8px }
+[data-song=follow], .songs button { width: 100%; text-align: left }
+[data-song=follow] { background-color: #273e3c; padding: 10px 13px; margin: 1px 0 9px }
+[data-song=follow] span { flex: 1 }
+[data-song=follow] small, .songs small { display: block; color: #c5d3cf; font-size: .8rem; font-weight: 470 }
+[data-song=follow] i { width: 41px; flex: none; padding: 3px; background-color: #465958; border-radius: 20px }
+[data-song=follow] i::before { content: ''; width: 18px; height: 18px; display: block; background-color: var(--ivory); border-radius: 50% }
+[data-song=follow][aria-checked=true] i { background: var(--gold) }
+[data-song=follow][aria-checked=true] i::before { background-color: var(--night); margin-left: auto }
+.songs button { padding: 6px 12px }
+.songs button[aria-current=true] { background: #efcb8316; color: var(--gold) }
+.songs button small { text-align: right }
+@media (min-width: 741px) and (max-width: 1020px) {
+  .mast:has(#guide-music) { grid-template-columns: auto 1fr auto }
+  .mast:has(#guide-music) nav { justify-self: center; margin-inline: 0 }
+  .mast-tools { gap: 10px }
+  .mast-tools:has(#guide-music) .atlas-link svg:last-child { display: none }
+}
+@media (min-width: 741px) and (max-width: 885px) {
+  .mast:has(#guide-music) nav { gap: 16px }
+  .mast:has(#guide-music) nav a { font-size: .9rem; gap: 6px }
+  .mast-tools:has(#guide-music) .atlas-link { font-size: .83rem; padding-inline: 9px; gap: 6px }
+  #guide-music { font-size: .87rem; gap: 5px }
+}
+@media (min-width: 741px) and (max-width: 812px), (max-width: 460px) {
+  .mast-tools { gap: 5px }
+  #guide-music span { display: none }
+}
+@media (max-width: 740px) {
+  #header:has(#guide-music:focus-visible) { top: 0 }
+  #song-panel { inset: 10px 0 auto; margin-inline: auto; padding: 10px 12px 14px }
+}
+@media (max-width: 385px) {
+  .mast-tools:has(#guide-music) .atlas-link span { display: none }
+  .mast-tools:has(#guide-music) .atlas-link { width: 44px; min-height: 40px }
+  .mast-tools:has(#guide-music) .atlas-link svg { width: 20px }
+  #song-panel .songs button { font-size: .88rem; padding-inline: 8px }
+  .songs small { font-size: .75rem }
+}

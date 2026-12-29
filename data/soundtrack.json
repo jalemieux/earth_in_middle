@@ -1,0 +1,9 @@
+[
+  {"id":"path","title":"The Morning Path","setting":"Open country"},
+  {"id":"hearth","title":"Morning by the Hearth","setting":"The Shire"},
+  {"id":"boughs","title":"Beneath the Silver Boughs","setting":"Elven lands"},
+  {"id":"anvils","title":"Anvils of the Deep Hall","setting":"Dwarven halls"},
+  {"id":"spires","title":"Spires of White Gold","setting":"Gondor"},
+  {"id":"gates","title":"Gates of the Black Realm","setting":"Mordor"},
+  {"id":"home","title":"The Road Back Home","setting":"The westward road"}
+]
