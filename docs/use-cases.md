@@ -1,5 +1,7 @@
 # Visitor goals
 
+The [original audience](http://minipc-1.taild87368.ts.net:8080/t/39840) is an eight-year-old who wants to compare favorite characters and explore their world.
+
 On the [website](character-guide.md), readers learn about characters, places, factions and [lore](lore.md). In the [atlas](../README.md), visitors follow journeys and explore places. A visitor may start on either screen.
 
 ## Follow a journey on the map
@@ -30,7 +32,8 @@ The first discovery walkthrough **failed** on 2026-12-29 ([39845][thread], messa
 | A reader wants to understand a place | Lore library | The reader finds the place’s history and follows a link to someone who lived there. | Unverified |
 | A reader wants to understand a faction | Welcome | The reader finds the faction, learns its purpose and identifies a member. | Unverified |
 | A reader wants to put an event in context | Lore library | The reader locates the event on a timeline and opens its source chapter. | Unverified |
-| Two readers want to compare favorites | Character gallery | Both saved characters appear together and changing the challenge updates the comparison. | Unverified |
+| An eight-year-old wants to know which favorite might win and why | [Character gallery](character-guide.md#try-it-together) | The child saves two favorites, sees both together and can explain the guide’s prediction. Switching from Duel to Race shows how different strengths matter. | Unverified |
+| An eight-year-old wants to hear Gandalf’s story | Gandalf’s [lore entry](lore.md) on the shared guide on a physical iPad | The child finds **Read to me** without help, hears the selected story clearly and can tell what Gandalf did. If music is playing, the voice is easy to hear over it. | Unverified on a physical iPad. The laptop browser checks reported in the handoff covered a separate local narration build. |
 | A reader wants to resume reading after a visit | Bag End article with 3D available | The reader goes inside Bag End and returns to the same article. | Proposed · unverified |
 
 ## Explore the world
