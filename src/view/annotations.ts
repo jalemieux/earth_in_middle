@@ -286,6 +286,14 @@ export class Annotations {
       const pin=this.project(t.position)
       if(pin)this.zones.push({x:pin.x-7,y:pin.y-7,w:14,h:14})
     }
+    // Forced endpoint labels can fall back to occupied space. Place them before the moving label.
+    if(this.layers.names&&!this.trail&&this.bookRoutes.length===1&&this.nav.span>5&&this.nav.state.mode==='map'){
+      const {stops}=this.bookRoutes[0]
+      for(const i of [0,stops.length-1]) {
+        const p=stops[i].place
+        if(p!==this.selected&&this.project(p))this.town(p,!this.overlay||this.nav.screenScale<3.1)
+      }
+    }
     for(const t of this.progress) {
       if(t.finished&&this.byDate&&t.route.stops.at(-1)!.day<30)continue
       const pos=this.project(t.position)
@@ -369,13 +377,6 @@ export class Annotations {
     if(this.trail)paintDirections(c,n,this.trail,p=>n.flat?n.projectFlat(p):this.project(p),v=>this.mayPlace(v),this.zones)
     if(this.selected && this.layers.names && !this.selected.rx)this.town(this.selected,true)
     if(this.layers.names) {
-      if(!this.trail&&this.bookRoutes.length===1&&this.nav.span>5&&this.nav.state.mode==='map'){
-        const {stops}=this.bookRoutes[0]
-        for(const i of [0,stops.length-1]) {
-          const p=stops[i].place
-          if(p!==this.selected&&this.project(p))this.town(p,!this.overlay||this.nav.screenScale<3.1)
-        }
-      }
       for(const p of this.bookmarks)if(!index.has(p.id))this.town(p)
       for(const p of towns)if(p.rank===1&&p!==this.selected)this.town(p)
     }
