@@ -57,13 +57,14 @@ function scheme(site:Site) {
   return {site,rich,reach}
 }
 type Domain=ReturnType<typeof scheme>
-type Cache={version:number;domains:Map<number,Domain[]>;cells:Map<number,Farm|null>}
+type Cache={version:number;domains:Map<number,Domain[]>;cells:Map<number,Farm|null>;oldest:Iterator<number>}
 const data=new WeakMap<World,Cache>()
 const bucket=(i:number,j:number)=>j*1000+i
 function atlas(world:World){
   let cache=data.get(world)
   if(!cache||cache.version!==world.version){
-    cache={version:world.version,domains:new Map(),cells:new Map()}
+    const cells=new Map<number,Farm|null>()
+    cache={version:world.version,domains:new Map(),cells,oldest:cells.keys()}
     for(const site of world.sites){
       if(!cultures.has(site.style)||!site.buildings||['ruin','crossing','cavern','tower','gate','volcano'].includes(site.kind))continue
       const domain=scheme(site),r=domain.reach+.6
@@ -162,7 +163,8 @@ function parcel(world:World,cache:Cache,i:number,j:number){
   const k=(j+2)*16000+i+4000
   if(cache.cells.has(k))return cache.cells.get(k)
   const farm=generate(world,i,j,domains)
-  if(cache.cells.size>45000)cache.cells.delete(cache.cells.keys().next().value!)
+  // A live iterator follows insertions without rescanning deleted slots on every eviction.
+  if(cache.cells.size>45000)cache.cells.delete(cache.oldest.next().value)
   cache.cells.set(k,farm??null)
   return farm
 }

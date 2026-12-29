@@ -72,6 +72,7 @@ export class Interface {
   private shot=-1
   private restoreStructures=false
   private busy=false
+  private canExport=false
   private exporting=false
   private hintTimer=0
   private undoPatch?:Patch
@@ -99,7 +100,12 @@ export class Interface {
     this.bind()
     this.reserve()
     this.modeChanged(nav.state.mode)
-    if(!sharedAtlas)fetch('/api/status').then(r=>r.json()).then(r=>this.ai=!!r.ai).catch(()=>{})
+    if(!sharedAtlas)fetch('/api/status').then(r=>r.ok?r.json():null).then(status=>{
+      if(status?.atlas!==true)return
+      this.ai=!!status.ai
+      this.canExport=true
+      if(this.type==='refine'&&!this.busy)this.renderPanel()
+    }).catch(()=>{})
     this.loadHash()
     const reading=window.navigation?.activation?.from
     if(reading?.getState()?.visitingBagEnd&&location.hash==='#place=bag-end&mode=inside'&&nav.state.mode==='walk'){
@@ -490,12 +496,13 @@ export class Interface {
       case 'measure':content=measurePanel(this.notes.waypoints,this.world,this.layers,this.notes.measuring,this.notes.trace);break
       case 'layers':content=layersPanel(this.layers);break
       case 'tour':content=tourPanel(this.trip!,this.stop,this.running,this.layers.miles);break
-      case 'refine':content=refinePanel(this.draft!,this.busy,this.exporting,this.world,this.before,this.storedVersion,this.shots,this.shot,this.previewSince,this.buildingPass);break
+      case 'refine':content=refinePanel(this.draft!,this.busy,this.canExport,this.exporting,this.world,this.before,this.storedVersion,this.shots,this.shot,this.previewSince,this.buildingPass);break
     }
+    const filesOpen=v==='refine'&&this.panel.querySelector<HTMLDetailsElement>('.region-files')?.open
     this.panel.innerHTML=content
     if(v==='place')this.reader.preparePlace(this.panel)
+    if(filesOpen||this.exporting)this.panel.querySelector('.region-files')?.setAttribute('open','')
     this.panel.scrollTop=before
-    if(v==='refine'&&this.exporting)this.panel.querySelector('details')?.setAttribute('open','')
     qButton(action('earth'),v==='earth')
     qButton(action('books'),v==='books')
     qButton(action('discover'),v==='discover')
@@ -747,7 +754,7 @@ export class Interface {
     this.toast(keep?'Saved to Explore → Regions':'Preview discarded')
   }
   private async bakeLandscape() {
-    if(!this.draft||this.exporting)return
+    if(!this.canExport||!this.draft||this.exporting)return
     const patch=validatePatch(this.draft)
     this.exporting=true;this.renderPanel()
     this.toast('Preparing '+patch.name+' on this Mac…')

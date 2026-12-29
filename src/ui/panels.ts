@@ -17,7 +17,6 @@ import { button, icon, kindIcon, escapeHTML as esc, type Icon } from './icons'
 import { type Stored } from './store'
 import { coordinates, elevation, formatDistance } from './units'
 import { peopleAt } from '../guide/places'
-import { sharedAtlas } from './shared-atlas'
 
 export const featured=['hobbiton','rivendell','minas-tirith','mount-doom','moria','edoras','isengard','caras-galadhon','erebor','bree','grey-havens','barad-dur','lake-town','pelargir','rauros']
 export function title(name:string,pre='',close='close') {
@@ -197,7 +196,7 @@ export function tourPanel(j:typeof journeys[number],stop:number,running:boolean,
     ${button('all-tours','ChevronLeft','All journeys','All journeys','text-action')}
   </div>`
 }
-export function refinePanel(p:Patch,busy:boolean,exporting:boolean,world:World,before:boolean,saved:boolean,shots:Inspection[]=[],shot=-1,since=0,pass=0) {
+export function refinePanel(p:Patch,busy:boolean,canExport:boolean,exporting:boolean,world:World,before:boolean,saved:boolean,shots:Inspection[]=[],shot=-1,since=0,pass=0) {
   const heading=title(p.name,busy?'Adding detail':saved?'Saved region':'Detail preview')
   if(busy) return heading+`<div class="panel-body refine preparing" role="status">
     ${icon('LoaderCircle',22)}<div>${pass?'Adding detail · '+pass+' of 3':'Building the scene…'}${note('Checking the landscape and local architecture.')}</div>
@@ -245,10 +244,10 @@ export function refinePanel(p:Patch,busy:boolean,exporting:boolean,world:World,b
     </div>
     <details class="region-files"><summary>${icon('Folder',16)}Region files and references${icon('ChevronDown',14)}</summary>
       ${report.checks.edgeDifferenceMM===0?note('Checked '+report.checks.edgeSamples+' points along the boundary. Elevations match the surrounding terrain within 1 mm.'):''}
-      ${note(sharedAtlas ? 'Your changes stay in this browser. Download the region file to keep a copy.' : 'The region file stores the settings. The landscape ZIP covers the central 2 km with terrain, masks, plans and available building meshes.')}
+      ${note(!canExport ? 'Your changes stay in this browser. Download the region file to keep a copy.' : 'The region file stores the settings. The landscape ZIP covers the central 2 km with terrain, masks, plans and available building meshes.')}
       ${button('copy-region','Share2','Copy a link to this unsaved or saved preview','Copy preview link','text-action')}
       ${button('export-plan','Download','Save region settings','Download region file','text-action')}
-      ${sharedAtlas ? '' : `<button class="text-action" data-action="bake" ${exporting?'disabled':''}>${icon(exporting?'LoaderCircle':'Mountain')}${exporting?'Preparing landscape…':'Download 3D landscape'}</button>`}
+      ${!canExport ? '' : `<button class="text-action" data-action="bake" ${exporting?'disabled':''}>${icon(exporting?'LoaderCircle':'Mountain')}${exporting?'Preparing landscape…':'Download 3D landscape'}</button>`}
       ${report.sources.map(r=>`<p class="note">${esc(r.notes)} <a href="${r.url}" target="_blank" rel="noopener">${esc(getPlace(r.place).name)} ↗</a></p>`).join('')}
     </details>
   </div>
