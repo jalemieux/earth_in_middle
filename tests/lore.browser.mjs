@@ -1,5 +1,6 @@
 // Build first. Keep personal bookmarks, location and audio output untouched.
 import { spawn } from 'node:child_process'
+import { freemem } from 'node:os'
 import { once } from 'node:events'
 import assert from 'node:assert/strict'
 import { chromium, webkit } from 'playwright'
@@ -9,6 +10,58 @@ const origin='http://127.0.0.1:'+port+'/'
 const guide=new URL('../exports/Middle-earth-Character-Guide.html',import.meta.url).href
 const server=spawn(process.execPath,['tools/serve.mjs'],{env:{...process.env,ATLAS_PORT:String(port)},stdio:['ignore','pipe','inherit']})
 const errors=[]
+const software=process.argv.includes('--diagnose-swiftshader')
+
+async function checkResume(page,enter,verify){
+  const browser=page.context().browser()
+  const session=await browser.newBrowserCDPSession()
+  const {gpu}=await session.send('SystemInfo.getInfo')
+  await session.detach()
+  const renderer=gpu.auxAttributes?.glRenderer??'unknown'
+  console.log('Bag End Resume',renderer,Math.round(freemem()/2**20),'MiB host RAM free')
+  if(software)assert.match(renderer,/SwiftShader/i,'Software diagnostic requires SwiftShader')
+
+  // The page can stop responding or navigate away. Keep the last observed stage in Node.
+  await page.addInitScript(()=>{
+    for(const type of ['pointerdown','click'])addEventListener(type,event=>{
+      if(event.isTrusted&&event.target.closest?.('#resume-reading'))console.log('resume-input',type)
+    },true)
+  })
+  let stage='entering Bag End',start=performance.now(),crashed=false
+  const mark=value=>{
+    stage=value
+    console.log('Bag End Resume',Math.round(performance.now()-start),'ms',stage)
+  }
+  const input=message=>{
+    if(message.text()==='resume-input pointerdown')mark('pointerdown observed, awaiting click')
+    if(message.text()==='resume-input click')mark('click observed, awaiting guide navigation')
+  }
+  const navigation=frame=>{
+    if(frame===page.mainFrame()&&frame.url().startsWith(origin+'characters.html'))mark('guide reached, checking restoration')
+  }
+  const crash=()=>{crashed=true}
+  page.on('console',input)
+  page.on('framenavigated',navigation)
+  page.on('crash',crash)
+  try{
+    await enter()
+    const resume=page.getByRole('button',{name:'Resume reading Bag End'})
+    start=performance.now()
+    mark('waiting for pointerdown')
+    await resume.click({timeout:60000})
+    await verify()
+    mark('article, passage and Quick facts restored')
+  }catch(error){
+    const failure=crashed||/target crashed|page crashed/i.test(error.message)?'page crashed':!browser.isConnected()?'browser disconnected':error.name
+    console.error('Bag End Resume',failure,Math.round(performance.now()-start),'ms',stage)
+    throw error
+  }finally{
+    page.off('console',input)
+    page.off('framenavigated',navigation)
+    page.off('crash',crash)
+  }
+}
+
 async function check(browser,offline){
   const page=await browser.newPage({
     offline,reducedMotion:'reduce',viewport:offline?{width:375,height:812}:{width:1280,height:840}
@@ -67,12 +120,12 @@ async function check(browser,offline){
       await page.evaluate(()=>document.fonts.ready)
       assert.ok(await pick('.lr-scroll').evaluate(el=>Math.abs(el.scrollTop-100)<12))
       assert.equal(await pick('.lr-record').evaluate(el=>el.open),false)
-      await click('a[href*="mode=inside"]')
-      const resume=page.getByRole('button',{name:'Resume reading Bag End'})
-      await resume.click({timeout:60000})
-      await title('Bag End')
-      assert.ok(await pick('.lr-scroll').evaluate(el=>Math.abs(el.scrollTop-100)<12))
-      assert.equal(await pick('.lr-record').evaluate(el=>el.open),false)
+      await checkResume(page,()=>click('a[href*="mode=inside"]'),async()=>{
+        await title('Bag End')
+        assert.ok(await pick('.lr-scroll').evaluate(el=>Math.abs(el.scrollTop-100)<12))
+        assert.equal(await pick('.lr-record').evaluate(el=>el.open),false)
+      })
+      if(software)return
       await close()
       assert.equal(page.url(),origin+'characters.html')
 
@@ -310,8 +363,11 @@ async function check(browser,offline){
 
 try{
   await Promise.race([once(server.stdout,'data'),once(server,'exit').then(()=>{throw Error('Test server failed')})])
-  for(const offline of [false,true]){
-    const browser=offline?await webkit.launch():await chromium.launch({channel:process.env.ATLAS_BROWSER||'chrome',args:['--mute-audio']})
+  if(software)console.log('SwiftShader diagnostic only. The full lore suite will not run.')
+  const args=['--mute-audio']
+  if(software)args.push('--use-angle=swiftshader','--enable-unsafe-swiftshader')
+  for(const offline of software?[false]:[false,true]){
+    const browser=offline?await webkit.launch():await chromium.launch({channel:process.env.ATLAS_BROWSER||'chrome',args})
     try{await check(browser,offline)}finally{await browser.close()}
   }
   assert.deepEqual(errors,[])
