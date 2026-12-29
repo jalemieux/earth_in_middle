@@ -95,3 +95,28 @@ GUIDE_BROWSER=chrome node tests/guide/wifi.mjs
 ```
 
 The browser checks require Playwright’s browsers. The integration check uses Chrome by default and needs the prepared atlas terrain. The portable checks use Chromium and optionally WebKit.
+
+### Diagnosing a slow return from Bag End
+
+Run the full suite on an accelerated machine first. Check the renderer in the **Bag End Resume** output. Chrome can fall back to software rendering. The desktop test uses a real mouse click with a 60-second deadline. It checks the article title, scroll position and closed Quick facts section after the return.
+
+For a separate software comparison, use the same commit and full terrain on a machine with enough memory. Check that the atlas texture is 8064 × 8064. Record the browser version, available memory and any container memory limit. The test prints host free RAM, which can differ from the memory available to the browser. Avoid another run on a host that already killed the browser under memory pressure.
+
+```sh
+npm run build
+DEBUG=pw:api node tests/lore.browser.mjs --diagnose-swiftshader
+```
+
+This command requests SwiftShader and checks the reported renderer. It runs the local desktop path through Resume only. Keep its result separate from the full suite. Keep debug logs private. They can include local paths.
+
+Read the elapsed milliseconds from the start of the Resume click. The input markers report when the test observed trusted events. Use the Playwright log to see when the button became stable and scrolling finished.
+
+| Last observation | What to report |
+| --- | --- |
+| Waiting for pointerdown | Input was unconfirmed at the deadline. Record the last completed Playwright step. Restoration remains untested. |
+| Pointerdown without click | Input began. The click did not complete before the last observation. |
+| Click without guide navigation | Investigate the return action and navigation. |
+| Guide reached | Check the failing assertion for the title, passage position or Quick facts. |
+| Page crash or browser disconnect | Record the interruption and last stage. Check system memory logs before attributing it to memory pressure. |
+
+In [the original comparison](https://github.com/jalemieux/earth_in_middle/issues/64#issuecomment-8203004408), all four SwiftShader runs missed the input deadline. One pointerdown arrived at 61.85 seconds. All four Metal runs restored the passage. Two later software runs crashed under memory pressure. Those crashes do not explain the earlier timeouts.
