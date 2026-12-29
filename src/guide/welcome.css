@@ -17,6 +17,8 @@
 .welcome-copy p { max-width: 30em; color: #fff7e6; font-size: clamp(1.02rem, 1.3vw, 1.19rem); line-height: 1.55 }
 .welcome-copy em { color: #ffe1a0; font-style: normal; font-weight: 550 }
 .welcome-copy .actions { flex-wrap: wrap; margin-top: 25px; text-shadow: none }
+#lore-examples { margin-top: 10px; font-size: .94rem; line-height: 1.4 }
+#lore-examples + .actions { margin-top: 14px }
 .welcome-overline { display: flex; align-items: center; gap: 5px; margin-block: -8px }
 .welcome-overline .kicker i { width: clamp(36px, 4.2vw, 74px) }
 .welcome .listen { color: var(--ivory); background: #0c1b1ea6; min-height: 44px; padding-inline: 12px; border-radius: 9px; gap: 7px; font-size: .89rem }
@@ -139,9 +141,10 @@
 @media (max-width: 620px) {
   .welcome-inner { display: block }
   .join-code { width: 100%; padding: 10px 18px; gap: 18px; margin-bottom: 18px; text-align: left; flex-direction: row; font-size: 1.05rem }
-  .join-code img { width: 117px; height: 117px }
+  .join-code img { width: 94px; height: 94px }
   .join-code small { font-size: .85rem }
-  .welcome-inner:has(.join-code) .welcome-copy { padding-bottom: 18px }
+  .welcome-inner:has(.join-code) .welcome-copy { padding: 156px 0 10px }
+  .welcome-inner:has(.join-code) .actions { margin-top: 10px }
   #join { padding-inline: 18px }
   #join h2 { font-size: 1.75rem }
 }
@@ -167,5 +170,5 @@
   .welcome-overline .kicker { font-size: .6rem; letter-spacing: .12em; gap: 6px }
   .welcome-overline .listen { padding-inline: 6px; font-size: .79rem }
   .welcome-copy .actions > * { padding-inline: 8px; font-size: .81rem }
-  .welcome-copy .gold > svg { display: none }
+  .welcome-copy .actions svg { display: none }
 }

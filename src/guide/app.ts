@@ -8,7 +8,6 @@ import { characterPage, comparisonPage } from './detail'
 import { stopReading, readAloud, onReadingChange } from './read'
 import { refreshSharing, welcomePage } from './welcome'
 import { musicAt, setupMusic, quietForReading } from './music'
-import { hasFullAtlas } from './art'
 
 type AtlasPage = (params: URLSearchParams) => { title: string, content: string, place?: string }
 let atlasPage: AtlasPage | undefined
@@ -265,7 +264,7 @@ document.addEventListener('click', event => {
         text: target.dataset.read || target.textContent!, target,
       }))
       const script = page.type === 'profile' ? 'guide-' + page.profile.id :
-        page.type === 'welcome' ? (hasFullAtlas ? 'welcome' : 'welcome-offline') : undefined
+        page.type === 'welcome' ? 'welcome-offline' : undefined
       readAloud(button, parts, notice, script)
       break
     }
