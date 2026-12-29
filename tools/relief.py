@@ -17,7 +17,13 @@ def smooth(t):
 
 def blend(a, b, f):
     f = f[..., None]
-    return a + (b-a)*f
+    if a.ndim == 1:
+        return a + (b-a)*f
+    # Reuse the RGB difference buffer (744 MiB at full resolution).
+    result = b-a
+    result *= f
+    result += a
+    return result
 
 
 def color(*rgb):
@@ -75,6 +81,7 @@ def bake(elevation, world, output, data, preview=False):
     ash = ramp(.04,.93,blur(ash.astype(np.float32)/255,36/km)+grain*.075+mid*.10)
     rugged = h+mid*125+grain*180
     tree = sat((moisture-.5)*.51 + .14*mid + .19*grain + forest*.82+.09*spot(1740,1920,400,360))
+    del forest
     tree *= ramp(-6,1,temp) * ramp(2500,1420,rugged) * (1-ash) * (1-marsh*.75)
     if not preview:
         # These channels provide semantic climate fields for all engine consumers.
@@ -88,8 +95,11 @@ def bake(elevation, world, output, data, preview=False):
     slope = np.sqrt(dx*dx+dy*dy)
     # A low northwestern light picks out the ridges at atlas scale.
     sun = (dx*.78+dy*.52)
+    del dx, dy
     illumination = (sun*9+.72)/np.sqrt(1+(slope*9)**2)
+    del sun
     light = ramp(-.22,1.07,illumination)
+    del illumination
     ao = np.minimum(0,(h-blur(h,5/km))*.0014)+np.minimum(0,(h-blur(h,18/km))*.00051)
     shadow = np.zeros_like(h)
     for r in (1,2,4,7,11,16,23,31,40,54):
@@ -97,16 +107,20 @@ def bake(elevation, world, output, data, preview=False):
         window=shadow[sy:,sx:]
         np.maximum(window,h[:-sy,:-sx]-h[sy:,sx:]-r*53,out=window)
     shadow=ramp(30,540,blur(shadow,.8))
+    del window
     rock = ramp(1020,2420,rugged+2900*slope)
     ice = ramp(-4,-10,temp+grain*2+mid*.7+np.maximum(slope-.25,0)*12)
     ice = np.maximum(ice, ramp(2250,3200,rugged+grain*195-slope*1400+(2200-z)*.66))
     ice *= 1-ash
+    del rugged, temp, slope
     north = ramp(1510,760,z+mid*60+grain*40+broad*50)
     # Rich mid-latitude vegetation, drier grassland, true alpine rock, snow and winter ice.
     rgb = blend(color(172,156,91),color(97,132,71),ramp(.27,.82,moisture))
+    del moisture
     rgb = blend(rgb,color(163,146,88), spot(1920,2480,307,173)*.66)
     rgb = blend(rgb,color(196,144,85),sat(arid))
     rgb = blend(rgb,color(214,183,133),sat((arid-.60)*1.1))
+    del arid
     rgb = blend(rgb,color(121,126,102),north*.83)
     rgb = blend(rgb,color(39,83,59),smooth(tree*1.25))
     rgb = blend(rgb,color(176,152,55),gold*.88)
@@ -114,21 +128,28 @@ def bake(elevation, world, output, data, preview=False):
     rgb = blend(rgb,color(138,126,111),rock)
     rgb = blend(rgb,color(81,69,62),ash*.95)
     rgb = blend(rgb,color(230,235,230),ice)
+    del gold, marsh, rock, ash, ice
     rgb *= (1 + grain*.11 + mid*.057 + broad*.044 + fine*(.027+tree*.046))[...,None]
+    del tree
     rgb *= (.64+light*.58+sat(ao+1)*.18-.16 - shadow*.18 + sat(h/3000)*.06)[...,None]
     rgb = blend(rgb,color(25,47,61),sat(shadow*.37+np.clip(-ao,0,.37)))
     rgb += (sat(1-light)*.71+shadow*.43)[...,None] * color(-3,7,18)
+    del light, ao, shadow
     # Coastal colour follows the offshore shelf, with foam confined to the shoreline.
     sea = h<=0
     d = cv2.distanceTransform(sea.astype(np.uint8), cv2.DIST_L2, 5)*km
     near = np.exp(-d/19)
     coast = sat(.18+sat((h+850)/960)*.46 + broad*.09 + mid*.045 + grain*.03)
+    del h
     water = blend(color(12,35,60),color(21,77,101),coast)
+    del coast
     water = blend(water,color(51,136,139),near*.85)
     water = blend(water,color(89,173,165),np.exp(-d/3)*.58)
+    del near, d
     water = blend(water,color(118,155,167),north*.52)
     water += (grain*3.3+fine*1.4+mid*2)[...,None]
     rgb[sea] = water[sea]
+    del water, sea
     im = Image.fromarray(np.clip(rgb,0,255).astype(np.uint8))
     if not preview:
         im.save(output/"atlas.webp",quality=88,method=4)
