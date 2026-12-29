@@ -19,13 +19,13 @@
 
 ## Listen to the Archivist
 
-In the [library](http://127.0.0.1:4731/#lore=library), use the gold play button on Rivendell, Gandalf, Bag End or Galadriel. Tapping the picture itself opens the page quietly. Choose **Read to me** on any entry, chapter note or family tree. **Listen** on an atlas location opens its story and starts reading immediately.
+In the [library](http://127.0.0.1:4731/#lore=library), tap the gold play button on Rivendell, Gandalf, Bag End or Galadriel. Tap the picture to open its page quietly. Look for **Audio available** on a search result, then choose **Read to me**. On the map, **Listen** opens the place’s story and starts the reading.
 
 The highlighted passage follows the voice. Scroll to explore on your own, then tap the caption to find the current passage again. Skip a sentence with the arrows or drag the gold line to jump farther. The speed menu remembers your choice on this device. Pausing or stopping restores the music. Leaving the page stops the reading.
 
 [![The Archivist reading Gandalf’s story, with the current sentence highlighted and controls along the bottom](images/archivist.jpg)](http://127.0.0.1:4731/#lore=gandalf)
 
-**Kokoro** means the Mac is speaking the text locally, including when you listen over home Wi-Fi. **Recorded** means you are hearing a saved reading in the same voice. **Device** means an English voice on your computer or tablet is reading. The [single-file guide](character-guide.md#on-this-mac-or-offline) includes all four featured stories, the welcome and Gandalf’s full character profile in the Archivist’s voice. It uses the device voice elsewhere.
+**Recorded** means you are hearing the saved voice of the Archivist. The Mac and the shared Wi-Fi guide can play the [full library](authoring.md#the-archivist), including chapter notes and family connections. The [single-file guide](character-guide.md#on-this-mac-or-offline) contains the four featured stories, the welcome and Gandalf’s full character profile. **Text only** means there is no matching recording in this edition. You can still read the whole page.
 
 ## Following a family
 
@@ -71,4 +71,4 @@ The local atlas and Wi-Fi 3D viewer can open existing interiors. The [offline ed
 3. Choose citation keys from [books.ts](../src/lore/books.ts). For a new source, add its location there and an original reading note to [lore-reading.json](../data/lore-reading.json). The `gateway` field takes a page title. Check that it leads to the intended subject or context.
 4. A landmark’s `setting` points to a mapped location. A biography can use `setting` for a relevant destination too. An illustrated biography uses its profile’s existing location. Set `interior` only if the destination already opens the appropriate interior. [geography.ts](../src/lore/geography.ts) lists related places. Event entries have a human-readable `date` and a sortable `when` keyed by era, year and optional month and day.
 5. Record documented family links in [families.json](../data/lore/families.json) with parents, children and sources. An empty parent list records known siblings. A couple can have an empty list of recorded children. Set `gap` for nonconsecutive generations. Do not connect people on the strength of a similar name.
-6. Run `npm test`, then `npm run build` and `npm run test:lore`. The last command also regenerates the portable file. Use `npm run test:lore-layout` to check every entry, family tree and reading note at phone, tablet and desktop widths in Chrome and WebKit. Run `node tools/export-guide.mjs --wifi` to refresh an active shared guide. See [guide verification](character-guide.md#local-use-and-testing) for the full browser checks.
+6. If you changed a featured story, [update its saved recording](authoring.md#the-archivist). Run `npm test`, then `npm run build` and `npm run test:lore`. The build refreshes an existing local recording library on the authoring Mac. The last command regenerates the portable file. Use `npm run test:lore-layout` to check every entry, family tree and reading note at phone, tablet and desktop widths in Chrome and WebKit. Run `node tools/export-guide.mjs --wifi` to refresh an active shared guide. See [guide verification](character-guide.md#local-use-and-testing) for the full browser checks.

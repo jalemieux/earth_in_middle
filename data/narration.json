@@ -1,5 +1,6 @@
 {
   "bag-end": {
+    "revision": "109cfa51e7b3632dec2a17eef97d459eab3928b7890ca60f049294dd7492de69",
     "duration": 156.722,
     "cues": [
       {"at": 0.0, "text": "Bag End"},
@@ -33,6 +34,7 @@
     ]
   },
   "galadriel": {
+    "revision": "8e0c4429cfc4faf07714fe52c1cf9530d444ed6eddbfcb7ce09f1720595c7ea0",
     "duration": 174.883,
     "cues": [
       {"at": 0.0, "text": "Galadriel"},
@@ -70,6 +72,7 @@
     ]
   },
   "gandalf": {
+    "revision": "bdad33dacfae652d2ff7be4b725d0a6c5fbc8ba81ea5af30841a9d2cc921d084",
     "duration": 220.259,
     "cues": [
       {"at": 0.0, "text": "Gandalf"},
@@ -113,6 +116,7 @@
     ]
   },
   "guide-gandalf": {
+    "revision": "38d0886dfbf78c67e1f184bbafae8f8b452061f0c26a96c4be43f84fa03a2002",
     "duration": 294.746,
     "cues": [
       {"at": 0.0, "text": "Gandalf the Grey."},
@@ -179,6 +183,7 @@
     ]
   },
   "rivendell": {
+    "revision": "976a35d80ce0c265101142dc73942b8a897b9eccec259ff4c72f074e705c1880",
     "duration": 198.334,
     "cues": [
       {"at": 0.0, "text": "Rivendell"},
@@ -218,6 +223,7 @@
     ]
   },
   "welcome": {
+    "revision": "68bd2fe2b247be7de04b584ad88493f5188fe2c62612e25d8194e108c59d4552",
     "duration": 64.769,
     "cues": [
       {"at": 0.0, "text": "Welcome to Middle-earth"},
@@ -240,6 +246,7 @@
     ]
   },
   "welcome-offline": {
+    "revision": "63292020e2a1c25493b3bdfc674035e4f90ede1f6c5eba9354cce9442a0b4477",
     "duration": 61.402,
     "cues": [
       {"at": 0.0, "text": "Welcome to Middle-earth"},
