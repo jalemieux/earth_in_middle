@@ -32,6 +32,15 @@ async function check(browser, url, stale = false) {
   const el = selector=>page.locator('#lore-reader '+selector).first()
   const search = el('.lr-bar input')
   const read = el('[data-lr=listen]')
+  const play = async () => {
+    await read.click()
+    await page.waitForFunction(()=>window.media?.currentTime>0 && !window.media.paused && !!document.querySelector('.speaking-now'))
+  }
+  const stopped = async () => {
+    assert.equal(await page.locator('.narrator,.speaking-now').count(),0)
+    assert.ok(await page.evaluate(()=>window.media.paused && !window.media.getAttribute('src') &&
+      !CSS.highlights?.has('spoken-sentence')))
+  }
   const find = async (query,id,recorded)=>{
     await search.fill(query)
     const result = el('.lr-grid [data-lore="'+id+'"]')
@@ -50,13 +59,27 @@ async function check(browser, url, stale = false) {
     await find('Gandalf','gandalf',!stale)
     if (stale) await read.evaluate(button=>button.click())
     assert.deepEqual(audio,[])
+    if (offline) {
+      await play()
+      await find('Orcs','orcs',false)
+      await stopped()
+      const scene = el('.lr-illustrated img.lr-hero')
+      assert.ok(await scene.evaluate(async img=>{
+        await img.decode()
+        const box=img.getBoundingClientRect()
+        return box.width>0 && Math.abs(box.width*img.naturalHeight/img.naturalWidth-box.height)<1
+      }))
+      await el('.lr-rail .lr-card[data-lore=goblin-town]').click()
+      assert.equal(await el('h2').textContent(),'Goblin-town')
+      await find('Gandalf','gandalf',true)
+      await play()
+      await el('[data-voice=stop]').click()
+      await stopped()
+    }
     await find('Rivendell','rivendell',true)
-    await read.click()
-    await page.waitForFunction(()=>window.media?.currentTime>0 && !!document.querySelector('.speaking-now'))
+    await play()
     await find('Beornings','beornings',false)
-    assert.equal(await page.locator('.narrator,.speaking-now').count(),0)
-    assert.ok(await page.evaluate(()=>window.media.paused && !window.media.getAttribute('src') &&
-      !CSS.highlights?.has('spoken-sentence')))
+    await stopped()
     assert.match(await el('h2').textContent(),/Beornings/)
     assert.ok((await el('.lr-story').innerText()).length>100)
     await read.evaluate(button=>button.click())
