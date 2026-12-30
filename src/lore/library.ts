@@ -32,6 +32,7 @@ export interface Article {
   /** A place to explore for this biography, landmark or event. */
   setting?:string
   illustrationAlt?:string
+  centerThumbnail?:boolean
   illustrationCaption?:string
   interior?:boolean
   note?:string
