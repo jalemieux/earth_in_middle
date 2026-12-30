@@ -6512,6 +6512,9 @@
   },
   {
     "id": "deor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired man in a red cloak shades his eyes as he looks across grassland towards a black tower inside a circular wall.",
+    "illustrationCaption": "An artist’s interpretation of Déor looking towards Isengard. Dunlendings occupied the ring during his reign.",
     "setting": "region-rohan",
     "name": "Déor",
     "gateway": "Déor",
@@ -6525,6 +6528,9 @@
   },
   {
     "id": "gram",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "In this imagined meeting, Gram holds a carved horse out to young Helm, his future successor. The boy smiles up at the golden-bearded king.",
+    "illustrationCaption": "An artist’s interpretation of Gram showing a wooden horse to young Helm, his future successor.",
     "setting": "region-rohan",
     "name": "Gram",
     "gateway": "Gram",
@@ -6539,6 +6545,9 @@
   },
   {
     "id": "haleth-rohan",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A fair-haired warrior raises a sword and a round green shield before wooden doors carved with horses.",
+    "illustrationCaption": "An artist’s interpretation of Haleth, Helm’s elder son, defending the doors of Meduseld when Wulf took Edoras.",
     "setting": "edoras",
     "name": "Haleth son of Helm",
     "gateway": "Haleth (son of Helm)",
@@ -6552,6 +6561,9 @@
   },
   {
     "id": "hama-rohan",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A man in a blue hood leans into blowing snow. Faint figures follow behind him.",
+    "illustrationCaption": "An artist’s interpretation of Háma, Helm’s younger son, leading his men out after Yule. They were lost in the snow.",
     "setting": "helms-deep",
     "name": "Háma son of Helm",
     "gateway": "Háma (son of Helm)",
