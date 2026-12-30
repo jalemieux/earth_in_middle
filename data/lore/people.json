@@ -2010,6 +2010,9 @@
   },
   {
     "id": "eldarion",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bareheaded man in a dark blue cloak looks down at a white winged crown in one hand and holds a silver rod upright in the other.",
+    "illustrationCaption": "An artist’s interpretation of Eldarion holding the winged crown of Gondor and the sceptre of Arnor that Aragorn has just given him.",
     "setting": "minas-tirith",
     "name": "Eldarion",
     "gateway": "Eldarion",
@@ -4541,6 +4544,9 @@
   },
   {
     "id": "robin-smallburrow",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A hobbit in a red cap with a yellow feather grips a wooden staff and turns towards his curly-haired companion in green.",
+    "illustrationCaption": "An artist’s interpretation of Robin Smallburrow dropping back to speak quietly with Sam on the road.",
     "setting": "hobbiton",
     "name": "Robin Smallburrow",
     "gateway": "Robin Smallburrow",
@@ -4820,6 +4826,9 @@
   },
   {
     "id": "hobson",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A hobbit in a blue waistcoat twists three strands into a thick rope. Long lines run between posts behind him.",
+    "illustrationCaption": "An artist’s interpretation of Hobson Gamgee, Sam’s grandfather, making rope at Tighfield.",
     "setting": "region-the-shire",
     "name": "Hobson Gamgee",
     "gateway": "Hobson Gamgee",
@@ -5085,6 +5094,9 @@
   },
   {
     "id": "ferumbras-iii",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired hobbit in a green waistcoat sits before a slice of pie beneath branches hung with lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Ferumbras Took III at Bilbo’s farewell feast.",
     "setting": "tuckborough",
     "name": "Ferumbras Took III",
     "gateway": "Ferumbras Took III",
@@ -5114,6 +5126,9 @@
   },
   {
     "id": "pearl",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A young hobbit in a red dress looks up at a burst of gold against a dark blue sky.",
+    "illustrationCaption": "An artist’s interpretation of Pearl Took watching the fireworks at Bilbo’s farewell party.",
     "setting": "tuckborough",
     "name": "Pearl Took",
     "gateway": "Pearl Took",
