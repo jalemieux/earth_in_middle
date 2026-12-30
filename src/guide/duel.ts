@@ -44,7 +44,7 @@ export function duelStory(winner: Profile, loser: Profile, edge?: string) {
   const name = (p: Profile) => p.heading.startsWith('The ') ? 'The ' + p.name : p.name
   const first = name(loser), last = name(winner)
   if (winner.id === 'galadriel' && loser.id === 'witch-king')
-    return 'The Witch-king shrieks and lifts his mace. Galadriel guesses where the blow will land. She steps inside his swing and holds his gaze. The mace sails past her, and the Witch-king has to step back to keep his balance.'
+    return 'The Witch-king lifts his mace. Galadriel guesses where it will land and slips inside his swing. The blow misses. The Witch-king has to step back to keep his balance.'
   if (loser.id === 'shelob' && ['sam','frodo'].includes(winner.id))
     return `Shelob stretches a strand of silk across the bridge. ${last} lifts Galadriel’s glass above the thread. Starlight strikes all those watching eyes at once. Shelob takes a step back into the dark.`
   if (winner.id === 'bard' && loser.id === 'smaug')

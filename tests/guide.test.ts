@@ -174,7 +174,7 @@ test('all comparisons respect the selected challenge, never favor the first slot
         const row = a.rows.find(r => r.scene === scene)!
         if (scene.id === 'duel') {
           assert.ok(a.winner && a.title.includes(a.winner.name))
-          assert.ok(a.turningPoint?.includes(left.name) && a.turningPoint.includes(right.name), a.turningPoint)
+          assert.ok(a.turningPoint && a.turningPoint.includes(left.name) && a.turningPoint.includes(right.name), a.turningPoint)
           assert.match(a.turningPoint, /back/)
           if (row.margin) assert.equal(a.winner, row.margin > 0 ? left : right)
         } else assert.equal(a.winner, row.margin === 0 ? undefined : row.margin > 0 ? left : right)
