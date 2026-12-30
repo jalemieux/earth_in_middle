@@ -1,6 +1,9 @@
 [
   {
     "id": "durins-day",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A pale crescent hangs just above and to the right of an orange sun over hazy bands of golden woodland.",
+    "illustrationCaption": "An artist’s interpretation of Durin’s Day. From the Mountain, Bilbo sees the setting Sun and a thin new Moon together.",
     "name": "Durin’s Day",
     "gateway": "Durin's Day",
     "aliases": ["Dwarves’ New Year"],
@@ -168,6 +171,9 @@
   },
   {
     "id": "rohirric",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A white-bearded man in red and a younger blond man in green turn towards one another beneath a hanging lantern beside a tent.",
+    "illustrationCaption": "An artist’s interpretation of Théoden and Éomer speaking in their own tongue before the king answers Ghân-buri-Ghân (The Return of the King, V.5, PDF pp. 95–97).",
     "name": "The speech of Rohan",
     "gateway": "Rohirric",
     "aliases": ["Rohirric", "Rohanese", "Language of the Mark"],

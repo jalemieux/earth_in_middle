@@ -28,7 +28,8 @@ function readerPicture(a:Entry){
   return a.place&&a.illustrationAlt?art('/guide/places/'+a.id+'.webp'):picture(a.id)
 }
 export const portrait=(a:Entry)=>{
-  const path=readerPicture(a)
+  // The thin crescent fades when the full sky is reduced to card size.
+  const path=a.id==='durins-day'?art('/guide/durins-day-thumb.webp'):readerPicture(a)
   const crop=a.thumbnailPosition?` data-crop="${esc(a.thumbnailPosition)}"`:''
   return path?`<img${crop} alt="" width="50" height="50" loading="lazy" src="${path}">`:`<i>${icon(symbol[a.shelf],21)}</i>`
 }
