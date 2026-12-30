@@ -260,6 +260,9 @@
   },
   {
     "id": "yuledays",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Three smiling hobbits raise mugs over a candlelit table of pies and bread. Snow lies beyond a round window.",
+    "illustrationCaption": "An artist’s interpretation of a Shire household feasting at the turn of the year. The two Yuledays fall outside the months.",
     "name": "The Yuledays",
     "gateway": "Yuledays",
     "aliases": ["Yule", "Yule-tide", "Midwinter"],

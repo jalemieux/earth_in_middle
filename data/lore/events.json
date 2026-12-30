@@ -1036,6 +1036,9 @@
   },
   {
     "id": "balin-colony",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Balin sits in red between two bearded companions, one carrying a lantern and the other a pack. Sunlight falls from high above.",
+    "illustrationCaption": "An artist’s interpretation of Balin establishing his seat in the Chamber of Mazarbul during the Dwarves’ return to Moria.",
     "name": "Balin’s colony in Moria",
     "gateway": "Balin's colony",
     "aliases": ["Recolonisation of Moria"],
@@ -1206,6 +1209,9 @@
   },
   {
     "id": "bridge-of-khazad-dum",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A white-haired figure in grey reaches up towards a jagged ledge. Dark lashes loop around his knees and trail into the depths.",
+    "illustrationCaption": "An artist’s interpretation of Gandalf reaching in vain for the broken stone as the Balrog’s whip pulls him into the abyss.",
     "name": "The fall at the Bridge of Khazad-dûm",
     "gateway": "The Bridge of Khazad-dûm",
     "aliases": ["The Bridge of Khazad-dûm", "Fall of Gandalf"],
@@ -1488,6 +1494,9 @@
   },
   {
     "id": "window-west",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two hobbits hold short swords above green ferns. Four masked men approach through sunlit trees, two with spears and two with bows.",
+    "illustrationCaption": "An artist’s interpretation of Frodo and Sam standing back to back as Faramir and his Rangers approach in Ithilien.",
     "name": "A meeting in Ithilien",
     "gateway": "The Window on the West",
     "aliases": ["Faramir meets Frodo and Sam"],
