@@ -64,48 +64,7 @@ export function kinPath(start:string,end:string){
     ${refsBlock(refs)}</div>`
 }
 
-// Keep the spoken path in the same direction as the arrows on screen.
-export function familyReading(start:string,end:string|undefined,root:HTMLElement){
-  const first=articles.get(start)!
-  const lines=[{text:'The family of '+first.name+'.',target:root.querySelector<HTMLElement>('h2')!}]
-  const steps=end&&pathsFrom(start).get(end)?.steps
-  if(end&&steps){
-    const other=articles.get(end)!
-    const target=root.querySelector<HTMLElement>('.lr-line')!
-    const description=connectionLabel(start,steps)
-    const shared=commonLines(start,end)
-    if(description)lines.push({text:description,target})
-    for(const pair of shared){
-      const names=entries(pair.shared).map(a=>a.name).join(' and ')
-      const text=pair.label==='Shared descent'
-        ? `${first.name} and ${other.name} both descend from ${names}.`
-        : `${first.name} and ${other.name} are ${pair.label.toLowerCase()} through ${names}.`
-      lines.push({text,target})
-    }
-    if(!description&&!shared.length){
-      let from=first.name
-      for(const step of steps){
-        const to=articles.get(step.id)!.name
-        const relation=(isGap(step)?'distant ':'')+step.tie.toLowerCase()
-        lines.push({text:`${to} is a ${relation} of ${from}.`,target})
-        from=to
-      }
-    }
-    return lines
-  }
-  const relatives=kin(start)
-  const list=new Intl.ListFormat('en-GB')
-  for(const tie of new Set(relatives.map(e=>e.tie))){
-    const group=relatives.filter(e=>e.tie===tie)
-    const names=list.format(entries(group.map(e=>e.id)).map(a=>a.name))
-    const target=root.querySelector<HTMLElement>(`.lr-kindred .lr-leaf[data-lore="family-${group[0].id}"]`)!
-    const role=(isGap(group[0])?'distant ':'')+tie.toLowerCase()
-    const text=group.length===1?`${names} is a ${role} of ${first.name}.`:
-      `${first.name}’s ${tie==='Child'?'children':role+'s'} include ${names}.`
-    lines.push({text,target})
-  }
-  return lines
-}
+export { familyReading } from './spoken'
 export function familyTree(a:Entry,end=''){
   const id=a.id,relatives=kin(id)
   const references=new Set(relatives.flatMap(r=>r.sources))
@@ -128,7 +87,7 @@ export function familyTree(a:Entry,end=''){
   return `<div class="lr-directory lr-kindred">
     <div class="lr-directory-title">
       <button class="lr-chip" data-lore="families">${icon('Network',16)}Family trees</button>
-      <button class="lr-chip" data-lr="listen" title="Read with the Grey Wizard" aria-pressed="false">${icon('Volume2',16)}Read to me</button>
+      <button class="lr-chip" data-lr="listen" title="Read with the Archivist" aria-pressed="false">${icon('Volume2',16)}Read to me</button>
       <button class="lr-chip" data-lore="${id}">${icon('BookOpen',16)}Read biography</button>
     </div>
     <h2 tabindex="-1">${esc(a.name)}</h2>

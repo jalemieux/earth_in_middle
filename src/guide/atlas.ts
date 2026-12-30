@@ -49,7 +49,7 @@ function connections(place: Location) {
 
 function visit(place: Location) {
   return `<div class="pocket-spread">
-    <section class="postcard">
+    <section class="postcard" data-reading-id="visit-${place.id}">
       ${picture(place.id)?landscape(place):''}
       <div class="map-tools"><div class="kicker">${icon('MapPin', 18)} ${place.region ?? 'Middle-earth'}</div>${listenButton()}</div>
       <h1 data-read>${place.name}</h1>
@@ -75,7 +75,7 @@ function journeyPage(route: BookRoute, step: number, illustrated: Set<string>) {
       </div>
       <p class="journey-intro">${route.description}</p>
       <button class="lr-bio-link" data-lore="journey-${route.id}">${icon('BookOpenText',17)} Read the journey ${icon('ArrowRight',16)}</button>
-      <div class="stop">
+      <div class="stop" data-reading-id="stop-${route.id}.${at}">
         <div class="map-tools"><div class="kicker">Stop ${at + 1} of ${stops.length}</div>${listenButton()}</div>
         <h2 data-read tabindex="-1">${place.name}</h2><p data-read>${stop.note}</p>
         ${articles.has(place.id)?`<button class="lr-bio-link" data-lore="${place.id}">${icon('BookOpenText',17)} Read the lore</button>`:''}

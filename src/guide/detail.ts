@@ -7,10 +7,10 @@ import { comparisonLink, moreQuestions, openingPair, person, placeArt, suggested
 import { heart, portrait } from './gallery'
 import { icon } from './icons'
 import type { Profile } from './profiles'
-import { compare, scenes, type Scene } from './comparisons'
+import { compare, scenes, twists, type Scene } from './comparisons'
 
 export function listenButton() {
-  return `<button class="listen" data-action="listen" title="Read with the Grey Wizard" aria-pressed="false">${icon('Volume2', 19)} Read to me</button>`
+  return `<button class="listen" data-action="listen" title="Read with the Archivist" aria-pressed="false">${icon('Volume2', 19)} Read to me</button>`
 }
 
 function intro(p: Profile) {
@@ -43,9 +43,9 @@ export function characterPage(p: Profile, favorites: Set<string>, back: { href: 
         </div>`).join('')}
       </div>
       <section class="profile-story">
-        <h2>The full story</h2>
-        ${storyText(article)}
-        <button type="button" class="lr-bio-link" data-lore="${p.id}">${icon('BookOpenText',18)} Open in Lore ${icon('ArrowRight',16)}</button>
+        <h2 data-read>The full story</h2>
+        ${storyText(article, true)}
+        <button type="button" class="lr-bio-link" data-lore="${p.id}" data-read>${icon('BookOpenText',18)} Open in Lore ${icon('ArrowRight',16)}</button>
       </section>
       <div class="actions">
         <a class="gold" href="${compare}">${icon('Swords', 21)} Try 1 vs 1 ${icon('ArrowRight')}</a>
@@ -127,15 +127,6 @@ function relatedStories(pair: Pair) {
       ${icon('ChevronRight', 18)}
     </a>`).join('')}</div>
   </section>`
-}
-
-const twists = {
-  duel: 'What if they had to stand their ground?',
-  speed: 'What if they had a whole hillside to race across?',
-  stealth: 'What if the quietest one wins?',
-  wits: 'What if the answer takes brains instead of brawn?',
-  strength: 'What if they had to use muscles alone?',
-  magic: 'What if the hobbits picked their favorite trick?',
 }
 
 export function comparisonPage(pair: Pair) {

@@ -22,6 +22,8 @@ Tap the bookmark or press **B** during a shot to save its camera position and ti
 
 Choose **Lore** by the search box or press **O** to open the [library](http://127.0.0.1:4731/#lore=library). On a map location, select **Read the lore**. Gold names lead to other entries. Small numbers open the relevant chapter or appendix. The stories include endings.
 
+In the [Lore library](http://127.0.0.1:4731/#lore=library), tap a gold play button to hear **The Archivist**. Choose **Read to me** on [Gandalf’s page](http://127.0.0.1:4731/#lore=gandalf) or **Listen** on a recorded map location. The reader follows the passage and quiets the soundtrack. Results show **Audio available** or **Text only**. Playback always uses saved recordings. [Listen and navigate](docs/lore.md#listen-to-the-archivist) · [Prepare the full library](docs/authoring.md#the-archivist)
+
 - Visit [Rivendell](http://127.0.0.1:4731/#lore=rivendell), read about its history, then enter the Hall of Fire.
 - See [both family connections between Bilbo and Frodo](http://127.0.0.1:4731/#lore=family-bilbo&kin=frodo) or start from [another family](http://127.0.0.1:4731/#lore=families).
 - Follow the [War of the Ring](http://127.0.0.1:4731/#lore=timeline&era=war) day by day or explore [The Council of Elrond](http://127.0.0.1:4731/#lore=chapter-II2) by chapter.

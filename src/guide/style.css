@@ -825,3 +825,12 @@ html:has(dialog[open]) { overflow: hidden }
   .mast nav, .mast:has(#guide-music) nav { justify-content: space-between; gap: 7px; margin-inline: 3px }
   .mast nav a, .mast:has(#guide-music) nav a { font-size: clamp(.8rem,3.7vw,.94rem) }
 }
+
+.matches .name .lr-audio, .lr-extra-people .lr-audio {
+  min-height: 15px;
+  letter-spacing: normal;
+  text-transform: none;
+  font: 470 12px/1.25 Inter,sans-serif;
+  color: #afbbb4;
+}
+.matches .name .lr-audio[data-available=true], .lr-extra-people .lr-audio[data-available=true] { color: var(--gold) }

@@ -500,6 +500,7 @@ export class Interface {
     }
     const filesOpen=v==='refine'&&this.panel.querySelector<HTMLDetailsElement>('.region-files')?.open
     this.panel.innerHTML=content
+    if(v==='place')this.reader.preparePlace(this.panel)
     if(filesOpen||this.exporting)this.panel.querySelector('.region-files')?.setAttribute('open','')
     this.panel.scrollTop=before
     qButton(action('earth'),v==='earth')

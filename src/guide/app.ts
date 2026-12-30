@@ -1,13 +1,18 @@
 import './style.css'
+import { articles } from '../lore/library'
+import { articleReading } from '../lore/spoken'
+import { labelRecording } from './recordings'
+import { profileReading } from './profileReading'
 import { LoreReader } from '../lore/reader'
 import { guideLinks } from '../lore/presentation'
 import { profiles, type Profile } from './profiles'
 import { comparisonLink, favoritesFrom, firstPair, groups, matches, openingPair, pageFor, spotlights } from './catalog'
 import { furtherReading, gallery, header, heart, picker, resetFilters, results, spotlight } from './gallery'
 import { characterPage, comparisonPage } from './detail'
-import { stopReading, readAloud, onReadingChange } from './read'
+import { stopReading, prepareReading, readAloud, onReadingChange } from './read'
 import { refreshSharing, welcomePage } from './welcome'
 import { musicAt, setupMusic, quietForReading } from './music'
+import { hasFullAtlas } from './art'
 
 type AtlasPage = (params: URLSearchParams) => { title: string, content: string, place?: string }
 let atlasPage: AtlasPage | undefined
@@ -87,8 +92,20 @@ function render() {
     title = page.type === 'favorites' ? 'My favorites' : 'Character guide'
     const { entries, filter } = list()
     main.innerHTML = gallery(entries, filter, favorites, page.type === 'favorites', featured)
+    labelMatches(main)
     const selected = main.querySelector<HTMLElement>('.chips [aria-pressed=true]')
     if (selected) selected.parentElement!.scrollLeft = selected.offsetLeft - selected.parentElement!.clientWidth / 2
+  }
+  const listen = main.querySelector<HTMLButtonElement>('[data-action="listen"]')
+  if (listen) {
+    const parts = [...main.querySelectorAll<HTMLElement>('[data-read]')].map(target => ({
+      text: target.dataset.read || target.textContent!, target,
+    }))
+    const script = page.type === 'profile' ? 'guide-' + page.profile.id :
+      page.type === 'welcome' ? (hasFullAtlas ? 'welcome' : 'welcome-offline') :
+      page.type === 'compare' ? 'compare-' + [pair.left.id,pair.right.id,pair.scene.id].join('.') :
+      main.querySelector<HTMLElement>('[data-reading-id]')?.dataset.readingId
+    prepareReading(listen, parts, script)
   }
   document.title = title + ' · Middle-earth'
   musicAt(place)
@@ -111,10 +128,23 @@ function navigate(hash: string, keepY = false) {
   window.scrollTo(0, y)
 }
 
+function labelMatches(container: HTMLElement) {
+  for (const link of container.querySelectorAll<HTMLAnchorElement>('.matches .card a')) {
+    const id = link.hash.slice('#character='.length)
+    const profile = profiles.find(p => p.id === id)
+    if (profile) labelRecording(link.querySelector('.name')!, 'guide-' + id, profileReading(profile))
+  }
+  for (const link of container.querySelectorAll<HTMLButtonElement>('.lr-extra-people div button[data-lore]')) {
+    const article = articles.get(link.dataset.lore!)
+    if (article) labelRecording(link.querySelector('span')!, article.id, articleReading(article))
+  }
+}
+
 function filterResults() {
   const { entries, filter, container } = list()
   const target = container.querySelector<HTMLElement>('.results')!
   target.innerHTML = results(entries, filter, favorites, dialog.open)
+  if (!dialog.open) labelMatches(target)
   const count = container.querySelector('.count')
   if (count) count.textContent = String(matches(entries, filter.group, filter.query).length + furtherReading(entries, filter).length)
   container.querySelectorAll('[data-action^="filter:"]').forEach((el, i) => {
@@ -262,15 +292,7 @@ document.addEventListener('click', event => {
       break
     }
     case 'shuffle': surprise(); break
-    case 'listen': {
-      const parts = [...main.querySelectorAll<HTMLElement>('[data-read]')].map(target => ({
-        text: target.dataset.read || target.textContent!, target,
-      }))
-      const script = page.type === 'profile' ? 'guide-' + page.profile.id :
-        page.type === 'welcome' ? 'welcome-offline' : undefined
-      readAloud(button, parts, notice, script)
-      break
-    }
+    case 'listen': readAloud(button, notice); break
   }
 })
 

@@ -362,3 +362,12 @@ export function compare(left: Profile, right: Profile, scene: Scene) {
     title: !winner ? 'Too close to call!' : name + verdict,
   }
 }
+
+export const twists = {
+  duel: 'What if they had to stand their ground?',
+  speed: 'What if they had a whole hillside to race across?',
+  stealth: 'What if the quietest one wins?',
+  wits: 'What if the answer takes brains instead of brawn?',
+  strength: 'What if they had to use muscles alone?',
+  magic: 'What if the hobbits picked their favorite trick?',
+}

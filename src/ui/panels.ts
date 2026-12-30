@@ -73,7 +73,7 @@ export function placeDetails(p:Location,world:World,saved:boolean,layers:Layers)
     ${way?`<p class="lore">${formatDistance(length(way.points),layers.miles,true)} along the mapped ${way.category==='river'?'river course':'road'}.</p>`:p.description?`<p class="lore">${esc(p.description)}</p>`:''}
     ${record?`<div class="lr-panel-actions"><button class="lr-panel-link" data-lore="${record.id}">${icon('BookOpen',18)}
       <span>Read the lore<small>${esc(record.text[1]?.heading??record.kind)} · ${record.refs.length} ${record.refs.length===1?'source':'sources'}</small></span>${icon('ChevronRight',16)}</button>
-      <button class="lr-panel-play" data-read-lore="${record.id}" title="Listen to the Grey Wizard" aria-label="Read the lore of ${esc(p.name)} aloud">${icon('Volume2',19)}Listen</button></div>`:''}
+      <button class="lr-panel-play" data-read-lore="${record.id}" title="Listen to the Archivist" aria-label="Read the lore of ${esc(p.name)} aloud">${icon('Volume2',19)}Listen</button></div>`:''}
     <div class="facts">${facts}</div>
     <div class="row-actions visits">
       ${button('visit','ZoomIn',p.rx||way?'Show extent':'Visit '+p.name,p.rx||way?'View on map':'Visit','primary')}

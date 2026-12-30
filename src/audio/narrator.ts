@@ -1,13 +1,11 @@
 import readings from '../../data/narration.json'
 
-/** Spoken forms only. Keep spelling, accents, and quotations intact on the page. */
+/** Keep spelling, accents and quotations intact for captions and highlighting. */
 export interface Passage {
   text: string
   target?: HTMLElement
 }
-export interface Phrase extends Passage {
-  spoken: string
-}
+export type Phrase = Passage
 
 type Script = { duration: number, cues: { at: number, text: string }[] }
 const scripts: Record<string, Script> = readings
@@ -18,54 +16,29 @@ export function recordingTime(id: string) {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0')
 }
 
+export function matchesPage(script: Script | undefined, lines: readonly Phrase[]): script is Script {
+  return !!script && Array.isArray(script.cues) && lines.length > 0 &&
+    script.cues.length === lines.length && script.cues[0]?.at === 0 &&
+    Number.isFinite(script.duration) && script.cues.every((cue, i) =>
+      cue?.text === lines[i].text && Number.isFinite(cue.at) && cue.at < script.duration &&
+      (i === 0 || cue.at > script.cues[i-1].at))
+}
+
 /** Never read out-of-date prose, even if an edit leaves the line count unchanged. */
 export function recordingFor(id: string | undefined, lines: readonly Phrase[]) {
   const script = id && Object.hasOwn(scripts, id) ? scripts[id] : undefined
-  if (!script || script.cues.length !== lines.length || script.cues.some((cue, i) => cue.text !== lines[i].text)) return
+  if (!matchesPage(script, lines)) return
   return { path: '/narration/' + id + '.m4a', starts: script.cues.map(c => c.at), duration: script.duration }
 }
 
 export type ReadingTrack = NonNullable<ReturnType<typeof recordingFor>>
-
-type Voice = Pick<SpeechSynthesisVoice, 'name' | 'lang' | 'localService' | 'default'>
-// Do not send the text of the book to an online speech service. Some engines
-// return many novelty and character voices before the regular local narrators.
-export function wizardVoice<T extends Voice>(voices: readonly T[]): T | undefined {
-  const british = /^en[-_]GB/i
-  const english = voices.filter(v => v.localService && /^en($|[-_])/i.test(v.lang))
-  const rank = (v: T) => {
-    const uk = british.test(v.lang)
-    const name = v.name
-    const mature = /\b(Daniel|Oliver|Arthur|George|Malcolm|Jamie|Ryan|Thomas|Stewart|Brian|Male)\b/i.test(name)
-    const other = /\b(Alex|Aaron|Tom|Nathan|James|Gordon|Evan|Rishi|Lee|Oliver|David|Guy|Mark|Matthew|Gareth|Graham)\b/i.test(name)
-    const quality = /\b(premium|natural)\b/i.test(name) ? 4 : /\benhanced\b/i.test(name) ? 2 : 0
-    if (uk && mature) return 100 + quality + (/\bDaniel\b/i.test(name) ? 1 : 0)
-    if (mature || other) return 75 + quality
-    if (/Grandma|Grandpa|\(English|Bad News|Good News|Albert|Bahh|Bells|Boing|Bubbles|Cellos|Jester|Junior|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox/i.test(name)) return 0
-    return (uk ? 50 : v.default ? 30 : 10) + quality
-  }
-  return english.sort((a, b) => rank(b) - rank(a))[0]
-}
 
 const ordinals: Record<string, string> = {
   I:'first', II:'second', III:'third', IV:'fourth', V:'fifth', VI:'sixth',
   VII:'seventh', VIII:'eighth', IX:'ninth', X:'tenth', XI:'eleventh', XII:'twelfth',
 }
 
-// The English voices need a hard C in Elvish names. The substitutions are
-// deliberately limited to whole words, including names with a possessive.
-const names: Record<string, string> = {
-  Celeborn:'Keleborn', Celebrían:'Kelebreean', Celebrimbor:'Kelebrimbor',
-  Celebrant:'Kelebrant', Celebdil:'Kelebdil', Cerin:'Kerin', Círdan:'Keerdan',
-  Cirith:'Kirith', Cirion:'Kirion', Cirth:'Kirth',
-  Celduin:'Kelduin',
-  Isengard:'Eyesengard', Théoden:'Thayoden', Éowyn:'Ayohwin', Éomer:'Ayomer',
-  Númenor:'Noomenor', Nazgûl:'Nazgool', 'Khazad-dûm':'Khazad doom',
-  'Barad-dûr':'Barad door', 'Sûl':'Sool', Andúril:'Andooril',
-}
-const name = new RegExp('(?<![\\p{L}])(' + Object.keys(names).join('|') + ')(?!\\p{L})','gu')
-
-export function spokenForm(text: string) {
+export function readingText(text: string) {
   return text
     .replace(/J\.\s*R\.\s*R\.\s*Tolkien/g, 'J R R Tolkien')
     .replace(/\b3D\b/g,'three D')
@@ -74,13 +47,12 @@ export function spokenForm(text: string) {
       (era === 'T' ? 'Third' : era === 'S' ? 'Second' : 'First') + ' Age, year ')
     .replace(/(\b\p{Lu}[\p{L}’-]+)\s+([IVX]+)\b/gu,(all,who,n) =>
       ordinals[n] && !/^(?:Book|Part|Volume|Chapter|Appendix)$/.test(who) ? who+' the '+ordinals[n] : all)
-    .replace(name, n => names[n])
     .replace(/\s+/g, ' ').trim()
 }
 
 function shortLines(text: string) {
   const parts: string[] = []
-  // Bound each utterance, including exceptional long sentences. Prefer
+  // Bound each clip, including exceptionally long sentences. Prefer
   // natural pauses, and never break the initials in a name.
   const lines = text.trim().replace(/\s+/g,' ').split(/(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bDr\.)(?<=[.?!])\s+/)
   for (let line of lines) {
@@ -99,6 +71,6 @@ function shortLines(text: string) {
 export function phrases(parts: readonly (string | Passage)[]): Phrase[] {
   return parts.flatMap(part => {
     const { text, target } = typeof part === 'string' ? {text: part, target: undefined} : part
-    return shortLines(text).map(text => ({ text, target, spoken: spokenForm(text) }))
+    return shortLines(text).map(text => ({ text, target }))
   })
 }

@@ -1,11 +1,9 @@
 import './read.css'
 import { icon, type Icon } from './icons'
-import { phrases, recordingFor, type Passage, type Phrase, type ReadingTrack } from '../audio/narrator'
+import { phrases, type Passage, type Phrase } from '../audio/narrator'
 import { Playback } from './playback'
-
-// Browsers populate this list asynchronously. Prime the list before the first
-// user gesture, then read it again on each play, including after new installs.
-if (typeof window !== 'undefined') window.speechSynthesis?.getVoices()
+import { FollowReading } from './follow'
+import { findRecording, unavailable, type Recording } from './recordings'
 
 let quietForReading: (reading: boolean) => void = () => {}
 export function onReadingChange(fn: (reading: boolean) => void) {
@@ -33,7 +31,7 @@ function controls(size: number) {
   bar.setAttribute('role', 'region')
   bar.setAttribute('aria-label', 'Narration controls')
   bar.innerHTML = `<button class="narrator-text" type="button" title="Find the spoken passage" data-voice="show">
-    <span class="narrator-heading">${icon('WandSparkles',15)} <strong>The Grey Wizard</strong><span class="voice-source"></span><small></small></span>
+    <span class="narrator-heading">${icon('WandSparkles',15)} <strong></strong><span class="voice-source"></span><small></small></span>
     <span class="narrator-line" dir="auto"></span>
   </button>
   <div class="narrator-buttons">
@@ -55,14 +53,15 @@ class Reading {
   private oldTitle: string
   private index = 0
   private paused = false
-  private target?: HTMLElement
+  private follow: FollowReading
   private scrubbing = false
   private player: Playback
 
   constructor(private button: HTMLButtonElement, private lines: Phrase[], notice: (text: string) => void) {
-    this.player = new Playback(lines, {
+    this.player = new Playback(lines.length, {
       line: index => this.display(index),
       source: (name, description) => {
+        this.part('.narrator-heading strong').textContent = 'The Archivist'
         const tag = this.part('.voice-source')
         tag.textContent = name
         tag.title = description
@@ -70,12 +69,13 @@ class Reading {
       finish: error => {
         if (current !== this) return
         stopReading()
-        if (error) notice(error)
+        if (error) { textOnly(this.button); notice(error) }
       },
     })
     this.original = button.innerHTML
     this.oldTitle = button.title
     this.bar = controls(lines.length)
+    this.follow = new FollowReading(this.bar)
   }
 
   isReading(button: HTMLButtonElement) { return this.button === button }
@@ -84,7 +84,7 @@ class Reading {
     return this.bar.querySelector<T>(selector)!
   }
 
-  start(track?: ReadingTrack) {
+  start(recording: Recording) {
     this.button.setAttribute('aria-pressed', 'true')
     this.button.title = 'Stop reading'
     this.button.innerHTML = icon('CircleStop', 18) + ' Stop reading'
@@ -98,11 +98,7 @@ class Reading {
       if (action === 'pause') this.pause()
       if (action === 'prev') this.player.seek(this.index - 1)
       if (action === 'next') this.player.seek(this.index + 1)
-      if (action === 'show' && this.target) {
-        const section = this.target.closest('details')
-        if (section) section.open = true
-        this.target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })
-      }
+      if (action === 'show' || action === 'next' || action === 'prev') this.follow.resume(action === 'show')
     }
     const slider = this.part<HTMLInputElement>('input')
     slider.oninput = () => {
@@ -112,8 +108,10 @@ class Reading {
     slider.onchange = () => {
       this.scrubbing = false
       this.player.seek(slider.valueAsNumber - 1)
+      this.follow.resume()
     }
     slider.onblur = slider.onpointercancel = () => {
+      if (!this.scrubbing || current !== this) return
       this.scrubbing = false
       this.display(this.index)
     }
@@ -124,7 +122,7 @@ class Reading {
       this.player.setSpeed(speed)
     }
     quietForReading(true)
-    this.player.start(track, speed)
+    this.player.start(recording, speed)
   }
 
   private preview(index: number) {
@@ -137,10 +135,8 @@ class Reading {
   private display(index: number) {
     this.index = index
     const line = this.lines[index]
-    this.target?.classList.remove('speaking-now')
-    this.target = line.target
-    this.target?.classList.add('speaking-now')
-    this.part<HTMLButtonElement>('[data-voice=show]').disabled = !this.target
+    this.follow.mark(line)
+    this.part<HTMLButtonElement>('[data-voice=show]').disabled = !line.target
     if (!this.scrubbing) {
       this.preview(index)
       this.part<HTMLInputElement>('input').value = String(index + 1)
@@ -162,7 +158,7 @@ class Reading {
 
   stop() {
     this.player.stop()
-    this.target?.classList.remove('speaking-now')
+    this.follow.stop()
     if (this.bar.contains(document.activeElement)) this.button.focus({ preventScroll: true })
     this.bar.remove()
     document.documentElement.classList.remove('narrating-guide')
@@ -179,11 +175,33 @@ export function stopReading() {
   old?.stop()
 }
 
-export function readAloud(button: HTMLButtonElement, parts: readonly (string | Passage)[], notice: (text: string) => void, id?: string) {
-  if (current?.isReading(button)) return stopReading()
+const prepared = new WeakMap<HTMLButtonElement, {lines:Phrase[], recording:Recording}>()
+
+function textOnly(button: HTMLButtonElement) {
+  button.setAttribute('aria-disabled', 'true')
+  button.title = unavailable
+  button.innerHTML = icon('BookOpen', 16) + ' Text only'
+}
+
+export function prepareReading(button: HTMLButtonElement, parts: Passage[], id?: string) {
   const lines = phrases(parts)
-  if (!lines.length) return
+  const recording = findRecording(id, lines)
+  const item = { lines, recording }
+  prepared.set(button, item)
+  button.removeAttribute('aria-disabled')
+  button.title = 'Read with the Archivist'
+  button.innerHTML = icon('Volume2', 17) + ' Read to me'
+  if (!recording) return textOnly(button)
+  if (recording instanceof Promise) void recording.then(sheet => {
+    if (!sheet && prepared.get(button) === item && !current?.isReading(button)) textOnly(button)
+  })
+}
+
+export function readAloud(button: HTMLButtonElement, notice: (text: string) => void) {
+  if (current?.isReading(button)) return stopReading()
   stopReading()
-  current = new Reading(button, lines, notice)
-  current.start(recordingFor(id, lines))
+  const item = prepared.get(button)
+  if (!item?.recording || button.hasAttribute('aria-disabled')) return notice(unavailable)
+  current = new Reading(button, item.lines, notice)
+  current.start(item.recording)
 }

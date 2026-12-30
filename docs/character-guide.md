@@ -13,7 +13,7 @@ Choose **Explore lore** on Welcome to read about Bag End, the Hobbits or the Bat
 3. Keep the Mac awake and connected while reading. Reopen the launcher after a restart or a change of Wi-Fi address. It updates both the page and **exports/Middle-earth-iPad-QR.png**.
 4. Double-click [Stop Sharing Character Guide.command](../Stop%20Sharing%20Character%20Guide.command) to turn off Wi-Fi access. This leaves the local atlas running.
 
-Use a trusted home network. Other devices on the same subnet can also open the guide and play the seven recordings while sharing is on. Guest Wi-Fi can prevent devices from communicating. The shared page includes the 3D atlas and an illustrated map. The Mac’s local planning model and 3D landscape export service stay private. Changes saved on the iPad live in that browser.
+Use a trusted home network. Other devices on the same subnet can also open the guide and play the music and saved readings while sharing is on. Guest Wi-Fi can prevent devices from communicating. The shared page includes the 3D atlas and an illustrated map. The Mac’s local planning model and 3D landscape export service stay private. Changes saved on the iPad live in that browser.
 
 ## Explore in 3D
 
@@ -36,7 +36,9 @@ The 3D page is also available at `/atlas/` on the shared address. The terrain lo
 
 Tap **Music** or the musical note, then **Done** to keep listening while you explore. **Follow the story** chooses music for the character’s place, the setting of a challenge or the current stop on a journey. Try Bilbo’s page, then a duel in Moria. Pick a song to hear the playlist in order. Open the music controls again to pause, skip or change the volume.
 
-**Read to me** speaks the page and quiets the music until the voice stops. The guide uses the atlas’s [seven local recordings](authoring.md#soundtrack) when they are available. Playback starts with a tap. Neither the browser build nor the offline HTML contains recordings.
+Choose **Read to me** on a recorded character, challenge, place or journey stop. **The Archivist** reads the page and the [music](authoring.md#soundtrack) quiets until you pause or stop. Scroll away to look around and tap the caption to catch up. In **Lore library**, tap a gold play button to start a [featured story](lore.md#listen-to-the-archivist).
+
+The Mac and the Wi-Fi guide share the same [saved readings](authoring.md#the-archivist). The offline file carries the welcome, Gandalf’s full character profile and the stories for Gandalf, Rivendell, Bag End and Galadriel. Look for **Audio available** or **Text only** in search results. No edition uses the device’s speech synthesizer. The soundtrack stays on the Mac.
 
 ## On this Mac or offline
 
@@ -47,7 +49,7 @@ For another computer, copy **exports/Middle-earth-Character-Guide.html** and ope
 ## Try it together
 
 1. Open [Legolas and Gimli on the bridge](http://127.0.0.1:4731/characters.html#compare=legolas,gimli&scene=duel). Ask which one has more room to use his best skill. Choose **Race** to see what changes.
-2. Tap either portrait to change that person. Tap the name underneath to read about their powers, weak spot and friends. **Read to me** uses the browser’s speech feature. On a small screen, look for the speaker icon.
+2. Tap either portrait to change that person. Tap the name underneath to read about their powers, weak spot and friends. Choose **Read to me** to hear the challenge and the reasons for the result. On a small screen, look for the speaker icon.
 3. Try [Sam against Shelob](http://127.0.0.1:4731/characters.html#compare=sam,shelob&scene=duel). How could a little bottle of light help a hobbit against eight strong legs?
 4. Use the hearts to save favorites. With two saved, **Compare favorites** opens the pair. With more, choose the first portrait and then the second. Search accepts names, nicknames such as Strider, groups, powers and familiar places. Missing accents and a misspelled letter are fine for most names.
 5. Follow [Frodo](http://127.0.0.1:4731/characters.html#character=frodo) to Bag End. Tap Bilbo’s portrait there and follow his journey to the Lonely Mountain.
@@ -70,7 +72,7 @@ The 36 profiles give 630 different pairs, each with six questions. A character h
 
 ## Local use and testing
 
-The guide has no sign-in, tracking or chat. Favorites stay in browser storage when available. A different browser, web address or file location can have its own favorites. If storage is blocked, favorites last for the current page session. Speech depends on installed browser or system voices.
+The guide has no sign-in, tracking or chat. Favorites stay in browser storage when available. A different browser, web address or file location can have its own favorites. If storage is blocked, favorites last for the current page session. For narration the browser asks the Mac for published page IDs and saved audio clips.
 
 To build the standalone file from a checkout, install the project dependencies with `npm ci` and run `node tools/export-guide.mjs`. The file is generated in the ignored `exports/` directory. The export uses the bundled relief image and needs no terrain download. To use the full atlas, use its regular setup and launcher.
 

@@ -14,6 +14,10 @@
 
 **The local server** serves built assets, generated elevation tiles and optional audio from separate roots. It binds to loopback. The optional planner accepts constrained inputs. The landscape download runs the Node exporter in a child process. Browser preferences are stored locally.
 
+**Narration** is prepared when the author builds a new edition. The [catalogue](../tools/narrator/pages.ts) enumerates the possible readings, including ordered comparisons and family paths. The [authoring tools](../tools/narrator/library.mjs) share clips by spoken text, voice recipe and relevant pronunciation entries. They preserve the printed captions separately. After verifying the clips, the authoring command replaces the complete page index in a single rename. Existing sessions can finish with the earlier clips.
+
+The desktop and Wi-Fi [servers](../tools/narrator/server.mjs) read the same published index. They return cue sheets for known pages and verify the requested audio against the saved digest. The [reader](../src/guide/recordings.ts) compares every caption and cue to the current page before offering the recording. The [player](../src/guide/playback.ts) uses either a bundled track or saved clips. Missing or out-of-date readings leave the text available. Neither server nor browser generates speech. The static site ships seven tracks, including two editions of Welcome. The standalone HTML embeds the six it uses and makes no network requests. See [The Archivist setup](authoring.md#the-archivist).
+
 **The lore library** joins the records in [data/lore](../data/lore) to the atlas and guide by stable ID. [The index](../src/lore/library.ts) resolves inline references, return links and sources without a rendering engine. [The reader](../src/lore/reader.ts) uses the same text for the 3D atlas, illustrated guide and portable file. [The reader guide](lore.md) explains the format and the limits of the material.
 
 ## Flows

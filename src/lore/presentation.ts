@@ -166,9 +166,14 @@ export function timeRow(e:Entry,links?:ViewLinks){
 }
 const compactEvent=(e:Entry)=>timeRow(e)
 
-export function storyText(a:Entry){
-  return a.text.map((p,i)=>`${p.heading?'<h3>'+esc(p.heading)+'</h3>':''}<p class="${i===0?'lr-lead':'lr-copy'}">${stitch(p.body)}
-    <sup>${p.sources.map(key=>footnote(key,a.refs.indexOf(key)+1)).join('')}</sup></p>`).join('')
+export function storyText(a:Entry, readInProfile = false){
+  return a.text.map((p,i)=>{
+    const heading = p.heading ? `<h3${readInProfile ? ' data-read' : ''}>${esc(p.heading)}</h3>` : ''
+    // Speak the linked prose without turning footnote buttons into numbers.
+    const reading = readInProfile ? ` data-read="${esc(plain(p.body))}"` : ''
+    return `${heading}<p class="${i===0?'lr-lead':'lr-copy'}"${reading}>${stitch(p.body)}
+      <sup>${p.sources.map(key=>footnote(key,a.refs.indexOf(key)+1)).join('')}</sup></p>`
+  }).join('')
 }
 
 export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
@@ -212,7 +217,7 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
       <h2 tabindex="-1">${esc(a.name)}</h2>
       ${names.length?'<div class="lr-names">'+(relatedNames?'<b>Related names</b> ':'')+names.join(' · ')+'</div>':''}
       <div class="lr-tools">
-        <button data-lr="listen" title="Read with the Grey Wizard" aria-pressed="false">${icon('Volume2',17)}Read to me</button>
+        <button data-lr="listen" title="Read with the Archivist" aria-pressed="false">${icon('Volume2',17)}Read to me</button>
         <button data-lr="mark" aria-pressed="${saved}">${icon('Bookmark',16)}${saved?'Saved':'Save'}</button>
         <button data-lr="copy">${icon('Share2',16)}Copy link</button>
       </div>
@@ -261,7 +266,7 @@ export function chapterPage(source:Citation,reading?:Entry){
     <h2 tabindex="-1">${esc(source.title)}</h2>
     <p class="lr-lead">${stitch(chapterNotes[key])}</p>
     <div class="lr-chapter-links"><button class="lr-chip" data-lore="books">${icon('BookOpen',16)}All sources</button>
-    <button data-lr="listen" title="Read with the Grey Wizard" class="lr-chip" aria-pressed="false">${icon('Volume2',16)}Read to me</button>
+    <button data-lr="listen" title="Read with the Archivist" class="lr-chip" aria-pressed="false">${icon('Volume2',16)}Read to me</button>
     <button data-lr="copy" class="lr-chip">${icon('Share2',16)}Copy link</button>
     </div>
     ${context.length?`<details class="lr-context"><summary>Cited in ${esc(reading!.name)}</summary>${context.join('')}

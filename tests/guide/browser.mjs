@@ -1,5 +1,6 @@
 import { spawn } from 'node:child_process'
 import { checkWelcomeLore } from './welcome.mjs'
+import { checkReading } from './reading.mjs'
 import { once } from 'node:events'
 import { mkdir } from 'node:fs/promises'
 import assert from 'node:assert/strict'
@@ -10,7 +11,7 @@ const port = Number(process.env.GUIDE_TEST_PORT ?? 4982)
 const root = 'http://127.0.0.1:' + port + '/'
 const guide = root + 'characters.html'
 const server = spawn(process.execPath, ['tools/serve.mjs'], {
-  env: { ...process.env, ATLAS_PORT: String(port) }, stdio: ['ignore', 'pipe', 'inherit'],
+  env: { ...process.env, ATLAS_PORT: String(port), ATLAS_VOICE: 'off', ATLAS_NARRATION_DIR: '.cache/guide-no-library' }, stdio: ['ignore', 'pipe', 'inherit'],
 })
 const errors = []
 let browser, page
@@ -23,6 +24,13 @@ try {
   const el = selector => page.locator(selector)
   const action = name => el('[data-action="' + name + '"]:visible').first()
   const click = name => action(name).click()
+  const duelStory = async () => {
+    const paragraphs = el('.answer p.turning-point')
+    const text = await paragraphs.allInnerTexts()
+    assert.ok(text.length >= 1 && text.length <= 2 && text.every(line => line.trim()))
+    assert.equal(await el('.answer p.turning-point[data-read]').count(), text.length)
+    return text.join(' ')
+  }
   const visit = async fragment => {
     await page.goto(guide + fragment)
     await el('h1').first().waitFor()
@@ -59,7 +67,7 @@ try {
   assert.equal(await el('.paths a').count(), 3)
   await click('listen')
   await page.waitForFunction(() => window.narration?.currentTime > 0)
-  assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome-offline\.m4a$/)
+  assert.match(await page.evaluate(() => window.narration.src), /\/narration\/welcome\.m4a$/)
   await el('.narrator [data-voice=next]').click()
   assert.match(await el('.narrator-line').textContent(), /Tolkien/)
   await el('.paths a').first().click()
@@ -162,6 +170,10 @@ try {
   assert.match(await page.evaluate(() => window.narration.src), /\/narration\/guide-gandalf\.m4a$/)
   await el('.narrator input').fill('11')
   assert.match(await el('.narrator-line').textContent(), /Glamdring/)
+  await el('.narrator input').fill('13')
+  assert.equal(await el('.profile-story h2.speaking-now').textContent(), 'The full story')
+  await el('.narrator input').fill('14')
+  assert.match(await el('.profile-story p.speaking-now').textContent(), /Long before hobbits/)
   await el('.friend').first().click()
   assert.equal(await page.evaluate(() => window.phrases.length), 0)
   await el('.back').click()
@@ -170,9 +182,10 @@ try {
   await click('filter:0')
   await el('.feature .outline').click()
   assert.match(page.url(), /compare=gandalf,smaug/)
-  await click('listen')
-  assert.ok(await page.evaluate(() => window.phrases.join(' ').includes('Gandalf versus Smaug')))
-  await click('listen')
+  await el('.listen[aria-disabled=true]').waitFor()
+  assert.match(await el('.listen').textContent(), /Text only/)
+  await el('.listen').evaluate(e => e.click())
+  assert.equal(await el('.narrator').count(), 0)
   assert.equal(await page.evaluate(() => window.phrases.length), 0)
   await click('change:right')
   await page.keyboard.press('Escape')
@@ -183,11 +196,13 @@ try {
     for (const pair of ['galadriel,witch-king', 'witch-king,galadriel']) {
       await visit('#compare=' + pair + '&scene=duel')
       assert.equal(await el('.answer h2').innerText(), 'Galadriel wins narrowly!')
-      assert.match(await el('.turning-point[data-read]').innerText(), /Galadriel guesses.*Witch-king has to step back/)
+      assert.match(await duelStory(), /Galadriel guesses.*Witch-king has to step back/)
+      await checkReading(page, 'compare-' + pair.replace(',', '.') + '.duel')
       await overflow()
     }
     await visit('#compare=boromir,balrog&scene=duel')
     assert.match(await el('.answer h2').innerText(), /Balrog wins decisively/)
+    await checkReading(page, 'compare-boromir.balrog.duel')
     assert.ok(await el('.turning-point').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight))
     await el('.trait-books [data-lore="chapter-II5"]').click()
     await el('#lore-reader[open] h2').waitFor()
@@ -195,6 +210,7 @@ try {
     await el('#lore-reader').waitFor({ state: 'hidden' })
     await el('.topic[data-scene=speed]').click()
     assert.match(await el('.answer h2').innerText(), /Boromir wins narrowly/)
+    await checkReading(page, 'compare-boromir.balrog.speed')
     await visit('#compare=gimli,legolas&scene=duel')
     const twins = el('.trait-books [data-lore="chapter-II3"]')
     assert.equal(await twins.count(), 2)
@@ -216,8 +232,12 @@ try {
       await overflow()
     }
     assert.match(await el('.answer h2').innerText(), /Gimli/)
+    await duelStory()
+    await checkReading(page, 'compare-legolas.gimli.duel')
     await el('.topic[data-scene="speed"]').click()
     assert.match(await el('.answer h2').innerText(), /Legolas/)
+    assert.equal(await el('.turning-point').count(), 0)
+    await checkReading(page, 'compare-legolas.gimli.speed')
     await el('.next-idea').click()
     assert.match(await el('.answer h2').innerText(), /Gimli/)
     for (const row of await el('.skill-row').all()) {
@@ -225,7 +245,8 @@ try {
       await row.click()
       await overflow()
       assert.equal(await el('.topic[aria-current]').getAttribute('data-scene'), scene)
-      assert.equal(await el('.answer p').count(), 2)
+      await checkReading(page, 'compare-legolas.gimli.' + scene)
+      assert.equal(await el('.reasons [data-read]').count(), 2)
     }
     await el('.subject.left a').click()
     await el('.back').click()
@@ -238,6 +259,7 @@ try {
     for (const hash of links) {
       await visit(hash)
       await el('.profile').waitFor()
+      await checkReading(page, 'guide-' + new URLSearchParams(hash.slice(1)).get('character'))
       await overflow()
       assert.ok(await el('.book-portrait img, .place img').evaluateAll(async images => {
         for (const image of images) { image.loading = 'eager'; await image.decode() }

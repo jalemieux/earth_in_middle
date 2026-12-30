@@ -17,6 +17,27 @@ npm run open
 
 After preparation, the dataset, textures, fonts, outlines, optional music and local planner work offline. The development command is `npm run dev` on port 5198. For a foreground production server run `npm start` after a build. To use another port set `ATLAS_PORT`. A different origin has its own saved preferences.
 
+## The Archivist
+
+The atlas ships with seven saved readings. They work as soon as you build. To prepare **all** readings for a Mac and its Wi-Fi guide, install `uv` and `curl` and run these commands once from the project root.
+
+```sh
+npm run narrator:install
+npm run narrator:prepare
+npm run build
+```
+
+The installer checks the Kokoro model and voices in `.cache/kokoro`. Allow several hours for the first recording session and about 3 GB of disk space for the tools and library. If interrupted, rerun `npm run narrator:prepare`. Completed clips are reused. The previous index stays in service until every clip in the new one has passed validation.
+
+**After an edit**, run `npm run build` or reopen **Share Character Guide**. On a Mac with the model and an existing library, both refresh changed readings before serving the new edition. A change to a sentence or a [pronunciation](../tools/narrator/pronunciation.json) replaces only affected clips and updates the cue times on every page that uses them. Changing the [voice recipe](../tools/narrator/wizard.py) can require a full recording run. To build without recording, use `ATLAS_VOICE=off npm run build`. A stale reading is unavailable until you refresh it.
+
+**For playback**, keep `recordings/archivist/index.json` together with its `clips/` directory. You can copy this whole folder to another atlas installation without installing Kokoro there. The desktop and Wi-Fi servers read it without generating, replacing or evicting audio. Refresh open pages after publishing. Keep this folder and the model out of Git and static deployments.
+
+**To update a featured story**, prepare the library, install FFmpeg and run `npm run narrator:record`. It assembles changed tracks from saved clips. Listen to the previews in `.cache/archivist-preview`, then run `npm run narrator:record -- --publish` to update the tracks and captions. Rebuild and run `node tools/export-guide.mjs`. The static build carries both Welcome tracks, Gandalf’s profile and four lore stories. The single-file guide embeds its own Welcome and the other five readings. Other pages remain readable and show **Text only**.
+
+**To verify**, run `npm test` and, after building, `npm run test:narration` for playback controls, the offline guide, the static site and a stale final caption in Chrome and WebKit. With the full library available, `npm run test:kokoro` checks saved playback and decoded sound with synthesis disabled. Pass a running Wi-Fi address to `node tests/kokoro.browser.mjs` to include the illustrated map and journey stops.
+
+
 ## Soundtrack
 
 The player is optional. The score uses the seven supplied movies. The source directory can be anywhere on the machine. To reimport, install FFmpeg with ffprobe and run the following command, substituting the folder containing the movies.
@@ -102,6 +123,7 @@ npm test
 npm run test:terrain
 npm run build
 npm run test:lore
+npm run test:narration
 npm run test:browser
 npm run test:music
 npm run test:tour

@@ -46,15 +46,16 @@ const licenses = ['lucide', 'fflate', '@fontsource-variable/inter', '@fontsource
   .map(pkg => pkg + '\n' + utf8('node_modules/' + pkg + '/LICENSE')).join('\n\n')
 const script = '<script type="application/json" id="guide-art">' + JSON.stringify(pictures) + '</script>\n'
   + '<script>' + js.code.replace(/<\/script/gi, '<\\/script') + '</script>\n'
-  + '<!--\n' + licenses.replaceAll('--', '—') + '\n-->'
+  + (wifi ? '' : '<!--\n' + licenses.replaceAll('--', '—') + '\n-->')
 // The Wi-Fi server already exposes content-addressed styles under /assets/.
-// Keep the fonts and layout cached across updates to the books and stories.
+// Cache the fonts, layout and license notices across changes to the stories.
 let style = '<style>' + css.source + '</style>'
 if (wifi) {
-  const id = createHash('sha256').update(css.source).digest('hex').slice(0, 16)
+  const sheet = css.source + '\n/*!\n' + licenses.replaceAll('*/', '* /') + '\n*/\n'
+  const id = createHash('sha256').update(sheet).digest('hex').slice(0, 16)
   const path = 'assets/guide-' + id + '.css'
   mkdirSync(file('dist/assets'), { recursive: true })
-  writeFileSync(file('dist/' + path), css.source)
+  writeFileSync(file('dist/' + path), sheet)
   style = '<link rel="stylesheet" href="/' + path + '">'
 }
 const document = utf8('characters.html')
