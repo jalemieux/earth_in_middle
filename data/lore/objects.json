@@ -125,6 +125,9 @@
   },
   {
     "id": "ring-of-barahir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two green-eyed serpent heads face each other beneath gold flowers on a slender silver-coloured band against blue cloth.",
+    "illustrationCaption": "The Ring of Barahir, with an artist’s interpretation of the two serpents and golden flowers.",
     "name": "Ring of Barahir",
     "gateway": "Ring of Barahir",
     "aliases": ["Ring of Felagund", "Serpents of Barahir"],
