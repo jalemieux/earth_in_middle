@@ -1727,7 +1727,7 @@
     "setting": "dol-guldur",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["BW", "BC"], "body": "[celeborn] crosses Anduin with the host of Lórien. The fortress that has long poisoned the forest is taken. [galadriel] throws down its walls and opens the pits to the light. The annals give the date of the crossing but leave the work of destruction undated."},
+      {"sources": ["BW", "BC"], "body": "[celeborn] crosses Anduin with the host of Lórien. The fortress that has long poisoned the forest is taken. [galadriel] throws down its walls and opens the pits to the light. The destruction began on 28 March. The annals give no date for its completion."},
       {"sources": ["BW", "BC"], "heading": "A wood with a new name", "body": "On 6 April Celeborn meets [thranduil] in the forest. They call it Eryn Lasgalen, the Wood of Greenleaves. The north remains Thranduil’s and the south becomes East Lórien. The middle lands go to the Beornings and Woodmen."}
     ],
     "when": "3-3019-03-28",
