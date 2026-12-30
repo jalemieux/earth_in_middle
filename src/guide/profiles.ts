@@ -34,9 +34,9 @@ export const profiles: Profile[] = [
     aliases: 'Ring-bearer Underhill',
     story: 'Imagine having to sneak into a land full of enemies with the one thing they all want. Frodo leaves his cozy home to do just that. He must carry the One Ring to Mount Doom.',
     powers: [
-      ['Footprints', 'Quiet feet', 'His soft steps and Elven cloak help him melt into the countryside.'],
-      ['Sparkles', 'Bottled starlight', 'A little glass bottle from Galadriel shines in the dark.'],
-      ['Heart', 'Mercy', 'He sees the good still hiding in Gollum when hardly anyone else can.'],
+      ['Footprints', 'Quiet feet', 'His soft steps and Elven cloak help him melt into the countryside.', [{ key: 'Pro', label: 'Quiet hobbits' }, { key: 'II8', label: 'Elven cloak' }]],
+      ['Sparkles', 'Bottled starlight', 'A little glass bottle from Galadriel shines in the dark.', [{ key: 'II8', label: 'Galadriel’s gift' }, { key: 'IV9', label: 'Light in the tunnel' }]],
+      ['Heart', 'Mercy', 'Frodo feels sorry for Gollum. He lowers his sword and spares him.', [{ key: 'IV1', label: 'Sparing Gollum' }]],
     ],
     snag: 'The longer he carries the Ring, the harder it gets to give it up.',
     secret: 'Frodo can greet Elves in their own language. Bilbo taught him how.',
