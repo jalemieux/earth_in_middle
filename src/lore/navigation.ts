@@ -10,6 +10,7 @@ export const periodOf=(when:string,period?:string)=>!period||(
 )
 export interface Visit {
   id:string;filter:'All'|Shelf;query:string;offset:number;limit:number;focus?:string;focusIndex?:number;letter?:string
+  illustrationRatio?:number
   expanded?:number[];stopsScroll?:number;relative?:string;period?:string
 }
 const shelfKey=(s:Shelf)=>s.toLowerCase().replaceAll(' ','-')

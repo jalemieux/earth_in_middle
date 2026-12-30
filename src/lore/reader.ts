@@ -224,6 +224,8 @@ export class LoreReader {
     this.timer=window.setTimeout(()=>output.hidden=true,2850)
   }
   private remember(){
+    const image=this.area.querySelector<HTMLImageElement>('.lr-plate img.lr-hero')
+    if(image?.naturalHeight)this.active.illustrationRatio=image.naturalWidth/image.naturalHeight
     this.active.offset=this.area.scrollTop
     const focus=document.activeElement as HTMLElement|null
     this.active.focus=focus?.dataset.lore??focus?.dataset.readLore
@@ -458,6 +460,11 @@ export class LoreReader {
     else html=this.missing()
     document.title=this.title+' · Middle-earth'
     this.area.innerHTML=html
+    // Without the painting's height the browser can clamp the saved scroll offset.
+    if(this.active.illustrationRatio){
+      const image=this.area.querySelector<HTMLImageElement>('.lr-plate img.lr-hero')
+      if(image)image.style.aspectRatio='auto '+this.active.illustrationRatio
+    }
     this.prepareAudio()
     const opened=this.active.expanded
     if(opened)this.area.querySelectorAll('details').forEach((d,i)=>d.open=opened.includes(i))
