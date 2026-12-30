@@ -243,9 +243,9 @@ export const profiles: Profile[] = [
     aliases: 'Undómiel Queen Rivendell',
     story: 'Arwen is the daughter of Elrond. She faces a huge choice. Sail west with the Elves, or stay in Middle-earth and live one human lifetime with Aragorn?',
     powers: [
-      ['Star', 'Star weaving', 'She sews a royal banner with seven stars, gems and threads of silver metal.'],
-      ['Heart', 'Long patience', 'She holds on to hope through years of waiting.'],
-      ['Gem', 'A comforting gift', 'She gives Frodo a white jewel to hold when sad memories come back.'],
+      ['Star', 'Star weaving', 'She makes Aragorn’s banner with seven stars of sparkling gems.', [{ key: 'A5', label: 'Making the banner' }, { key: 'V6', label: 'Seven stars' }]],
+      ['Heart', 'Long patience', 'She holds on to hope through years of waiting.', [{ key: 'VI5', label: 'The wait ends' }]],
+      ['Gem', 'A comforting gift', 'She gives Frodo a white jewel to hold when sad memories come back.', [{ key: 'VI6', label: 'Frodo’s jewel' }]],
     ],
     snag: 'She cannot keep both futures. Choosing a life with Aragorn means saying goodbye to her father.',
     secret: 'Her Elvish name Undómiel means Evenstar, the star that shines at evening.',
