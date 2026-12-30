@@ -43,6 +43,9 @@
   },
   {
     "id": "great-journey",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Cloaked travellers pause on a headland above the sea beneath a sky full of stars.",
+    "illustrationCaption": "An artist’s interpretation of some of the Eldar reaching the coast on the Great Journey.",
     "name": "The Great Journey",
     "gateway": "Great Journey",
     "aliases": ["The Great March", "Westward Journey"],
@@ -205,6 +208,9 @@
   },
   {
     "id": "second-kinslaying",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A child in a red cloak runs through snowy woods holding a bright jewel close to her chest.",
+    "illustrationCaption": "An artist’s interpretation of Elwing escaping with the Silmaril during the second sack of Doriath.",
     "name": "The second sack of Doriath",
     "gateway": "Second Kinslaying",
     "aliases": ["Second Kinslaying", "Ruin of Doriath"],
@@ -219,6 +225,9 @@
   },
   {
     "id": "fall-gondolin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark dragon climbs over a broken stone wall against orange smoke as spear carriers scramble up the rubble.",
+    "illustrationCaption": "An artist’s interpretation of dragons and goblins overrunning Gondolin.",
     "name": "The fall of Gondolin",
     "gateway": "Fall of Gondolin",
     "kind": "Wars of Beleriand",

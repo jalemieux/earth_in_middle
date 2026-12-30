@@ -1,6 +1,9 @@
 [
   {
     "id": "arda",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Veils of cloud drift over mountain ridges and blue-green water beneath the stars.",
+    "illustrationCaption": "A symbolic view of Arda, the world whose lands and seas change through the Ages.",
     "name": "Arda",
     "gateway": "Arda",
     "aliases": ["The Realm", "The World", "Ambar"],
@@ -86,6 +89,9 @@
   },
   {
     "id": "alqualonde",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white ship with a carved swan’s neck floats on turquoise water beneath a natural rock arch.",
+    "illustrationCaption": "An artist’s interpretation of a swan-ship in the haven of Alqualondë.",
     "name": "Alqualondë",
     "gateway": "Alqualondë",
     "aliases": ["The Swan-haven", "Swanhaven"],
