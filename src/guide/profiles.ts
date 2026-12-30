@@ -153,7 +153,7 @@ export const profiles: Profile[] = [
     id: 'gollum', name: 'Gollum', heading: 'Gollum', kind: 'Hobbit', aliases: 'Sméagol Stoor precious', creature: true,
     story: 'Before he lived under a mountain, Gollum was a river hobbit named Sméagol. He kept the One Ring for hundreds of years. Now he will follow its trail anywhere.',
     powers: [
-      ['MoonStar', 'Night eyes', 'In the dark beneath the mountains, Gollum watches Bilbo long before Bilbo can see him.', [{ key: 'H5', label: 'Watching Bilbo' }]],
+      ['MoonStar', 'Night eyes', 'In the dark beneath the mountains, Gollum watches Bilbo while Bilbo cannot see him.', [{ key: 'H5', label: 'Watching Bilbo' }]],
       ['Waves', 'River skills', 'He snatches blind fish with his fingers. Even the pool below a waterfall makes a good fishing spot for Gollum.', [{ key: 'H5', label: 'Blind fish' }, { key: 'IV6', label: 'The hidden pool' }]],
       ['Mountain', 'Secret paths', 'He can climb cliffs and find hidden ways into Mordor.', [{ key: 'IV1', label: 'Down the cliff' }, { key: 'IV3', label: 'A secret way' }]],
     ],
@@ -184,7 +184,7 @@ export const profiles: Profile[] = [
     story: 'Sauron is a master maker with a terrible plan. He makes one golden Ring to control the other Rings of Power. Now the smallest people in the world stand in his way.',
     powers: [
       ['Flame', 'Ring making', 'He puts much of his own power into the One Ring.', [{ key: 'I2', label: 'Power in the Ring' }]],
-      ['Eye', 'Watchful Eye', 'When Frodo puts on the Ring on the Hill of Seeing, he feels the Eye searching for him all the way from the Dark Tower.', [{ key: 'II10', label: 'The Eye searches' }]],
+      ['Eye', 'Watchful Eye', 'Frodo slips on the Ring to escape Boromir. On the hilltop he feels the Eye searching for him from the Dark Tower.', [{ key: 'II10', label: 'The Eye searches' }]],
       ['Ghost', 'Dark command', 'The Nine are his servants. They ride north asking for the Shire, where the Ring lies hidden.', [{ key: 'I2', label: 'Servants of the Ring' }, { key: 'II2', label: 'Hunting for the Shire' }]],
     ],
     snag: 'He thinks everyone wants power. He cannot imagine someone choosing to destroy the Ring.',
@@ -215,7 +215,7 @@ export const profiles: Profile[] = [
     powers: [
       ['BicepsFlexed', 'Root strength', 'He can split stone like a root growing through a wall, only much faster.', [{ key: 'III4', label: 'Roots against stone' }, { key: 'III9', label: 'Breaking Isengard' }]],
       ['Trees', 'Tree talk', 'Many trees can talk to him. He says the Elves first woke trees and taught them to speak.', [{ key: 'III4', label: 'Learning tree speech' }]],
-      ['Droplets', 'Ent drinks', 'After Merry and Pippin try his drinks, their friends notice that both hobbits seem taller.', [{ key: 'III9', label: 'Growing hobbits' }]],
+      ['Droplets', 'Ent drinks', 'After Merry and Pippin try his drinks, Gimli notices that both hobbits seem taller.', [{ key: 'III9', label: 'Growing hobbits' }]],
     ],
     snag: 'Ents take their time. Even saying good morning can turn into a long meeting.',
     secret: 'His real name keeps getting longer. In the language of the Ents, a name tells a whole story.',
