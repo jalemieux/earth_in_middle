@@ -316,6 +316,9 @@
   },
   {
     "id": "lembas",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Thin square cakes lie in an open green leaf. A broken piece rests on edge beside a few crumbs.",
+    "illustrationCaption": "A piece broken from the thin brown crust of lembas reveals its cream-coloured centre.",
     "name": "Lembas",
     "gateway": "Lembas",
     "aliases": ["Waybread", "Elven bread", "Elven waybread"],
@@ -436,12 +439,15 @@
   },
   {
     "id": "red-arrow",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A single arrow lies diagonally on pale cloth, with black feathers at lower left and a red-tipped barbed steel head at upper right.",
+    "illustrationCaption": "Gondor sends the Red Arrow to call Rohan to its aid. The steel point is painted red.",
     "name": "The Red Arrow",
     "gateway": "Red Arrow",
     "aliases": ["Arrow of Gondor", "Gondor’s summons"],
     "kind": "Token of urgent need",
     "text": [
-      {"sources": ["V3"], "body": "A messenger kneels before [theoden/Théoden] at [dunharrow] and presents a black-feathered arrow with a red mark on its steel point. The King knows what it means. The Steward of Gondor is asking Rohan for help in an emergency so grave that the formal token has been sent."},
+      {"sources": ["V3"], "body": "A messenger kneels before [theoden/Théoden] at [dunharrow] and presents a black-feathered arrow with a barbed steel head, its point painted red. The King knows what it means. The Steward of Gondor is asking Rohan for help in an emergency so grave that the formal token has been sent."},
       {"sources": ["V3", "V5"], "heading": "An answer that never arrives", "body": "Théoden promises to ride with six thousand spears. Near the Pelennor his scouts find two dead messengers. One still holds the arrow. In Minas Tirith [denethor/Denethor] never learns from his riders that the summons has been answered."}
     ],
     "links": ["oath-cirion", "beacons", "hirgon"]
