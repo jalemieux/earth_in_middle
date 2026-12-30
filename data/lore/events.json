@@ -1385,6 +1385,9 @@
   },
   {
     "id": "fall-isengard",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Dark water flows through a gap in a circular wall. White vapour twists around a standing black tower, lit by fire below and moonlight above.",
+    "illustrationCaption": "An artist’s interpretation of the drowning of Isengard. As the Ents release the water, a coil of steam rises around Orthanc.",
     "name": "The drowning of Isengard",
     "gateway": "Battle of Isengard",
     "aliases": ["Destruction of Isengard"],
@@ -1909,6 +1912,9 @@
   },
   {
     "id": "year-plenty",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two children sit on the grass eating purple plums beneath laden branches. A heap of plum stones lies between their feet.",
+    "illustrationCaption": "An artist’s interpretation of young hobbits feasting on plums in the Shire’s year of plenty, 1420 by Shire-reckoning.",
     "name": "The year of plenty",
     "gateway": "The Grey Havens",
     "aliases": ["The restoration of the Shire", "The Great Year of Plenty"],

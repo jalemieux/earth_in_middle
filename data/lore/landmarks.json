@@ -309,6 +309,9 @@
   },
   {
     "id": "glittering-caves",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Twisted rose and gold stone columns meet glistening pendants. A small ripple spreads across their reflection in a dark pool.",
+    "illustrationCaption": "An artist’s interpretation of the Glittering Caves as Gimli describes them to Legolas. Torchlight shines through folds of marble.",
     "name": "The Glittering Caves",
     "gateway": "Glittering Caves",
     "aliases": ["Aglarond", "Caves of Helm’s Deep"],
