@@ -145,11 +145,11 @@ function readingRoom(k:Kit,f:number) {
     k.box('oak',oak,s*4.12,.25,.82,.19,.52,13.4)
     k.box('boards',cocoa,s*2.97,1.55,6.47,.13,3.26,2.05)
     k.box('boards',0xc78859,s*3.62,1.62,5.47,1.33,3.4,.32)
-    for(let j=0;j<5;j++)k.box('oak',oak,s*4.05,1.70,-5.48+j*2.73,.36,3.43,.29)
+    for(let j=0;j<5;j++)k.box('oak',oak,s*4.05,1.70,-5.32+j*2.49,.36,3.43,.29)
     k.box('oak',oak,s*4,3.06,.85,.57,.58,13.35)
     k.box('boards',cocoa,s*2.77,1.29,f-.36,.73,2.68,.63)
   }
-  for(let j=0;j<6;j++) {
+  for(let j=0;j<5;j++) {
     const z=-5.32+j*2.49
     k.box('oak',cocoa,0,3.10,z,8.31,.32,.22)
     for(const s of [-1,1]){
@@ -159,8 +159,8 @@ function readingRoom(k:Kit,f:number) {
         k.box('oak',frame,s*(2.62+1.36*Math.cos(a)),1.64+1.36*Math.sin(a),z,.17,.29,.24,0,0,s*a)
       }
       for(const face of [-1,1]){
-        k.ball('gold',0xcf9444,s*3.98,1.76,z+face*.12,.055)
-        k.ball('gold',0xcf9444,s*2.75,2.99,z+face*.12,.055)
+        k.add('bush','gold',0xcf9444,s*3.98,1.76,z+face*.12,.055,.055,.055)
+        k.add('bush','gold',0xcf9444,s*2.75,2.99,z+face*.12,.055,.055,.055)
       }
     }
   }
@@ -231,9 +231,10 @@ function readingRoom(k:Kit,f:number) {
     k.add('post','bark',0x75371c,x,.46,-4.57+rng()*.37,.244,1,.244,0,rng(),1.57)
     k.add('spire','flame',i%2?0xf67d26:0xffc06c,x,.46,-4.71,.17+rng()*.22,.12+rng()*.24,.28,.13,0,.15)
   }
-  for(const z of [-2.8,3.1]) {
-    k.add('column','iron',frame,0,2.98,z,.052,.45,.052)
-    lantern(k,0,2.52,z)
+  // Hang from the cross beams to either side of the view down the runner.
+  for(const [x,z] of [[-1.62,-2.83],[1.62,2.15]]) {
+    k.add('column','iron',frame,x,2.98,z,.052,.14,.052)
+    lantern(k,x,2.52,z)
   }
 }
 /** A full-height, hinged opening and furnished room for the principal hill house. */
