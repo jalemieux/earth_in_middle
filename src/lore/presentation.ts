@@ -17,7 +17,7 @@ const views=new Set('black-gate bree fen-hollen great-chamber grey-havens high-f
 const scene:Record<string,string>={moria:'duel','region-rohan':'speed','region-mirkwood':'stealth','erebor-hidden-door':'wits','helms-deep':'strength',hobbiton:'magic'}
 export function picture(id:string){
   const e=articles.get(id)
-  if(e?.illustrationAlt)return art('/guide/peoples/'+id+'.webp')
+  if(e?.illustrationAlt)return art('/guide/'+e.shelf.toLowerCase()+'/'+id+'.webp')
   if(e?.profile)return art('/guide/portraits/'+id+'.webp')
   if(landscapes.has(id))return art('/guide/places/'+id+'.webp')
   if(scene[id])return art('/guide/scenes/'+scene[id]+'.webp')

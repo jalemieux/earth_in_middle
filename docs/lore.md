@@ -66,7 +66,7 @@ The local atlas and Wi-Fi 3D viewer can open existing interiors. The [offline ed
 
 ## Adding or revising a reading
 
-For a Peoples illustration, save the full scene as `public/guide/peoples/<id>.webp` and describe it in the matching record’s `illustrationAlt` in [peoples.json](../data/lore/peoples.json). Leave the field absent until the art arrives. The shelf uses a centred 43 × 48 crop. Check the full scene and the separate place link on desktop and phone, including the offline guide.
+For Peoples and Objects, save the full scene as `public/guide/peoples/<id>.webp` or `public/guide/objects/<id>.webp`. Describe it in the matching record’s `illustrationAlt` in [peoples.json](../data/lore/peoples.json) or [objects.json](../data/lore/objects.json). Leave the field absent until the art arrives. The shelf uses a centred 43 × 48 crop. Check the full scene and the separate place link on desktop and phone, including the offline guide.
 
 1. Use the existing location or profile ID where one exists. Put the record in its category in [data/lore](../data/lore). `characters.json` contains the illustrated biographies and `people.json` contains the others. Journeys use `journey-` followed by the route ID.
 2. Each `text` paragraph has a `body` and an array of `sources`. A `heading` starts a section. A fact has a `label`, a `value` and its own `sources`. Use `[rivendell]` for the entry’s full name or `[rivendell/Imladris]` for a different label. Use `aliases` for search and `links` for further connections. Return links are automatic.
