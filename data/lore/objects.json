@@ -44,6 +44,9 @@
   },
   {
     "id": "narya",
+    "thumbnailPosition": "40% 50%",
+    "illustrationAlt": "A large red stone tilts towards the light above a broad gold-coloured band on charcoal cloth.",
+    "illustrationCaption": "An artist’s study of Narya, the ring Gandalf wears openly at the Grey Havens.",
     "name": "Narya",
     "gateway": "Narya",
     "aliases": ["Ring of Fire", "Red Ring", "Narya the Great"],
@@ -57,12 +60,15 @@
   },
   {
     "id": "nenya",
+    "thumbnailPosition": "40% 50%",
+    "illustrationAlt": "A white stone glints between two silver leaves at the top of a slender pale band against deep green cloth.",
+    "illustrationCaption": "An artist’s study of Nenya, Galadriel’s mithril ring with one white stone.",
     "name": "Nenya",
     "gateway": "Nenya",
     "aliases": ["Ring of Water", "White Ring", "Ring of Adamant"],
     "kind": "One of the Three",
     "text": [
-      {"sources": ["UGal", "II7"], "body": "A white stone set in [mithril], Nenya came to [galadriel] when the Three were hidden from Sauron. The histories connect its use with the preservation of Lórien and with the deepening of its keeper’s own longing for the sea."},
+      {"sources": ["UGal", "VI9"], "body": "A white stone set in [mithril], Nenya came to [galadriel] when the Three were hidden from Sauron. The histories connect its use with the preservation of Lórien and with the deepening of its keeper’s own longing for the sea."},
       {"sources": ["II7"], "heading": "Two witnesses in the garden", "body": "[frodo/Frodo] sees the star-like stone on Galadriel’s hand when she lifts it. [sam/Sam], standing nearby, sees light between her fingers. Frodo’s recognition of the Ring tells her something about how far his own sight has changed since taking up the burden."}
     ],
     "bonds": [{"id": "galadriel", "label": "Keeper in the Golden Wood"}],
@@ -373,6 +379,9 @@
   },
   {
     "id": "horn-of-gondor",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Silver bands encircle a curved cream horn. A brown strap loops between the narrow silver tip and the wide bell.",
+    "illustrationCaption": "An artist’s study of the Great Horn of Gondor before it broke.",
     "name": "The Great Horn of Gondor",
     "gateway": "Great Horn",
     "aliases": ["Horn of Gondor", "Horn of Boromir", "Great Horn"],
@@ -587,6 +596,9 @@
   },
   {
     "id": "angrist",
+    "thumbnailPosition": "20% 50%",
+    "illustrationAlt": "A broad knife with a wooden grip lies on ochre stone. A narrow gap separates the jagged blade from its triangular tip.",
+    "illustrationCaption": "An artist’s interpretation of Angrist after Beren tries to cut a second Silmaril from the Iron Crown.",
     "name": "Angrist",
     "gateway": "Angrist",
     "aliases": ["Iron-cleaver"],
