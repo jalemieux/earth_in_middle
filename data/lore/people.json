@@ -3146,6 +3146,9 @@
   },
   {
     "id": "andreth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with grey streaks in her dark hair leans forward in firelight and raises an open hand as she speaks.",
+    "illustrationCaption": "An artist’s interpretation of Andreth questioning Finrod about the short lives of Men.",
     "name": "Andreth",
     "gateway": "Andreth",
     "aliases": ["Saelind", "Andreth the Wise"],
@@ -3385,6 +3388,9 @@
   },
   {
     "id": "gwindor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A weary Elf in a ragged cloak looks up at a dark opening in a cliff. A light shines inside.",
+    "illustrationCaption": "An artist’s interpretation of Gwindor returning to Nargothrond after captivity.",
     "name": "Gwindor",
     "gateway": "Gwindor",
     "kind": "Elf of Nargothrond",
@@ -3624,6 +3630,9 @@
   },
   {
     "id": "nessa",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A laughing woman in a flowing yellow dress turns to a doe bounding beside her in a meadow.",
+    "illustrationCaption": "An artist’s interpretation of Nessa dancing beside a running doe.",
     "name": "Nessa",
     "gateway": "Nessa",
     "kind": "Valië of the dance",
@@ -3687,6 +3696,9 @@
   },
   {
     "id": "vaire",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman passes a shuttle through upright threads above a blue tapestry of golden mountains and stars.",
+    "illustrationCaption": "An artist’s interpretation of Vairë weaving the history of the world for the halls of Mandos.",
     "name": "Vairë the Weaver",
     "gateway": "Vairë",
     "aliases": ["Vairë"],
@@ -3717,6 +3729,9 @@
   },
   {
     "id": "este",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in grey rests her cheek on her hands beside a sunlit lake. Violet irises bloom nearby.",
+    "illustrationCaption": "An artist’s interpretation of Estë sleeping by day on an island in the gardens of Irmo.",
     "name": "Estë the Gentle",
     "gateway": "Estë",
     "aliases": ["Estë", "The Healer"],
