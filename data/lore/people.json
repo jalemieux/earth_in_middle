@@ -940,12 +940,15 @@
   },
   {
     "id": "nori",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bareheaded Dwarf with a dark forked beard closes his eyes as he plays a pale wooden flute in lamplight.",
+    "illustrationCaption": "An artist’s interpretation of Nori playing his flute at Bag End.",
     "setting": "bag-end",
     "name": "Nori",
     "gateway": "Nori",
     "kind": "Dwarf of Durin’s Folk",
     "text": [
-      {"sources": ["H1", "H7"], "body": "Nori’s hood is purple like [dori]’s. At [bag-end] he joins Dori and [ori] on the flute. At [beorns-hall] the order of arrival changes. Gandalf is feeding the host details of their escape, allowing him to discover by degrees just how many guests he has. Nori comes in with Ori."},
+      {"sources": ["H1", "H7"], "body": "At [bag-end] Nori draws a flute from his coat and plays alongside [dori] and [ori]. At [beorns-hall] the order of arrival changes. Gandalf is feeding the host details of their escape, allowing him to discover by degrees just how many guests he has. Nori comes in with Ori."},
       {"sources": ["AD", "II1"], "heading": "Kinship at a distance", "body": "The family notes put all three among the remoter relatives of [thorin/Thorin]. By the time Frodo hears news of the survivors at Rivendell, the fortunes of the three flute players have diverged. Ori has gone into Moria."}
     ],
     "links": ["thorins-company", "beorn", "erebor"],
@@ -1541,6 +1544,9 @@
   },
   {
     "id": "esmeralda",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Under a lantern, a woman in green rests her chin on her hand while a white-haired hobbit leans close to speak.",
+    "illustrationCaption": "An artist’s interpretation of Esmeralda Took listening to her father-in-law Rory after Bilbo vanishes.",
     "setting": "bucklebury",
     "name": "Esmeralda Took",
     "gateway": "Esmeralda Took",
@@ -1679,6 +1685,9 @@
   },
   {
     "id": "frodo-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired boy cups a seedling in his hands as his father looks over his shoulder in a sunny vegetable garden.",
+    "illustrationCaption": "An artist’s interpretation of Frodo Gardner with his father Sam. Frodo was Sam and Rose’s eldest son.",
     "setting": "bag-end",
     "name": "Frodo Gardner",
     "gateway": "Frodo Gardner",
@@ -1779,6 +1788,9 @@
   },
   {
     "id": "farin",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "An elder Dwarf with two white beard braids stands between two younger bearded men against carved pillars.",
+    "illustrationCaption": "An artist’s interpretation of Farin between his sons Fundin and Gróin.",
     "setting": "erebor",
     "name": "Farin",
     "gateway": "Farin",
@@ -1910,13 +1922,16 @@
   },
   {
     "id": "morwen-steelsheen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with braided dark hair in an ivory gown rests one hand on a fair-haired boy’s shoulder on a sunlit terrace.",
+    "illustrationCaption": "An artist’s interpretation of Morwen Steelsheen with her young son Théoden in Gondor.",
     "setting": "edoras",
     "name": "Morwen Steelsheen",
     "gateway": "Morwen Steelsheen",
     "aliases": ["Morwen of Lossarnach"],
     "kind": "Queen of Rohan",
     "text": [
-      {"sources": ["AR"], "body": "Morwen came from [lossarnach/Lossarnach] and was of high Númenórean descent. She married [thengel] while he was still in the service of Gondor. Three of their five children, including [theoden], were born in the south. Two more daughters followed in Rohan."},
+      {"sources": ["AR"], "body": "Morwen came from [lossarnach/Lossarnach]. In 2943 she married [thengel] in Gondor. Three of their five children, including [theoden], were born in the south. Two more daughters followed in Rohan."},
       {"sources": ["AR"], "body": "The youngest, [theodwyn], became the mother of [eomer] and [eowyn]. Through Morwen the children who came to grow up in the Golden Hall had ties to the country they would ride to save."}
     ],
     "links": ["meduseld", "region-gondor"],
@@ -2024,19 +2039,22 @@
   },
   {
     "id": "gilraen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in a blue hood holds a dark-haired toddler as they look towards a waterfall and a house high in the valley.",
+    "illustrationCaption": "An artist’s interpretation of Gilraen and her young son Aragorn at Rivendell, where he was called Estel.",
     "setting": "rivendell",
     "name": "Gilraen the Fair",
     "gateway": "Gilraen",
     "aliases": ["Gilraen"],
     "kind": "Woman of the northern Dúnedain",
     "text": [
-      {"sources": ["A5"], "body": "Gilraen married [arathorn] at twenty-two. Four years later, widowed, she took their son into [rivendell]. There [elrond/Elrond] took the boy as his own and concealed his name, for the Enemy was looking for the heir of Isildur. In the house he was called Estel, hope."},
+      {"sources": ["A5", "B3"], "body": "Gilraen married [arathorn] in 2929. Four years later, widowed, she took their son into [rivendell]. There [elrond/Elrond] took the boy as his own and concealed his name, for the Enemy was looking for the heir of Isildur. In the house he was called Estel, hope."},
       {"sources": ["A5"], "heading": "What hope cost", "body": "Gilraen was the first to hear of her son’s love for [arwen/Arwen]. She understood the price it would exact from Elrond. Many years later she went back to her own people. Her last exchange with her son turns on the two meanings of the name she had given up so much to protect."},
       {"sources": ["B3"], "body": "She died in 3007, twelve years before his coronation."}
     ],
     "bonds": [{"id": "aragorn", "label": "Son known as Estel"}],
     "links": ["dunedain", "coronation"],
-    "facts": [{"label": "Born", "value": "2907, Third Age", "sources": ["A5"]}, {"label": "Haven", "value": "[rivendell], after her husband’s death", "sources": ["A5"]}, {"label": "Died", "value": "3007, Third Age", "sources": ["B3"]}]
+    "facts": [{"label": "Born", "value": "2907, Third Age", "sources": ["B3"]}, {"label": "Haven", "value": "[rivendell], after her husband’s death", "sources": ["A5"]}, {"label": "Died", "value": "3007, Third Age", "sources": ["B3"]}]
   },
   {
     "id": "eldarion",
@@ -2141,18 +2159,21 @@
   },
   {
     "id": "valandil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired boy looks down at a broken sword presented on red cloth beneath pale arches.",
+    "illustrationCaption": "An artist’s interpretation of Ohtar bringing the shards of Narsil to young Valandil in Rivendell.",
     "setting": "rivendell",
     "name": "Valandil of Arnor",
     "gateway": "Valandil (King of Arnor)",
     "aliases": ["Valandil", "Valandil son of Isildur"],
     "kind": "King of Arnor",
     "text": [
-      {"sources": ["UGlad", "A2"], "body": "Isildur’s youngest son was a child when the armies of the [last-alliance/Last Alliance] went south. He stayed with his mother at [rivendell]. The three elder boys were with their father on the march back. None survived the [disaster-gladden/Disaster of the Gladden Fields]."},
-      {"sources": ["UGlad", "B3"], "heading": "What arrived instead", "body": "Ohtar brought the broken sword of Elendil to the refuge. In the tenth year of the Third Age Valandil took up the kingship of the North. The kings in the South descended from his cousin [meneldil]."}
+      {"sources": ["A2", "II2", "B2", "B3"], "body": "Valandil, the fourth son of Isildur, was born in [rivendell]. He was still a child and stayed there when the armies of the [last-alliance/Last Alliance] went to war. His father and three elder brothers died in the [disaster-gladden/Disaster of the Gladden Fields]."},
+      {"sources": ["II2", "B3", "A2"], "heading": "What arrived instead", "body": "In the third year of the Third Age, Ohtar brought Valandil the shards of Narsil, Elendil’s sword. In the tenth year Valandil became King of Arnor. His cousin [meneldil] ruled Gondor."}
     ],
     "bonds": [{"id": "isildur", "label": "Father"}],
     "links": ["anduril", "annuminas"],
-    "facts": [{"label": "Birthplace", "value": "[rivendell], in 3430, Second Age", "sources": ["UGlad", "B2"]}, {"label": "Began to rule", "value": "10, Third Age", "sources": ["B3"]}, {"label": "Died", "value": "249, Third Age", "sources": ["A2"]}]
+    "facts": [{"label": "Birthplace", "value": "[rivendell]", "sources": ["A2"]}, {"label": "Began to rule", "value": "10, Third Age", "sources": ["B3"]}, {"label": "Died", "value": "249, Third Age", "sources": ["A2"]}]
   },
   {
     "id": "meneldil",
@@ -2524,6 +2545,9 @@
   },
   {
     "id": "galion",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red-clad Elf sleeps on folded arms beside two large flagons. Another Elf sleeps farther back among barrels.",
+    "illustrationCaption": "An artist’s interpretation of Galion and the chief guard asleep after drinking the king’s wine.",
     "setting": "elvenkings-halls",
     "name": "Galion",
     "gateway": "Galion",
@@ -4412,6 +4436,9 @@
   },
   {
     "id": "hasufel",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-grey horse races through pale grass. His rider bends down beside the flying black mane.",
+    "illustrationCaption": "An artist’s interpretation of Aragorn leaning low beside Hasufel’s neck to follow the trail.",
     "setting": "region-rohan",
     "name": "Hasufel",
     "gateway": "Hasufel",
@@ -4640,6 +4667,9 @@
   },
   {
     "id": "mablung-ranger",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired man in a green cloak laughs among sunlit ferns.",
+    "illustrationCaption": "An artist’s interpretation of Mablung of Ithilien laughing when Sam suggests the Rangers leave him to sleep.",
     "setting": "henneth-annun",
     "name": "Mablung of Ithilien",
     "gateway": "Mablung (Ranger of Ithilien)",
@@ -4654,6 +4684,9 @@
   },
   {
     "id": "gorhendad",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A barefoot hobbit in an ochre waistcoat leans on a spade in freshly cut turf above a winding river.",
+    "illustrationCaption": "An artist’s interpretation of Gorhendad Oldbuck beginning work on Brandy Hall after crossing the Brandywine.",
     "setting": "bucklebury",
     "name": "Gorhendad Oldbuck",
     "gateway": "Gorhendad Oldbuck",
@@ -4749,6 +4782,9 @@
   },
   {
     "id": "bilbo-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A girl with a golden braid cradles a sleeping baby in a cream blanket beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Elanor holding her baby brother Bilbo Gardner, the fifth son of Sam and Rose.",
     "setting": "bag-end",
     "name": "Bilbo Gardner",
     "gateway": "Bilbo Gardner",
@@ -4788,6 +4824,9 @@
   },
   {
     "id": "tolman-gardner",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing boy in a blue waistcoat cups his cheeks in both hands on a doorstep before a round green door.",
+    "illustrationCaption": "An artist’s interpretation of Tolman Gardner, the youngest of Sam and Rose’s thirteen children.",
     "setting": "bag-end",
     "name": "Tolman Gardner",
     "gateway": "Tolman Gardner",
@@ -5015,6 +5054,9 @@
   },
   {
     "id": "isengrim-iii",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An elderly hobbit with white sideburns faces the viewer, hands clasped on an oak table in front of bookshelves.",
+    "illustrationCaption": "An artist’s interpretation of Isengrim III, who succeeded his father Gerontius as Thain of the Shire.",
     "setting": "tuckborough",
     "name": "Isengrim Took III",
     "gateway": "Isengrim Took III",
@@ -5070,6 +5112,9 @@
   },
   {
     "id": "hildifons",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A traveller with a walking stick looks over his shoulder. A red blanket is strapped to his pack and a lane winds into mist.",
+    "illustrationCaption": "An artist’s interpretation of Hildifons Took setting out on the journey from which he never returned.",
     "setting": "region-the-shire",
     "name": "Hildifons Took",
     "gateway": "Hildifons Took",
@@ -5109,6 +5154,9 @@
   },
   {
     "id": "donnamira",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in blue and a man in a plum waistcoat turn towards one another laughing beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Donnamira Took, the middle daughter of the Old Took, with her husband Hugo Boffin.",
     "setting": "region-the-shire",
     "name": "Donnamira Took",
     "gateway": "Donnamira Took",
@@ -5202,6 +5250,9 @@
   },
   {
     "id": "pimpernel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit in green looks down at a small brass horn above an opened paper cracker under lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Pimpernel Took examining a tiny horn from a musical cracker at Bilbo’s party.",
     "setting": "tuckborough",
     "name": "Pimpernel Took",
     "gateway": "Pimpernel Took",
@@ -5215,6 +5266,9 @@
   },
   {
     "id": "pervinca",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A girl in yellow with two braids holds a red parcel tied with a wide cream bow. Tents rise beyond a white gate.",
+    "illustrationCaption": "An artist’s interpretation of Pervinca Took with a present at the white gate of Bilbo’s party.",
     "setting": "tuckborough",
     "name": "Pervinca Took",
     "gateway": "Pervinca Took",
