@@ -5780,6 +5780,9 @@
   },
   {
     "id": "rudigar",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing hobbit in a red waistcoat steadies a barefoot boy who leans over his head beneath an apple tree.",
+    "illustrationCaption": "An artist’s interpretation of Rudigar Bolger carrying his son Herugar on his shoulders.",
     "setting": "region-the-shire",
     "name": "Rudigar Bolger",
     "gateway": "Rudigar Bolger",
@@ -5858,6 +5861,9 @@
   },
   {
     "id": "golasgil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired man in a tawny cloak and mail collar looks to one side. A shepherd with a crook and men in helmets follow him towards a white city.",
+    "illustrationCaption": "An artist’s interpretation of Golasgil leading the men of Anfalas to Minas Tirith.",
     "setting": "minas-tirith",
     "name": "Golasgil",
     "gateway": "Golasgil",
@@ -6315,6 +6321,9 @@
   },
   {
     "id": "fengel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-bearded man studies a gold cup beside his face above a platter of roast meat and bread in a firelit hall.",
+    "illustrationCaption": "An artist’s interpretation of Fengel, father of Thengel, whose appetite for food and gold was remembered in Rohan.",
     "setting": "edoras",
     "name": "Fengel",
     "gateway": "Fengel",
