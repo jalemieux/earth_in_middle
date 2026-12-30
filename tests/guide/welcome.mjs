@@ -59,7 +59,19 @@ export async function checkWelcomeLore(page, atlas) {
     await reader.locator(`[data-filter="${shelf}"]`).click()
     await reader.locator(`.lr-card[data-lore="${id}"]`).click()
     const rail = reader.locator('.lr-rail')
-    await rail.locator('img.lr-hero').evaluate(img => img.decode())
+    const painting = rail.locator('img.lr-hero')
+    await painting.evaluate(img => img.decode())
+    // Simulate a cold return without depending on the browser's image cache.
+    const shift = await painting.evaluate(img => {
+      const pending = img.cloneNode()
+      pending.removeAttribute('src')
+      const height = img.getBoundingClientRect().height
+      img.replaceWith(pending)
+      const delta = pending.getBoundingClientRect().height - height
+      pending.replaceWith(img)
+      return delta
+    })
+    assert.ok(Math.abs(shift) < 1, id + ' must reserve the full painting height')
     assert.ok(await rail.locator('figcaption').isVisible())
     assert.equal(await rail.locator('.lr-map svg polyline').count(), 2)
     assert.equal(await rail.locator('.lr-itinerary:not(.lr-vicinity) li[data-lr-step]').count(), stops)
