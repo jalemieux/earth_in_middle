@@ -68,3 +68,5 @@
   .map-tabs .topic { padding-inline: 12px }
   .map-tabs .topic svg { display: none }
 }
+.pocket-map .crossing text { font-size: 21px; stroke-width: 3px }
+.pocket-map .crossing .here { font: 600 16px Inter, sans-serif; fill: #ffdf72 }
