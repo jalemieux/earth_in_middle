@@ -940,12 +940,15 @@
   },
   {
     "id": "nori",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bareheaded Dwarf with a dark forked beard closes his eyes as he plays a pale wooden flute in lamplight.",
+    "illustrationCaption": "An artist’s interpretation of Nori playing his flute at Bag End.",
     "setting": "bag-end",
     "name": "Nori",
     "gateway": "Nori",
     "kind": "Dwarf of Durin’s Folk",
     "text": [
-      {"sources": ["H1", "H7"], "body": "Nori’s hood is purple like [dori]’s. At [bag-end] he joins Dori and [ori] on the flute. At [beorns-hall] the order of arrival changes. Gandalf is feeding the host details of their escape, allowing him to discover by degrees just how many guests he has. Nori comes in with Ori."},
+      {"sources": ["H1", "H7"], "body": "At [bag-end] Nori draws a flute from his coat and plays alongside [dori] and [ori]. At [beorns-hall] the order of arrival changes. Gandalf is feeding the host details of their escape, allowing him to discover by degrees just how many guests he has. Nori comes in with Ori."},
       {"sources": ["AD", "II1"], "heading": "Kinship at a distance", "body": "The family notes put all three among the remoter relatives of [thorin/Thorin]. By the time Frodo hears news of the survivors at Rivendell, the fortunes of the three flute players have diverged. Ori has gone into Moria."}
     ],
     "links": ["thorins-company", "beorn", "erebor"],
@@ -1541,6 +1544,9 @@
   },
   {
     "id": "esmeralda",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Under a lantern, a woman in green rests her chin on her hand while a white-haired hobbit leans close to speak.",
+    "illustrationCaption": "An artist’s interpretation of Esmeralda Took listening to her father-in-law Rory after Bilbo vanishes.",
     "setting": "bucklebury",
     "name": "Esmeralda Took",
     "gateway": "Esmeralda Took",
@@ -1679,6 +1685,9 @@
   },
   {
     "id": "frodo-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired boy cups a seedling in his hands as his father looks over his shoulder in a sunny vegetable garden.",
+    "illustrationCaption": "An artist’s interpretation of Frodo Gardner with his father Sam. Frodo was Sam and Rose’s eldest son.",
     "setting": "bag-end",
     "name": "Frodo Gardner",
     "gateway": "Frodo Gardner",
@@ -1779,6 +1788,9 @@
   },
   {
     "id": "farin",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "An elder Dwarf with two white beard braids stands between two younger bearded men against carved pillars.",
+    "illustrationCaption": "An artist’s interpretation of Farin between his sons Fundin and Gróin.",
     "setting": "erebor",
     "name": "Farin",
     "gateway": "Farin",
@@ -1910,13 +1922,16 @@
   },
   {
     "id": "morwen-steelsheen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with braided dark hair in an ivory gown rests one hand on a fair-haired boy’s shoulder on a sunlit terrace.",
+    "illustrationCaption": "An artist’s interpretation of Morwen Steelsheen with her young son Théoden in Gondor.",
     "setting": "edoras",
     "name": "Morwen Steelsheen",
     "gateway": "Morwen Steelsheen",
     "aliases": ["Morwen of Lossarnach"],
     "kind": "Queen of Rohan",
     "text": [
-      {"sources": ["AR"], "body": "Morwen came from [lossarnach/Lossarnach] and was of high Númenórean descent. She married [thengel] while he was still in the service of Gondor. Three of their five children, including [theoden], were born in the south. Two more daughters followed in Rohan."},
+      {"sources": ["AR"], "body": "Morwen came from [lossarnach/Lossarnach]. In 2943 she married [thengel] in Gondor. Three of their five children, including [theoden], were born in the south. Two more daughters followed in Rohan."},
       {"sources": ["AR"], "body": "The youngest, [theodwyn], became the mother of [eomer] and [eowyn]. Through Morwen the children who came to grow up in the Golden Hall had ties to the country they would ride to save."}
     ],
     "links": ["meduseld", "region-gondor"],
@@ -2024,19 +2039,22 @@
   },
   {
     "id": "gilraen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in a blue hood holds a dark-haired toddler as they look towards a waterfall and a house high in the valley.",
+    "illustrationCaption": "An artist’s interpretation of Gilraen and her young son Aragorn at Rivendell, where he was called Estel.",
     "setting": "rivendell",
     "name": "Gilraen the Fair",
     "gateway": "Gilraen",
     "aliases": ["Gilraen"],
     "kind": "Woman of the northern Dúnedain",
     "text": [
-      {"sources": ["A5"], "body": "Gilraen married [arathorn] at twenty-two. Four years later, widowed, she took their son into [rivendell]. There [elrond/Elrond] took the boy as his own and concealed his name, for the Enemy was looking for the heir of Isildur. In the house he was called Estel, hope."},
+      {"sources": ["A5", "B3"], "body": "Gilraen married [arathorn] in 2929. Four years later, widowed, she took their son into [rivendell]. There [elrond/Elrond] took the boy as his own and concealed his name, for the Enemy was looking for the heir of Isildur. In the house he was called Estel, hope."},
       {"sources": ["A5"], "heading": "What hope cost", "body": "Gilraen was the first to hear of her son’s love for [arwen/Arwen]. She understood the price it would exact from Elrond. Many years later she went back to her own people. Her last exchange with her son turns on the two meanings of the name she had given up so much to protect."},
       {"sources": ["B3"], "body": "She died in 3007, twelve years before his coronation."}
     ],
     "bonds": [{"id": "aragorn", "label": "Son known as Estel"}],
     "links": ["dunedain", "coronation"],
-    "facts": [{"label": "Born", "value": "2907, Third Age", "sources": ["A5"]}, {"label": "Haven", "value": "[rivendell], after her husband’s death", "sources": ["A5"]}, {"label": "Died", "value": "3007, Third Age", "sources": ["B3"]}]
+    "facts": [{"label": "Born", "value": "2907, Third Age", "sources": ["B3"]}, {"label": "Haven", "value": "[rivendell], after her husband’s death", "sources": ["A5"]}, {"label": "Died", "value": "3007, Third Age", "sources": ["B3"]}]
   },
   {
     "id": "eldarion",
