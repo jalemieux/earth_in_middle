@@ -111,6 +111,9 @@
   },
   {
     "id": "estella",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling hobbit in russet turns towards us as Merry looks at her under an apple tree.",
+    "illustrationCaption": "An artist’s interpretation of Estella Bolger with her husband Merry Brandybuck.",
     "setting": "bucklebury",
     "name": "Estella Bolger",
     "gateway": "Estella Bolger",
@@ -221,6 +224,9 @@
   },
   {
     "id": "bandobras",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A curly-haired hobbit in a yellow waistcoat leans back in the saddle as a chestnut horse lifts its forelegs.",
+    "illustrationCaption": "An artist’s interpretation of Bandobras Took, the Bullroarer. At four feet five inches he was tall enough to ride a horse.",
     "setting": "region-the-shire",
     "name": "Bandobras Took",
     "gateway": "Bandobras Took",
@@ -519,6 +525,9 @@
   },
   {
     "id": "bergil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A boy in a rust-red tunic runs beneath a stone arch with six long leaves spread across a white cloth.",
+    "illustrationCaption": "An artist’s interpretation of Bergil, Beregond’s son, bringing six leaves of kingsfoil to the Houses of Healing.",
     "setting": "minas-tirith",
     "name": "Bergil",
     "gateway": "Bergil",
@@ -681,6 +690,9 @@
   },
   {
     "id": "theodwyn",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A woman with long golden braids bends between a boy and a younger girl in tall grass. Both look up at her.",
+    "illustrationCaption": "An artist’s interpretation of Théodwyn with her children Éomer and Éowyn.",
     "setting": "edoras",
     "name": "Théodwyn",
     "gateway": "Théodwyn",
@@ -819,6 +831,9 @@
   },
   {
     "id": "fili",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A yellow-bearded Dwarf in a blue hood holds a curved iron hook above coils of rope beside running water.",
+    "illustrationCaption": "An artist’s interpretation of Fíli preparing to cast a hook across the enchanted stream. He catches the boat on his second try.",
     "setting": "erebor",
     "name": "Fíli",
     "gateway": "Fíli",
@@ -833,6 +848,9 @@
   },
   {
     "id": "kili",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Firelight catches a Dwarf’s yellow beard as he peers right past a tree trunk towards lights in the dark wood. His blue hood rests on his shoulders.",
+    "illustrationCaption": "An artist’s interpretation of Kíli on watch in Mirkwood. He wakes the company when the lights appear again.",
     "setting": "erebor",
     "name": "Kíli",
     "gateway": "Kíli",
