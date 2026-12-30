@@ -379,6 +379,9 @@
   },
   {
     "id": "morgul-knife",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hand grips a dark hilt against grey hills. A thin white curl rises from the notched, broken end of the pale blade.",
+    "illustrationCaption": "Strider holds up the Morgul-knife. Its point is missing, and the blade fades like smoke.",
     "name": "Morgul-knife",
     "gateway": "Morgul-knife",
     "aliases": ["Morgul blade", "Witch-king’s knife"],
@@ -756,6 +759,9 @@
   },
   {
     "id": "vingilot",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A wooden ship with a tall swan neck, bright sails and a row of lanterns rides dark waves at twilight.",
+    "illustrationCaption": "An artist’s interpretation of Vingilot at sea, inspired by the silver sails and swan prow in Bilbo’s song.",
     "name": "Vingilot",
     "gateway": "Vingilot",
     "aliases": ["Vingilótë", "Foam-flower", "Ship of Eärendil"],
@@ -794,6 +800,9 @@
   },
   {
     "id": "elanor-flower",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Small yellow stars on fine stems catch sunlight among green grasses beneath the trees.",
+    "illustrationCaption": "Golden elanor flowers bloom in the grass on Cerin Amroth.",
     "name": "Elanor, the flower",
     "gateway": "Elanor (flower)",
     "aliases": ["Elanor flower", "Sun-star", "Golden stars of Lórien"],
@@ -883,6 +892,9 @@
   },
   {
     "id": "star-earendil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bright white star shines above a small figure in white beside a silver basin. Her shadow stretches across the grass.",
+    "illustrationCaption": "The Star of Eärendil shines so brightly that Galadriel casts a faint shadow.",
     "name": "The Star of Eärendil",
     "gateway": "Star of Eärendil",
     "aliases": ["Gil-Estel", "Gil-Estel the Star of High Hope", "The evening star", "Star of High Hope", "Eärendil’s star"],

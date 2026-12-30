@@ -323,6 +323,9 @@
   },
   {
     "id": "isle-balar",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A small rowing boat approaches a low rocky island edged with white surf and crowned with windswept trees.",
+    "illustrationCaption": "An artist’s interpretation of the Isle of Balar, a refuge off the coast of Beleriand.",
     "name": "The Isle of Balar",
     "gateway": "Isle of Balar",
     "aliases": ["Balar"],
