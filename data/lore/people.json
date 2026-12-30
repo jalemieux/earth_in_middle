@@ -3154,6 +3154,9 @@
   },
   {
     "id": "maeglin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired Elf holds a rough rock at eye level. Firelight catches the veins in the stone.",
+    "illustrationCaption": "An artist’s interpretation of Maeglin examining ore in Gondolin.",
     "name": "Maeglin",
     "gateway": "Maeglin",
     "aliases": ["Lómion", "Sharp Glance"],
@@ -3294,6 +3297,9 @@
   },
   {
     "id": "finduilas-elf",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A golden-haired Elf in a red dress turns to call over her shoulder near a misty arch.",
+    "illustrationCaption": "An artist’s interpretation of Finduilas of Nargothrond calling out to Túrin.",
     "name": "Finduilas of Nargothrond",
     "gateway": "Finduilas of Nargothrond",
     "aliases": ["Faelivrin", "Finduilas"],
@@ -3320,6 +3326,9 @@
   },
   {
     "id": "beleg",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A green-hooded archer looks past his curved wooden bow. Feathered arrows rise behind his other shoulder.",
+    "illustrationCaption": "An artist’s interpretation of Beleg Strongbow on watch at the borders of Doriath.",
     "name": "Beleg Strongbow",
     "gateway": "Beleg",
     "aliases": ["Beleg Cúthalion", "Beleg"],
@@ -3714,6 +3723,9 @@
   },
   {
     "id": "osse",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A laughing face tilts upward in turquoise surf. Its hair and beard curl into foam above black rocks.",
+    "illustrationCaption": "An artist’s interpretation of Ossë delighting in the breaking waves.",
     "name": "Ossë",
     "gateway": "Ossë",
     "kind": "Maia of the coasts",
@@ -3778,6 +3790,9 @@
   },
   {
     "id": "gothmog-balrog",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A towering shadow with ember eyes holds a broad axe upright against yellow and red flames.",
+    "illustrationCaption": "An artist’s interpretation of Gothmog, Lord of Balrogs, with his axe.",
     "name": "Gothmog, Lord of Balrogs",
     "gateway": "Gothmog (balrog)",
     "aliases": ["Gothmog of Angband"],
