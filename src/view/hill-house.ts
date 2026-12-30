@@ -149,6 +149,13 @@ function floorShade() {
   }
   shade(2.53,.61,1.52,2.56,.38)
   shade(2.51,2.64,.69,.69,.34)
+  for(const side of [-1,1]){
+    const edge=c.createLinearGradient(side*1.07,0,side*1.14,0)
+    edge.addColorStop(0,'rgba(0,0,0,.48)')
+    edge.addColorStop(1,'rgba(0,0,0,0)')
+    c.fillStyle=edge
+    c.fillRect(side*1.07,-3.42,side*.07,9.58)
+  }
   shade(0,-4.22,2.7,1.17,.88)
   for(let i=0;i<14;i++)shade(-3.36,-4+i*.48,.72,.82,.7)
   for(const a of [-1,1])for(const b of [-1,1]){
@@ -346,6 +353,10 @@ function readingRoom(k:Kit,f:number) {
   k.box('plaster',0x5f2821,0,.089,1.37,2.15,.032,9.58)
   for(const side of [-1,1])k.box('plaster',0xb57749,side*1.066,.098,1.37,.021,.026,9.58)
   const spines:BufferGeometry[]=[]
+  // Match leather to the spine atlas, starting with its bottom row.
+  const leather=[0x904824,0x315359,0x512734,0x7c321b,0x65542b,0x273449,0x8a3b22,0x513323,
+    0x642022,0x222e26,0xa5672e,0x384359,0x522f20,0x873622,0x60502e,0x471d23]
+  let previous=-1,older=-1
   // Recessed backing, cornice and individual bound volumes.
   k.box('oak',0x4a2b20,-3.83,1.36,-.86,.14,2.24,6.41)
   k.box('oak',oak,-3.64,2.508,-.86,.95,.09,6.54)
@@ -355,14 +366,20 @@ function readingRoom(k:Kit,f:number) {
     k.box('boards',cocoa,-3.67,h,-.86,.83,.113,6.47)
     if(i===4)break
     function volume(z:number,y:number,d:number,len:number,angle=0){
-      const col=[0x98442e,0xc39c5c,0x512929,0x4d7662,0x37515f,0xd3855c][Math.floor(rng()*6)]
+      const pages=rng()<.5?0xb89d71:0xc2aa83
       const x=-3.456-rng()*.042
-      k.box('plaster',col,x,y,z,.43,len,d,0,angle)
+      let tile=Math.floor(rng()*16)
+      while(tile===previous||tile===older)tile=(tile+1)%16
+      older=previous
+      previous=tile
+      k.box('plaster',leather[tile],x,y,z,.43,len,d,0,angle)
+      const top=len/2+.001
+      k.box('plaster',pages,x-.005,y+top*Math.cos(angle),z+top*Math.sin(angle),.394,.003,d-.018,0,angle)
       const spine=new PlaneGeometry(d,len)
       spine.rotateY(Math.PI/2)
       spine.rotateX(angle)
       spine.translate(x+.219,y,z)
-      const tile=Math.floor(rng()*16),uv=spine.getAttribute('uv')
+      const uv=spine.getAttribute('uv')
       for(let j=0;j<uv.count;j++){
         uv.setXY(j,((tile%8)*256+8+240*uv.getX(j))/2048,((tile>>3)*512+8+496*uv.getY(j))/1024)
       }

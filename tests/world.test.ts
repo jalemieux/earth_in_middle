@@ -198,8 +198,13 @@ test('Bag End batches the spines and maps the runner between the hearth and sill
   assert.equal(books.length,1)
   assert.ok(books[0] instanceof Mesh)
   const pos=books[0].geometry.getAttribute('position')
+  const uv=books[0].geometry.getAttribute('uv')
+  const tiles:number[]=[]
   const slopes=[]
   for(let i=0;i<pos.count;i+=4){
+    const tile=Math.floor(uv.getX(i)*8)+8*Math.floor(uv.getY(i)*2)
+    assert.ok(!tiles.slice(-2).includes(tile),'distinct neighbouring bindings')
+    tiles.push(tile)
     const dy=pos.getY(i)-pos.getY(i+2),dz=pos.getZ(i)-pos.getZ(i+2)
     slopes.push(Math.abs(Math.atan2(dz,dy)))
   }
