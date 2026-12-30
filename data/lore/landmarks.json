@@ -263,6 +263,9 @@
   },
   {
     "id": "hornburg",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "An empty stone causeway climbs towards an arched gate below high walls and a round tower in sunlight.",
+    "illustrationCaption": "An artist’s interpretation of the Hornburg. The fortress stands on a spur of rock at the mouth of Helm’s Deep.",
     "name": "The Hornburg",
     "gateway": "The Hornburg",
     "aliases": ["Hornrock", "Fortress of Aglarond"],
