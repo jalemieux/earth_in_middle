@@ -879,12 +879,15 @@
   },
   {
     "id": "oin",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A grey-bearded Dwarf in a brown hood holds a flame beside his face in a dark tunnel.",
+    "illustrationCaption": "An artist’s interpretation of Óin bringing a lighted pine torch down the tunnel under the Lonely Mountain.",
     "setting": "moria",
     "name": "Óin",
     "gateway": "Óin",
     "kind": "Dwarf of Durin’s Folk",
     "text": [
-      {"sources": ["H1", "H2", "H8"], "body": "The brown hood belongs to Óin, the older of the sons of Gróin. He and [gloin] usually tend the company’s fires. At the forest stream both brothers lend their strength to [fili] and [kili] as they haul a boat across the black water."},
+      {"sources": ["H1", "H2", "H8"], "body": "Óin and his younger brother [gloin] are skilled at making fires. Even they struggle to light one in the pouring rain. At the forest stream both brothers lend their strength to [fili] and [kili] as they haul a boat across the black water."},
       {"sources": ["II2", "II5"], "heading": "The last way out", "body": "Óin left the restored kingdom to go with [balin] to [moria]. Nearly thirty years after the colony fell, Gandalf reads how an attempt to escape to the west found water against the doors. The [watcher-in-the-water/Watcher in the Water] took Óin. Frodo has only just escaped its grasp at that very spot."}
     ],
     "bonds": [{"id": "gloin", "label": "Younger brother"}, {"id": "gimli", "label": "Nephew who hears the account"}],
@@ -920,12 +923,15 @@
   },
   {
     "id": "ori",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A Dwarf in a grey hood bends over an open book with a long white quill beside his cheek.",
+    "illustrationCaption": "An artist’s interpretation of Ori writing in Moria. Gimli recognises his handwriting in the Book of Mazarbul.",
     "setting": "moria",
     "name": "Ori",
     "gateway": "Ori",
     "kind": "Dwarf and chronicler",
     "text": [
-      {"sources": ["H1", "II2"], "body": "One of three flute players in the music that wakes [bilbo/Bilbo]’s longing for adventure, Ori wears grey to the party. Years after the recovery of [erebor] he goes on a second expedition, with [balin] to the ancient halls under the mountains."},
+      {"sources": ["H1", "II2"], "body": "Ori plays one of the three flutes in the music that wakes [bilbo/Bilbo]’s longing for adventure. Years after the recovery of [erebor] he goes on a second expedition, with [balin] to the ancient halls under the mountains."},
       {"sources": ["II5", "E"], "heading": "A hand recognised", "body": "[gimli] recognises Ori’s hand towards the end of the [mazarbul-book]. The writer used Elvish letters and wrote well and fast. What begins as a record of a colony ends in a room under siege. Across the gap of a generation Gimli can still put a name to the handwriting."}
     ],
     "bonds": [{"id": "balin", "label": "Leader in Moria"}, {"id": "oin", "label": "Companion whose death the record preserves"}],
@@ -1133,6 +1139,9 @@
   },
   {
     "id": "brand",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A tall man in a red cloak and a Dwarf with twin beard plaits look out beneath a stone arch.",
+    "illustrationCaption": "An artist’s interpretation of Brand, King of Dale, and Dáin Ironfoot standing together at Erebor before Brand fell.",
     "setting": "erebor",
     "name": "Brand",
     "gateway": "Brand",
@@ -1414,6 +1423,9 @@
   },
   {
     "id": "rorimac",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling hobbit in a blue waistcoat raises a glass of red wine beside his face under a glowing lantern.",
+    "illustrationCaption": "An artist’s interpretation of old Rory Brandybuck calling for more wine after Bilbo disappears.",
     "setting": "bucklebury",
     "name": "Rorimac Brandybuck",
     "gateway": "Rorimac Brandybuck",
