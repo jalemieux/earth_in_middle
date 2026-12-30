@@ -127,6 +127,8 @@
   },
   {
     "id": "beleriand",
+    "illustrationAlt": "White breakers sweep around three trees while jagged ridges rise above the water.",
+    "illustrationCaption": "At the end of the First Age, the sea covers much of Beleriand.",
     "name": "Beleriand",
     "gateway": "Beleriand",
     "kind": "Western lands of the Elder Days",
@@ -140,6 +142,8 @@
   },
   {
     "id": "doriath",
+    "illustrationAlt": "Lúthien’s blue gown sweeps through a moonlit glade beside a winding river, between beeches and tall white flowers.",
+    "illustrationCaption": "Lúthien dances beside the Esgalduin in Doriath.",
     "name": "Doriath",
     "gateway": "Doriath",
     "aliases": ["The Guarded Realm", "Eglador", "Region and Neldoreth"],
@@ -165,6 +169,8 @@
   },
   {
     "id": "gondolin",
+    "illustrationAlt": "An Elven smith in a russet apron studies a bright blade beside a glowing forge and anvil.",
+    "illustrationCaption": "An Elven smith inspects a sword in Gondolin, where Orcrist and Glamdring were made.",
     "name": "Gondolin",
     "gateway": "Gondolin",
     "aliases": ["Ondolindë", "The Hidden City", "Tumladen"],
@@ -178,6 +184,8 @@
   },
   {
     "id": "nargothrond",
+    "illustrationAlt": "Finrod, king of Nargothrond, lowers a silver-coloured ring toward Barahir’s open palm.",
+    "illustrationCaption": "Finrod Felagund, king of Nargothrond, gives Barahir a ring.",
     "name": "Nargothrond",
     "gateway": "Nargothrond",
     "aliases": ["Caverns of Narog"],
@@ -288,6 +296,8 @@
   },
   {
     "id": "numenor",
+    "illustrationAlt": "A pale sail billows as ships approach Númenor. A bright star shines above Meneltarma.",
+    "illustrationCaption": "The Edain sail to Númenor under the Star of Eärendil.",
     "name": "Númenor",
     "gateway": "Númenor",
     "aliases": ["Westernesse", "Anadûnê", "Elenna", "Atalantë", "Akallabêth", "Land of Gift", "Númenórë"],
