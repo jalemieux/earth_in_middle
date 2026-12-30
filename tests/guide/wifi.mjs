@@ -22,6 +22,10 @@ for (const path of ['index.html', 'api/status', 'api/plan', 'api/export', 'world
 for (const path of ['', 'atlas/', 'api/plan', 'api/export']) {
   assert.equal((await request(path, { method: 'POST' })).status, 405, path)
 }
+const isildur = await request('guide/characters/isildur.webp')
+assert.equal(isildur.status, 200)
+assert.equal(isildur.headers.get('Content-Type'), 'image/webp')
+assert.deepEqual(Buffer.from(await isildur.arrayBuffer()), await readFile('public/guide/characters/isildur.webp'))
 const terrain = await request('world/overview/0-0.bin.gz', { method: 'HEAD' })
 assert.equal(terrain.status, 200)
 assert.equal(terrain.headers.get('Content-Encoding'), 'gzip')

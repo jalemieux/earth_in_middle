@@ -234,6 +234,7 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
       ${a.when?`<button class="lr-travel lr-branch" data-lore="timeline">${icon('Clock',17)}Browse the timeline${icon('ChevronRight',16)}</button>`:''}
       ${kin(a.id).length?`<button class="lr-travel lr-branch" data-lore="family-${a.id}">${icon('Network',17)}Family tree${icon('ChevronRight',16)}</button>`:''}
       ${nav}
+      ${a.illustrationAlt&&a.shelf==='Characters'&&anchor&&!altImage?mapFor(anchor):''}
       ${a.place&&image?mapFor(a):''}
       ${a.place?areaGuide(a,links):''}
       ${a.profile?travel(links.profile(a.id),'Character guide','PersonStanding'):''}
