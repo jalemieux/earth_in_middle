@@ -296,6 +296,9 @@
   },
   {
     "id": "gift-island",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A traveller in a red cloak points to a bright star above the open sea from the bow of a wooden ship.",
+    "illustrationCaption": "An artist’s view from the deck as the Star of Eärendil guides the Edain to Númenor.",
     "name": "The Edain sail to Númenor",
     "gateway": "Númenor",
     "aliases": ["Foundation of Númenor"],
@@ -551,6 +554,9 @@
   },
   {
     "id": "divide-arnor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A pale track forks below a round stone tower, its two branches winding away across grassy hills.",
+    "illustrationCaption": "Three paths symbolise the division of Arnor into Arthedain, Rhudaur and Cardolan. Rhudaur and Cardolan both wanted Amon Sûl for the seeing-stone in its tower.",
     "name": "Arnor divides into three kingdoms",
     "gateway": "Arnor",
     "aliases": ["Division of Arnor"],
@@ -581,6 +587,9 @@
   },
   {
     "id": "hobbits-west",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A barefoot hobbit in green steps up a rocky trail with a staff and a pack. Others follow beneath snowy peaks.",
+    "illustrationCaption": "An artist’s view of the Harfoots crossing the Misty Mountains into Eriador.",
     "name": "Hobbits cross the mountains",
     "gateway": "Hobbits",
     "aliases": ["Wandering Days"],

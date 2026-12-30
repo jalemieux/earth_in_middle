@@ -125,6 +125,9 @@
   },
   {
     "id": "utumno",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A stone stair spirals down through tiers of shadowed arches into a black shaft. Cold light falls on the upper steps.",
+    "illustrationCaption": "An artist’s interpretation of the depths of Utumno, Melkor’s first northern fortress.",
     "name": "Utumno",
     "gateway": "Utumno",
     "aliases": ["Udûn", "Utumna"],
@@ -405,6 +408,9 @@
   },
   {
     "id": "romenna",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A green seedling with its roots wrapped in sacking stands on a wet quay. Sailors carry supplies aboard a moored ship.",
+    "illustrationCaption": "An artist’s interpretation of the quayside at Rómenna as the Faithful prepare to carry a seedling of Nimloth to safety.",
     "name": "Rómenna",
     "gateway": "Rómenna",
     "aliases": ["Haven of Rómenna"],
