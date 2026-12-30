@@ -76,6 +76,8 @@ The guide has no sign-in, tracking or chat. Favorites stay in browser storage wh
 
 To build the standalone file from a checkout, install the project dependencies with `npm ci` and run `node tools/export-guide.mjs`. The file is generated in the ignored `exports/` directory. The export uses the bundled relief image and needs no terrain download. To use the full atlas, use its regular setup and launcher.
 
+For the experimental offline memory comparison, run `node tools/export-guide.mjs --indexed`. Open `exports/Middle-earth-Character-Guide-indexed.html` with networking disabled. This separate file still contains all pictures and saved recordings. It reads each embedded asset on first use and keeps its blob URL for the life of the page. A long session can still accumulate large images. The regular export and Wi-Fi commands are unchanged.
+
 The Mac sharing launcher uses Node.js, Apple’s Swift tools and Core Image to create the QR locally. It serves a read-only page on the Mac’s private Wi-Fi address on port 4732. Run `node tools/share-guide.mjs --no-open` from Terminal to prepare the share without opening a browser. Use `node tools/share-guide.mjs --stop` to end it. While sharing, `node tools/export-guide.mjs --wifi` refreshes the guide without stopping the server. The Wi-Fi viewer takes its HTML and scripts from the regular `npm run build` output.
 
 For development, `npm run dev` serves [the guide](http://127.0.0.1:5198/characters.html) at the default development port. The standard build produces both HTML entry points. The character browser checks use a separate local server and a fresh browser profile. The portable checks load the export from disk with networking disabled.
