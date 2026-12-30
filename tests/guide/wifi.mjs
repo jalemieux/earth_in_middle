@@ -32,7 +32,7 @@ for (const [file, folder] of Object.entries({objects:'objects', people:'characte
   for (const entry of entries) if (entry.illustrationAlt) paintings.push(folder + '/' + entry.id)
 }
 const places = ['river-anduin', 'region-lothlorien', 'pelennor-fields', 'osgiliath', 'dale', 'road-great-east-road']
-for (const id of ['landmarks/buckland', 'journeys/journey-fellowship', 'traditions/beacons', 'traditions/shire-calendar', 'passages/frodo','peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings, ...places.map(id => 'places/' + id)]) {
+for (const id of ['durins-day-thumb', 'landmarks/buckland', 'journeys/journey-fellowship', 'traditions/beacons', 'traditions/shire-calendar', 'passages/frodo','peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings, ...places.map(id => 'places/' + id)]) {
   const path = 'guide/' + id + '.webp'
   const image = await request(path)
   assert.equal(image.status, 200, path)

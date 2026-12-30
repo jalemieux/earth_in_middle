@@ -1215,6 +1215,9 @@
   },
   {
     "id": "battle-peak",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white bolt strikes a snowy peak above the clouds. Two tongues of orange fire rise through smoke and flying ice.",
+    "illustrationCaption": "An artist’s interpretation of the Battle of the Peak as a storm seen from afar.",
     "name": "The Battle of the Peak",
     "gateway": "Battle of the Peak",
     "aliases": ["Durin’s Tower"],
