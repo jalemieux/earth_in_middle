@@ -5283,6 +5283,9 @@
   },
   {
     "id": "ponto-i",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling hobbit with brown curls faces us in a broad straw hat and teal waistcoat among golden grasses and blue flowers.",
+    "illustrationCaption": "An artist’s interpretation of Ponto Baggins the elder, father of Rosa and Polo.",
     "setting": "region-the-shire",
     "name": "Ponto Baggins I",
     "gateway": "Ponto Baggins I",

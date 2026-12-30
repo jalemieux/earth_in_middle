@@ -262,6 +262,9 @@
   },
   {
     "id": "black-arrow",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A single black arrow points up to the left against firelit smoke above the burning roofs of Lake-town.",
+    "illustrationCaption": "An artist’s interpretation of the Black Arrow that Bard inherited from his father and saved for his last shot.",
     "name": "The Black Arrow",
     "gateway": "Black arrow",
     "aliases": ["Bard’s arrow"],
@@ -304,6 +307,9 @@
   },
   {
     "id": "mirror-of-galadriel",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A wide silver basin reflects stars above a branching pedestal. A silver ewer stands beside it near a stream in a hedge-enclosed garden.",
+    "illustrationCaption": "An artist’s interpretation of the Mirror of Galadriel. After the Eye fades, Frodo sees stars reflected in the water again.",
     "name": "Mirror of Galadriel",
     "gateway": "Mirror of Galadriel",
     "aliases": ["Galadriel’s Mirror", "Silver basin"],
