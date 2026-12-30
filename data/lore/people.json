@@ -562,7 +562,7 @@
     ],
     "bonds": [{"id": "saruman", "label": "Secret employer and eventual jailer"}, {"id": "theoden", "label": "King whose trust he abused"}],
     "links": ["eowyn", "lotho"],
-    "facts": [{"label": "Office", "value": "Counsellor to [theoden]", "sources": ["III6"]}, {"label": "Killed", "value": "3 November 3019 at [bag-end]", "sources": ["VI8", "BW"]}]
+    "facts": [{"label": "Office", "value": "Counsellor to [theoden]", "sources": ["III6"]}, {"label": "Killed", "value": "3 November 3019 at [bag-end]", "sources": ["VI8", "BC"]}]
   },
   {
     "id": "hama",

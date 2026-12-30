@@ -48,7 +48,7 @@
     "aliases": ["Ring of Fire", "Red Ring", "Narya the Great"],
     "kind": "One of the Three",
     "text": [
-      {"sources": ["Rings", "UIst"], "body": "When the Wizards arrived at the [grey-havens], [cirdan/Círdan] gave the ring with the red stone to the last of them. To the Shipwright the quiet grey traveller seemed to face the heaviest task. His gift was meant to help with long toil and the rekindling of courage."},
+      {"sources": ["B3", "VI9", "Rings", "UIst"], "body": "When the Wizards arrived at the [grey-havens], [cirdan/Círdan] gave the ring with the red stone to the last of them. To the Shipwright the quiet grey traveller seemed to face the heaviest task. His gift was meant to help with long toil and the rekindling of courage."},
       {"sources": ["UIst", "VI9"], "heading": "A secret between the Wise", "body": "One account says that [saruman] discovered the gift and resented it. The reader has to wait almost to the last page of the journey to see the red stone openly on [gandalf/Gandalf’s] hand."}
     ],
     "bonds": [{"id": "cirdan", "label": "Keeper at the Havens"}, {"id": "gandalf", "label": "Last bearer"}],
