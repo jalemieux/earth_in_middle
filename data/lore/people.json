@@ -5350,6 +5350,9 @@
   },
   {
     "id": "orgulas",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A father steadies a barefoot boy on a wooden stile. The boy points towards the winding river below.",
+    "illustrationCaption": "An artist’s interpretation of Orgulas Brandybuck and his son Gorbulas by the river.",
     "setting": "bucklebury",
     "name": "Orgulas Brandybuck",
     "gateway": "Orgulas Brandybuck",
@@ -5437,14 +5440,17 @@
   },
   {
     "id": "mimosa",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two smiling children lean in on either side of a woman wearing yellow among white daisies.",
+    "illustrationCaption": "An artist’s interpretation of Mimosa Bunce with Rosa and Polo, her children with Ponto Baggins the elder.",
     "setting": "region-the-shire",
     "name": "Mimosa Bunce",
     "gateway": "Mimosa Bunce",
     "aliases": ["Mimosa Baggins"],
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["C"], "body": "Mimosa married [ponto-i/Ponto] of the Baggins family. Their daughter [rosa/Rosa] was born in 1256, four years before their son [polo/Polo]. The family trees follow both lines down to the generation of the War of the Ring."},
-      {"sources": ["C"], "body": "Rosa’s son [adalgrim/Adalgrim] became the grandfather of Merry and Pippin. On Polo’s branch the same span of generations leads to [angelica/Angelica], the young relative who called Bilbo her uncle."}
+      {"sources": ["C"], "body": "Mimosa married [ponto-i/Ponto] of the Baggins family. Their daughter [rosa/Rosa] was born in 1256. No birth year is given for their son [polo/Polo]. The family trees follow both lines down to the generation of the War of the Ring."},
+      {"sources": ["C", "I1"], "body": "Rosa’s son [adalgrim/Adalgrim] became the grandfather of Merry and Pippin. Bilbo left a mirror for Polo’s great-granddaughter [angelica/Angelica] and signed the label “Uncle Bilbo”."}
     ],
     "facts": [{"label": "Household", "value": "The families of Bunce and Baggins", "sources": ["C"]}, {"label": "Children", "value": "[rosa] and [polo]", "sources": ["C"]}]
   },
@@ -5478,7 +5484,7 @@
       {"sources": ["C"], "body": "Polo was the son of [ponto-i/Ponto] and [mimosa/Mimosa], and the younger brother of [rosa/Rosa]. He is one of the links between the first Ponto and the second hobbit of that name in the same family."},
       {"sources": ["C", "Letters214"], "body": "His children were Posco and Prisca. His son [posco/Posco’s] family includes [ponto-ii/Ponto II], whom Tolkien later considered when asked about the succession to the headship of the family."}
     ],
-    "facts": [{"label": "Born", "value": "1260, Shire-reckoning", "sources": ["C"]}, {"label": "House", "value": "The Baggins family of Hobbiton", "sources": ["C"]}]
+    "facts": [{"label": "Born", "value": "Year omitted from the Baggins family tree", "sources": ["C"]}, {"label": "House", "value": "The Baggins family of Hobbiton", "sources": ["C"]}]
   },
   {
     "id": "posco",
@@ -5489,7 +5495,7 @@
     "kind": "Hobbit of the Shire",
     "text": [
       {"sources": ["C"], "body": "[polo/Polo’s] son Posco and his wife Gilly Brownlock had three children, Ponto, Porto and Peony. The eldest took the name of Posco’s grandfather [ponto-i/Ponto Baggins]."},
-      {"sources": ["C", "I1"], "body": "[ponto-ii/The younger Ponto] came with his daughter [angelica/Angelica] to Bilbo’s farewell feast. Her habit of calling the host her uncle gives little indication of just how far back their family connection runs."}
+      {"sources": ["C", "I1"], "body": "[ponto-ii/The younger Ponto] came with his daughter [angelica/Angelica] to Bilbo’s farewell feast. Bilbo signed the label on her mirror “Uncle Bilbo”, though their kinship went back several generations."}
     ],
     "facts": [{"label": "Born", "value": "1302, Shire-reckoning", "sources": ["C"]}, {"label": "Sister", "value": "Prisca Baggins", "sources": ["C"]}]
   },
@@ -5511,13 +5517,16 @@
   },
   {
     "id": "angelica",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A young woman with golden curls holds a round mirror beside her face. Its curved surface reflects a window.",
+    "illustrationCaption": "An artist’s interpretation of Angelica Baggins looking into the round convex mirror Bilbo left her.",
     "setting": "hobbiton",
     "name": "Angelica Baggins",
     "gateway": "Angelica Baggins",
     "aliases": ["Angelica"],
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["I1", "C"], "body": "The daughter of [ponto-ii/Ponto Baggins] calls [bilbo/Bilbo] her uncle. The family tree makes them considerably more distant relations. It takes five steps back from Angelica to reach [balbo/Balbo] and [berylla/Berylla]."},
+      {"sources": ["I1", "C"], "body": "[bilbo/Bilbo] signed himself “Uncle Bilbo” on the mirror label for Angelica, daughter of [ponto-ii/Ponto Baggins]. The family tree makes them considerably more distant relations. It takes five steps back from Angelica to reach [balbo/Balbo] and [berylla/Berylla]."},
       {"sources": ["I1"], "heading": "A present from Bag End", "body": "Angelica has a very high opinion of her own good looks. Bilbo leaves her a round convex mirror. It is one of a whole collection of gifts whose labels and intended uses supply a last round of jokes at the expense of the family."}
     ],
     "facts": [{"label": "Born", "value": "1381, Shire-reckoning", "sources": ["C"]}, {"label": "Age in the party year", "value": "Twenty by the end of Shire year 1401", "sources": ["C", "I1"]}],
@@ -5551,6 +5560,9 @@
   },
   {
     "id": "camellia",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman in blue rests her cheek against a sleeping child beside a sunlit round window.",
+    "illustrationCaption": "An artist’s interpretation of Camellia Sackville holding her son Otho Sackville-Baggins.",
     "setting": "bag-end",
     "name": "Camellia Sackville",
     "gateway": "Camellia Sackville",
@@ -5577,6 +5589,9 @@
   },
   {
     "id": "ruby",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "An auburn-haired woman in lavender touches the brim of a broad straw hat tied with a violet ribbon.",
+    "illustrationCaption": "An artist’s interpretation of Ruby Bolger, wife of Fosco Baggins and grandmother of Frodo.",
     "setting": "region-the-shire",
     "name": "Ruby Bolger",
     "gateway": "Ruby Bolger",
@@ -5606,6 +5621,9 @@
   },
   {
     "id": "griffo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A laughing man in a red waistcoat puts an arm around a boy carrying a plate of iced cakes beneath glowing lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Griffo Boffin and his son Tosto at Bilbo’s farewell party.",
     "setting": "hobbiton",
     "name": "Griffo Boffin",
     "gateway": "Griffo Boffin",
@@ -5613,7 +5631,7 @@
     "text": [
       {"sources": ["C", "I1"], "body": "In the Baggins family tree, [daisy-baggins/Daisy]’s marriage to Griffo takes one branch of the family off the edge of the page. Look for her again in the Boffin tree, included in some editions, and a younger guest at [farewell-party/Bilbo’s dinner] comes into view. Their son [tosto/Tosto] was just thirteen."}
     ],
-    "facts": [{"label": "Born", "value": "1344, Shire-reckoning", "sources": ["C"]}, {"label": "Wife", "value": "[daisy-baggins]", "sources": ["C"]}]
+    "facts": [{"label": "Born", "value": "1346, Shire-reckoning", "sources": ["C"]}, {"label": "Wife", "value": "[daisy-baggins]", "sources": ["C"]}]
   },
   {
     "id": "tosto",
