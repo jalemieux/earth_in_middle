@@ -33,7 +33,10 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-article{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,30%);grid-template-rows:auto 1fr;
   column-gap:clamp(22px,4.5vw,56px);grid-template-areas:"intro rail" "story rail";align-items:start}
 #lore-reader .lr-article.lr-illustrated{grid-template-columns:minmax(0,1fr) 42%}
-#lore-reader .lr-plate{margin:0;order:1}
+#lore-reader .lr-plate{margin:0}
+.lr-scene{margin:1em auto;max-width:640px}
+.lr-scene img{display:block;width:100%;height:auto;border-radius:12px}
+.lr-scene figcaption{margin-top:8px;font:italic 17px/1.35 "EB Garamond",serif}
 #lore-reader .lr-plate figcaption{font:italic 17px/1.35 "EB Garamond",serif;color:var(--chalk);margin:8px 0 12px}
 #lore-reader .lr-illustrated img.lr-hero{aspect-ratio:auto;max-height:none}
 #lore-reader .lr-illustrated .lr-person img.lr-hero{max-width:320px;align-self:center;object-fit:contain}
@@ -215,6 +218,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   #lore-reader .lr-rail .lr-record{order:2;margin-bottom:8px}
   #lore-reader .lr-rail.lr-person a.lr-travel{order:4}
   #lore-reader .lr-rail.lr-person .lr-record+a.lr-travel{margin-top:24px}
+  #lore-reader .lr-plate{order:1}
   #lore-reader .lr-rail{display:contents}
   #lore-reader .lr-rail:empty{display:none}
   #lore-reader .lr-hero,#lore-reader .lr-linked-image,#lore-reader .lr-map:first-child{order:1;margin-bottom:13px;max-height:220px}
