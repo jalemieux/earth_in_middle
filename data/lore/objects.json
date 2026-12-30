@@ -110,6 +110,7 @@
   },
   {
     "id": "palantiri",
+    "illustrationAlt": "The black seeing-stone of Orthanc catches moonlight on a grey cloak. A faint ember glows inside.",
     "name": "The palantíri",
     "gateway": "Palantíri",
     "aliases": ["Palantír", "Seeing-stones", "Seven Stones", "Orthanc-stone", "Anor-stone", "Ithil-stone", "Stone of Elostirion"],
@@ -137,6 +138,7 @@
   },
   {
     "id": "anduril",
+    "illustrationAlt": "Andúril lies point down on red cloth. Seven stars run between a crescent moon and a rayed sun on the bright blade.",
     "name": "Andúril",
     "gateway": "Andúril",
     "aliases": ["Narsil", "Anduril", "Flame of the West", "Sword that was Broken", "Sword of Elendil"],
@@ -202,6 +204,7 @@
   },
   {
     "id": "mithril-coat",
+    "illustrationAlt": "A small silver mail shirt with a pearl and crystal belt lies on red cloth among gold coins.",
     "name": "The mithril coat",
     "gateway": "Mithril-coat",
     "aliases": ["Bilbo’s mail", "Silver corslet", "Mithril shirt", "Frodo’s coat"],
@@ -254,6 +257,7 @@
   },
   {
     "id": "phial",
+    "illustrationAlt": "A point of white light shines through water in a slender crystal bottle against dark cave walls.",
     "name": "The Phial of Galadriel",
     "gateway": "Phial of Galadriel",
     "aliases": ["Star-glass", "Phial", "Light of Eärendil", "Glass of Galadriel"],
@@ -382,6 +386,7 @@
   },
   {
     "id": "red-book",
+    "illustrationAlt": "A thick book with plain red leather covers rests on loose papers beside keys, a quill and an inkpot.",
     "name": "The Red Book of Westmarch",
     "gateway": "Red Book of Westmarch",
     "aliases": ["Red Book", "There and Back Again", "Bilbo’s book", "Thain’s Book", "Translations from the Elvish"],
