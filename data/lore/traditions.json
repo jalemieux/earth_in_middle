@@ -57,6 +57,9 @@
   },
   {
     "id": "black-breath",
+    "thumbnailPosition": "31% 50%",
+    "illustrationAlt": "A hobbit kneels in the grass and holds a lantern over Merry’s closed eyes. Houses stand in shadow behind them.",
+    "illustrationCaption": "Nob finds Merry lying as if asleep by the road in Bree. Strider later calls the sickness the Black Breath.",
     "name": "The Black Breath",
     "gateway": "Black Breath",
     "aliases": ["Black Shadow"],
@@ -138,6 +141,9 @@
   },
   {
     "id": "entish",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two tree-like faces turn towards each other with open mouths. One has a leafy beard and the other has pale bark.",
+    "illustrationCaption": "An artist’s interpretation of the Entmoot. Pippin hears voices rising and falling in what he thinks is Entish.",
     "name": "Entish",
     "gateway": "Entish",
     "aliases": ["Old Entish"],
