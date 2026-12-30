@@ -3115,6 +3115,9 @@
   },
   {
     "id": "aegnor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A blond Elf in a rust-red cloak faces the wind on a rocky height above a broad green plain.",
+    "illustrationCaption": "An artist’s interpretation of Aegnor keeping watch above the plain of Ard-galen.",
     "name": "Aegnor",
     "gateway": "Aegnor",
     "aliases": ["Aikanáro", "Ambaráto"],
@@ -3302,6 +3305,9 @@
   },
   {
     "id": "amrod",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A copper-haired hunter in a green cloak looks left, shading his eyes with one hand above sunlit grass.",
+    "illustrationCaption": "An artist’s interpretation of Amrod scanning the grasslands of eastern Beleriand.",
     "name": "Amrod",
     "gateway": "Amrod",
     "aliases": ["Pityafinwë"],
@@ -3315,6 +3321,9 @@
   },
   {
     "id": "amras",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red-haired hunter crouches in shade, holding a curved bow beside his face and reaching towards hoofprints.",
+    "illustrationCaption": "An artist’s interpretation of Amras following tracks at the edge of the woods.",
     "name": "Amras",
     "gateway": "Amras",
     "aliases": ["Telufinwë"],
@@ -3420,6 +3429,9 @@
   },
   {
     "id": "ecthelion-fountain",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired Elf in silver armour and a blue cloak stands beside a bright arc of water splashing into a stone basin.",
+    "illustrationCaption": "An artist’s interpretation of Ecthelion of the Fountain, a defender of Gondolin.",
     "name": "Ecthelion of the Fountain",
     "gateway": "Ecthelion of the Fountain",
     "aliases": ["Ecthelion", "Lord of the Fountains"],
