@@ -374,6 +374,9 @@
   },
   {
     "id": "leaf-brooch",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A single green leaf with bright silver veins lies diagonally across sunlit grass.",
+    "illustrationCaption": "An artist’s interpretation of the leaf brooch Pippin lets fall as a clue for his friends.",
     "name": "The leaf brooches",
     "gateway": "Elven brooches",
     "aliases": ["Elven cloaks", "Brooch of Lórien", "Leaf of Lórien"],
@@ -786,6 +789,9 @@
   },
   {
     "id": "moon-letters",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two hands lift a map against the night sky. A silver crescent peeks over the edge and faint marks appear above the mountains.",
+    "illustrationCaption": "An artist’s interpretation of Elrond holding Thrór’s map up to the midsummer crescent. Moonlight shines through the parchment and reveals the hidden writing.",
     "name": "Moon-letters",
     "gateway": "Moon-letters",
     "aliases": ["Moon runes", "Moon-letters of Thrór"],
