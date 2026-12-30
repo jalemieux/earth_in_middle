@@ -214,6 +214,9 @@
   },
   {
     "id": "brethil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A pale track crosses a shallow stream beneath golden autumn trees.",
+    "illustrationCaption": "An artist’s interpretation of a ford near the forest of Brethil.",
     "name": "Brethil",
     "gateway": "Brethil",
     "aliases": ["Forest of Brethil"],
@@ -305,6 +308,9 @@
   },
   {
     "id": "mouths-sirion",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Curved wooden ribs rise from an unfinished hull where a low river opens to the sea.",
+    "illustrationCaption": "An artist’s interpretation of shipbuilding at the Havens of Sirion in the First Age.",
     "name": "The Havens of Sirion",
     "gateway": "Havens of Sirion",
     "aliases": ["Mouths of Sirion", "Arvernien"],

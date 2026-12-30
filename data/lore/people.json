@@ -2450,6 +2450,9 @@
   },
   {
     "id": "thorondor",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A great brown eagle with a golden nape perches on a nest among jagged peaks.",
+    "illustrationCaption": "Thorondor built his eyries high in the Encircling Mountains.",
     "name": "Thorondor",
     "gateway": "Thorondor",
     "aliases": ["King of the Eagles", "Lord of Eagles"],
@@ -2517,6 +2520,9 @@
   },
   {
     "id": "idril",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A golden-haired elf in an ivory gown holds a lamp beside a dark stone passage.",
+    "illustrationCaption": "An artist’s interpretation of Idril beside the secret way out of Gondolin.",
     "name": "Idril Celebrindal",
     "gateway": "Idril",
     "aliases": ["Idril", "Celebrindal", "Itarillë", "Silver-foot"],
@@ -2561,6 +2567,9 @@
   },
   {
     "id": "huor",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A young man in a blue cloak looks left towards a single star in the evening sky.",
+    "illustrationCaption": "An artist’s interpretation of Huor, father of Tuor.",
     "name": "Huor",
     "gateway": "Huor",
     "kind": "Man of Dor-lómin",
