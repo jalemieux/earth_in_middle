@@ -33,6 +33,9 @@
   },
   {
     "id": "three-rings",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Three separate rings lie on dark blue cloth. A white stone tops a slender pale band above two wider bands with red and blue stones.",
+    "illustrationCaption": "An artist’s study of the Three Rings. Galadriel’s Nenya shines above Gandalf’s Narya on the left and Elrond’s Vilya on the right.",
     "name": "The Three Rings",
     "gateway": "Three Rings",
     "aliases": ["Elven Rings", "Three Rings of the Elves", "Rings of Air Water and Fire"],

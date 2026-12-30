@@ -125,6 +125,9 @@
   },
   {
     "id": "lobelia",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "An elderly hobbit in a plum shawl grips a furled black umbrella with a curved handle beside her face.",
+    "illustrationCaption": "An artist’s interpretation of Lobelia Sackville-Baggins raising her umbrella against the men in Bag End’s lane.",
     "setting": "bag-end",
     "name": "Lobelia Sackville-Baggins",
     "gateway": "Lobelia Sackville-Baggins",
@@ -229,6 +232,9 @@
   },
   {
     "id": "paladin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired hobbit in a russet waistcoat folds his arms. Two hobbits stand behind him on a grassy slope, one holding a bow.",
+    "illustrationCaption": "An artist’s interpretation of Paladin Took II keeping watch in the Green Hills as the Tooks resist the ruffians.",
     "setting": "tuckborough",
     "name": "Paladin Took II",
     "gateway": "Paladin Took II",
@@ -244,6 +250,9 @@
   },
   {
     "id": "belladonna",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling hobbit in yellow looks out beside a round green door with a brass knob. Flowers fill the foreground.",
+    "illustrationCaption": "An artist’s interpretation of Belladonna Took at Bag End, the home Bungo built partly with her money.",
     "setting": "bag-end",
     "name": "Belladonna Took",
     "gateway": "Belladonna Took",
@@ -2053,6 +2062,9 @@
   },
   {
     "id": "anarion",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired man in a red cloak looks across a broad blue river. A stone bridge links buildings on both banks.",
+    "illustrationCaption": "An artist’s interpretation of Anárion watching over Osgiliath, the city he defended on the Anduin.",
     "setting": "minas-tirith",
     "name": "Anárion",
     "gateway": "Anárion",
