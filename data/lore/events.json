@@ -1151,6 +1151,9 @@
   },
   {
     "id": "council-of-elrond",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Frodo raises a small gold band between his fingertips. Elrond and the gathered listeners watch in silence beneath arches and autumn leaves.",
+    "illustrationCaption": "An artist’s interpretation of the Council of Elrond. At Gandalf’s request, Frodo holds up the Ring for Boromir to see.",
     "name": "The Council of Elrond",
     "gateway": "Council of Elrond",
     "aliases": ["Council of Rivendell"],

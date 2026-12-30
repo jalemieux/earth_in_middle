@@ -455,6 +455,9 @@
   },
   {
     "id": "mazarbul-book",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A shaft of light falls across a thick book with deep slashes in its brown cover and blackened, ragged pages. A shattered wooden lid lies behind it.",
+    "illustrationCaption": "An artist’s interpretation of the Book of Mazarbul as the Fellowship finds it beside a broken chest in Moria.",
     "name": "Book of Mazarbul",
     "gateway": "Book of Mazarbul",
     "aliases": ["Book of Records", "Chronicle of Balin’s colony"],
