@@ -71,6 +71,7 @@ export async function checkWelcomeLore(page, atlas) {
   await page.goBack()
   await heading.waitFor()
   assert.ok(Math.abs((await heading.boundingBox()).y - siegeTop) <= 1, 'Dale passage restored')
+  assert.ok(await map.evaluate(el => document.activeElement === el), "Back returns focus to Show on atlas")
   assert.ok(await facts.evaluate(el => el.open))
   await back.click()
   assert.equal(await search.inputValue(), 'Dale')
