@@ -64,6 +64,9 @@
   },
   {
     "id": "gaffer",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired hobbit in a brown hat examines a potato above an open sack in a sunny garden.",
+    "illustrationCaption": "An artist’s interpretation of Hamfast Gamgee, the gardener at Bag End. Bilbo gave him two sacks of potatoes.",
     "setting": "bag-end",
     "name": "Hamfast Gamgee",
     "gateway": "Gaffer Gamgee",
@@ -195,6 +198,9 @@
   },
   {
     "id": "gerontius",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An elderly hobbit with white curls looks up smiling. Two bright studs gleam below his chin as golden fireworks burst behind him.",
+    "illustrationCaption": "An artist’s interpretation of Gerontius Took watching Midsummer fireworks. Gandalf gave him two diamond studs that fastened themselves.",
     "setting": "tuckborough",
     "name": "Gerontius Took",
     "gateway": "Gerontius Took",
@@ -2316,6 +2322,9 @@
   },
   {
     "id": "thranduil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A golden-haired Elf looks right beneath a broad wreath of red leaves and berries against a carved wooden chair.",
+    "illustrationCaption": "An artist’s interpretation of Thranduil in his autumn crown of berries and red leaves.",
     "setting": "elvenkings-halls",
     "name": "Thranduil",
     "gateway": "Thranduil",
@@ -2445,6 +2454,9 @@
   },
   {
     "id": "gil-galad",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-haired Elf faces the upright silver spearhead. Tiny stars reflect in a curved shield below his face.",
+    "illustrationCaption": "An artist’s interpretation of Gil-galad with Aeglos. In Sam’s song the stars shine back from the king’s silver shield.",
     "setting": "mount-doom",
     "name": "Gil-galad",
     "gateway": "Gil-galad",

@@ -209,6 +209,9 @@
   },
   {
     "id": "mithril",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A broad sheet of silver metal curls up from dark rock. Blue light sweeps across the polished surface above a hammered edge.",
+    "illustrationCaption": "An artist’s study of mithril, a light metal that could be hammered into shape and polished like glass.",
     "name": "Mithril",
     "gateway": "Mithril",
     "aliases": ["True-silver", "Moria-silver", "Truesilver", "Ithildin"],
