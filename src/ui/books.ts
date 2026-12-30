@@ -1,6 +1,6 @@
 import { metadata } from '../world/catalog'
 import { clamp, DEG, type Point } from '../world/math'
-import { advanceJourney, lastDay, onDay, routeData, routeIndex, routes, splitDate, splitRoutes, startingRoutes, track, type BookRoute, type Track } from '../world/routes'
+import { advanceJourney, lastDay, onDay, routeData, routeEndpoints, routeIndex, routes, splitDate, splitRoutes, startingRoutes, track, type Track } from '../world/routes'
 import type { Annotations } from '../view/annotations'
 import { home, type Navigation } from '../view/navigation'
 import { button, icon, escapeHTML as esc } from './icons'
@@ -17,7 +17,6 @@ const controls=(running:boolean,caption:string)=>`<div class="row-actions book-c
   ${button('book-play',running?'Pause':'Play',running?'Pause':caption,running?'Pause':caption,'primary')}
   ${button('book-next','ChevronRight','Next','','outlined')}
 </div>`
-const byName=(r:BookRoute)=>r.stops[0].place.name+' → '+r.stops.at(-1)!.place.name
 
 /** Route display is independent of the open panel. Playback owns only the
  * moving indicator. Closing the panel leaves the selected paths on the map. */
@@ -256,7 +255,7 @@ export class Books {
         const on=enabled.includes(r.id)
         return `<div class="party" style="--route:${r.color}">
           <button class="show-party" role="checkbox" aria-checked="${on}" data-action="book-show:${r.id}" aria-label="Show ${esc(r.name)} on the map"><i>${on?icon('Check',15):''}</i></button>
-          <button class="party-link" data-action="book-route:${r.id}"><span>${esc(r.name)}<small>${esc(byName(r))}</small></span>${icon('ChevronRight',15)}</button>
+          <button class="party-link" data-action="book-route:${r.id}"><span>${esc(r.name)}<small>${esc(routeEndpoints(r))}</small></span>${icon('ChevronRight',15)}</button>
         </div>`
       }).join('')}
     </section>`

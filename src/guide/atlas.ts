@@ -1,7 +1,7 @@
 // A compact illustrated edition of the atlas for the single-file guide.
 import { articles } from '../lore/library'
 import { picture } from '../lore/presentation'
-import { routes, type BookRoute } from '../world/routes'
+import { routeEndpoints, routes, type BookRoute } from '../world/routes'
 import { getPlace, metadata, type Location } from '../world/catalog'
 import { art, atlasLink, fullAtlasLink, hasFullAtlas } from './art'
 import { scenes } from './comparisons'
@@ -112,7 +112,7 @@ export function atlasPage(params: URLSearchParams) {
   else if (place) body = visit(place)
   else if (journeys) body = `<h1>${title}</h1><div class="journey-list">${routes.map(r =>
     `<a class="friend" href="${atlasLink('route=' + r.id)}">${icon('Route', 24)}
-      <span>${r.name}<small>${r.book} · ${r.stops.length} stops</small></span>${icon('ChevronRight')}</a>`
+      <span>${r.name}<small>${routeEndpoints(r)}</small><small>${r.book} · ${r.stops.length} stops</small></span>${icon('ChevronRight')}</a>`
     ).join('')}</div>`
   else body = `<h1>${title}</h1><div class="lr-extra-links">
       <button data-lore="places">${icon('MapPin',17)} All places</button>

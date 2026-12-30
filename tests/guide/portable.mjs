@@ -113,10 +113,16 @@ try {
       }
       visit('#atlas&journeys')
       check(document.querySelectorAll('.journey-list a').length === routeCount, 'journey count')
+      const rows = new Map([...document.querySelectorAll('.journey-list a')].map(a => [a.hash, a.innerText]))
       let seen = 0
       for (const route of routes) {
         visit('#atlas&route=' + route.id)
+        const origin = document.querySelector('.stop h2').innerText
         for (const stop of route.stops) {
+          if (stop === route.stops.at(-1)) {
+            const destination = document.querySelector('.stop h2').innerText
+            check(rows.get('#atlas&route=' + route.id)?.includes(origin + ' → ' + destination), 'missing endpoints')
+          }
           check(document.querySelector('.stop p').textContent === stop.note, 'stop text')
           const path = document.querySelector('.pocket-map polyline').getAttribute('points')
           check(path.length > 30 && /^[\d, ]+$/.test(path), 'route points')
