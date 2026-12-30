@@ -124,6 +124,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-card img[data-crop="center"]{object-position:center}
 #lore-reader :is(.lr-card,.lr-event) img[data-crop="top"]{object-position:center top}
 #lore-reader .lr-card img[data-crop="25% 50%"]{object-position:25% 50%}
+#lore-reader .lr-card img[data-crop="31% 50%"]{object-position:31% 50%}
 #lore-reader .lr-card img[data-crop="40% 50%"]{object-position:40% 50%}
 #lore-reader .lr-card img[data-crop="20% 50%"]{object-position:20% 50%}
 #lore-reader .lr-card img[data-crop="contain"]{object-fit:contain;object-position:center}

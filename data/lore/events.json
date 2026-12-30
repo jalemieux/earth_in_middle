@@ -18,6 +18,9 @@
   },
   {
     "id": "fall-lamps",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two golden bowls tip outwards from fractured stone pillars. Fire pours down on either side beneath a purple sky.",
+    "illustrationCaption": "A symbolic view of the fall of the Lamps. The two distant pillars are shown together as they break and spill fire.",
     "name": "The fall of the Lamps",
     "gateway": "Two Lamps",
     "aliases": ["Illuin", "Ormal", "Two Lamps"],
@@ -117,6 +120,9 @@
   },
   {
     "id": "battle-under-stars",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired warrior in a streaming red cloak runs with his sword drawn under a starry sky. Others follow far behind.",
+    "illustrationCaption": "An artist’s interpretation of Fëanor racing ahead of his companions in the Battle under Stars.",
     "name": "The Battle under Stars",
     "gateway": "Dagor-nuin-Giliath",
     "aliases": ["Dagor-nuin-Giliath"],
@@ -147,6 +153,9 @@
   },
   {
     "id": "siege-angband",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A sentry in a blue cloak holds a spear above a line of tents. Smoke rises across the plain from distant peaks.",
+    "illustrationCaption": "An artist’s interpretation of the long watch outside Angband.",
     "name": "The Siege of Angband",
     "gateway": "Siege of Angband",
     "aliases": ["Dagor Aglareb", "Glorious Battle"],
