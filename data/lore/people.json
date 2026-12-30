@@ -1257,6 +1257,9 @@
   },
   {
     "id": "balbo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two smiling hobbits stand cheek to cheek under dark leaves. Balbo wears plum and Berylla wears rose.",
+    "illustrationCaption": "An imagined portrait of Balbo Baggins and Berylla Boffin. Their five children included Mungo and Largo.",
     "setting": "hobbiton",
     "name": "Balbo Baggins",
     "gateway": "Balbo Baggins",
@@ -1269,6 +1272,9 @@
   },
   {
     "id": "mungo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired hobbit in blue holds a little boy in yellow on his knee. They smile at each other in a meadow.",
+    "illustrationCaption": "An imagined portrait of Mungo Baggins with young Bungo, his eldest child with Laura Grubb.",
     "setting": "region-the-shire",
     "name": "Mungo Baggins",
     "gateway": "Mungo Baggins",
@@ -1408,6 +1414,9 @@
   },
   {
     "id": "gorbadoc",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing white-haired hobbit in a green waistcoat rests a hand beside the large brass buckle of a leather belt.",
+    "illustrationCaption": "An artist’s interpretation of Gorbadoc Brandybuck. The wide belt plays on his nickname, Broadbelt.",
     "setting": "bucklebury",
     "name": "Gorbadoc Brandybuck",
     "gateway": "Gorbadoc Brandybuck",
@@ -1791,6 +1800,9 @@
   },
   {
     "id": "thengel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bearded rider in green looks back over his shoulder as a chestnut horse carries him across grassy hills.",
+    "illustrationCaption": "An artist’s interpretation of Thengel looking back towards Gondor when the people of Rohan called him home to be king.",
     "setting": "edoras",
     "name": "Thengel",
     "gateway": "Thengel",
@@ -1945,6 +1957,9 @@
   },
   {
     "id": "earnil",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bearded captain wearing a steel helmet looks left beside a burning wagon wheel.",
+    "illustrationCaption": "An artist’s interpretation of Eärnil II at the Battle of the Camp, a year before he became king of Gondor.",
     "setting": "minas-tirith",
     "name": "Eärnil II",
     "gateway": "Eärnil II",
@@ -2319,6 +2334,9 @@
   },
   {
     "id": "celebrian",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired Elf in teal studies a clear green jewel held close to her face against a deep blue background.",
+    "illustrationCaption": "An artist’s interpretation of Celebrían with the green stone she received from Galadriel and passed on to Arwen.",
     "setting": "rivendell",
     "name": "Celebrían",
     "gateway": "Celebrían",
