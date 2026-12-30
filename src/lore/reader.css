@@ -34,6 +34,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   column-gap:clamp(22px,4.5vw,56px);grid-template-areas:"intro rail" "story rail";align-items:start}
 #lore-reader .lr-article.lr-illustrated{grid-template-columns:minmax(0,1fr) 42%}
 #lore-reader .lr-illustrated img.lr-hero{aspect-ratio:auto;max-height:none}
+#lore-reader .lr-illustrated .lr-person img.lr-hero{max-width:320px;align-self:center;object-fit:contain}
 #lore-reader .lr-intro{grid-area:intro}
 #lore-reader .lr-overline{color:var(--gilt);display:flex;align-items:center;gap:8px;font:600 11.5px/1.4 Inter,sans-serif;text-transform:uppercase;letter-spacing:.13em}
 #lore-reader h2,#lore-reader h3{font:550 clamp(39px,4.7vw,60px)/1.04 var(--font);letter-spacing:-.035em;color:var(--chalk);

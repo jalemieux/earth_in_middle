@@ -32,6 +32,7 @@
   },
   {
     "id": "rose-cotton",
+    "illustrationAlt": "Rose Cotton in a yellow shawl looks back with a smile on the steps outside a round green farmhouse door.",
     "setting": "bywater",
     "name": "Rose Cotton",
     "gateway": "Rose Cotton",
@@ -1028,6 +1029,7 @@
   },
   {
     "id": "dain",
+    "illustrationAlt": "Dáin Ironfoot faces forward in an iron cap and mail, with two copper beard plaits and a mattock beside his shoulder.",
     "setting": "erebor",
     "name": "Dáin Ironfoot",
     "gateway": "Dáin II Ironfoot",
@@ -2009,6 +2011,7 @@
   },
   {
     "id": "isildur",
+    "illustrationAlt": "Isildur studies a gold ring held between his fingers. He grips the broken sword beside his face as smoke rises behind him.",
     "setting": "gladden-fields",
     "name": "Isildur",
     "gateway": "Isildur",
@@ -2457,6 +2460,7 @@
   },
   {
     "id": "earendil",
+    "illustrationAlt": "A white jewel shines on Eärendil’s brow as he looks upward beside a silver prow above the clouds.",
     "name": "Eärendil the Mariner",
     "gateway": "Eärendil",
     "aliases": ["Eärendil", "Eärendil Halfelven", "The Evening Star"],
@@ -2731,6 +2735,7 @@
   },
   {
     "id": "beren",
+    "illustrationAlt": "Beren leans forward to peer between tall white flowers in a moonlit wood beside a river.",
     "name": "Beren One-hand",
     "gateway": "Beren",
     "aliases": ["Beren", "Beren Erchamion", "Camlost", "The Empty-handed"],
