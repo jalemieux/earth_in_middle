@@ -82,6 +82,9 @@
   },
   {
     "id": "quenya",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Under the stars, Frodo looks up as he speaks. Gildor leans towards him with a smile.",
+    "illustrationCaption": "Frodo greets Gildor in Quenya.",
     "name": "Quenya",
     "gateway": "Quenya",
     "aliases": ["High-elven", "High Speech", "Elven-latin"],

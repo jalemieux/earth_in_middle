@@ -265,6 +265,9 @@
   },
   {
     "id": "ossiriand",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A blue river winds between sunlit green elms and wooded hills.",
+    "illustrationCaption": "Treebeard remembers the elm woods of Ossiriand in summer.",
     "name": "Ossiriand",
     "gateway": "Ossiriand",
     "aliases": ["Land of Seven Rivers"],
@@ -278,6 +281,9 @@
   },
   {
     "id": "belegost",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A broken stone gate opens onto a heap of fallen blocks in a steep blue mountainside.",
+    "illustrationCaption": "An artist’s interpretation of Belegost after its ruin in the Blue Mountains.",
     "name": "Belegost",
     "gateway": "Belegost",
     "aliases": ["Gabilgathol", "Great Fortress"],
@@ -406,6 +412,9 @@
   },
   {
     "id": "arnor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Low stone arches on a grassy bank are reflected in the still lake at sunset.",
+    "illustrationCaption": "An artist’s view of Annúminas by Lake Evendim in the years it lay in ruins.",
     "name": "Arnor",
     "gateway": "Arnor",
     "aliases": ["North-kingdom", "Northern Kingdom", "Kingdom of the North"],
