@@ -303,9 +303,9 @@ export const profiles: Profile[] = [
     aliases: 'Durin’s Bane demon fire shadow',
     story: 'Far below a mountain, Dwarves digging for a rare silver metal wake something ancient. For hundreds of years this creature of fire and shadow hides in the dark halls of Moria.',
     powers: [
-      ['Flame', 'Living flame', 'Fire blazes around it like a roaring mane.'],
-      ['MoonStar', 'Deep shadow', 'Darkness spreads around it, hiding its true shape.'],
-      ['Zap', 'Flaming whip', 'Its long whip can reach far across a gap.'],
+      ['Flame', 'Living flame', 'Its mane catches fire as it leaps across a crack in the floor.', [{ key: 'II5', label: 'The leap' }]],
+      ['MoonStar', 'Deep shadow', 'Its shadow spreads like a pair of enormous wings.', [{ key: 'II5', label: 'Facing Gandalf' }]],
+      ['Zap', 'Many-stranded whip', 'As the Balrog falls, its whip catches Gandalf around the knees.', [{ key: 'II5', label: 'The broken bridge' }]],
     ],
     snag: 'Its fire can go out in deep water, though it stays strong enough to climb a mountain.',
     secret: 'Before Gandalf sees the Balrog, he feels it fighting his spell from the other side of a door.',
