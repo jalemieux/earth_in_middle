@@ -17,14 +17,18 @@ const views=new Set('black-gate bree fen-hollen great-chamber grey-havens high-f
 const scene:Record<string,string>={moria:'duel','region-rohan':'speed','region-mirkwood':'stealth','erebor-hidden-door':'wits','helms-deep':'strength',hobbiton:'magic'}
 export function picture(id:string){
   const e=articles.get(id)
-  if(e?.illustrationAlt)return art('/guide/'+e.shelf.toLowerCase()+'/'+id+'.webp')
+  if(e?.illustrationAlt&&!e.place)return art('/guide/'+e.shelf.toLowerCase()+'/'+id+'.webp')
   if(e?.profile)return art('/guide/portraits/'+id+'.webp')
   if(landscapes.has(id))return art('/guide/places/'+id+'.webp')
   if(scene[id])return art('/guide/scenes/'+scene[id]+'.webp')
   if(!portable&&views.has(id))return '/views/'+id+'.webp'
 }
+// Keep the reader plates separate from atlas postcards and related-place links.
+function readerPicture(a:Entry){
+  return a.place&&a.illustrationAlt?art('/guide/places/'+a.id+'.webp'):picture(a.id)
+}
 export const portrait=(a:Entry)=>{
-  const path=picture(a.id)
+  const path=readerPicture(a)
   return path?`<img alt="" width="50" height="50" loading="lazy" src="${path}">`:`<i>${icon(symbol[a.shelf],21)}</i>`
 }
 export function card(a:Entry,caption?:string){
@@ -177,7 +181,7 @@ export function storyText(a:Entry, readInProfile = false){
 }
 
 export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
-  const image=picture(a.id)
+  const image=readerPicture(a)
   const relatedNames=a.place||(a.setting&&a.shelf!=='Characters')
   const names=a.aliases.map(name=>{
     const related=relatedNames?nameMatch(name):undefined
@@ -224,7 +228,7 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
     </header>
     <aside class="lr-rail${a.shelf==='Characters'?' lr-person':''}">
       ${image?`<img class="lr-hero ${a.profile?'lr-face':''}" src="${image}" alt="${esc(a.illustrationAlt??a.name)}"/>`:a.place||storyRoute?mapFor(a,storyRoute):relatedImage||(anchor?mapFor(anchor):'')}
-      ${a.illustrationAlt&&location?card(location):''}
+      ${a.illustrationAlt&&!a.place&&location?card(location):''}
       ${records(a)}
       ${walk}
       ${a.when?`<button class="lr-travel lr-branch" data-lore="timeline">${icon('Clock',17)}Browse the timeline${icon('ChevronRight',16)}</button>`:''}

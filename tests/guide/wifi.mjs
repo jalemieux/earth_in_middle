@@ -28,7 +28,8 @@ assert.equal(terrain.headers.get('Content-Encoding'), 'gzip')
 assert.equal((await request('world/tablet.webp', { method: 'HEAD' })).headers.get('Content-Type'), 'image/webp')
 const objects = JSON.parse(await readFile('data/lore/objects.json', 'utf8'))
 const paintings = objects.filter(item => item.illustrationAlt).map(item => 'objects/' + item.id)
-for (const id of ['peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings]) {
+const places = ['river-anduin', 'region-lothlorien', 'pelennor-fields', 'osgiliath', 'dale']
+for (const id of ['peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings, ...places.map(id => 'places/' + id)]) {
   const path = 'guide/' + id + '.webp'
   const image = await request(path)
   assert.equal(image.status, 200, path)

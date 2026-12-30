@@ -16,6 +16,7 @@
   },
   {
     "id": "river-anduin",
+    "illustrationAlt": "Three narrow boats follow the blue Anduin between pale gravel shoals and tawny reed beds.",
     "gateway": "Anduin",
     "aliases": ["Great River", "Long River", "Langflood", "Anduin the Great", "The Great River"],
     "kind": "River from Wilderland to the Sea",

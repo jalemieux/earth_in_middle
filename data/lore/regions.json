@@ -264,6 +264,7 @@
   },
   {
     "id": "region-lothlorien",
+    "illustrationAlt": "Bare white trees ring the golden mallorns of Cerin Amroth. A white platform sits high above a green slope dotted with winter flowers.",
     "gateway": "Lothlórien",
     "aliases": ["Lórien", "Laurelindórenan", "Lindórinand", "Dwimordene", "Golden Wood"],
     "kind": "Land of the Galadhrim",
