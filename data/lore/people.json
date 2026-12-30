@@ -4968,6 +4968,9 @@
   },
   {
     "id": "holfast",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing father lifts a child in blue above his head beneath flowering branches.",
+    "illustrationCaption": "An artist’s interpretation of Holfast Gardner lifting his little son Harding.",
     "setting": "region-the-shire",
     "name": "Holfast Gardner",
     "gateway": "Holfast Gardner",
@@ -4981,13 +4984,16 @@
   },
   {
     "id": "harding",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit in a blue waistcoat shades his eyes as he looks across fields from a grassy slope.",
+    "illustrationCaption": "An artist’s interpretation of Harding of the Hill, son of Holfast Gardner.",
     "setting": "region-the-shire",
     "name": "Harding of the Hill",
     "gateway": "Harding of the Hill",
     "aliases": ["Harding Gardner"],
     "kind": "Hobbit of the Fourth Age",
     "text": [
-      {"sources": ["C"], "body": "One of the furthest dates down the long family tree of [sam/Samwise] belongs to Harding. His father was [holfast/Holfast], whose father was the Frodo born at Bag End after the Ring-bearer had left Middle-earth."},
+      {"sources": ["C"], "body": "One of the furthest dates down the long family tree of [sam/Samwise] belongs to Harding. His father was [holfast/Holfast], whose father was Frodo Gardner, born in 1423."},
       {"sources": ["C", "BA"], "body": "An interval of exactly eighty years separates the birth years of [elanor/Elanor] and Harding. His name at the foot of the tree carries a familiar landmark, the Hill, well into the Fourth Age."}
     ],
     "facts": [{"label": "Born", "value": "1501, Shire-reckoning", "sources": ["C"]}, {"label": "Great-grandparents", "value": "[sam/Samwise Gamgee] and [rose-cotton/Rose Cotton]", "sources": ["C"]}],
@@ -5022,13 +5028,16 @@
   },
   {
     "id": "may-tighfield",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with a silver-streaked braided bun turns in profile, drawing a deep blue shawl around her shoulders.",
+    "illustrationCaption": "An artist’s interpretation of May, daughter of Hobson and younger sister of Hamfast.",
     "setting": "region-the-shire",
     "name": "May, daughter of Hobson",
     "gateway": "Gamgee family",
     "aliases": ["May Gamgee of Tighfield", "May the elder"],
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["C"], "body": "May is the daughter in the Tighfield generation of the Gamgee family. Her name appears between those of Hamfast, later the gardener on the Hill, and [halfred-overhill/Halfred], who lived at Overhill."},
+      {"sources": ["C"], "body": "May was Hobson’s daughter and Hamfast’s younger sister. Her name appears between those of Hamfast, later the gardener on the Hill, and [halfred-overhill/Halfred], who lived at Overhill."},
       {"sources": ["C"], "body": "In the next generation her brother [gaffer/Hamfast] and his wife Bell have a daughter of their own called [may-gamgee/May]. That makes the elder May an aunt of Samwise."}
     ],
     "facts": [{"label": "Born", "value": "1328, Shire-reckoning", "sources": ["C"]}, {"label": "Father", "value": "[hobson]", "sources": ["C"]}]
@@ -5135,6 +5144,9 @@
   },
   {
     "id": "isembold",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A silver-haired hobbit in burgundy smiles between four younger faces under sunlit leaves.",
+    "illustrationCaption": "An artist’s interpretation of Isembold Took among his descendants.",
     "setting": "region-the-shire",
     "name": "Isembold Took",
     "gateway": "Isembold Took",
@@ -5164,6 +5176,9 @@
   },
   {
     "id": "isembard",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A father in an ochre waistcoat looks down at a curly-haired boy in green on his knee beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Isembard Took holding his young son Flambard.",
     "setting": "region-the-shire",
     "name": "Isembard Took",
     "gateway": "Isembard Took",
@@ -5177,6 +5192,9 @@
   },
   {
     "id": "hildibrand",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An older hobbit in profile and a dark-haired man in russet lean over a large open book by candlelight.",
+    "illustrationCaption": "An artist’s interpretation of Hildibrand Took reading with his son Sigismond.",
     "setting": "region-the-shire",
     "name": "Hildibrand Took",
     "gateway": "Hildibrand Took",
