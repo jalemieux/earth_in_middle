@@ -156,9 +156,12 @@
     "gateway": "Tengwar",
     "aliases": ["Fëanorian letters", "Tengwa", "Tehtar"],
     "kind": "Writing system",
+    "illustrationAlt": "Two ink letters on parchment. One open bow curls to the right of the first long stem and two curl beside the second.",
     "text": [
+      {"sources": ["E"], "body": "Find the long stroke on the left of each letter. That’s the stem. The curve beside it is a bow. Can you see two bows on letter 5 where letter 1 has one? Look in series I of the Tengwar table in Appendix E, section II."},
       {"sources": ["E"], "body": "Fëanor’s letters are built from related shapes. The position and length of a stem and the side and number of bows can be arranged to express relationships between sounds. The exact values depend on the mode, the set of conventions used for a language."},
-      {"sources": ["E", "I2", "II4"], "heading": "Vowels and the traveller", "body": "In some modes vowels use signs placed above other letters. In others they have letters of their own. Compare the writing on the [one-ring/One Ring] and on the [doors-of-durin]. The alphabet can serve both a word of welcome and the language of Mordor."}
+      {"sources": ["E"], "heading": "Vowels and the traveller", "body": "Look above the two letters. Neither has extra marks. In some ways of writing, small marks above a letter show a vowel. Three dots often stand for a. In other modes vowels have letters of their own."},
+      {"sources": ["E", "I2", "II4"], "body": "Compare the writing on the [one-ring/One Ring] and on the [doors-of-durin]. The alphabet can serve both a word of welcome and the language of Mordor."}
     ],
     "links": ["feanor", "quenya", "sindarin", "black-speech", "cirth"]
   },
@@ -168,7 +171,9 @@
     "gateway": "Cirth",
     "aliases": ["Certar", "Runes", "Angerthas", "Certh"],
     "kind": "Runic writing",
+    "illustrationAlt": "Two upright cuts in honey-coloured wood. One straight branch slopes down to the right on the first rune and two on the second.",
     "text": [
+      {"sources": ["E"], "body": "Trace the upright cuts. Count the straight branches slanting down to the right. Can you find one on rune 8 and two on rune 9? Look in the first column of the Angerthas table in Appendix E, section II."},
       {"sources": ["E", "S10"], "body": "Short straight strokes are convenient when the writing tool is a knife and the page is wood or stone. The Sindar developed runes in Beleriand and their long arrangement was associated with [daeron], minstrel of Thingol. The Dwarves adopted them and made changes of their own."},
       {"sources": ["E", "II5"], "heading": "What Gimli can read", "body": "On Balin’s tomb in Moria the upper lines use Dwarvish language. A line below gives the sense for readers of the Common Speech. In the record beside it, several hands and more than one system of writing survive."}
     ],
