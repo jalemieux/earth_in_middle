@@ -4824,6 +4824,9 @@
   },
   {
     "id": "tolman-gardner",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing boy in a blue waistcoat cups his cheeks in both hands on a doorstep before a round green door.",
+    "illustrationCaption": "An artist’s interpretation of Tolman Gardner, the youngest of Sam and Rose’s thirteen children.",
     "setting": "bag-end",
     "name": "Tolman Gardner",
     "gateway": "Tolman Gardner",
@@ -5051,6 +5054,9 @@
   },
   {
     "id": "isengrim-iii",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An elderly hobbit with white sideburns faces the viewer, hands clasped on an oak table in front of bookshelves.",
+    "illustrationCaption": "An artist’s interpretation of Isengrim III, who succeeded his father Gerontius as Thain of the Shire.",
     "setting": "tuckborough",
     "name": "Isengrim Took III",
     "gateway": "Isengrim Took III",
@@ -5106,6 +5112,9 @@
   },
   {
     "id": "hildifons",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A traveller with a walking stick looks over his shoulder. A red blanket is strapped to his pack and a lane winds into mist.",
+    "illustrationCaption": "An artist’s interpretation of Hildifons Took setting out on the journey from which he never returned.",
     "setting": "region-the-shire",
     "name": "Hildifons Took",
     "gateway": "Hildifons Took",
@@ -5145,6 +5154,9 @@
   },
   {
     "id": "donnamira",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in blue and a man in a plum waistcoat turn towards one another laughing beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Donnamira Took, the middle daughter of the Old Took, with her husband Hugo Boffin.",
     "setting": "region-the-shire",
     "name": "Donnamira Took",
     "gateway": "Donnamira Took",
@@ -5238,6 +5250,9 @@
   },
   {
     "id": "pimpernel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit in green looks down at a small brass horn above an opened paper cracker under lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Pimpernel Took examining a tiny horn from a musical cracker at Bilbo’s party.",
     "setting": "tuckborough",
     "name": "Pimpernel Took",
     "gateway": "Pimpernel Took",
@@ -5251,6 +5266,9 @@
   },
   {
     "id": "pervinca",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A girl in yellow with two braids holds a red parcel tied with a wide cream bow. Tents rise beyond a white gate.",
+    "illustrationCaption": "An artist’s interpretation of Pervinca Took with a present at the white gate of Bilbo’s party.",
     "setting": "tuckborough",
     "name": "Pervinca Took",
     "gateway": "Pervinca Took",
@@ -5264,6 +5282,9 @@
   },
   {
     "id": "sigismond",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A curly-haired father in a russet waistcoat sits between a girl and a boy. All three look down at an open book.",
+    "illustrationCaption": "An artist’s interpretation of Sigismond Took sharing a picture book with his children Rosamunda and Ferdinand.",
     "setting": "region-the-shire",
     "name": "Sigismond Took",
     "gateway": "Sigismond Took",
@@ -5293,6 +5314,9 @@
   },
   {
     "id": "flambard",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling hobbit in green gives a boy in yellow a piggyback ride under apple branches.",
+    "illustrationCaption": "An artist’s interpretation of Flambard Took carrying his young son Adelard through an orchard.",
     "setting": "region-the-shire",
     "name": "Flambard Took",
     "gateway": "Flambard Took",
@@ -5373,6 +5397,9 @@
   },
   {
     "id": "gorbulas",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A man in a green waistcoat leans forward in profile as the breeze lifts his curls above the riverside reeds.",
+    "illustrationCaption": "An artist’s interpretation of Gorbulas Brandybuck, son of Orgulas and father of Marmadas, beside the Brandywine.",
     "setting": "bucklebury",
     "name": "Gorbulas Brandybuck",
     "gateway": "Gorbulas Brandybuck",
@@ -5418,6 +5445,9 @@
   },
   {
     "id": "adaldrida",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired woman in an embroidered red shawl faces the viewer before a bright round window.",
+    "illustrationCaption": "An artist’s interpretation of Adaldrida Bolger, who married Marmadoc Brandybuck.",
     "setting": "bucklebury",
     "name": "Adaldrida Bolger",
     "gateway": "Adaldrida Bolger",
@@ -5524,6 +5554,9 @@
   },
   {
     "id": "posco",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A man in a blue waistcoat and a woman in lavender smile at one another on a sunny hillside.",
+    "illustrationCaption": "An artist’s interpretation of Posco Baggins and his wife Gilly Brownlock, parents of Ponto, Porto and Peony.",
     "setting": "region-the-shire",
     "name": "Posco Baggins",
     "gateway": "Posco Baggins",
@@ -5583,6 +5616,9 @@
   },
   {
     "id": "laura",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two women in green and violet lean their heads together under white blossom, one with an arm around the other.",
+    "illustrationCaption": "An artist’s interpretation of Laura Grubb with her sister Lavender. Laura married Mungo Baggins.",
     "setting": "region-the-shire",
     "name": "Laura Grubb",
     "gateway": "Laura Grubb",
@@ -5590,9 +5626,9 @@
     "kind": "Hobbit of the Shire",
     "text": [
       {"sources": ["C", "H1"], "body": "Laura’s eldest son built [bag-end], the hole where her grandson [bilbo/Bilbo] would spend most of his life. A younger son, [longo/Longo], became the father of the cousin who hoped to inherit it. Both the Bagginses and the Sackville-Bagginses could claim Laura as their grandmother."},
-      {"sources": ["C", "Letters214"], "heading": "Head of the family", "body": "When [mungo] died, Laura outlived him by sixteen years. In an explanation of Shire family customs Tolkien allows a widow to hold the headship in her own right. That distinction mattered in a family with a great many heirs."}
+      {"sources": ["C"], "heading": "The Grubb sisters", "body": "Laura and [mungo] had five children. Her sister Lavender married Otto Boffin. Laura’s son Bungo and Lavender’s son Hugo were first cousins. Bungo married Belladonna Took, and Hugo married her sister Donnamira."}
     ],
-    "facts": [{"label": "Born", "value": "1214, Shire-reckoning", "sources": ["C"]}, {"label": "Died", "value": "1316, Shire-reckoning", "sources": ["C"]}]
+    "facts": [{"label": "Husband", "value": "[mungo]", "sources": ["C"]}, {"label": "Sister", "value": "Lavender Grubb", "sources": ["C"]}]
   },
   {
     "id": "camellia",
