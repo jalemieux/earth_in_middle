@@ -1931,7 +1931,7 @@
     "kind": "Last King of Gondor before the Stewards",
     "text": [
       {"sources": ["A3", "A4"], "body": "At the [battle-fornost/Battle of Fornost] the [witch-king/Witch-king of Angmar] turned on the captain of Gondor. Eärnur would have fought him, but his horse bolted. [glorfindel] restrained him when he returned, foretelling that the enemy would fall by a different hand."},
-      {"sources": ["A4"], "heading": "A challenge twice delivered", "body": "After Eärnur became king the Witch-king taunted him with his flight. His Steward Mardil held him back once. Seven years later Eärnur rode with a few knights to [minas-morgul], having left his crown on his father’s tomb. No news of his death ever came."},
+      {"sources": ["A4"], "heading": "A challenge twice delivered", "body": "After Eärnur became king the Witch-king taunted him with his flight. His Steward Mardil held him back once. Seven years later Eärnur rode with a few knights to [minas-morgul], having left the crown in his father’s lap in the Houses of the Dead. No news of his death ever came."},
       {"sources": ["A4", "VI5"], "body": "There was no child and no uncontested heir. The [stewards/Stewards of Gondor] ruled in the absent king’s name until [aragorn/Aragorn] received the crown in 3019."}
     ],
     "bonds": [{"id": "earnil", "label": "Father"}],
