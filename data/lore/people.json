@@ -2895,6 +2895,9 @@
   },
   {
     "id": "olwe",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired elf in blue looks out to sea beside a white prow carved like a swan’s neck.",
+    "illustrationCaption": "An artist’s interpretation of Olwë beside a swan-ship.",
     "name": "Olwë",
     "gateway": "Olwë",
     "kind": "King of the Teleri in Aman",
@@ -3001,6 +3004,9 @@
   },
   {
     "id": "finarfin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A golden-haired elf looks back over a green cloak against a dark background.",
+    "illustrationCaption": "An artist’s interpretation of Finarfin, father of Finrod.",
     "name": "Finarfin",
     "gateway": "Finarfin",
     "aliases": ["Arafinwë"],
@@ -3746,6 +3752,9 @@
   },
   {
     "id": "ungoliant",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A black spider spreads its legs across a patch of light between silver and golden trees.",
+    "illustrationCaption": "An artist’s interpretation of Ungoliant between the darkening Two Trees.",
     "name": "Ungoliant",
     "gateway": "Ungoliant",
     "aliases": ["The great spider of Avathar"],
