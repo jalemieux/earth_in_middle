@@ -73,7 +73,11 @@ function windowMaps(){
 }
 let maps:ReturnType<typeof windowMaps>|undefined
 function deskLight(k:Kit){
-  if(typeof document==='undefined')return
+  if(typeof document==='undefined'){
+    // GLB exports cannot bake the canvas garden. Keep a tinted pane behind the leading.
+    k.add('drum','plaster',0x96b2ba,4.14,1.78,.14,1.34,.04,1.34,0,0,Math.PI/2)
+    return
+  }
   maps??=windowMaps()
   const pane=new Mesh(new CircleGeometry(.664,48),maps.pane)
   pane.rotation.y=-Math.PI/2

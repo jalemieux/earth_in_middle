@@ -184,7 +184,7 @@ test('continuous paths lead from the bridge to the Hall of Fire and through the 
   }
 })
 
-test('Bag End batches the spines and maps the runner between the hearth and sill',async()=>{
+test('Bag End keeps its export pane, batches the spines and maps the runner between the hearth and sill',async()=>{
   const {Doors,mainHouse}=await import('../src/view/hill-house')
   const {Kit}=await import('../src/view/kit')
   const {Mesh}=await import('three')
@@ -193,6 +193,12 @@ test('Bag End batches the spines and maps the runner between the hearth and sill
   const kit=new Kit(()=>0,b.seed)
   mainHouse(kit,b,5.28*b.width/15,new Doors())
   const room=kit.flush()
+  // In the Node export a ray through an opening in the leading must hit glass before the wall.
+  const {Raycaster,Vector3}=await import('three')
+  room.updateMatrixWorld(true)
+  const ray=new Raycaster(new Vector3(3.8,1.90,.17),new Vector3(1,0,0))
+  const [pane]=ray.intersectObject(room)
+  assert.ok(Math.abs(pane.point.x-4.12)<.001,'desk pane at x=4.12, hit '+pane.point.x)
   const panels=(name:string)=>room.children.filter(m=>m instanceof Mesh&&m.material.map?.name===name)
   const books=panels('bag-end-books')
   assert.equal(books.length,1)
