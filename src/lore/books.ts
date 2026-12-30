@@ -32,6 +32,7 @@ for(const [key,part,title] of [
   ['A4','A · I (iv)','Gondor and the Heirs of Anárion'],['A5','A · I (v)','The Tale of Aragorn and Arwen'],
   ['AR','A · II','The House of Eorl'],['AD','A · III','Durin’s Folk'],
   ['B2','B','The Tale of Years · Second Age'],['B3','B','The Tale of Years · Third Age'],
+  ['B2980','B','The Tale of Years · Third Age 2980'],
   ['BW','B','The Great Years'],
   ['BC','B','Chief Days from the Fall of Barad-dûr to the End of the Third Age'],
   ['BA','B','Later events concerning the members of the Fellowship of the Ring'],

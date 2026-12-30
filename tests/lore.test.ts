@@ -25,7 +25,7 @@ for(const shelf of ['Landmarks','Journeys','Older lands','Peoples','Objects','Tr
   const folder=new URL('../public/guide/'+shelf.toLowerCase().replaceAll(' ','-')+'/',import.meta.url)
   const files=existsSync(folder)?readdirSync(folder).filter(name=>name.endsWith('.webp')):[]
   const expected=byShelf(shelf).filter(a=>a.illustrationAlt?.trim()).map(a=>a.id+'.webp')
-  for(const a of byShelf(shelf))if(a.thumbnailPosition!=null)assert.ok(["top","center"].includes(a.thumbnailPosition),a.id)
+  for(const a of byShelf(shelf))if(a.thumbnailPosition!=null)assert.ok(["top","center","25% 50%"].includes(a.thumbnailPosition),a.id)
   assert.deepEqual(files.sort(),expected.sort())
 })
 
@@ -285,4 +285,16 @@ test('passage paintings have descriptions and matching files',()=>{
     return [scene.id+'.webp']
   }))
   assert.deepEqual(ids.sort(),readdirSync(new URL('../public/guide/passages/',import.meta.url)).sort())
+})
+
+test('The Ring of Barahir pledge points to 2980 without attributing the ornament to Appendix B',()=>{
+  const ring=articles.get('ring-of-barahir')!
+  const pledge=articles.get('pledge-lorien')!
+  const fact=articles.get('cerin-amroth')!.facts!.find(f=>f.label==='Betrothal')!
+  assert.ok(ring.text.find(p=>p.heading==='A second promise')!.sources.includes('B2980'))
+  assert.ok(!ring.text[0].sources.includes('B2980'))
+  assert.ok(pledge.text.find(p=>p.body.includes('ring of Barahir'))!.sources.includes('B2980'))
+  assert.ok(fact.sources.includes('B2980')&&!fact.sources.includes('BW'))
+  assert.match(sources.get('B2980')!.title,/Third Age 2980/)
+  assert.match(chapterNotes.B2980,/Ring of Barahir/)
 })

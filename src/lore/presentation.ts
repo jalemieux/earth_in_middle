@@ -29,7 +29,8 @@ function readerPicture(a:Entry){
 }
 export const portrait=(a:Entry)=>{
   const path=readerPicture(a)
-  return path?`<img${a.thumbnailPosition==='top'?' class="lr-top"':a.thumbnailPosition==='center'?' class="lr-centered"':''} alt="" width="50" height="50" loading="lazy" src="${path}">`:`<i>${icon(symbol[a.shelf],21)}</i>`
+  const crop=a.thumbnailPosition?` data-crop="${esc(a.thumbnailPosition)}"`:''
+  return path?`<img${crop} alt="" width="50" height="50" loading="lazy" src="${path}">`:`<i>${icon(symbol[a.shelf],21)}</i>`
 }
 export function card(a:Entry,caption?:string){
   const sub=caption??a.date??(a.setting&&a.shelf!=='Characters'?labelFor(a.setting):a.place?.region&&a.place.region!==a.name?a.place.region:a.kind)
