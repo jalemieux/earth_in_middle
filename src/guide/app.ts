@@ -3,6 +3,7 @@ import { articles } from '../lore/library'
 import { articleReading } from '../lore/spoken'
 import { labelRecording } from './recordings'
 import { profileReading } from './profileReading'
+import { withoutReader } from '../lore/navigation'
 import { LoreReader } from '../lore/reader'
 import { guideLinks } from '../lore/presentation'
 import { profiles, type Profile } from './profiles'
@@ -56,10 +57,10 @@ function candidates(choice?: Selection) {
     .sort((a, b) => Number(favorites.has(b.id)) - Number(favorites.has(a.id)))
 }
 
-function render() {
+function render(hash = location.hash) {
   stopReading()
   if (dialog.open) dialog.close()
-  page = pageFor(location.hash)
+  page = pageFor(hash)
   if (page.type === 'compare') pair = page.pair
   top.innerHTML = header(page, pair)
   let title: string
@@ -70,7 +71,7 @@ function render() {
     main.innerHTML = welcomePage()
     void refreshSharing()
   } else if (atlasPage && page.type === 'atlas') {
-    const atlas = atlasPage(new URLSearchParams(location.hash.slice(1)))
+    const atlas = atlasPage(new URLSearchParams(hash.slice(1)))
     title = atlas.title
     place = atlas.place
     main.innerHTML = atlas.content
@@ -311,7 +312,13 @@ window.addEventListener('storage', event => {
 
 export function startGuide(map?: AtlasPage) {
   atlasPage = map
-  new LoreReader(guideLinks())
+  new LoreReader(guideLinks(), () => {
+    // Back from the illustrated atlas must also rebuild the page behind the reader.
+    if (history.state?.lorePosition?.stack) {
+      render(withoutReader(location.hash))
+      window.scrollTo(0, history.state.scroll ?? 0)
+    }
+  })
   // Let the reader handle its own history entries before replacing the opener.
   window.addEventListener('popstate', () => {
     render()
