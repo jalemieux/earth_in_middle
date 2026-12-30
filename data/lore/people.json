@@ -3381,6 +3381,9 @@
   },
   {
     "id": "aule",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bearded smith holds a square iron hammer beside his face in the orange glow of a furnace.",
+    "illustrationCaption": "An artist’s interpretation of Aulë the Smith by forge light.",
     "name": "Aulë the Smith",
     "gateway": "Aulë",
     "aliases": ["Aulë", "Mahal", "The Maker"],
