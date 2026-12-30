@@ -110,6 +110,9 @@
   },
   {
     "id": "helcaraxe",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark, winding gap cuts between jagged slabs of blue ice beneath shadowed hills.",
+    "illustrationCaption": "An artist’s view of the Helcaraxë, the grinding ice in Bilbo’s song of Eärendil.",
     "name": "The Helcaraxë",
     "gateway": "Helcaraxë",
     "aliases": ["Grinding Ice", "Narrow Ice"],
@@ -360,6 +363,9 @@
   },
   {
     "id": "meneltarma",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A path winds over a bare summit rim. Three eagles soar above green ridges sloping down to the sea.",
+    "illustrationCaption": "An artist’s interpretation of the view from Meneltarma, the sacred mountain of Númenor.",
     "name": "Meneltarma",
     "gateway": "Meneltarma",
     "aliases": ["Pillar of Heaven", "Holy Mountain"],
@@ -411,6 +417,9 @@
   },
   {
     "id": "straight-road",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A single pale sail crosses dark water towards a shaft of light between two curtains of rain.",
+    "illustrationCaption": "A symbolic view of the Straight Road. Silver rain parts before Frodo’s ship as it sails west.",
     "name": "The Straight Road",
     "gateway": "Straight Road",
     "aliases": ["Straight Way", "Lost Road", "Straight Path"],
