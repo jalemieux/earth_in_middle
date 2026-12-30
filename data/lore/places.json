@@ -1333,6 +1333,7 @@
   },
   {
     "id": "dale",
+    "illustrationAlt": "The River Running curves around Dale’s red roofs below the Lonely Mountain. Blossoming trees frame the rebuilt town.",
     "gateway": "Dale",
     "aliases": ["Valley of Dale", "Bardings"],
     "kind": "Town of the Northmen",
@@ -1964,6 +1965,7 @@
   },
   {
     "id": "osgiliath",
+    "illustrationAlt": "Workers lay planks across a row of boats on the Anduin beneath a ruined arch of Osgiliath.",
     "gateway": "Osgiliath",
     "aliases": ["Citadel of the Stars", "Dome of Stars"],
     "kind": "Ruined capital",
@@ -1983,6 +1985,7 @@
   },
   {
     "id": "pelennor-fields",
+    "illustrationAlt": "A stream winds through orchard rows and tilled fields past a sheepfold and barns. The outer wall crosses the plain beyond.",
     "gateway": "Pelennor Fields",
     "aliases": ["Pelennor", "Rammas Echor", "Townlands"],
     "kind": "Enclosed farmlands",
