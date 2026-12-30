@@ -1217,6 +1217,9 @@
   },
   {
     "id": "master-of-lake-town",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A man in a red cap grips a post beside a curling gold prow. Burning houses reflect in the water.",
+    "illustrationCaption": "An artist’s interpretation of the Master turning towards his gilded boat as Lake-town burns.",
     "setting": "lake-town",
     "name": "The Master of Lake-town",
     "gateway": "Master of Lake-town",
@@ -1635,6 +1638,9 @@
   },
   {
     "id": "diamond",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in plum raises a laughing child in yellow among white blossoms. He touches her nose.",
+    "illustrationCaption": "An artist’s interpretation of Diamond of Long Cleeve lifting her young son Faramir Took.",
     "setting": "tuckborough",
     "name": "Diamond of Long Cleeve",
     "gateway": "Diamond of Long Cleeve",
@@ -1818,6 +1824,9 @@
   },
   {
     "id": "groin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dwarf with a long copper plait sits with an arm around each of two young dwarves who look up at him.",
+    "illustrationCaption": "An artist’s interpretation of Gróin with his sons Óin and Glóin.",
     "setting": "erebor",
     "name": "Gróin",
     "gateway": "Gróin",
@@ -2618,6 +2627,9 @@
   },
   {
     "id": "lindir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired Elf smiles down at a white-haired hobbit beside a glowing hearth.",
+    "illustrationCaption": "An artist’s interpretation of Lindir laughing with Bilbo after the song of Eärendil in Rivendell.",
     "setting": "rivendell",
     "name": "Lindir",
     "gateway": "Lindir",
@@ -4250,6 +4262,9 @@
   },
   {
     "id": "gothmog-morgul",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Seen from behind, a cloaked figure points over ranks of soldiers in scarlet towards distant white walls.",
+    "illustrationCaption": "An artist’s interpretation of Gothmog, lieutenant of Morgul, sending the reserves into battle on the Pelennor Fields.",
     "setting": "minas-morgul",
     "name": "Gothmog of Morgul",
     "gateway": "Gothmog (Lieutenant of Morgul)",
@@ -4465,16 +4480,19 @@
   },
   {
     "id": "firefoot",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A chestnut horse with a broad white blaze stands between a blond man holding the reins and a helmeted dwarf looking up.",
+    "illustrationCaption": "An artist’s interpretation of Éomer offering Gimli a place on Firefoot before the company sets out from Edoras.",
     "setting": "helms-deep",
     "name": "Firefoot",
     "gateway": "Firefoot",
     "kind": "Horse of Éomer",
     "text": [
-      {"sources": ["III7"], "body": "As the king’s company rides west, [eomer] offers a place on Firefoot to a Dwarf he recently came close to fighting. [gimli] accepts with pleasure. Their quarrel over the Lady of Lórien has begun to give way to mutual respect."},
+      {"sources": ["III6"], "body": "At the gate of Edoras, before the company sets out, [eomer] offers to share Firefoot with a Dwarf he recently came close to fighting. [gimli] accepts with pleasure. Their quarrel over the Lady of Lórien has begun to give way to mutual respect."},
       {"sources": ["III7"], "body": "The ride takes them towards the Hornburg, where the two will fight beside one another and Éomer will owe the Dwarf a life."}
     ],
     "links": ["helms-deep", "rohirrim"],
-    "facts": [{"label": "Rider", "value": "[eomer], Marshal of the Mark", "sources": ["III7"]}, {"label": "Other rider", "value": "Carried [gimli] on the way to Helm’s Deep", "sources": ["III7"]}]
+    "facts": [{"label": "Rider", "value": "[eomer], Marshal of the Mark", "sources": ["III6"]}, {"label": "Other rider", "value": "[gimli] accepts Éomer’s invitation at the gate", "sources": ["III6"]}]
   },
   {
     "id": "roheryn",
