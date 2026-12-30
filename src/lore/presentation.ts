@@ -162,6 +162,7 @@ function journeys(a:Entry,links:ViewLinks){
 }
 export function timeRow(e:Entry,links?:ViewLinks){
   const event=`<button class="lr-event" data-lore="${e.id}"><time>${esc(e.date!)}</time>
+    ${links&&e.illustrationAlt?portrait(e):''}
     <span><b>${esc(e.name)}</b>${links?esc(plain(e.text[0].body)):''}</span>${icon('ChevronRight',15)}</button>`
   if(!links||!e.setting)return event
   const name=esc(labelFor(e.setting))
@@ -228,13 +229,13 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
     </header>
     <aside class="lr-rail${a.shelf==='Characters'?' lr-person':''}">
       ${image?`<img class="lr-hero ${a.profile?'lr-face':''}" src="${image}" alt="${esc(a.illustrationAlt??a.name)}"/>`:a.place||storyRoute?mapFor(a,storyRoute):relatedImage||(anchor?mapFor(anchor):'')}
-      ${a.illustrationAlt&&!a.place&&location?card(location):''}
+      ${a.illustrationAlt&&!a.place&&location&&(a.shelf!=='Events'||altImage)?card(location):''}
       ${records(a)}
       ${walk}
       ${a.when?`<button class="lr-travel lr-branch" data-lore="timeline">${icon('Clock',17)}Browse the timeline${icon('ChevronRight',16)}</button>`:''}
       ${kin(a.id).length?`<button class="lr-travel lr-branch" data-lore="family-${a.id}">${icon('Network',17)}Family tree${icon('ChevronRight',16)}</button>`:''}
       ${nav}
-      ${a.illustrationAlt&&a.shelf==='Characters'&&anchor&&!altImage?mapFor(anchor):''}
+      ${a.illustrationAlt&&(a.shelf==='Characters'||a.shelf==='Events')&&anchor&&!altImage?mapFor(anchor):''}
       ${a.place&&image?mapFor(a):''}
       ${a.place?areaGuide(a,links):''}
       ${a.profile?travel(links.profile(a.id),'Character guide','PersonStanding'):''}
