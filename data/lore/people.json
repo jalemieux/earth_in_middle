@@ -2057,6 +2057,9 @@
   },
   {
     "id": "elros",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Elros wears a blue cloak and gold circlet. A bright star shines above a sail at sea.",
+    "illustrationCaption": "Elros chose a mortal life and became the first king of Númenor.",
     "name": "Elros Tar-Minyatur",
     "gateway": "Elros",
     "aliases": ["Elros", "Tar-Minyatur"],
@@ -2584,6 +2587,9 @@
   },
   {
     "id": "hurin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A tawny-bearded man in mail and a red cloak lifts his chin against a rocky skyline.",
+    "illustrationCaption": "An artist’s interpretation of Húrin Thalion, one of the great Elf-friends of old.",
     "name": "Húrin Thalion",
     "gateway": "Húrin",
     "aliases": ["Húrin", "The Steadfast"],
@@ -2599,6 +2605,9 @@
   },
   {
     "id": "morwen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman in a plum cloak rests a hand against a wooden doorway and looks across misty hills.",
+    "illustrationCaption": "An artist’s interpretation of Morwen Eledhwen, Túrin’s mother, at home in Dor-lómin.",
     "name": "Morwen Eledhwen",
     "gateway": "Morwen",
     "aliases": ["Morwen of Dor-lómin", "Eledhwen", "Elf-sheen"],

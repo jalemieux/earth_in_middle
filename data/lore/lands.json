@@ -226,6 +226,9 @@
   },
   {
     "id": "dorthonion",
+    "thumbnailPosition": "25% 50%",
+    "illustrationAlt": "Wind-bent pines stand on a snowy ledge above forested ridges in pale morning light.",
+    "illustrationCaption": "Treebeard remembers the highland pines of Dorthonion in winter.",
     "name": "Dorthonion",
     "gateway": "Dorthonion",
     "aliases": ["Taur-nu-Fuin", "Forest under Night", "Land of Pines"],
