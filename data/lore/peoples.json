@@ -365,7 +365,8 @@
     "aliases": ["People of Beorn"],
     "kind": "Northmen of the Anduin",
     "text": [
-      {"sources": ["H18", "II1"], "body": "The Beornings were people of the Anduin valley who gathered around [beorn]. In his son’s day, travellers depended on them to get across a great river and over the Misty Mountains."},
+      {"sources": ["H18"], "body": "After the Battle of Five Armies, [beorn] became a chief between the mountains and the forest."},
+      {"sources": ["II1"], "body": "In his son’s day, travellers depended on the Beornings to keep the Ford of Carrock and the High Pass open."},
       {"sources": ["H18"], "heading": "A bear on the battlefield", "body": "At the [battle-five-armies/Battle of Five Armies], a huge bear broke through the fighting. He lifted the wounded [thorin/Thorin] and carried him clear. Then he came back and killed [bolg/Bolg], the leader of the goblins. The bear was Beorn."},
       {"sources": ["H18"], "heading": "Who could change shape?", "body": "On his way home, Bilbo spent the winter at [beorns-hall/Beorn’s house]. People gathered around Beorn. He became their chief and ruled the country between the mountains and the forest. The story says that men in his family could become bears for generations. It leaves open whether anyone outside that family could do it."},
       {"sources": ["II1"], "heading": "The price of a safe road", "body": "Imagine taking goods from [dale/Dale] to [rivendell/Rivendell]. First you need a shallow place to cross the Anduin. Then you need a way over the mountains. Beorn’s son [grimbeorn/Grimbeorn the Old] led the people who kept both crossings open, the Ford of [the-carrock/Carrock] and the [high-pass/High Pass]."},
