@@ -342,6 +342,9 @@
   },
   {
     "id": "barrow-blades",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Four leaf-shaped daggers lie side by side, with red and gold serpents winding along the blades.",
+    "illustrationCaption": "Tom Bombadil chooses a long dagger for each of the four hobbits.",
     "name": "Blades of the Barrow-downs",
     "gateway": "Barrow-blades",
     "aliases": ["Barrow-blades", "Westernesse blades", "Daggers of Westernesse", "Barrow swords"],
@@ -615,6 +618,9 @@
   },
   {
     "id": "nauglamir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A gold necklace studded with coloured stones curves around a bright oval pendant on dark blue cloth.",
+    "illustrationCaption": "An artist’s interpretation of the Nauglamír after the Silmaril was set in it.",
     "name": "The Nauglamír",
     "gateway": "Nauglamír",
     "aliases": ["Necklace of the Dwarves", "Nauglamir"],
