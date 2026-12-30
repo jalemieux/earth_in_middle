@@ -8,6 +8,7 @@ import { routes } from '../src/world/routes'
 import { chapterNotes, chaptersMatching, sources } from '../src/lore/books'
 import { articles, byShelf, chronology, connections, gatewayUrl, initial, inline, library, lookup, mentions, nameMatch, plain, searchCaption, shelves } from '../src/lore/library'
 import { course, gazetteer, journeyPlace, surroundings } from '../src/lore/geography'
+import { familyReading } from '../src/lore/spoken'
 import { commonLines, connectionLabel, familyList, households, houses, kin, pathsFrom } from '../src/lore/kinship'
 import { fresh, periodOf, readingAt, readingLink, withoutReader } from '../src/lore/navigation'
 
@@ -265,4 +266,13 @@ test('Shared reading URLs preserve an underlying map or guide fragment and rejec
   assert.equal(readingAt('#lore=library&letter=GG').letter,undefined)
   assert.equal(readingAt('#lore=characters&find=Frodo&letter=G').letter,undefined)
   assert.equal(readingAt('#lore=older-lands').filter,'Older lands')
+})
+
+test('the two cousin readings explain Frodo’s extra generation in either order',()=>{
+  for(const [start,end] of [['bilbo','frodo'],['frodo','bilbo']]){
+    const [,first,second]=familyReading(start,end)
+    assert.match(first.text,/Primula .* share grandparents.*first cousins.*Primula’s son/)
+    assert.match(second.text,/Drogo .* share great-grandparents.*second cousins.*Drogo’s son/)
+  }
+  assert.equal(familyReading('bilbo','primula')[1].text,'Bilbo Baggins and Primula Brandybuck are first cousins through Gerontius Took and Adamanta Chubb.')
 })

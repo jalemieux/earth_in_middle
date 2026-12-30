@@ -1,6 +1,6 @@
 import type { Passage } from '../audio/narrator'
 import { articles, entries, plain, type Entry } from './library'
-import { commonLines, connectionLabel, isGap, kin, pathsFrom } from './kinship'
+import { commonLines, connectionLabel, cousinExample, isGap, kin, pathsFrom } from './kinship'
 import { chapterNotes, sources } from './books'
 
 // The local narrator resolves the same text without a document. The browser
@@ -49,7 +49,8 @@ export function familyReading(start:string,end:string|undefined,root?:HTMLElemen
       const text=pair.label==='Shared descent'
         ? `${first.name} and ${other.name} both descend from ${names}.`
         : `${first.name} and ${other.name} are ${pair.label.toLowerCase()} through ${names}.`
-      lines.push({text,target:descents?.[index]??path})
+      const example=cousinExample(pair)
+      lines.push({text:example?text+' '+example:text,target:descents?.[index]??path})
     }
     if(!description&&!shared.length){
       let from=first.name

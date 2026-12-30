@@ -1,7 +1,7 @@
 import './families.css'
 import { icon,escapeHTML as esc } from '../ui/icons'
 import { articles, entries, lookup, type Entry } from './library'
-import { commonLines, connectionLabel, familyList, houses, isGap, kin, pathsFrom, type Kin } from './kinship'
+import { commonLines, connectionLabel, cousinExample, familyList, houses, isGap, kin, pathsFrom, type Kin } from './kinship'
 import { citationButton, portrait } from './presentation'
 
 function chip(id:string,caption?:string){
@@ -43,15 +43,31 @@ export function kinPath(start:string,end:string){
   if(!steps)return ''
   const description=connectionLabel(start,steps)
   const refs=new Set(steps.flatMap(e=>e.sources))
-  const names=(line:string[])=>entries(line).map(e=>esc(e.name)).join(' → ')
-  const shared=commonLines(start,end).map(pair=>{
+  const names=(line:string[],separator=' → ')=>entries(line).map(e=>esc(e.name)).join(separator)
+  const shared=commonLines(start,end).map((pair,index)=>{
     for(const side of [pair.left,pair.right]){
       for(const [index,id] of side.entries()){
         for(const e of kin(id))if(e.tie==='Parent'&&(e.id===side[index+1]||pair.shared.includes(e.id)))for(const ref of e.sources)refs.add(ref)
       }
     }
+    const example=cousinExample(pair)
+    if(example){
+      const left=[...pair.left].reverse(),right=[...pair.right].reverse()
+      const cell=(id:string|undefined)=>{
+        if(!id)return '<td></td>'
+        const name=esc(articles.get(id)!.name)
+        return `<td>${id===start||id===end?`<strong>${name}</strong>`:name}</td>`
+      }
+      return `${index===0?'<p>Start at the pair at the top. Move down one row for each child. Count each side separately.</p>':''}
+        <div class="lr-descent"><b>${esc(pair.label)}</b>
+        <table aria-label="Generations from the shared ancestors">
+          <thead><tr><th scope="col">0</th><th colspan="2" scope="colgroup">${names(pair.shared,' and ')}</th></tr></thead>
+          <tbody>${Array.from({length:Math.max(left.length,right.length)},(_,i)=>
+            `<tr><th scope="row">${i+1}</th>${cell(left[i])}${cell(right[i])}</tr>`).join('')}</tbody>
+        </table><p>${esc(example)}</p></div>`
+    }
     return `<div class="lr-descent"><b>${pair.label}</b>
-      <p>Common ancestor${pair.shared.length>1?'s':''} · ${entries(pair.shared).map(a=>esc(a.name)).join(' and ')}</p>
+      <p>Common ancestor${pair.shared.length>1?'s':''} · ${names(pair.shared,' and ')}</p>
       <p>${names([...pair.left].reverse())}</p><p>${names([...pair.right].reverse())}</p></div>`
   }).join('')
   return `<button class="lr-chip lr-share-kin" data-lr="copy">${icon('Share2',15)}Copy link to this connection</button>
