@@ -2138,6 +2138,9 @@
   },
   {
     "id": "ancalime",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman in a rust-coloured cloak holds a hooked wooden crook beside her face. Sheep graze on the hills behind her.",
+    "illustrationCaption": "An artist’s interpretation of Tar-Ancalimë among the sheep, before she became Númenor’s first ruling queen.",
     "name": "Tar-Ancalimë",
     "gateway": "Tar-Ancalimë",
     "aliases": ["Ancalimë", "Emerwen Aranel", "Shepherdess"],
@@ -2183,6 +2186,9 @@
   },
   {
     "id": "gimilkhad",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bearded man in a deep red cloak raises one hand as he speaks in a torchlit hall.",
+    "illustrationCaption": "An artist’s interpretation of Gimilkhâd addressing the King’s Men in opposition to his brother Tar-Palantir.",
     "name": "Gimilkhâd",
     "gateway": "Gimilkhâd",
     "kind": "Leader of the King’s Men",
@@ -2570,6 +2576,9 @@
   },
   {
     "id": "elenwe",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Wind blows fair hair across a woman’s face above a blue cloak. Jagged slabs of ice rise behind her.",
+    "illustrationCaption": "An artist’s interpretation of Elenwë crossing the Grinding Ice.",
     "name": "Elenwë",
     "gateway": "Elenwë",
     "kind": "Elf of the Vanyar",
@@ -2710,6 +2719,9 @@
   },
   {
     "id": "hareth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in a pale headscarf and green mantle turns between oak leaves and a distant purple ridge.",
+    "illustrationCaption": "An artist’s interpretation of Hareth. The leaves recall her home in Brethil and the mountains recall Dor-lómin, home of her husband Galdor.",
     "name": "Hareth",
     "gateway": "Hareth",
     "kind": "Woman of the Haladin",
@@ -2853,6 +2865,9 @@
   },
   {
     "id": "carcharoth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A black wolf faces forward with both ears upright, amber eyes and bared fangs. A dark gateway rises behind him against a red sky.",
+    "illustrationCaption": "An artist’s interpretation of Carcharoth, the Wolf of Angband, guarding the gate.",
     "name": "Carcharoth",
     "gateway": "Carcharoth",
     "aliases": ["The Red Maw", "Anfauglir", "The Jaws of Thirst"],
