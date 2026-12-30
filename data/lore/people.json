@@ -2731,6 +2731,9 @@
   },
   {
     "id": "barahir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bearded man in a rust-red sleeve looks down at a slender pale ring between his fingertips.",
+    "illustrationCaption": "Barahir, father of Beren, with the ring Finrod gave him.",
     "name": "Barahir of Dorthonion",
     "gateway": "Barahir",
     "aliases": ["Barahir", "Father of Beren"],
@@ -3361,6 +3364,9 @@
   },
   {
     "id": "ulmo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A great face takes shape in a curling blue-green wave, with white foam flowing into a beard.",
+    "illustrationCaption": "An artist’s interpretation of Ulmo, Lord of Waters.",
     "name": "Ulmo",
     "gateway": "Ulmo",
     "aliases": ["Lord of Waters", "King of the Sea"],
