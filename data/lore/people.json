@@ -2089,6 +2089,9 @@
   },
   {
     "id": "tar-meneldur",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-bearded king in blue tilts his head up to the left towards three bright stars.",
+    "illustrationCaption": "An artist’s interpretation of Tar-Meneldur studying the stars.",
     "name": "Tar-Meneldur",
     "gateway": "Tar-Meneldur",
     "aliases": ["Írimon", "Meneldur"],
@@ -2163,6 +2166,9 @@
   },
   {
     "id": "tar-palantir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white-bearded king in red looks right across turquoise water beneath a flowering branch.",
+    "illustrationCaption": "An artist’s interpretation of Tar-Palantir watching the western sea.",
     "name": "Tar-Palantir",
     "gateway": "Tar-Palantir",
     "aliases": ["Inziladûn", "The Farsighted"],
@@ -2749,6 +2755,9 @@
   },
   {
     "id": "haleth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman in a green cloak stands facing out between rough timbers, with sharpened posts behind her.",
+    "illustrationCaption": "An artist’s interpretation of Haleth defending the stockade of the Haladin.",
     "name": "Haleth",
     "gateway": "Haleth",
     "kind": "Leader of the Haladin",
@@ -2938,6 +2947,9 @@
   },
   {
     "id": "earwen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired Elf looks down beside a white swan on deep green water.",
+    "illustrationCaption": "An artist’s interpretation of Eärwen with a swan recalling her family’s home at Alqualondë.",
     "name": "Eärwen",
     "gateway": "Eärwen",
     "aliases": ["Swan-maiden of Alqualondë"],
@@ -2984,6 +2996,9 @@
   },
   {
     "id": "indis",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A golden-haired Elf lifts her face with eyes closed and lips parted, her hair sweeping behind her in sunlight.",
+    "illustrationCaption": "An artist’s interpretation of Indis singing.",
     "name": "Indis",
     "gateway": "Indis",
     "aliases": ["Indis the Fair"],
