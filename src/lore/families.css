@@ -63,3 +63,7 @@
   #lore-reader .lr-directories .lr-chip svg{display:none}
   #lore-reader .lr-directories .lr-chip{padding-inline:8px}
 }
+#lore-reader .lr-descent table{table-layout:fixed;width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+#lore-reader .lr-descent :is(th,td){padding:7px 4px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere;text-align:left}
+#lore-reader .lr-descent th:first-child{width:2em;color:var(--gilt)}
+#lore-reader .lr-descent strong{color:var(--gilt)}

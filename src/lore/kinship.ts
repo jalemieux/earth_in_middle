@@ -115,3 +115,14 @@ export function commonLines(left:string,right:string) {
   }
   return [...pairs.values()].sort((a,b)=>a.left.length+a.right.length-b.left.length-b.right.length)
 }
+
+export function cousinExample(pair:ReturnType<typeof commonLines>[number]){
+  const [long,short]=pair.left.length>pair.right.length?[pair.left,pair.right]:[pair.right,pair.left]
+  if(long[0]!=='frodo'||short[0]!=='bilbo'||long.length!==short.length+1)return
+  const parent=articles.get(long[1])!
+  const took=parent.id==='primula'&&short.length===2
+  if(!took&&!(parent.id==='drogo'&&short.length===3))return
+  const ancestors=took?'grandparents':'great-grandparents'
+  const degree=took?'first cousins':'second cousins'
+  return `Bilbo and ${parent.name} share ${ancestors}, so they’re ${degree}. Frodo is ${parent.name.split(' ')[0]}’s son. He is one generation farther down than Bilbo. That’s what “once removed” means.`
+}
