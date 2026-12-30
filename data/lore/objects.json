@@ -274,6 +274,9 @@
   },
   {
     "id": "thror-map",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A red dragon spreads its wings over a mountain drawn on parchment. A long silver key rests below the peak.",
+    "illustrationCaption": "An artist’s interpretation of a detail from Thrór’s map, with the silver key to the secret door.",
     "name": "Thrór’s map",
     "gateway": "Thrór's Map",
     "aliases": ["Thorin’s map", "Moon-letters", "Key of Erebor", "Thrór’s key"],
