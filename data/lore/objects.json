@@ -188,6 +188,9 @@
   },
   {
     "id": "glamdring",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bright blade slants upwards through blue light above a parted iron chain. Blue stones gleam in the hilt.",
+    "illustrationCaption": "An artist’s study of Glamdring, glowing like blue flame as Gandalf cuts the prisoners’ chains.",
     "name": "Glamdring",
     "gateway": "Glamdring",
     "aliases": ["Foe-hammer", "Beater", "Gandalf’s sword"],

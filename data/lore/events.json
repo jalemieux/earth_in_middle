@@ -1833,6 +1833,9 @@
   },
   {
     "id": "coronation",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Gandalf lowers a tall white crown with two silver wings onto the kneeling king. Seven stones line the band and one jewel shines at the summit.",
+    "illustrationCaption": "An artist’s interpretation of Gandalf setting the White Crown on Aragorn’s head outside Minas Tirith.",
     "name": "The crowning of Elessar",
     "gateway": "The Steward and the King",
     "aliases": ["Coronation of Aragorn", "Return of the King"],

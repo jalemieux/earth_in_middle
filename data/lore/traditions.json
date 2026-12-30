@@ -44,6 +44,9 @@
   },
   {
     "id": "houses-of-healing",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A leafy tree shades a lawn beside pale arches. Two white gulls fly over the winding river beyond the garden wall.",
+    "illustrationCaption": "An artist’s interpretation of the garden at the Houses of Healing, high above the Anduin in the sixth circle of Minas Tirith.",
     "name": "The Houses of Healing",
     "gateway": "Houses of Healing",
     "aliases": ["Houses of the Healers"],
@@ -281,6 +284,9 @@
   },
   {
     "id": "master-buckland",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white-haired hobbit in a green waistcoat offers a round loaf to smiling relatives gathered around a crowded table.",
+    "illustrationCaption": "An artist’s interpretation of Gorbadoc hosting his family. As Master of Buckland he headed the Brandybucks.",
     "name": "Master of Buckland",
     "gateway": "Master of Buckland",
     "aliases": ["Master of the Hall", "Master of Brandy Hall"],
