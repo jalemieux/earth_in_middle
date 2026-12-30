@@ -2830,6 +2830,9 @@
   },
   {
     "id": "dior",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young man in green bows his head over an open carved box. A bright jewel hangs from a gold chain inside.",
+    "illustrationCaption": "An artist’s interpretation of Dior Eluchíl receiving the Silmaril.",
     "name": "Dior Eluchíl",
     "gateway": "Dior",
     "aliases": ["Dior", "Thingol’s Heir", "Aranel"],
@@ -2875,6 +2878,9 @@
   },
   {
     "id": "melian",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in violet turns in profile towards a brown bird singing on a branch in a blue wood.",
+    "illustrationCaption": "An artist’s interpretation of Melian listening to a nightingale.",
     "name": "Melian",
     "gateway": "Melian",
     "aliases": ["Melyanna"],
@@ -2916,6 +2922,9 @@
   },
   {
     "id": "finwe",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A dark-haired elf in a red robe faces forward beneath a crown of leaves, with silver foliage to the left and gold to the right.",
+    "illustrationCaption": "An artist’s interpretation of Finwë in the light of the Two Trees.",
     "name": "Finwë",
     "gateway": "Finwë",
     "kind": "First King of the Noldor",
@@ -3337,6 +3346,9 @@
   },
   {
     "id": "eru",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "White and gold light breaks through deep blue clouds and spreads across the waves.",
+    "illustrationCaption": "At the Downfall of Númenor, the Valar call on the One and the world changes. Light over the sea symbolises the answer.",
     "name": "Eru Ilúvatar",
     "gateway": "Eru Ilúvatar",
     "aliases": ["Eru", "Ilúvatar", "The One", "Father of All"],
