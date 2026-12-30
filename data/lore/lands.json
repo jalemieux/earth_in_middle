@@ -17,6 +17,9 @@
   },
   {
     "id": "cuivienen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver waterfall drops from dark cliffs into still water dotted with reflections of stars.",
+    "illustrationCaption": "An artist’s interpretation of Cuiviénen, where the Elves first awoke under the stars.",
     "name": "Cuiviénen",
     "gateway": "Cuiviénen",
     "aliases": ["Water of Awakening", "Nen Echui"],
@@ -77,6 +80,9 @@
   },
   {
     "id": "tirion",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Golden lights from a walled hilltop city form long streaks in the water between violet cliffs.",
+    "illustrationCaption": "An artist’s view of Tirion upon Túna, inspired by the lamplit towers reflected in Shadowmere in Bilbo’s song.",
     "name": "Tirion upon Túna",
     "gateway": "Tirion",
     "aliases": ["Tirion", "Tirion the Fair", "Túna"],

@@ -60,6 +60,9 @@
   },
   {
     "id": "darkening",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark shadow sweeps over two black trunks as the last silver and gold leaves fall.",
+    "illustrationCaption": "An artist’s interpretation of the Two Trees losing their light after Morgoth poisons them.",
     "name": "The Darkening of Valinor",
     "gateway": "Darkening of Valinor",
     "aliases": ["Death of the Two Trees"],
@@ -166,6 +169,9 @@
   },
   {
     "id": "quest-silmaril",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Beren lifts a bright jewel above an empty setting in a jagged crown. Its light falls on his face and Lúthien’s.",
+    "illustrationCaption": "An artist’s interpretation of Beren and Lúthien winning a Silmaril from the Iron Crown.",
     "name": "The quest for a Silmaril",
     "gateway": "Quest for the Silmaril",
     "aliases": ["Beren and Lúthien"],
@@ -244,6 +250,9 @@
   },
   {
     "id": "third-kinslaying",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Elwing holds a bright jewel at her throat as she plunges into blue surf. Smoke rises from the distant shore.",
+    "illustrationCaption": "An artist’s interpretation of Elwing taking the Silmaril into the sea during the attack on the Havens of Sirion.",
     "name": "The attack on the Havens of Sirion",
     "gateway": "Third Kinslaying",
     "aliases": ["Third Kinslaying"],
