@@ -123,13 +123,16 @@
   },
   {
     "id": "khuzdul",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A golden-haired Elf bends towards a seated Dwarf with a braided copper beard. He looks up and returns her smile.",
+    "illustrationCaption": "An artist’s interpretation of Gimli smiling as Galadriel speaks the names of his homeland in his own tongue.",
     "name": "Khuzdul",
     "gateway": "Khuzdul",
     "aliases": ["Dwarvish", "Secret tongue of the Dwarves"],
     "kind": "Language of the Dwarves",
     "text": [
       {"sources": ["F", "Banks"], "body": "The [dwarves/Dwarves] traced their language to [aule/their Maker] and guarded it as one of their great possessions. Their everyday dealings with neighbours were often in other languages. Some outsiders learned Khuzdul through friendship, but the inner names of individual Dwarves were a closer secret."},
-      {"sources": ["II4", "II5", "II7"], "heading": "A traveller’s exceptions", "body": "Gandalf names the three mountains of Moria in the tongue of the Dwarves. The inscription on [chamber-of-mazarbul/Balin’s tomb] gives a rare written example. When [galadriel] speaks to [gimli] of his people’s lost country, she uses its own names for the peaks and the lake."}
+      {"sources": ["II3", "II4", "II5", "II7"], "heading": "A traveller’s exceptions", "body": "[gimli] gives the Khuzdul names of the three mountains of Moria. The inscription on [chamber-of-mazarbul/Balin’s tomb] gives a rare written example. Later, [galadriel] speaks to Gimli using the Khuzdul names of the lake, the springs and the halls of Moria."}
     ],
     "links": ["gimli", "galadriel", "cirth", "mirrormere", "chamber-of-mazarbul"]
   },
@@ -235,6 +238,9 @@
   },
   {
     "id": "lithedays",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Barefoot hobbits join hands in a circle on sunny grass. Tents and flags line the slope beyond them.",
+    "illustrationCaption": "An artist’s interpretation of hobbits dancing at the Free Fair on the White Downs during the Lithedays.",
     "name": "The Lithedays",
     "gateway": "Lithedays",
     "aliases": ["Lithe", "Overlithe", "Midsummer", "Summerdays", "Midyear’s Day", "The Free Fair"],

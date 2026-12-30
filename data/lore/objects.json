@@ -935,6 +935,9 @@
   },
   {
     "id": "garden-box",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A single shining nut rests in fine grey dust inside a small square wooden box on grass.",
+    "illustrationCaption": "An artist’s interpretation of Sam’s gift from Galadriel. He finds a silver nut in the earth from her orchard.",
     "name": "Sam’s garden box",
     "gateway": "Sam's garden box",
     "aliases": ["Galadriel’s gift to Sam", "Box of earth", "Mallorn seed", "Silver nut", "Earth of Lórien"],
