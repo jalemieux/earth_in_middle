@@ -5884,6 +5884,9 @@
   },
   {
     "id": "herugar",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired father in green sits with his arm around a boy holding a toy sailboat beneath a round window.",
+    "illustrationCaption": "An artist’s interpretation of Herugar Bolger at home with his young son Odovacar.",
     "setting": "region-the-shire",
     "name": "Herugar Bolger",
     "gateway": "Herugar Bolger",
@@ -5938,6 +5941,9 @@
   },
   {
     "id": "dervorin",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A man in mail and a red cloak strides forward with a spear. A long column winds down the road behind him.",
+    "illustrationCaption": "An artist’s interpretation of Dervorin leading three hundred men of Ringló Vale on foot to Minas Tirith.",
     "setting": "minas-tirith",
     "name": "Dervorin",
     "gateway": "Dervorin",
@@ -6269,6 +6275,9 @@
   },
   {
     "id": "tarondor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young man in blue kneels and presses earth around the pale trunk of a sapling in a sunlit courtyard.",
+    "illustrationCaption": "An artist’s interpretation of King Tarondor planting a seedling of the White Tree in the citadel of Minas Anor in 1640 of the Third Age.",
     "setting": "minas-tirith",
     "name": "Tarondor of Gondor",
     "gateway": "Tarondor (King of Gondor)",
@@ -6310,6 +6319,9 @@
   },
   {
     "id": "faramir-prince",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two dark-haired men stand shoulder to shoulder against a pale ground. Faramir faces forward in plum and his brother turns towards him in cream.",
+    "illustrationCaption": "An artist’s interpretation of Faramir, son of Ondoher, with his brother Artamir.",
     "setting": "minas-tirith",
     "name": "Faramir son of Ondoher",
     "gateway": "Faramir (son of Ondoher)",
@@ -6352,6 +6364,9 @@
   },
   {
     "id": "mardil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bareheaded man in black holds a plain white rod upright. An empty throne stands above him on stone steps.",
+    "illustrationCaption": "An artist’s interpretation of Mardil Voronwë, first Ruling Steward of Gondor, with the white rod of office.",
     "setting": "minas-tirith",
     "name": "Mardil Voronwë",
     "gateway": "Mardil",
@@ -6455,6 +6470,9 @@
   },
   {
     "id": "frea",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A white-haired man in a green cloak looks up beside a chestnut horse. Two young horses graze in the distance.",
+    "illustrationCaption": "An artist’s interpretation of Fréa among horses in Rohan. Aldor’s eldest son was already old when he became king.",
     "setting": "edoras",
     "name": "Fréa",
     "gateway": "Fréa",
