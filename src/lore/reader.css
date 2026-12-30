@@ -39,6 +39,8 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 .lr-scene figcaption{margin-top:8px;font:italic 17px/1.35 "EB Garamond",serif}
 #lore-reader .lr-plate figcaption{font:italic 17px/1.35 "EB Garamond",serif;color:var(--chalk);margin:8px 0 12px}
 #lore-reader .lr-illustrated img.lr-hero{aspect-ratio:auto;max-height:none}
+/* Reserve the route painting before Back restores the itinerary scroll position. */
+#lore-reader .lr-rail:has(.lr-itinerary) .lr-plate img.lr-hero{aspect-ratio:auto 3/2}
 #lore-reader .lr-illustrated .lr-person img.lr-hero{max-width:320px;align-self:center;object-fit:contain}
 #lore-reader .lr-intro{grid-area:intro}
 #lore-reader .lr-overline{color:var(--gilt);display:flex;align-items:center;gap:8px;font:600 11.5px/1.4 Inter,sans-serif;text-transform:uppercase;letter-spacing:.13em}
