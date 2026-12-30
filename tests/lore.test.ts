@@ -20,10 +20,10 @@ function checkText(s:string,origin:string){
   }
 }
 
-test('Peoples illustrations and descriptions match by article ID',()=>{
-  const folder=new URL('../public/guide/peoples/',import.meta.url)
+for(const shelf of ['Peoples','Objects'] as const)test(shelf+' illustrations and descriptions match by article ID',()=>{
+  const folder=new URL('../public/guide/'+shelf.toLowerCase()+'/',import.meta.url)
   const files=existsSync(folder)?readdirSync(folder).filter(name=>name.endsWith('.webp')):[]
-  const expected=byShelf('Peoples').filter(a=>a.illustrationAlt?.trim()).map(a=>a.id+'.webp')
+  const expected=byShelf(shelf).filter(a=>a.illustrationAlt?.trim()).map(a=>a.id+'.webp')
   assert.deepEqual(files.sort(),expected.sort())
 })
 

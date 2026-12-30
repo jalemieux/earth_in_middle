@@ -26,10 +26,15 @@ const terrain = await request('world/overview/0-0.bin.gz', { method: 'HEAD' })
 assert.equal(terrain.status, 200)
 assert.equal(terrain.headers.get('Content-Encoding'), 'gzip')
 assert.equal((await request('world/tablet.webp', { method: 'HEAD' })).headers.get('Content-Type'), 'image/webp')
-const orcs = await request('guide/peoples/orcs.webp')
-assert.equal(orcs.status, 200)
-assert.equal(orcs.headers.get('Content-Type'), 'image/webp')
-assert.deepEqual(Buffer.from(await orcs.arrayBuffer()), await readFile('public/guide/peoples/orcs.webp'))
+const objects = JSON.parse(await readFile('data/lore/objects.json', 'utf8'))
+const paintings = objects.filter(item => item.illustrationAlt).map(item => 'objects/' + item.id)
+for (const id of ['peoples/orcs', ...paintings]) {
+  const path = 'guide/' + id + '.webp'
+  const image = await request(path)
+  assert.equal(image.status, 200, path)
+  assert.equal(image.headers.get('Content-Type'), 'image/webp', path)
+  assert.deepEqual(Buffer.from(await image.arrayBuffer()), await readFile('public/' + path), path)
+}
 const tracks = await (await request('api/soundtrack')).json()
 const titles = JSON.parse(await readFile('data/soundtrack.json', 'utf8'))
 for (const track of tracks) {
