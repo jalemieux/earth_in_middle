@@ -83,6 +83,9 @@
   },
   {
     "id": "seven-rings",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Seven gold bands set with coloured gems lie on dark stone in rows of two, three and two.",
+    "illustrationCaption": "A study of the Seven Rings of the Dwarf-lords. Each ring bore a gem.",
     "name": "The Seven Rings",
     "gateway": "Seven Rings",
     "aliases": ["Seven Rings of the Dwarves", "Thrór’s Ring", "Ring of Durin"],

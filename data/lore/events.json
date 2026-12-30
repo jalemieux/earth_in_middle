@@ -143,6 +143,9 @@
   },
   {
     "id": "bragollach",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Bright streams of fire wind down from unbroken mountains across a winter plain.",
+    "illustrationCaption": "An artist’s interpretation of the Battle of Sudden Flame.",
     "name": "The Battle of Sudden Flame",
     "gateway": "Dagor Bragollach",
     "aliases": ["Dagor Bragollach"],

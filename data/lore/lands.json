@@ -169,6 +169,9 @@
   },
   {
     "id": "menegroth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Stone pillars branch into a vaulted canopy above a long aisle lit by lamps.",
+    "illustrationCaption": "An artist’s interpretation of the carved forest inside Menegroth.",
     "name": "Menegroth",
     "gateway": "Menegroth",
     "aliases": ["The Thousand Caves"],

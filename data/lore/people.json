@@ -3054,6 +3054,9 @@
   },
   {
     "id": "fingon",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired elf in blue looks up a sheer cliff with a wooden harp beside his face.",
+    "illustrationCaption": "An artist’s interpretation of Fingon playing his harp beneath the cliffs of Thangorodrim.",
     "name": "Fingon the Valiant",
     "gateway": "Fingon",
     "aliases": ["Fingon", "Findekáno"],
@@ -3137,6 +3140,9 @@
   },
   {
     "id": "maglor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A lone elf with closed eyes sings in profile, dark hair streaming above a red cloak and breaking waves.",
+    "illustrationCaption": "An artist’s interpretation of Maglor singing beside the sea after parting with the jewel.",
     "name": "Maglor",
     "gateway": "Maglor",
     "aliases": ["Kanafinwë", "Makalaurë"],
@@ -3399,6 +3405,9 @@
   },
   {
     "id": "yavanna",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in green cups a small shoot in her hands, leaves woven through her hair.",
+    "illustrationCaption": "An artist’s interpretation of Yavanna caring for growing things.",
     "name": "Yavanna Kementári",
     "gateway": "Yavanna",
     "aliases": ["Yavanna", "Kementári", "Giver of Fruits"],
