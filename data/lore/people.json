@@ -5701,18 +5701,21 @@
     "gateway": "Griffo Boffin",
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["C", "I1"], "body": "In the Baggins family tree, [daisy-baggins/Daisy]’s marriage to Griffo takes one branch of the family off the edge of the page. Look for her again in the Boffin tree, included in some editions, and a younger guest at [farewell-party/Bilbo’s dinner] comes into view. Their son [tosto/Tosto] was just thirteen."}
+      {"sources": ["C", "I1"], "body": "In the Baggins family tree, [daisy-baggins/Daisy]’s marriage to Griffo takes one branch of the family off the edge of the page. Look for her again in the Boffin tree, included in some editions, and a younger guest at [farewell-party/Bilbo’s dinner] comes into view. Their son [tosto/Tosto] turned thirteen that year."}
     ],
     "facts": [{"label": "Born", "value": "1346, Shire-reckoning", "sources": ["C"]}, {"label": "Wife", "value": "[daisy-baggins]", "sources": ["C"]}]
   },
   {
     "id": "tosto",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A boy in a yellow waistcoat smiles down at a large red paper cracker held between his hands.",
+    "illustrationCaption": "An artist’s interpretation of Tosto Boffin with a musical cracker at Bilbo’s party.",
     "setting": "hobbiton",
     "name": "Tosto Boffin",
     "gateway": "Tosto Boffin",
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["C", "I1"], "body": "Among the 144 dinner guests in the great pavilion was a thirteen-year-old whose mother was a first cousin of the younger birthday boy. [frodo/Frodo] was coming of age that day. Tosto had another twenty years to go."}
+      {"sources": ["C", "I1"], "body": "Tosto was one of the 144 dinner guests in the great pavilion. His mother Daisy was a first cousin of [frodo/Frodo], who came of age that day. Tosto turned thirteen that year."}
     ],
     "facts": [{"label": "Born", "value": "1388, Shire-reckoning", "sources": ["C"]}, {"label": "Parents", "value": "[griffo] and [daisy-baggins]", "sources": ["C"]}],
     "links": ["party-field", "farewell-party"]
@@ -5733,6 +5736,9 @@
   },
   {
     "id": "merimac",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Merimac faces forward in burgundy while his brother in green laughs beside him under a round window.",
+    "illustrationCaption": "An artist’s interpretation of Merimac Brandybuck with his older brother Saradoc.",
     "setting": "bucklebury",
     "name": "Merimac Brandybuck",
     "gateway": "Merimac Brandybuck",
@@ -5744,6 +5750,9 @@
   },
   {
     "id": "berilac",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit in profile rests his arms on a wooden rail above a blue river winding through fields.",
+    "illustrationCaption": "An artist’s interpretation of Berilac Brandybuck, Merimac’s son, beside the Brandywine.",
     "setting": "hobbiton",
     "name": "Berilac Brandybuck",
     "gateway": "Berilac Brandybuck",
@@ -5767,6 +5776,9 @@
   },
   {
     "id": "odo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white-haired hobbit in red cups a hand beside his mouth, his furry feet propped beside a plate.",
+    "illustrationCaption": "An artist’s interpretation of Odo calling out “Proudfeet!” with both feet on the table at Bilbo’s feast. Fellowship I.1, PDF pp. 67 and 69.",
     "setting": "hobbiton",
     "name": "Odo Proudfoot",
     "gateway": "Odo Proudfoot",
@@ -5781,6 +5793,9 @@
   },
   {
     "id": "olo",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling hobbit in blue carries a curly-haired boy on his shoulders in a sunny field.",
+    "illustrationCaption": "An artist’s interpretation of Olo Proudfoot carrying his young son Sancho.",
     "setting": "hobbiton",
     "name": "Olo Proudfoot",
     "gateway": "Olo Proudfoot",
@@ -5792,12 +5807,15 @@
   },
   {
     "id": "sancho",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A boy in green looks up from a trowel and loose earth beside sacks and shelves of preserves.",
+    "illustrationCaption": "An artist’s interpretation of Sancho Proudfoot digging where he thought he heard an echo in Bag End’s larger pantry.",
     "setting": "bag-end",
     "name": "Sancho Proudfoot",
     "gateway": "Sancho Proudfoot",
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["I1", "C"], "body": "The day after [farewell-party/Bilbo’s disappearance] it was nearly impossible to keep visitors out of [bag-end]. Eleven-year-old Sancho had heard there was treasure in the hill. He thought he could hear an echo in the pantry and had actually started to dig by the time [frodo/Frodo] caught him."}
+      {"sources": ["I1", "C"], "body": "The day after [farewell-party/Bilbo’s disappearance] it was nearly impossible to keep visitors out of [bag-end]. Sancho, who turned eleven that year, had heard there was treasure in the hill. He thought he could hear an echo in the larger pantry and had already started to dig by the time [frodo/Frodo] caught him."}
     ],
     "facts": [{"label": "Born", "value": "1390, Shire-reckoning", "sources": ["C"]}, {"label": "Father", "value": "[olo]", "sources": ["C"]}]
   },
