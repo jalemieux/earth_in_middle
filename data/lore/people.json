@@ -661,6 +661,9 @@
   },
   {
     "id": "gamling",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A grey-haired warrior stretches out one hand and runs down rain-swept steps with two men behind him.",
+    "illustrationCaption": "An artist’s interpretation of Gamling calling to the men of the Westfold as he bounds down the Hornburg stair.",
     "setting": "helms-deep",
     "name": "Gamling",
     "gateway": "Gamling",
@@ -817,6 +820,9 @@
   },
   {
     "id": "dwalin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A broad Dwarf in a dark green hood looks up under heavy brows as he bends forward against a sunny garden.",
+    "illustrationCaption": "An artist’s interpretation of Dwalin at Bilbo’s door, his blue beard tucked into his golden belt.",
     "setting": "bag-end",
     "name": "Dwalin",
     "gateway": "Dwalin",
@@ -917,6 +923,9 @@
   },
   {
     "id": "dori",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A barefoot hobbit balances on a crouching Dwarf’s shoulders and reaches up to a branch at dusk.",
+    "illustrationCaption": "An artist’s interpretation of Dori helping Bilbo reach the lowest branch before the wolves catch them.",
     "setting": "erebor",
     "name": "Dori",
     "gateway": "Dori",
@@ -961,6 +970,9 @@
   },
   {
     "id": "bifur",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling red-bearded Dwarf holds a plate with a golden slice of tart and a small pot of red jam.",
+    "illustrationCaption": "An artist’s interpretation of Bifur with the raspberry jam and apple tart he asks for at Bag End.",
     "setting": "erebor",
     "name": "Bifur",
     "gateway": "Bifur",
@@ -974,6 +986,9 @@
   },
   {
     "id": "bofur",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-bearded Dwarf in profile plays a black clarinet in front of a bright round window.",
+    "illustrationCaption": "An artist’s interpretation of Bofur playing the clarinet at Bag End.",
     "setting": "bag-end",
     "name": "Bofur",
     "gateway": "Bofur",
@@ -1119,6 +1134,9 @@
   },
   {
     "id": "thorin-stonehelm",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A helmeted Dwarf advances behind a round shield beside a taller swordsman. A mountain gate rises behind them.",
+    "illustrationCaption": "An artist’s interpretation of Thorin Stonehelm and Bard II driving the enemy from Dale.",
     "setting": "erebor",
     "name": "Thorin Stonehelm",
     "gateway": "Thorin III Stonehelm",
