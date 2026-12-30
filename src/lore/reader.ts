@@ -126,12 +126,15 @@ export class LoreReader {
       const travel=target.closest<HTMLAnchorElement>('[data-lr-travel]')
       if(travel){
         if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
-        if(travel.pathname===location.pathname)this.dismissForNavigation()
+        const illustrated=travel.hash.startsWith('#atlas&')
+        if(!illustrated&&travel.pathname===location.pathname)this.dismissForNavigation()
         else{
           // Back may rebuild the guide instead of restoring the live dialog.
           this.remember()
           const {id,offset,expanded,stopsScroll}=this.active
-          history.replaceState({...history.state,lorePosition:{id,offset,expanded,stopsScroll}},'')
+          const lorePosition={id,offset,expanded,stopsScroll,stack:illustrated?this.stack:undefined}
+          history.replaceState({...history.state,lorePosition},'')
+          if(illustrated)this.finish()
           // Only this tab's visit gets a return address. Keep shared links unchanged.
           if(id==='bag-end'&&travel.hash==='#place=bag-end&mode=inside'&&window.navigation?.currentEntry){
             window.navigation.updateCurrentEntry({state:{visitingBagEnd:true}})
@@ -249,8 +252,12 @@ export class LoreReader {
     if(!this.open)this.start(!!history.state?.loreOpen)
     this.active=readingAt(location.hash)
     const position=history.state?.lorePosition
-    if(position?.id===this.active.id)Object.assign(this.active,position)
     this.stack=[]
+    if(position?.id===this.active.id){
+      const {stack,...passage}=position
+      Object.assign(this.active,passage)
+      this.stack=stack??[]
+    }
     this.render()
     if(this.active.relative)requestAnimationFrame(()=>this.area.querySelector('.lr-connection')?.scrollIntoView({block:'start'}))
   }
