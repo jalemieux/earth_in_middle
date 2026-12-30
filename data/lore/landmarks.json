@@ -49,6 +49,9 @@
   },
   {
     "id": "bridge-khazad-dum",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A slender arc of pale stone crosses a black gulf without a railing. Tall pillars branch into shadow beyond it.",
+    "illustrationCaption": "An artist’s interpretation of the Bridge of Khazad-dûm before it broke. Travellers had to cross its fifty-foot span in single file.",
     "name": "The Bridge of Khazad-dûm",
     "gateway": "Bridge of Khazad-dûm",
     "aliases": ["Durin’s Bridge", "Bridge of Moria"],
@@ -129,6 +132,9 @@
   },
   {
     "id": "old-mill",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Water spills from a wooden wheel beside a thatched mill. A tree-lined lane bends away behind it.",
+    "illustrationCaption": "An artist’s interpretation of Sandyman’s Old Mill on the Water, with trees shading the road towards Bywater.",
     "name": "The Old Mill",
     "gateway": "Old Mill",
     "aliases": ["Sandyman’s Mill", "Hobbiton Mill", "The Mill"],
