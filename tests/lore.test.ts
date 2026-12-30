@@ -276,3 +276,12 @@ test('the two cousin readings explain Frodo’s extra generation in either order
   }
   assert.equal(familyReading('bilbo','primula')[1].text,'Bilbo Baggins and Primula Brandybuck are first cousins through Gerontius Took and Adamanta Chubb.')
 })
+
+test('passage paintings have descriptions and matching files',()=>{
+  const ids=library.flatMap(a=>a.text.flatMap(({scene})=>{
+    if(!scene)return []
+    assert.ok(scene.alt.trim()&&scene.caption.trim(),a.id)
+    return [scene.id+'.webp']
+  }))
+  assert.deepEqual(ids.sort(),readdirSync(new URL('../public/guide/passages/',import.meta.url)).sort())
+})

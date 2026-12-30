@@ -173,11 +173,15 @@ const compactEvent=(e:Entry)=>timeRow(e)
 
 export function storyText(a:Entry, readInProfile = false){
   return a.text.map((p,i)=>{
+    const scene=p.scene
+    const plate=scene?`<figure class="lr-scene">
+      <img width="1536" height="1024" loading="lazy" src="${art('/guide/passages/'+scene.id+'.webp')}" alt="${esc(scene.alt)}">
+      <figcaption>${esc(scene.caption)}</figcaption></figure>`:''
     const heading = p.heading ? `<h3${readInProfile ? ' data-read' : ''}>${esc(p.heading)}</h3>` : ''
     // Speak the linked prose without turning footnote buttons into numbers.
     const reading = readInProfile ? ` data-read="${esc(plain(p.body))}"` : ''
     return `${heading}<p class="${i===0?'lr-lead':'lr-copy'}"${reading}>${stitch(p.body)}
-      <sup>${p.sources.map(key=>footnote(key,a.refs.indexOf(key)+1)).join('')}</sup></p>`
+      <sup>${p.sources.map(key=>footnote(key,a.refs.indexOf(key)+1)).join('')}</sup></p>${plate}`
   }).join('')
 }
 

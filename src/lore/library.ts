@@ -17,7 +17,7 @@ import traditions from '../../data/lore/traditions.json'
 import lands from '../../data/lore/lands.json'
 import journeys from '../../data/lore/journeys.json'
 
-export interface Paragraph {heading?:string;body:string;sources:string[]}
+export interface Paragraph {heading?:string;body:string;sources:string[];scene?:{id:string;caption:string;alt:string}}
 export interface Fact {label:string;value:string;sources:string[]}
 export interface Article {
   id:string
