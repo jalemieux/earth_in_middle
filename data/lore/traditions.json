@@ -75,6 +75,9 @@
   },
   {
     "id": "westron",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "On a sunny terrace, a helmeted guard speaks as Legolas hands him a curved wooden bow between the carved pillars of the hall.",
+    "illustrationCaption": "An artist’s interpretation of Háma asking the travellers in Westron to leave their weapons outside the Golden Hall.",
     "name": "Westron",
     "gateway": "Westron",
     "aliases": ["Common Speech", "Common Tongue", "Adûni"],
