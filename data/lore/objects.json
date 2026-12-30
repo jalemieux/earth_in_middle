@@ -1,6 +1,7 @@
 [
   {
     "id": "one-ring",
+    "illustrationAlt": "A plain gold ring lies among glowing embers in the hearth at Bag End.",
     "name": "The One Ring",
     "gateway": "One Ring",
     "aliases": ["The Ring", "Ring of Power", "Master-ring", "Ruling Ring", "Isildur’s Bane", "Bilbo’s ring", "The Precious", "The Burden"],
@@ -150,6 +151,7 @@
   },
   {
     "id": "sting",
+    "illustrationAlt": "Sting’s silver blade rests across a mossy root among broken spider threads in Mirkwood.",
     "name": "Sting",
     "gateway": "Sting",
     "aliases": ["Bilbo’s sword", "Elven knife"],
@@ -213,6 +215,7 @@
   },
   {
     "id": "arkenstone",
+    "illustrationAlt": "The white, many-faceted Arkenstone scatters rainbow glints across the gold of Erebor.",
     "name": "The Arkenstone",
     "gateway": "Arkenstone",
     "aliases": ["Heart of the Mountain", "Arkenstone of Thráin", "King’s Jewel"],
