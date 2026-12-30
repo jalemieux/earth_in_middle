@@ -123,6 +123,9 @@
   },
   {
     "id": "black-speech",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A grey-bearded wizard speaks forcefully. An Elf shuts his eyes and presses both hands over his ears under shadowed arches.",
+    "illustrationCaption": "An artist’s interpretation of Gandalf speaking the Black Speech at the Council of Elrond. The Elves cover their ears as the porch briefly darkens.",
     "name": "The Black Speech",
     "gateway": "Black Speech",
     "aliases": ["Speech of Mordor"],
@@ -282,6 +285,9 @@
   },
   {
     "id": "watch-shire",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A hobbit in a yellow waistcoat wears a long feather in his green cap. A sheep peers through the hedge behind him.",
+    "illustrationCaption": "An imagined day on the Shire Watch. A feather marks the Shirriff, whose work often involves stray animals.",
     "name": "The Shire Watch",
     "gateway": "The Watch",
     "aliases": ["Shirriffs", "Shirriff", "Bounders", "The Watch", "First Shirriff"],
@@ -295,6 +301,9 @@
   },
   {
     "id": "shire-speech",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired woman gestures as she speaks. A man in a blue waistcoat leans on the gate to listen, with a round green door behind them.",
+    "illustrationCaption": "Shire hobbits speak their own variety of the Common Speech. Here two imagined neighbours chat at a garden gate.",
     "name": "The speech of the Shire",
     "gateway": "Hobbitish",
     "aliases": ["Hobbitish", "Shire-speech", "Hobbit-speech", "Kuduk", "Holbytla"],
@@ -308,6 +317,9 @@
   },
   {
     "id": "gift-men",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired man resting in bed raises a woman’s hand to his lips. She bends towards him in a blue gown.",
+    "illustrationCaption": "An artist’s interpretation of the Gift of Men through Aragorn’s last farewell. He kisses Arwen’s hand as he chooses to give back his life.",
     "name": "The Gift of Men",
     "gateway": "Gift of Men",
     "aliases": ["Gift of Ilúvatar", "Mortality", "Doom of Men", "Gift of Death"],
