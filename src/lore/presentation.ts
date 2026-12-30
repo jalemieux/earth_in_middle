@@ -163,7 +163,7 @@ function journeys(a:Entry,links:ViewLinks){
 }
 export function timeRow(e:Entry,links?:ViewLinks){
   const event=`<button class="lr-event" data-lore="${e.id}"><time>${esc(e.date!)}</time>
-    ${links&&e.illustrationAlt?portrait(e):''}
+    ${e.illustrationAlt?portrait(e):''}
     <span><b>${esc(e.name)}</b>${links?esc(plain(e.text[0].body)):''}</span>${icon('ChevronRight',15)}</button>`
   if(!links||!e.setting)return event
   const name=esc(labelFor(e.setting))
