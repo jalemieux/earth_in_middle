@@ -536,6 +536,9 @@
   },
   {
     "id": "herugrim",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A sheathed sword lies diagonally on sunlit boards. Green stones decorate the gold fitting below the guard.",
+    "illustrationCaption": "An artist’s study of Herugrim, the sword Háma returns to Théoden in a scabbard clasped with gold and set with green gems.",
     "name": "Herugrim",
     "gateway": "Herugrim",
     "aliases": ["Sword of Théoden"],
@@ -700,6 +703,9 @@
   },
   {
     "id": "aeglos",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A pale leaf-shaped spearhead rises upright on a wooden shaft against folded green cloth.",
+    "illustrationCaption": "An artist’s interpretation of Aeglos, the spear of Gil-galad that Elrond remembers at the Council.",
     "name": "Aeglos",
     "gateway": "Aeglos (spear)",
     "aliases": ["Aiglos", "Snow-point"],
@@ -712,6 +718,9 @@
   },
   {
     "id": "ringil",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bright blade runs from a blue grip at lower left to a sharp point at upper right against dark rock.",
+    "illustrationCaption": "An artist’s interpretation of Ringil, Fingolfin’s sword, gleaming like ice.",
     "name": "Ringil",
     "gateway": "Ringil",
     "kind": "Sword of Fingolfin",
@@ -723,6 +732,9 @@
   },
   {
     "id": "ithildin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Fine silver lines form a tree with upturned crescents on its branches against dark grey stone.",
+    "illustrationCaption": "An artist’s detail of the Doors of Durin. After Gandalf touches the stone and speaks, the ithildin catches the moonlight.",
     "name": "Ithildin",
     "gateway": "Ithildin",
     "aliases": ["Starmoon", "Moon-silver"],
@@ -787,6 +799,9 @@
   },
   {
     "id": "niphredil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Small white flowers tipped with pale green hang from slender curved stems in rich green grass.",
+    "illustrationCaption": "An artist’s study of pale niphredil nodding in the grass of Cerin Amroth.",
     "name": "Niphredil",
     "gateway": "Niphredil",
     "aliases": ["White stars of Lórien"],
