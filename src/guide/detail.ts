@@ -163,11 +163,11 @@ export function comparisonPage(pair: Pair) {
     <div class="answer" aria-live="polite" aria-atomic="true">
       <div class="kicker" data-read>Our guess</div>
       <h2 data-read>${title}</h2>
-      ${turningPoint ? `<div class="turning-point" data-read>${turningPoint}</div>` : ''}
+      ${turningPoint ? `<p class="turning-point" data-read>${turningPoint}</p>` : ''}
       <div class="reasons">
         ${[left, right].map((p, i) => `<a href="#character=${p.id}">${portrait(p)}<p><strong>${p.name} · ${ratings[i]}/10</strong><span data-read>${reasons[i]}</span></p></a>`).join('')}
       </div>
-      ${turningPoint ? `<div class="trait-books">In the books
+      ${turningPoint && (traitChapters[left.id] || traitChapters[right.id]) ? `<div class="trait-books">In the books
         ${[left, right].map(p => {
           const citation = traitChapters[p.id]
           if (!citation) return ''

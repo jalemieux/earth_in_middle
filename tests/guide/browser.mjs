@@ -180,6 +180,12 @@ try {
 
   for (const width of [1280, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 844 })
+    for (const pair of ['galadriel,witch-king', 'witch-king,galadriel']) {
+      await visit('#compare=' + pair + '&scene=duel')
+      assert.equal(await el('.answer h2').innerText(), 'Galadriel wins narrowly!')
+      assert.match(await el('.turning-point[data-read]').innerText(), /Galadriel guesses.*Witch-king has to step back/)
+      await overflow()
+    }
     await visit('#compare=boromir,balrog&scene=duel')
     assert.match(await el('.answer h2').innerText(), /Balrog wins decisively/)
     assert.ok(await el('.turning-point').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight))
