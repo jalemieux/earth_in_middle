@@ -78,4 +78,28 @@ export async function checkWelcomeLore(page, atlas) {
   await reader.locator('[data-lr=close]').click()
   await reader.waitFor({ state: 'hidden' })
   await welcome.waitFor()
+
+  // The map link beside a dated row can be beyond the initial 36 results.
+  await lore.click()
+  await reader.locator('[data-filter="Events"]').click()
+  const more = reader.locator('[data-lr=more]')
+  await more.click()
+  await more.click()
+  const row = reader.locator('.lr-dated-event:has([data-lore="battle-five-armies"])')
+  const erebor = row.locator('a[data-lr-travel]')
+  await erebor.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  await erebor.focus()
+  const linkTop = (await erebor.boundingBox()).y
+  const count = await reader.locator('.lr-event').count()
+  await page.keyboard.press('Enter')
+  await page.locator('.pocket').waitFor()
+  assert.match(page.url(), /#atlas&place=erebor$/)
+  await page.goBack()
+  await reader.waitFor()
+  assert.equal(await reader.locator('.lr-event').count(), count)
+  assert.ok(await erebor.evaluate(el => document.activeElement === el))
+  assert.ok(Math.abs((await erebor.boundingBox()).y - linkTop) <= 1)
+  await reader.locator('[data-lr=close]').click()
+  await reader.waitFor({ state: 'hidden' })
+  await welcome.waitFor()
 }

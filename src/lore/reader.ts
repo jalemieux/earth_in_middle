@@ -134,7 +134,7 @@ export class LoreReader {
           const {id,offset,expanded,stopsScroll}=this.active
           // Several controls can open the same destination. Remember the actual opener.
           const travelIndex=illustrated?Array.from(this.area.querySelectorAll('[data-lr-travel]')).indexOf(travel):undefined
-          const lorePosition={id,travelIndex,offset,expanded,stopsScroll,stack:illustrated?this.stack:undefined}
+          const lorePosition={id,travelIndex,limit:this.active.limit,offset,expanded,stopsScroll,stack:illustrated?this.stack:undefined}
           history.replaceState({...history.state,lorePosition},'')
           if(illustrated)this.finish()
           // Only this tab's visit gets a return address. Keep shared links unchanged.
