@@ -1,6 +1,7 @@
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
 import { barrel } from './rustic'
 import {
-  BufferGeometry, Float32BufferAttribute, DoubleSide, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, Path, Shape,
+  CanvasTexture, ClampToEdgeWrapping, Color, SRGBColorSpace, MeshBasicMaterial, PlaneGeometry, BufferGeometry, Float32BufferAttribute, DoubleSide, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, Path, Shape,
   type Object3D
 } from 'three'
 import { smooth, random, TAU } from '../world/math'
@@ -126,9 +127,148 @@ function correspondence(k:Kit) {
   k.add('ring','gold',brass,2.1,1.09,1.24,.15,.15,.45,Math.PI/2)
   k.beam('oak',cream,[2.1,1.08,1.24],[2.25,1.53,1.33],.012)
   k.add('bush','plaster',cream,2.21,1.418,1.308,.091,.32,.023,.2,0,-.32)
+}
+
+// Bake contact shade once in house metres. The floor begins at z=-5.85.
+let bakedShade:MeshBasicMaterial|undefined
+function floorShade() {
+  if(bakedShade)return bakedShade
+  const canvas=document.createElement('canvas')
+  canvas.width=768;canvas.height=1152
+  const c=canvas.getContext('2d')!
+  c.scale(canvas.width/8.9,canvas.height/13.7)
+  c.translate(4.45,5.85)
+  const shade=(x:number,z:number,w:number,d:number,opacity:number)=>{
+    c.save()
+    c.translate(x,z);c.scale(w,d)
+    const g=c.createRadialGradient(0,0,0,0,0,1)
+    g.addColorStop(0,'rgba(0,0,0,'+opacity+')')
+    g.addColorStop(1,'rgba(0,0,0,0)')
+    c.fillStyle=g;c.fillRect(-1,-1,2,2)
+    c.restore()
+  }
+  shade(2.53,.61,1.56,2.79,.76)
+  shade(2.51,2.64,.8,.8,.74)
+  shade(0,-4.22,2.7,1.17,.88)
+  for(let i=0;i<14;i++)shade(-3.36,-4+i*.48,.72,.82,.7)
   for(const a of [-1,1])for(const b of [-1,1]){
-    k.box('oak',0x64422d,2.53+a*.65,.076,.61+b*1.35,.26,.009,.26)
-    k.box('oak',0x64422d,2.51+a*.26,.076,2.64+b*.26,.15,.009,.15)
+    shade(2.53+a*.65,.61+b*1.35,.35,.35,.99)
+    shade(2.51+a*.26,2.64+b*.26,.21,.21,.99)
+  }
+  return bakedShade=new MeshBasicMaterial({
+    map:new CanvasTexture(canvas),transparent:true,depthWrite:false
+  })
+}
+function contactShade(k:Kit) {
+  if(typeof document==='undefined')return
+  const floor=new Mesh(new PlaneGeometry(8.9,13.7),floorShade())
+  floor.rotation.x=-Math.PI/2
+  floor.position.set(0,.075,1)
+  k.attach(floor)
+}
+
+function panel(k:Kit,geometry:BufferGeometry,name:string,vertexColors=false) {
+  const map=sampler('bag-end-'+name)
+  map.colorSpace=SRGBColorSpace
+  if(name==='runner')map.wrapS=ClampToEdgeWrapping
+  if(name==='books')map.wrapS=map.wrapT=ClampToEdgeWrapping
+  const mat=new MeshStandardMaterial({map,vertexColors,roughness:.93})
+  mat.userData.transient=true
+  k.attach(new Mesh(geometry,mat))
+}
+
+// The spring line sits above the grate. Recess the fire behind a ring of
+// individually bevelled stones, with a continuous mortar bed behind the joints.
+function fireplace(k:Kit) {
+  const rng=random(86)
+  const mortar=0x786b5c
+  const stone=()=>[0xf6e3cf,0xfff4e4,0xdacbc0,0xffeed5,0xd2c5bd][Math.floor(rng()*5)]
+  const blocks:BufferGeometry[]=[]
+  function ashlar(points:number[][],depth:number) {
+    const shape=new Shape()
+    shape.moveTo(points[0][0],points[0][1])
+    for(const [x,y] of points.slice(1))shape.lineTo(x,y)
+    shape.closePath()
+    const block=new ExtrudeGeometry(shape,{depth,bevelThickness:.012,bevelSize:.006,bevelSegments:1})
+    block.translate(0,0,-5.4)
+    const uv=block.getAttribute('uv'),u=rng(),v=rng()
+    for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/.8+u,uv.getY(i)/.8+v)
+    const tint=new Color(stone())
+    const colors=[]
+    for(let j=0;j<block.attributes.position.count;j++)colors.push(tint.r,tint.g,tint.b)
+    block.setAttribute('color',new Float32BufferAttribute(colors,3))
+    blocks.push(block)
+  }
+  k.box('plaster',mortar,0,.21,-4.69,3.42,.26,1.86)
+  for(let i=-3;i<=3;i++)k.box('hearthStone',stone(),i*.49,.235,-4.69,.477,.276,1.88+rng()*.045)
+  k.box('plaster',0x241c19,0,1,-5.49,2.25,1.52,.14)
+  k.box('plaster',0x493026,0,.38,-4.82,1.95,.04,1.24)
+  for(const s of [-1,1]){
+    k.box('plaster',mortar,s*1.2,1.08,-4.89,.58,1.44,1.26)
+    k.box('hearthStone',0x594539,s*.914,.85,-4.91,.07,.93,1.12)
+    for(let row=0;row<6;row++){
+      const split=row%2?.26+rng()*.16:.62
+      for(const [a,b] of [[0,split],[split,.62]]){
+        if(a===b)continue
+        const l=s*(.89+a+.01),r=s*(.89+b-.01),y=.39+row*.237
+        ashlar([[l,y],[r,y+.008*rng()],[r,y+.21],[l,y+.21+.009*rng()]],1.19+.048*rng())
+      }
+    }
+    k.box('joinery',frame,s*1.28,1.67,-4.12,.25,.36,.21)
+    k.box('joinery',0xffffff,s*1.28,1.78,-4.04,.29,.14,.26)
+    k.ball('iron',0x493222,s*1.28,1.63,-4.01,.052)
+  }
+  for(let i=-5;i<=5;i++){
+    const a=i*.18
+    const corner=(offset:number,r:number)=>[Math.sin(a+offset)*r,.42+Math.cos(a+offset)*r]
+    ashlar([corner(-.082,1.09),corner(.082,1.09),corner(.082,1.34),corner(-.082,1.34)],1.27+rng()*.04)
+  }
+  for(const s of [-1,1]){
+    ashlar([[s*.27,1.755],[s*.86,1.49],[s*.86,1.78],[s*.27,1.78]],1.22)
+    ashlar([[s*.66,1.54],[s*.86,1.32],[s*.86,1.47]],1.21)
+  }
+  panel(k,mergeGeometries(blocks),'stone',true)
+  k.box('plaster',mortar,0,1.68,-4.89,2.52,.34,1.38)
+  k.box('oak',0x54301e,0,1.76,-4.28,2.85,.09,.44)
+  k.box('plaster',0xe0be95,0,2.59,-4.99,2.85,1.54,1.12)
+  for(const side of [-1,1]){
+    k.box('boards',oak,side*2.79,.51,-5.51,2.75,.91,.15)
+    k.box('joinery',0xffffff,side*2.79,1,-5.46,2.75,.105,.23)
+  }
+  k.box('joinery',0xe3b584,0,1.866,-4.8,3.31,.23,1.67)
+  k.box('joinery',0xffe4c1,0,2.012,-4.81,3.49,.086,1.79)
+  for(const x of [-1.48,-.96,.96,1.48])k.ball('iron',0x3b281d,x,1.87,-3.96,.052)
+  // Cast iron kettle on the left end of the hearth.
+  k.ball('iron',0x423832,-1.24,.54,-3.96,.365,.33,.35)
+  k.add('trim','iron',0x514538,-1.24,.685,-3.96,.29,.061,.29)
+  k.ball('gold',brass,-1.24,.735,-3.96,.058)
+  k.add('arc','iron',0x483e37,-1.24,.57,-3.96,.4,.63,.59)
+  for(let i=0;i<7;i++){
+    k.add('post','bark',0x583327,(rng()-.5)*.65,.48,-4.87+rng()*.39,.156,.88,.156,0,rng()-.5,1.57)
+    k.box('iron',0x392c25,(i-3)*.218,.48,-4.34,.034,.18,.04)
+  }
+  k.box('iron',0x372820,0,.51,-4.34,1.44,.044,.05)
+}
+
+function vault(k:Kit) {
+  // A shallow barrel vault inside the existing roof envelope.
+  const roof=new PlaneGeometry(8.26,13,32,1)
+  roof.rotateX(Math.PI/2)
+  const pos=roof.getAttribute('position')
+  for(let i=0;i<pos.count;i++)pos.setY(i,3.31-.047*pos.getX(i)**2)
+  roof.computeVertexNormals()
+  roof.translate(0,0,.66)
+  const plaster=new MeshStandardMaterial({color:0xffe6bd,roughness:1})
+  plaster.userData.transient=true
+  k.attach(new Mesh(roof,plaster))
+  for(let i=-10;i<=10;i++){
+    const x=i*.39,y=3.36-.047*x*x
+    const roll=Math.atan(-.094*x)
+    const width=.39/Math.cos(roll)
+    for(let j=0;j<5;j++){
+      const z=-5.32+j*2.49
+      k.box('joinery',0xffffff,x,y-.114,z,width+.025,.17,.25,0,0,roll)
+    }
   }
 }
 
@@ -137,9 +277,14 @@ function readingRoom(k:Kit,f:number) {
   const cocoa=0xa56f53
   const wood=0xc69969
   // Inner hall, beams, front vestibule and a wood-lined reading room.
-  k.box('boards',wood,0,.012,1,8.9,.12,13.7)
-  k.box('plaster',0xe4bd89,0,3.49,.66,8.75,.25,13)
-  k.box('boards',cocoa,0,1.72,-5.69,8.9,3.48,.23)
+  k.box('plaster',0x76543e,0,.002,1,8.9,.12,13.7)
+  const tiles=random(39)
+  for(let i=-7;i<=7;i++)for(let j=0;j<20;j++){
+    const tone=[0xbe8869,0xc89679,0xb3775a,0xc78f6f][Math.floor(tiles()*4)]
+    k.box('hearthStone',tone,i*.59,.066,-5.52+j*.59,.581,.012,.581)
+  }
+  vault(k)
+  k.box('plaster',0xe6c299,0,1.72,-5.69,8.9,3.48,.23)
   for(const s of [-1,1]){
     k.box('plaster',0xefd09e,s*4.31,1.72,.82,.29,3.5,13.34)
     k.box('oak',oak,s*4.12,.25,.82,.19,.52,13.4)
@@ -151,16 +296,15 @@ function readingRoom(k:Kit,f:number) {
   }
   for(let j=0;j<5;j++) {
     const z=-5.32+j*2.49
-    k.box('oak',cocoa,0,3.10,z,8.31,.32,.22)
     for(const s of [-1,1]){
       // Quarter-circle braces built of short oak lengths with pegged ends.
       for(let i=0;i<8;i++){
         const a=TAU*(i+.5)/32
-        k.box('oak',frame,s*(2.62+1.36*Math.cos(a)),1.64+1.36*Math.sin(a),z,.17,.29,.24,0,0,s*a)
+        k.box('oak',frame,s*(2.62+1.36*Math.cos(a)),1.49+1.36*Math.sin(a),z,.17,.29,.24,0,0,s*a)
       }
       for(const face of [-1,1]){
         k.add('bush','gold',0xcf9444,s*3.98,1.76,z+face*.12,.055,.055,.055)
-        k.add('bush','gold',0xcf9444,s*2.75,2.99,z+face*.12,.055,.055,.055)
+        k.add('bush','gold',0xcf9444,s*2.75,2.84,z+face*.12,.055,.055,.055)
       }
     }
   }
@@ -173,26 +317,22 @@ function readingRoom(k:Kit,f:number) {
   for(let i=-2;i<=2;i++)k.add('spire','plaster',i%2?0x304b41:0x426450,3.55+i*.085,1.32,5.12+.018*i*i,.17,1.31,.16,0,0,i*.1)
   k.ball('plaster',0x39594b,3.55,1.88,5.10,.32,.3,.24)
   k.box('oak',0x573422,-3.66,.21,-.86,.84,.28,6.47)
-  k.box('oak',0x59382a,0,.09,-4.69,3.53,.036,1.96)
   for(let i=-4;i<=4;i++)for(let j=0;j<3;j++){
     k.box('stone',(i+j)%2?0xad7657:0xd9a772,i*.475,.078,6.36+j*.46,.466,.012,.451)
   }
   mantel(k)
   correspondence(k)
-  // Woven runner with two coloured borders.
-  k.box('plaster',0x823426,0,.086,1.37,2.15,.037,9.58)
-  for(const side of [-1,1]){
-    k.box('plaster',0xf1c477,side*.91,.111,1.37,.055,.019,9.41)
-    for(let j=0;j<=20;j++)k.box('plaster',j%2?0xcb763a:0xf1c477,side*.73,.113,-3.15+j*.45,.124,.01,.124,.785)
-  }
-  for(let i=0;i<10;i++){
-    const z=-2.76+i*.91
-    k.box('plaster',0xb85837,0,.109,z,.56,.012,.56,.785)
-    k.box('plaster',0xd99a55,0,.116,z,.41,.008,.41,.785)
-    k.box('plaster',0x65322e,0,.122,z,.31,.006,.31,.785)
-    k.box('plaster',cream,0,.127,z,.11,.005,.11,.785)
-  }
-  // Left bookcase, individual bound volumes and candles.
+  const runner=new PlaneGeometry(2.15,9.58)
+  runner.rotateX(-Math.PI/2)
+  runner.translate(0,.106,1.37)
+  const uv=runner.getAttribute('uv')
+  for(let i=0;i<uv.count;i++)uv.setY(i,uv.getY(i)*4)
+  panel(k,runner,'runner')
+  const spines:BufferGeometry[]=[]
+  // Recessed backing, cornice and individual bound volumes.
+  k.box('oak',0x4a2b20,-3.83,1.36,-.86,.14,2.24,6.41)
+  k.box('oak',oak,-3.64,2.508,-.86,.95,.09,6.54)
+  k.box('oak',frame,-3.24,.355,-.86,.085,.16,6.5)
   for(let i=0;i<5;i++){
     const h=.38+i*.513
     k.box('boards',cocoa,-3.67,h,-.86,.83,.113,6.47)
@@ -202,38 +342,61 @@ function readingRoom(k:Kit,f:number) {
       const col=[0x98442e,0xc39c5c,0x512929,0x4d7662,0x37515f,0xd3855c][Math.floor(rng()*6)]
       const len=.25+.13*rng()
       k.box('plaster',col,-3.456,h+.07+len*.5,z,.43,len,d)
-      k.box('gold',brass,-3.235,h+.119,z,.013,.016,d)
-      k.box('gold',brass,-3.235,h+.065+len-.049,z,.013,.012,d)
+      const spine=new PlaneGeometry(d,len)
+      spine.rotateY(Math.PI/2)
+      spine.translate(-3.237,h+.07+len*.5,z)
+      const tile=Math.floor(rng()*16),uv=spine.getAttribute('uv')
+      for(let j=0;j<uv.count;j++){
+        uv.setXY(j,((tile%8)*256+8+240*uv.getX(j))/2048,((tile>>3)*512+8+496*uv.getY(j))/1024)
+      }
+      spines.push(spine)
       z+=d+.027
     }
   }
+  panel(k,mergeGeometries(spines),'books')
   for(let j=0;j<4;j++)k.box('oak',oak,-3.68,1.29,-4.03+j*2.12,.84,2.53,.112)
+  // Leaded round light above the desk, recessed behind the oak lining.
+  k.add('drum','plaster',0xdbf4ff,4.14,1.78,.14,1.34,.04,1.34,0,0,Math.PI/2)
+  k.add('ring','joinery',0xffffff,4.06,1.78,.14,1.5,1.5,3,0,Math.PI/2)
+  for(const sign of [-1,1])for(let i=-3;i<=3;i++){
+    const offset=i*.163,span=Math.sqrt(.666**2-offset**2)
+    k.box('iron',0x473d35,4.11,1.78+offset*.707,.14+sign*offset*.707,.019,.018,2*span,0,sign*Math.PI/4)
+  }
+  k.box('joinery',0xffffff,3.98,1.05,.14,1.58,.089,.42,Math.PI/2)
+  k.box('boards',oak,4.12,.52,.63,.14,.95,12.1)
+  k.box('joinery',0xffffff,4.06,1,.63,12.1,.104,.15,Math.PI/2)
   // Writing table and seat.
-  k.box('boards',wood,2.53,.87,.61,1.68,.13,3.07)
+  k.box('joinery',0xffebd6,2.53,.87,.61,3.07,.13,1.68,Math.PI/2)
   for(const a of [-1,1])for(const b of [-1,1]){
     k.add('post','oak',cocoa,2.53+a*.65,.46,.61+b*1.35,.15,.9,.15)
     k.add('post','oak',cocoa,2.51+a*.26,.34,2.64+b*.26,.079,.54,.079)
   }
+  for(let i=-1;i<=1;i++){
+    const z=.61+i*.82
+    k.box('joinery',0xd6ad88,1.79,.741,z,.78,.143,.076,Math.PI/2)
+    k.ball('gold',brass,1.731,.744,z,.082)
+  }
   k.box('boards',cocoa,2.51,.59,2.64,.68,.08,.71)
-  k.box('oak',wood,2.51,.96,2.96,.68,.91,.104)
+  for(let i=-2;i<=2;i++)k.box('oak',wood,2.51+i*.145,.99,2.96,.075,.81,.073)
+  k.box('oak',oak,2.51,1.35,2.96,.73,.145,.103)
+  k.box('plaster',0x716242,2.51,.656,2.61,.65,.063,.58)
+  for(const side of [-1,1]){
+    k.box('oak',oak,2.53+side*.69,.753,.61,.096,.168,2.76)
+    k.box('oak',oak,2.53,.753,.61+side*1.35,1.38,.168,.096)
+    for(const z of [-.74,1.96]){
+      k.add('trim','oak',oak,2.53+side*.65,.17,z,.208,.19,.208)
+      k.ball('oak',oak,2.53+side*.65,.645,z,.197,.16,.197)
+    }
+  }
   k.box('plaster',0xefddac,2.47,.946,.67,1.02,.029,.65,-.13)
   for(let j=0;j<4;j++)k.add('column','plaster',0xfce0b7,2.62+j*.08,.986,-.62,.11,1.01,.11,0,0,Math.PI/2)
   lantern(k,2.47,1.14,1.75)
   lantern(k,-3.56,2.65,-.10)
-  // Raised hearth with a lintel and mantel.
-  k.box('stone',0x9c8065,0,.22,-4.69,3.4,.32,1.86)
-  k.box('plaster',0x261c18,0,1.12,-5.29,2.35,2,.4)
-  for(const s of [-1,1])k.box('masonry',0xe1b897,s*1.22,1.17,-4.96,.47,1.96,1.12)
-  k.box('masonry',cream,0,2.42,-4.97,2.85,1.61,1.15)
-  k.box('oak',oak,0,1.94,-4.84,3.44,.23,1.53)
-  for(let i=0;i<12;i++) {
-    const x=(rng()-.5)*1.64
-    k.add('post','bark',0x75371c,x,.46,-4.57+rng()*.37,.244,1,.244,0,rng(),1.57)
-    k.add('spire','flame',i%2?0xf67d26:0xffc06c,x,.46,-4.71,.17+rng()*.22,.12+rng()*.24,.28,.13,0,.15)
-  }
+  fireplace(k)
+  contactShade(k)
   // Hang from the cross beams to either side of the view down the runner.
   for(const [x,z] of [[-1.62,-2.83],[1.62,2.15]]) {
-    k.add('column','iron',frame,x,2.98,z,.052,.14,.052)
+    k.add('column','iron',frame,x,2.99,z,.038,.22,.038)
     lantern(k,x,2.52,z)
   }
 }

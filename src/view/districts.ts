@@ -4,7 +4,7 @@ import { Kit } from './kit'
 import { makeFarms } from './farm'
 import { hallM } from '../world/rohan'
 import { hallFloor, hallZ } from '../world/interiors'
-import { FogExp2, Group, PointLight, type Object3D, type Scene } from 'three'
+import { Color, FogExp2, Group, PointLight, type Object3D, type Scene } from 'three'
 import { distance, smooth } from '../world/math'
 import { planSite, type Plan } from '../world/settlement'
 import { type Site } from '../world/refinement'
@@ -28,6 +28,7 @@ export class Districts {
   private vault?:Object3D
   private inhabitantsTime=Date.now()/1000
   private site?:Site
+  private windowLight=new Color(0xd5e8ff)
   private lamps=Array.from({length:3},()=>new PointLight(0xffad56,0,.010,.5))
   private doors=new Doors()
   private effects?:Effects
@@ -108,13 +109,14 @@ export class Districts {
       const floor=this.ground(-50,-140)
       const shelter=Math.abs(x+50)<4.45&&z>-146&&y<floor+3.42?smooth(-131.9,-133.6,z):0
       const light=day*this.doors.openness
-      this.lamps[0].color.setHex(0xff823b)
-      lamp(0,-50,floor+.94,-143.89,4.8,.44+flicker)
-      lamp(1,-48.12,floor+1.62,-138.34,5.8,.216)
+      this.lamps[0].color.setHex(0xff9c52)
+      lamp(0,-50,floor+.91,-143.74,3.15,.245+flicker)
+      this.lamps[1].color.setHex(0xffba70).lerp(this.windowLight,day)
+      lamp(1,-47.03,floor+1.86,-139.55,6.8,.082+.055*day)
       this.lamps[2].color.setHex(0xc9e3ff)
-      lamp(2,-50,floor+1.25,-132.94,5.6,.31*light)
+      lamp(2,-50,floor+1.25,-132.94,7.7,.105*day+.26*light)
       const sky=this.landscape.skyLight
-      sky.intensity+=(.17+.055*day-sky.intensity)*shelter
+      sky.intensity+=(.24+.17*day-sky.intensity)*shelter
       this.landscape.sun.intensity*=1-shelter
     } else if(site.id==='rivendell'&&Math.abs(x)<58&&Math.abs(z-hallZ)<60) {
       const floor=this.ground(0,hallZ)+hallFloor

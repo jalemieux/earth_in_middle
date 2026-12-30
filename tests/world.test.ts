@@ -184,6 +184,25 @@ test('continuous paths lead from the bridge to the Hall of Fire and through the 
   }
 })
 
+test('Bag End batches the spines and maps the runner between the hearth and sill',async()=>{
+  const {Doors,mainHouse}=await import('../src/view/hill-house')
+  const {Kit}=await import('../src/view/kit')
+  const {Mesh}=await import('three')
+  const w=await loadWorld()
+  const b=planSite(w.sites.find(p=>p.id==='hobbiton')!).buildings[0]
+  const kit=new Kit(()=>0,b.seed)
+  mainHouse(kit,b,5.28*b.width/15,new Doors())
+  const room=kit.flush()
+  const panels=(name:string)=>room.children.filter(m=>m instanceof Mesh&&m.material.map?.name===name)
+  assert.equal(panels('bag-end-books').length,1)
+  const [runner]=panels('bag-end-runner')
+  assert.ok(runner instanceof Mesh)
+  runner.geometry.computeBoundingBox()
+  const {min,max}=runner.geometry.boundingBox!
+  assert.ok(Math.abs(min.z+3.42)<.001&&Math.abs(max.z-6.16)<.001)
+  assert.deepEqual(Array.from(runner.geometry.attributes.uv.array),[0,4,1,4,0,0,1,0])
+})
+
 test('Bag End opens before the swing and leaves a walkable return from the hearth',async()=>{
   const {Doors}=await import('../src/view/hill-house')
   const {Group}=await import('three')
