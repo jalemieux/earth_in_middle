@@ -4571,6 +4571,9 @@
   },
   {
     "id": "daddy-twofoot",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired hobbit raises his eyebrows and speaks over a cream mug in a lamplit inn.",
+    "illustrationCaption": "An artist’s interpretation of Daddy Twofoot speaking about the far side of the Brandywine and the Old Forest at the Ivy Bush.",
     "setting": "hobbiton",
     "name": "Daddy Twofoot",
     "gateway": "Daddy Twofoot",
@@ -4659,6 +4662,9 @@
   },
   {
     "id": "anborn",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A hooded archer holds a drawn bow on a rocky ledge. His arrow points down towards moonlit water below a waterfall.",
+    "illustrationCaption": "An artist’s interpretation of Anborn waiting for Faramir’s order above the Forbidden Pool.",
     "setting": "henneth-annun",
     "name": "Anborn",
     "gateway": "Anborn",
@@ -4732,6 +4738,9 @@
   },
   {
     "id": "merry-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired boy in green holds a laughing red-haired toddler beneath apple branches.",
+    "illustrationCaption": "An artist’s interpretation of Merry Gardner carrying his little brother Robin.",
     "setting": "bag-end",
     "name": "Merry Gardner",
     "gateway": "Merry Gardner",
@@ -4829,6 +4838,9 @@
   },
   {
     "id": "robin-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red-haired boy in blue leans towards a small wooden boat with a white sail reflected in the water.",
+    "illustrationCaption": "An artist’s interpretation of Robin Gardner, the twelfth child of Sam and Rose, launching a toy boat.",
     "setting": "bag-end",
     "name": "Robin Gardner",
     "gateway": "Robin Gardner",
@@ -4875,6 +4887,9 @@
   },
   {
     "id": "halfred",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hobbit in a blue coat glances back along a lane with a red checked bundle over his shoulder.",
+    "illustrationCaption": "An artist’s interpretation of Halfred Gamgee, Sam’s older brother, setting out for the Northfarthing.",
     "setting": "region-the-shire",
     "name": "Halfred Gamgee",
     "gateway": "Halfred Gamgee",
@@ -4904,6 +4919,9 @@
   },
   {
     "id": "may-gamgee",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling woman in yellow touches a wreath of white and red flowers in her dark curls.",
+    "illustrationCaption": "An artist’s interpretation of May Gamgee, Sam’s older sister, wearing a wreath of wildflowers.",
     "setting": "hobbiton",
     "name": "May Gamgee",
     "gateway": "May Gamgee",
