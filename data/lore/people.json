@@ -310,6 +310,9 @@
   },
   {
     "id": "primula",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hobbit in blue smiles down at a curly-haired child leaning against her shoulder. A river runs behind them beneath willow branches.",
+    "illustrationCaption": "An artist’s interpretation of Primula Brandybuck with her young son Frodo beside the Brandywine.",
     "setting": "bucklebury",
     "name": "Primula Brandybuck",
     "gateway": "Primula Brandybuck",
@@ -2326,6 +2329,9 @@
   },
   {
     "id": "elrohir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired Elf in bright mail and a silver-grey cloak lowers a curved silver horn into an outstretched hand at night.",
+    "illustrationCaption": "An artist’s interpretation of Elrohir handing Aragorn a silver horn at the Stone of Erech.",
     "setting": "rivendell",
     "name": "Elrohir",
     "gateway": "Elrohir",
