@@ -122,7 +122,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader :is(.lr-card,.lr-source,.lr-event)>svg:last-child{color:#e5e9d177}
 #lore-reader .lr-card img,#lore-reader .lr-card i{flex:none;width:43px;height:48px;border-radius:7px;object-fit:cover;object-position:50% 25%}
 #lore-reader .lr-card img[data-crop="center"]{object-position:center}
-#lore-reader .lr-card img[data-crop="top"]{object-position:center top}
+#lore-reader :is(.lr-card,.lr-event) img[data-crop="top"]{object-position:center top}
 #lore-reader .lr-card img[data-crop="25% 50%"]{object-position:25% 50%}
 #lore-reader .lr-card img[data-crop="40% 50%"]{object-position:40% 50%}
 #lore-reader .lr-card img[data-crop="20% 50%"]{object-position:20% 50%}
