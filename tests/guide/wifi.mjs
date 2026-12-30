@@ -106,6 +106,12 @@ try {
   const assertFits = async () => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
   await page.goto(root.href)
   await el('.join-code img').waitFor()
+  const sheet = await request(await el('link[rel=stylesheet]').getAttribute('href'))
+  assert.match(sheet.headers.get('Cache-Control'), /immutable/)
+  const styles = await sheet.text()
+  for (const pkg of ['lucide', 'fflate', '@fontsource-variable/inter', '@fontsource/cinzel', '@fontsource/eb-garamond']) {
+    assert.ok(styles.includes(await readFile('node_modules/' + pkg + '/LICENSE', 'utf8')), pkg + ' license missing')
+  }
   assert.match(await el('h1').innerText(), /Welcome to\s+Middle-earth/)
   assert.equal(await el('.open-atlas').getAttribute('href'), '/atlas/')
   assert.equal(await page.getByRole('link', { name: 'Plan your own journey' }).getAttribute('href'), '/atlas/#directions')
