@@ -213,6 +213,9 @@
   },
   {
     "id": "high-hay",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A path slopes between mossy brick walls into a dark arch beneath dense leaves. Light shines through iron bars at the far end.",
+    "illustrationCaption": "An artist’s interpretation of the tunnel beneath the High Hay, the living hedge along Buckland’s eastern boundary.",
     "name": "The High Hay",
     "gateway": "High Hay",
     "aliases": ["The Hedge", "Great Hedge", "Hay Gate"],
@@ -368,6 +371,9 @@
   },
   {
     "id": "great-gate-minas-tirith",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Open iron doors frame a court and a sunlit ridge capped by a narrow battlement. A guard stands on each side.",
+    "illustrationCaption": "An artist’s interpretation of the Great Gate at sunrise. Beyond the first court, the rock of Minas Tirith rises like the prow of a ship.",
     "name": "The Great Gate of Minas Tirith",
     "gateway": "Great Gate of Minas Tirith",
     "aliases": ["City Gate", "Gates of Minas Tirith", "Great Gate of the City"],
@@ -382,6 +388,9 @@
   },
   {
     "id": "citadel-gondor",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A white banner flies above the tower. A bare tree leans over the fountain pool high above the city walls and winding river.",
+    "illustrationCaption": "An artist’s view from above the Citadel of Gondor. The White Tower rises from the seventh circle of Minas Tirith.",
     "name": "The Citadel of Gondor",
     "gateway": "Citadel of Gondor",
     "aliases": ["Citadel of Minas Tirith", "High City", "Seventh Circle"],

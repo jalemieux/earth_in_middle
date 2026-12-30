@@ -82,6 +82,9 @@
   },
   {
     "id": "vilya",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "An oval blue gem rises above a complete gold loop with curling leaf patterns on pale cloth.",
+    "illustrationCaption": "An artist’s interpretation of Vilya, the gold ring with a large blue stone that Elrond wears on the way to the Havens.",
     "name": "Vilya",
     "gateway": "Vilya",
     "aliases": ["Ring of Air", "Ring of Sapphire", "Blue Ring"],
