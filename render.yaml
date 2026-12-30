@@ -5,7 +5,12 @@ services:
     runtime: static
     repo: https://github.com/jalemieux/earth_in_middle.git
     branch: main
-    autoDeployTrigger: "off" # a release is deliberate, not every merge
+    autoDeployTrigger: commit # every push to main is published
+    buildFilter:
+      ignoredPaths: # changes only here do not spend build minutes
+        - docs/**
+        - tests/**
+        - README.md
     buildCommand: pip install uv && npm ci && npm run prepare:world && npm run build && mkdir -p dist/world && cp -r generated/. dist/world/
     staticPublishPath: ./dist
     envVars:
