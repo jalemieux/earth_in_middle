@@ -49,6 +49,9 @@
   },
   {
     "id": "bridge-khazad-dum",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A slender arc of pale stone crosses a black gulf without a railing. Tall pillars branch into shadow beyond it.",
+    "illustrationCaption": "An artist’s interpretation of the Bridge of Khazad-dûm before it broke. Travellers had to cross its fifty-foot span in single file.",
     "name": "The Bridge of Khazad-dûm",
     "gateway": "Bridge of Khazad-dûm",
     "aliases": ["Durin’s Bridge", "Bridge of Moria"],
@@ -129,6 +132,9 @@
   },
   {
     "id": "old-mill",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Water spills from a wooden wheel beside a thatched mill. A tree-lined lane bends away behind it.",
+    "illustrationCaption": "An artist’s interpretation of Sandyman’s Old Mill on the Water, with trees shading the road towards Bywater.",
     "name": "The Old Mill",
     "gateway": "Old Mill",
     "aliases": ["Sandyman’s Mill", "Hobbiton Mill", "The Mill"],
@@ -173,6 +179,9 @@
   },
   {
     "id": "three-farthing-stone",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A curly-haired hobbit in a russet waistcoat raises a hand above a plain grey stone. Fine grains drift over green fields.",
+    "illustrationCaption": "An artist’s interpretation of Sam scattering the last of Galadriel’s dust at the Three-Farthing Stone.",
     "name": "The Three-Farthing Stone",
     "gateway": "Three-Farthing Stone",
     "aliases": ["Three Farthing Stone"],
@@ -340,6 +349,9 @@
   },
   {
     "id": "orthanc",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Four gleaming black points rise against a peach sky above a flat stone platform and distant blue mountains.",
+    "illustrationCaption": "An artist’s interpretation of Orthanc’s summit. Four black stone piers part into sharp horns around a narrow platform.",
     "name": "Orthanc",
     "gateway": "Orthanc",
     "aliases": ["Tower of Isengard", "The Cunning Mind"],
@@ -355,6 +367,9 @@
   },
   {
     "id": "nan-curunir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two trees frame a path and stream descending through green orchards towards a lake. A distant black tower rises between mountain ridges.",
+    "illustrationCaption": "An artist’s interpretation of Nan Curunír on the summer journey home. The lake in the Ents’ garden reflects Orthanc.",
     "name": "Nan Curunír",
     "gateway": "Nan Curunír",
     "aliases": ["Wizard’s Vale", "The Wizard’s Vale"],
@@ -417,6 +432,9 @@
   },
   {
     "id": "tower-ecthelion",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A slender white pinnacle flies a plain white banner above sunlit walls and two lower flags against violet mountains.",
+    "illustrationCaption": "An artist’s interpretation of the White Tower of Ecthelion catching the sunrise as Pippin approaches Minas Tirith.",
     "name": "The Tower of Ecthelion",
     "gateway": "Tower of Ecthelion",
     "aliases": ["White Tower", "White Tower of Gondor", "Tower of Denethor"],
@@ -431,6 +449,9 @@
   },
   {
     "id": "tower-hall",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Black columns and pale statues flank the stairs. A white-haired man sits in a black chair far below a white throne and a carved tree.",
+    "illustrationCaption": "An artist’s interpretation of the Hall of the Kings as Pippin enters. Denethor sits on the lowest step beneath the empty throne.",
     "name": "The Hall of the Kings",
     "gateway": "Hall of the Kings",
     "aliases": ["Tower Hall", "Hall of the White Tower", "Hall of the Tower"],
@@ -459,6 +480,9 @@
   },
   {
     "id": "morgul-vale",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Twisted white blooms fill the foreground. A pale bridge crosses dark water between misty mountain slopes.",
+    "illustrationCaption": "An artist’s interpretation of Morgul Vale before the signal. Pale flowers glow on both banks of the silent stream.",
     "name": "The Morgul Vale",
     "gateway": "Morgul Vale",
     "aliases": ["Morgul Valley", "Imlad Morgul"],
