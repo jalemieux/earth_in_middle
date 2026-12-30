@@ -125,6 +125,9 @@
   },
   {
     "id": "first-sunrise",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "White flowers open beside a traveller’s boot. A line of walkers crosses a ridge against a low golden sun.",
+    "illustrationCaption": "An artist’s interpretation of the first sunrise, when flowers spring up beneath the feet of the exiles.",
     "gateway": "Sun",
     "name": "The first sunrise",
     "kind": "Elder Days",
@@ -643,6 +646,9 @@
   },
   {
     "id": "battle-camp",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Flames shine through the spokes of a wagon wheel. People flee past tents, leaving plates and a fallen cup on the ground.",
+    "illustrationCaption": "Eärnil surprises the Wainriders at their feast and sets their wagons alight.",
     "name": "The Battle of the Camp",
     "gateway": "Battle of the Camp",
     "aliases": ["Defeat of the Wainriders"],
