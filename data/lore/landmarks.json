@@ -107,6 +107,9 @@
   },
   {
     "id": "ivy-bush",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired hobbit raises a finger as six listeners lean in around a wooden table with pewter mugs under a hanging lamp.",
+    "illustrationCaption": "An artist’s interpretation of the Gaffer telling his neighbours about the Baggins family at the Ivy Bush, a small inn on the Bywater road.",
     "name": "The Ivy Bush",
     "gateway": "The Ivy Bush",
     "aliases": ["Ivy Bush Inn"],
