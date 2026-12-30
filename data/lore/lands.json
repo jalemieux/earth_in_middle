@@ -296,6 +296,9 @@
   },
   {
     "id": "nogrod",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smith raises his hammer above glowing metal on an anvil. More fires light the galleries behind him.",
+    "illustrationCaption": "An imagined forge in Nogrod, a Dwarf city in the Blue Mountains.",
     "name": "Nogrod",
     "gateway": "Nogrod",
     "aliases": ["Tumunzahar", "Hollowbold"],
@@ -375,6 +378,9 @@
   },
   {
     "id": "andunie",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Houses climb the hillside above a curving bay. The setting sun casts a gold path between anchored boats.",
+    "illustrationCaption": "An artist’s view of Andúnië on the western shore of Númenor.",
     "name": "Andúnië",
     "gateway": "Andúnië",
     "aliases": ["Sunset"],

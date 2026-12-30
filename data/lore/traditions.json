@@ -201,6 +201,9 @@
   },
   {
     "id": "mathoms",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bright red bow wraps a tarnished brass object with gears and a crank. Faded ribbons lie beside the open gift box.",
+    "illustrationCaption": "An imagined mathom. Nobody remembers what it does, but it seems too good to throw away, so it becomes a birthday gift again.",
     "name": "Mathoms",
     "gateway": "Mathom",
     "aliases": ["Mathom", "Birthday presents", "Hobbit birthdays"],
