@@ -73,6 +73,9 @@
   },
   {
     "id": "bagshot-row",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A winding path connects garden gates, vegetable beds and three round doors set into a grassy bank.",
+    "illustrationCaption": "An artist’s interpretation of the gardens of Bagshot Row, home to three families below Bag End.",
     "name": "Bagshot Row",
     "gateway": "Bagshot Row",
     "aliases": ["Number Three", "No. 3 Bagshot Row"],
@@ -87,6 +90,9 @@
   },
   {
     "id": "party-field",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A long table leads to a spreading green tree lit by colourful lanterns beneath folds of pale tent cloth.",
+    "illustrationCaption": "An artist’s interpretation of the Party Field at Bilbo’s birthday. The great pavilion holds a whole tree hung with lanterns.",
     "name": "The Party Field",
     "gateway": "Party Field",
     "aliases": ["Party Tree", "The Party Tree", "Birthday Field"],
@@ -141,6 +147,9 @@
   },
   {
     "id": "great-smials",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An open manuscript rests beside stacked books. A round doorway frames a curving passage lined with shelves and lamps.",
+    "illustrationCaption": "An artist’s interpretation of the library at the Great Smials, where the Tooks kept copies of histories from Gondor.",
     "name": "The Great Smials",
     "gateway": "Great Smials",
     "aliases": ["Great Smials of the Tooks"],

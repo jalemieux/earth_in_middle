@@ -2353,6 +2353,9 @@
   },
   {
     "id": "elladan",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-haired Elf in bright mail and a silver-grey cloak looks sideways between two flames before a closed stone door.",
+    "illustrationCaption": "An artist’s interpretation of Elladan holding both torches while Aragorn kneels on the Paths of the Dead.",
     "setting": "rivendell",
     "name": "Elladan",
     "gateway": "Elladan",
@@ -4199,6 +4202,9 @@
   },
   {
     "id": "quickbeam",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A slender Ent with grey-green hair opens his arms and sings beside a spray of orange-red berries.",
+    "illustrationCaption": "An artist’s interpretation of Quickbeam singing to a rowan in Fangorn.",
     "setting": "isengard",
     "name": "Quickbeam",
     "gateway": "Quickbeam",
@@ -6061,6 +6067,9 @@
   },
   {
     "id": "folcwine",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A fair-haired king in a red cloak stands still as two riders cross the grassland side by side.",
+    "illustrationCaption": "An artist’s interpretation of Folcwine watching his sons Folcred and Fastred ride away to help Gondor in his place.",
     "setting": "region-rohan",
     "name": "Folcwine",
     "gateway": "Folcwine",
