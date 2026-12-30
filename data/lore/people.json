@@ -3780,6 +3780,9 @@
   },
   {
     "id": "mahtan",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A copper-haired Elf in a leather apron looks down at the square head of a hammer held near his face.",
+    "illustrationCaption": "An artist’s interpretation of Mahtan, the smith who taught Fëanor.",
     "name": "Mahtan",
     "gateway": "Mahtan",
     "kind": "Smith of the Noldor",
@@ -3792,6 +3795,9 @@
   },
   {
     "id": "bregor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired man in a russet cloak looks into misty woodland beside the curve and string of a wooden bow.",
+    "illustrationCaption": "An artist’s interpretation of Bregor with the bow his family kept as an heirloom.",
     "name": "Bregor",
     "gateway": "Bregor",
     "kind": "Lord of the House of Bëor",

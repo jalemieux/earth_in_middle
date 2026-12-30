@@ -759,6 +759,9 @@
   },
   {
     "id": "iron-crown",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Three bright round jewels shine in a row across a spiked dark iron band resting on red cloth.",
+    "illustrationCaption": "An artist’s study of the Iron Crown before Beren took one of its three Silmarils.",
     "name": "The Iron Crown",
     "gateway": "Iron Crown",
     "aliases": ["Crown of Morgoth"],
@@ -880,6 +883,9 @@
   },
   {
     "id": "elven-cloaks",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A folded hood rises above a leaf clasp. Broad grey folds catch green and brown light.",
+    "illustrationCaption": "An artist’s study of a cloak of Lórien. A green leaf with silver veins fastens it at the neck.",
     "name": "The cloaks of Lórien",
     "gateway": "Elven cloaks",
     "aliases": ["Elven cloaks", "Grey cloaks", "Galadhrim cloaks"],

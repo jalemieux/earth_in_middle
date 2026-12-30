@@ -352,6 +352,9 @@
   },
   {
     "id": "change-sceptre",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two hands pass a gold sceptre above a folded letter with a broken red seal.",
+    "illustrationCaption": "An artist’s interpretation of Tar-Meneldur handing the sceptre of Númenor to his son, the mariner Tar-Aldarion.",
     "name": "A mariner takes the sceptre",
     "gateway": "Tar-Aldarion",
     "aliases": ["Accession of Aldarion"],
@@ -441,6 +444,9 @@
   },
   {
     "id": "first-nazgul",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Mist curls around a single dark hood with only blackness where a face would be.",
+    "illustrationCaption": "An empty hood symbolises the first appearance of the Nazgûl around the year 2251 of the Second Age.",
     "name": "The first appearance of the Nazgûl",
     "gateway": "Nazgûl",
     "aliases": ["The Ringwraiths arise"],
