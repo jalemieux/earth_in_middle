@@ -482,6 +482,9 @@
   },
   {
     "id": "beregond",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling man in black and white bends down and offers his hand to a small hobbit on a sunlit stone street.",
+    "illustrationCaption": "An artist’s interpretation of Beregond welcoming Pippin to the Citadel of Minas Tirith.",
     "setting": "minas-tirith",
     "name": "Beregond",
     "gateway": "Beregond",
@@ -1001,6 +1004,9 @@
   },
   {
     "id": "thrain",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-bearded Dwarf in blue faces forward against misty peaks. A pale bandage crosses his brow and covers one eye.",
+    "illustrationCaption": "An artist’s interpretation of Thráin II facing the survivors the morning after the Battle of Azanulbizar.",
     "setting": "erebor",
     "name": "Thráin II",
     "gateway": "Thráin II",

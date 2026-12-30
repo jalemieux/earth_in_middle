@@ -456,6 +456,9 @@
   },
   {
     "id": "white-tree",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A slender sapling bears one cluster of white flowers above long leaves with silvery undersides. Snow lies among rocks high above a blue valley.",
+    "illustrationCaption": "An artist’s interpretation of the young White Tree that Aragorn finds at the edge of the snow on Mindolluin.",
     "name": "White Tree of Gondor",
     "gateway": "White Tree of Gondor",
     "aliases": ["Tree of the King", "Sapling of Mindolluin", "White Tree", "Nimloth"],

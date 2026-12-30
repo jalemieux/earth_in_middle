@@ -101,13 +101,16 @@
   },
   {
     "id": "sindarin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired hobbit looks up at two dark-haired Rangers talking under sunlit leaves. One gestures with a green glove.",
+    "illustrationCaption": "An artist’s interpretation of Frodo listening in Ithilien as Mablung and Damrod switch from the Common Speech to what sounds like Elvish.",
     "name": "Sindarin",
     "gateway": "Sindarin",
     "aliases": ["Grey-elven", "Sindarin Elvish"],
     "kind": "Language of the Grey-elves",
     "text": [
       {"sources": ["F", "S15"], "body": "The speech of the [sindar/Elves who remained in Beleriand] changed while their kin lived across the sea. By the time the exiles returned they had to learn it. The tongue of Thingol’s people became the everyday Elvish language of much of the West."},
-      {"sources": ["F", "IV4"], "heading": "Beyond the Elves", "body": "The [faithful/Faithful] carried it into their homes in Númenor. Thousands of years later [sam/Sam] hears [rangers-ithilien/Rangers] in Ithilien speaking a language he recognises as Elvish among themselves. The place-names of Gondor preserve it everywhere."},
+      {"sources": ["F", "IV4"], "heading": "Beyond the Elves", "body": "The [faithful/Faithful] carried it into their homes in Númenor. In Ithilien, [frodo/Frodo] hears two [rangers-ithilien/Rangers] switch from the Common Speech to what sounds to him like Elvish. The place-names of Gondor preserve it everywhere."},
       {"sources": ["II4"], "body": "At the [doors-of-durin/West-gate] a word in this language, the ordinary word for friend, opens a road through a kingdom of Dwarves."}
     ],
     "links": ["doors-of-durin", "rangers-ithilien", "dunedain", "quenya"]
