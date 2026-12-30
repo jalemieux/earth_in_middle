@@ -5294,6 +5294,9 @@
   },
   {
     "id": "marmadoc",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A silver-haired hobbit in a navy coat folds his arms as his wife rests a hand on his shoulder. A ferry crosses the river behind them.",
+    "illustrationCaption": "An artist’s interpretation of Marmadoc the Masterful, Master of Buckland, with his wife Adaldrida Bolger.",
     "setting": "bucklebury",
     "name": "Marmadoc Brandybuck",
     "gateway": "Marmadoc Brandybuck",
@@ -5378,6 +5381,9 @@
   },
   {
     "id": "rosa",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with pinned auburn curls and a pink dress holds a red rose to her cheek against a blue background.",
+    "illustrationCaption": "An artist’s interpretation of Rosa Baggins, daughter of the elder Ponto and mother of Adalgrim Took.",
     "setting": "region-the-shire",
     "name": "Rosa Baggins",
     "gateway": "Rosa Baggins",
@@ -5391,6 +5397,9 @@
   },
   {
     "id": "polo",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing hobbit in a gold waistcoat draws a boy and a girl close under orange leaves.",
+    "illustrationCaption": "An artist’s interpretation of Polo Baggins with his children Posco and Prisca.",
     "setting": "region-the-shire",
     "name": "Polo Baggins",
     "gateway": "Polo Baggins",
@@ -5417,6 +5426,9 @@
   },
   {
     "id": "ponto-ii",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A young woman in pale blue cups her hand to whisper to a bareheaded hobbit in red beneath glowing lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Ponto Baggins the younger with his daughter Angelica at Bilbo’s farewell party.",
     "setting": "region-the-shire",
     "name": "Ponto Baggins II",
     "gateway": "Ponto Baggins II",
@@ -5509,6 +5521,9 @@
   },
   {
     "id": "daisy-baggins",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A woman in green puts her arm around a boy in yellow as they look up at a glowing orange lantern.",
+    "illustrationCaption": "An artist’s interpretation of Daisy Baggins and her son Tosto Boffin at Bilbo’s farewell party.",
     "setting": "bag-end",
     "name": "Daisy Baggins",
     "gateway": "Daisy Baggins",
@@ -5652,6 +5667,9 @@
   },
   {
     "id": "belba",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A curly-haired woman in a blue bonnet rests both hands on a walking stick against rolling green hills.",
+    "illustrationCaption": "An artist’s interpretation of Belba Baggins, Bungo’s younger sister and the wife of Rudigar Bolger.",
     "setting": "region-the-shire",
     "name": "Belba Baggins",
     "gateway": "Belba Baggins",
