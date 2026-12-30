@@ -500,6 +500,9 @@
   },
   {
     "id": "silmarils",
+    "centerThumbnail": true,
+    "illustrationAlt": "Three luminous faceted jewels form a triangle on midnight blue velvet.",
+    "illustrationCaption": "Fëanor preserved the light of the Two Trees in the three Silmarils.",
     "name": "The Silmarils",
     "gateway": "Silmarils",
     "aliases": ["Great Jewels", "Silmarilli", "Jewels of Fëanor", "Silmaril"],
