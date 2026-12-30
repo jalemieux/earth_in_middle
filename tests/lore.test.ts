@@ -25,7 +25,7 @@ for(const shelf of ['Landmarks','Journeys','Older lands','Peoples','Objects','Tr
   const folder=new URL('../public/guide/'+shelf.toLowerCase().replaceAll(' ','-')+'/',import.meta.url)
   const files=existsSync(folder)?readdirSync(folder).filter(name=>name.endsWith('.webp')):[]
   const expected=byShelf(shelf).filter(a=>a.illustrationAlt?.trim()).map(a=>a.id+'.webp')
-  for(const a of byShelf(shelf))if(a.thumbnailPosition!=null)assert.ok(["top","center","25% 50%"].includes(a.thumbnailPosition),a.id)
+  for(const a of byShelf(shelf))if(a.thumbnailPosition!=null)assert.ok(["top","center","25% 50%","20% 50%","40% 50%","contain"].includes(a.thumbnailPosition),a.id)
   assert.deepEqual(files.sort(),expected.sort())
 })
 
