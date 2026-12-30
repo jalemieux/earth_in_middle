@@ -1998,6 +1998,9 @@
   },
   {
     "id": "outlands-arrive",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Armoured riders on grey horses pass cheering crowds beneath a blue and gold banner showing a silver swan-prowed ship.",
+    "illustrationCaption": "An artist’s interpretation of the last company to arrive. Imrahil leads the knights of Dol Amroth into Minas Tirith.",
     "name": "The captains of the Outlands",
     "gateway": "Captains of the Outlands",
     "aliases": ["Muster of Gondor", "Arrival of the southern companies", "Reinforcements for Minas Tirith"],
