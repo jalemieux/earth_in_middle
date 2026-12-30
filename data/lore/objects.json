@@ -598,6 +598,9 @@
   },
   {
     "id": "pipe-weed",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A wooden pipe lies across an open barrel of curled brown leaves. A second barrel stands behind it.",
+    "illustrationCaption": "An artist’s study of the Longbottom Leaf Pippin found in two barrels at Isengard.",
     "name": "Pipe-weed",
     "gateway": "Pipe-weed",
     "aliases": ["Longbottom Leaf", "Old Toby", "Southern Star", "Westmansweed", "Galenas", "Tobacco"],
@@ -626,6 +629,9 @@
   },
   {
     "id": "dragon-helm",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A gold dragon head rises above a dark metal helmet with a closed face mask and narrow eye slits.",
+    "illustrationCaption": "An artist’s interpretation of the Dragon-helm of Dor-lómin, with a likeness of Glaurung on its crest.",
     "name": "The Dragon-helm of Dor-lómin",
     "gateway": "Dragon-helm of Dor-lómin",
     "aliases": ["Helm of Hador", "Dragon Helm", "Dragon-helm"],

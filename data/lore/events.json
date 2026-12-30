@@ -1,6 +1,9 @@
 [
   {
     "id": "music-ainur",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red line cuts through braided gold and blue light. The strands spread into mountains and a winding river.",
+    "illustrationCaption": "A symbolic interpretation of the Music of the Ainur. A thread of discord crosses the other voices as a vision of the world takes shape.",
     "name": "The Music of the Ainur",
     "gateway": "Music of the Ainur",
     "aliases": ["Ainulindalë", "The Great Music"],
@@ -29,6 +32,9 @@
   },
   {
     "id": "awakening-elves",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An Elf in blue looks up wide-eyed beside a lake. A second figure gazes skyward near a tree, and a waterfall reflects in the water.",
+    "illustrationCaption": "An artist’s interpretation of the first Elves opening their eyes to the stars beside the waters of Cuiviénen.",
     "name": "The awakening at Cuiviénen",
     "gateway": "Awakening of the Elves",
     "aliases": ["Firstborn", "Awakening of the Elves"],
@@ -206,6 +212,9 @@
   },
   {
     "id": "fall-nargothrond",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A long golden dragon strides across an arched bridge over white water. Small figures run towards a doorway in the cliff.",
+    "illustrationCaption": "An artist’s interpretation of Glaurung crossing the bridge as the Elves flee towards Nargothrond.",
     "name": "The fall of Nargothrond",
     "gateway": "Battle of Tumhalad",
     "aliases": ["Battle of Tumhalad"],
