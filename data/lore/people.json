@@ -2478,7 +2478,7 @@
   },
   {
     "id": "elwing",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Elwing touches a glowing jewel on her necklace as waves break behind her in the moonlight.",
     "illustrationCaption": "In Bilbo’s song, a Silmaril shines at Elwing’s throat.",
     "name": "Elwing the White",
@@ -2496,6 +2496,9 @@
   },
   {
     "id": "tuor",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A fair-haired man in a green cloak looks up at a white gull above breaking waves.",
+    "illustrationCaption": "An artist’s interpretation of Tuor hearing the gulls by the sea.",
     "name": "Tuor",
     "gateway": "Tuor",
     "aliases": ["Tuor son of Huor"],
@@ -2525,6 +2528,9 @@
   },
   {
     "id": "turgon",
+    "thumbnailPosition": "top",
+    "illustrationAlt": "A dark-haired elf faces forward in a gold crown and white robe, holding a silver blade upright beside his face.",
+    "illustrationCaption": "Turgon, king of Gondolin, with Glamdring.",
     "name": "Turgon",
     "gateway": "Turgon",
     "aliases": ["Turukáno", "King of Gondolin"],
@@ -2634,7 +2640,7 @@
   },
   {
     "id": "turin",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Túrin rests his hand on a sword hilt, looking into the distance.",
     "illustrationCaption": "Elrond names Túrin among the great Elf-friends of old.",
     "name": "Túrin Turambar",
@@ -2759,7 +2765,7 @@
   },
   {
     "id": "luthien",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Lúthien lifts a blue sleeve embroidered with golden flowers as her dark hair streams behind her.",
     "illustrationCaption": "Lúthien Tinúviel dances beside the Esgalduin.",
     "name": "Lúthien Tinúviel",
@@ -2830,7 +2836,7 @@
   },
   {
     "id": "thingol",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "A silver-haired elf in profile wears a grey cloak fastened with leaves beneath a canopy of beeches.",
     "illustrationCaption": "Thingol Greycloak is the king of Doriath.",
     "name": "Thingol Greycloak",
@@ -2928,7 +2934,7 @@
   },
   {
     "id": "feanor",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Fëanor bends over three glowing jewels held below his face.",
     "illustrationCaption": "Fëanor makes the three Silmarils with the light of the Two Trees.",
     "name": "Fëanor",
@@ -2947,7 +2953,7 @@
   },
   {
     "id": "fingolfin",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Fingolfin looks straight ahead above a blue shield, his face framed by a silver helmet.",
     "illustrationCaption": "An artist’s interpretation of Fingolfin, High King of the Noldor.",
     "name": "Fingolfin",
@@ -2979,7 +2985,7 @@
   },
   {
     "id": "finrod",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "A fair-haired elf in blue holds out a silver-coloured ring between finger and thumb.",
     "illustrationCaption": "Finrod Felagund, king of Nargothrond, gives Barahir a ring.",
     "name": "Finrod Felagund",
@@ -3389,6 +3395,9 @@
   },
   {
     "id": "orome",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A huntsman in a green cloak looks left beside the head of a white horse. A bow rises behind his shoulder.",
+    "illustrationCaption": "An artist’s interpretation of Oromë, huntsman of the Valar, on a woodland ride.",
     "name": "Oromë",
     "gateway": "Oromë",
     "aliases": ["Béma", "Aldaron", "The Huntsman"],
@@ -3454,7 +3463,7 @@
   },
   {
     "id": "morgoth",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Three bright jewels shine in an iron crown above Morgoth’s shadowed face.",
     "illustrationCaption": "Morgoth bears the stolen Silmarils in his iron crown.",
     "name": "Morgoth",
@@ -3703,7 +3712,7 @@
   },
   {
     "id": "glaurung",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "A golden dragon turns a narrow, watchful eye towards us against dark red.",
     "illustrationCaption": "An artist’s interpretation of Glaurung, the Gold-worm.",
     "name": "Glaurung",
