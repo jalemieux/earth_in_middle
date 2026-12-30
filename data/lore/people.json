@@ -674,6 +674,9 @@
   },
   {
     "id": "helm",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A gaunt bearded man wrapped in white blows a long curved horn as snow sweeps across dark cliffs.",
+    "illustrationCaption": "An artist’s interpretation of Helm Hammerhand sounding his horn before going out into the Long Winter.",
     "setting": "helms-deep",
     "name": "Helm Hammerhand",
     "gateway": "Helm",
@@ -834,6 +837,9 @@
   },
   {
     "id": "gloin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling Dwarf in white faces us. His forked white beard falls on either side of a diamond on his chain and reaches his silver belt.",
+    "illustrationCaption": "An artist’s interpretation of Glóin, Gimli’s father, at dinner in Rivendell.",
     "setting": "erebor",
     "name": "Glóin",
     "gateway": "Glóin",
@@ -976,6 +982,9 @@
   },
   {
     "id": "thror",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-bearded Dwarf in a deep red hood holds a long silver key beside his cheek. A mountain rises behind him.",
+    "illustrationCaption": "An artist’s interpretation of Thrór with the key to the secret door of the Lonely Mountain.",
     "setting": "erebor",
     "name": "Thrór",
     "gateway": "Thrór",
@@ -1912,6 +1921,9 @@
   },
   {
     "id": "earnur",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An uncrowned rider in armour and a blue cloak sits on a black horse. Two knights follow on a winding road beneath a distant green-lit fortress.",
+    "illustrationCaption": "An artist’s interpretation of Eärnur riding to Minas Morgul. He left the crown in his father’s lap in the Houses of the Dead.",
     "setting": "minas-morgul",
     "name": "Eärnur",
     "gateway": "Eärnur",
@@ -1919,7 +1931,7 @@
     "kind": "Last King of Gondor before the Stewards",
     "text": [
       {"sources": ["A3", "A4"], "body": "At the [battle-fornost/Battle of Fornost] the [witch-king/Witch-king of Angmar] turned on the captain of Gondor. Eärnur would have fought him, but his horse bolted. [glorfindel] restrained him when he returned, foretelling that the enemy would fall by a different hand."},
-      {"sources": ["A4"], "heading": "A challenge twice delivered", "body": "After Eärnur became king the Witch-king taunted him with his flight. His Steward Mardil held him back once. Seven years later Eärnur rode with a few knights to [minas-morgul], having left his crown on his father’s tomb. No news of his death ever came."},
+      {"sources": ["A4"], "heading": "A challenge twice delivered", "body": "After Eärnur became king the Witch-king taunted him with his flight. His Steward Mardil held him back once. Seven years later Eärnur rode with a few knights to [minas-morgul], having left the crown in his father’s lap in the Houses of the Dead. No news of his death ever came."},
       {"sources": ["A4", "VI5"], "body": "There was no child and no uncontested heir. The [stewards/Stewards of Gondor] ruled in the absent king’s name until [aragorn/Aragorn] received the crown in 3019."}
     ],
     "bonds": [{"id": "earnil", "label": "Father"}],
@@ -2245,6 +2257,9 @@
   },
   {
     "id": "celeborn",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grave Elf in white robes looks straight ahead. Long silver hair falls over his shoulders against a great trunk framed by golden leaves.",
+    "illustrationCaption": "An artist’s interpretation of Celeborn, Lord of Lórien, beneath a mallorn.",
     "setting": "caras-galadhon",
     "name": "Celeborn",
     "gateway": "Celeborn",

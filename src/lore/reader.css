@@ -27,8 +27,8 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-bar input{margin:0;min-width:0;flex:1;height:22px;padding:0;background:none;border:0;color:var(--chalk);font-size:14px;outline:none}
 #lore-reader input::placeholder{color:#bac9c7}
 #lore-reader .lr-scroll{min-width:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#506865 transparent;scroll-padding:30px}
-/* The reader restores the shelf offset itself. Avoid a second adjustment as rows settle. */
-#lore-reader .lr-directory{overflow-anchor:none}
+/* The reader restores the reading offset itself. Avoid a second adjustment as rows settle. */
+#lore-reader .lr-scroll{overflow-anchor:none}
 #lore-reader .lr-directory,#lore-reader .lr-article{padding:clamp(26px,4.8vw,58px);padding-bottom:80px}
 #lore-reader .lr-article{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,30%);grid-template-rows:auto 1fr;
   column-gap:clamp(22px,4.5vw,56px);grid-template-areas:"intro rail" "story rail";align-items:start}
