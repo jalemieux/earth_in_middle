@@ -15,13 +15,43 @@ function landscape(p: Location) {
   return `<img src="${picture(p.id)}" width="760" height="331" alt="">`
 }
 
+// Plot the boat leg at one scale for both stops. The banks are schematic.
+function crossing(route: BookRoute, current: Location) {
+  const [origin, leg] = route.stops
+  const start = origin.place
+  const end = leg.place
+  const scale = 186 / (end.x - start.x)
+  const x = (p: { x: number; z: number }) => Math.round(117 + (p.x - start.x) * scale)
+  const y = (p: { x: number; z: number }) => Math.round(88 + (p.z - start.z) * scale)
+  const points = leg.line.map(p => x(p) + ',' + y(p)).join(' ')
+  const marker = (place: Location, labelX: number) => {
+    const active = current.id === place.id
+    return `<g transform="translate(${x(place)},${y(place)})">
+      <circle r="${active ? 12 : 6}" fill="${active ? '#992d15' : '#163435'}" stroke="#fff1b4" stroke-width="3"/>
+      ${active ? '<circle r="4" fill="white"/>' : ''}
+      <text x="${labelX - x(place)}" y="34">${place.name}</text>
+      ${active ? `<text x="${labelX - x(place)}" y="57" class="here">You are here</text>` : ''}
+    </g>`
+  }
+  return `<svg class="crossing" role="img" aria-label="Across Nen Hithoel from Parth Galen to Amon Lhaw. You are at ${current.name}." viewBox="0 0 420 198">
+    <rect width="420" height="198" fill="#265966"/>
+    <path fill="#425938" stroke="#a6a16d" stroke-width="3" d="M-4 -4H153 Q144 42 117 88 T129 202H-4Z M424 -4H271 Q261 55 303 ${y(end)} T283 202H424Z"/>
+    <text x="210" y="37">Nen Hithoel</text>
+    <polyline points="${points}" stroke="#ffdf72" stroke-dasharray="7 7" stroke-width="4"/>
+    ${marker(start, 82)}
+    ${marker(end, 338)}
+  </svg>`
+}
+
 function map(p: Location, journey?: BookRoute, km = 0) {
+  const detail = journey?.id === 'frodo-and-sam' && (p.id === 'parth-galen' || p.id === 'amon-lhaw')
+    ? crossing(journey, p) : ''
   const route = journey?.line.map(p => Math.round(p.x) + ',' + Math.round(p.z)).join(' ')
   const target = journey ? 'route=' + journey.id + '&at=' + km : 'place=' + p.id
   const regions = ['the-shire', 'eriador', 'mirkwood', 'gondor', 'rohan', 'mordor']
     .map(id => getPlace('region-' + id)).filter(r => Math.abs(r.x - p.x) > 340 || Math.abs(r.z - p.z) > 175)
   return `<figure class="pocket-map">
-    <svg role="img" aria-label="${p.name} on the map of Middle-earth" viewBox="370 1210 2800 1950">
+    ${detail || `<svg role="img" aria-label="${p.name} on the map of Middle-earth" viewBox="370 1210 2800 1950">
       <image href="${art('/guide/map.webp')}" x="370" y="1210" width="2800" height="1950" preserveAspectRatio="none"/>
       ${regions.map(r => `<text x="${r.x}" y="${r.z}">${r.name}</text>`).join('')}
       ${route ? `<polyline points="${route}" stroke="#382823" stroke-width="33"/>
@@ -30,12 +60,12 @@ function map(p: Location, journey?: BookRoute, km = 0) {
         <circle r="92" fill="#ffeaca66"/><circle r="51" stroke="#fff0b2" stroke-width="18" fill="#8e2d17"/>
         <circle r="16" fill="white"/>
       </g>
-    </svg>
+    </svg>`}
     ${hasFullAtlas ? `<a class="outline map-3d" href="${fullAtlasLink(target)}">${icon('Map', 19)}
       ${journey ? 'Follow this journey in 3D' : 'Visit in 3D'} ${icon('ArrowRight', 17)}</a>` : ''}
-    <figcaption>Atlas relief adapted from ${metadata.terrain.credit}
+    ${detail ? '<figcaption>Crossing route with simplified shores</figcaption>' : `<figcaption>Atlas relief adapted from ${metadata.terrain.credit}
       <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">License</a>
-    </figcaption>
+    </figcaption>`}
   </figure>`
 }
 

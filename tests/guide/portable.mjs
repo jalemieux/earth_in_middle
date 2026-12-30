@@ -87,6 +87,18 @@ try {
   await tap('[data-stop].outline')
   assert.equal(await el('.pocket-map g').getAttribute('transform'), before)
   await tap('.atlas-link')
+  await tap('.map-tabs a[href="#atlas&journeys"]')
+  await tap('.journey-list a[href="#atlas&route=frodo-and-sam"]')
+  const crossing = el('.crossing')
+  const bounds = await crossing.boundingBox()
+  for (const [index, shore] of ['Parth Galen', 'Amon Lhaw', 'Parth Galen'].entries()) {
+    assert.deepEqual(await crossing.boundingBox(), bounds)
+    assert.deepEqual(await crossing.locator('g text:first-of-type').allTextContents(), ['Parth Galen', 'Amon Lhaw'])
+    assert.equal(await crossing.locator('g:has(.here) text').first().textContent(), shore)
+    if (index === 0) await tap('[data-stop].gold')
+    if (index === 1) await tap('[data-stop].outline')
+  }
+  await tap('.atlas-link')
   const places = await el('.place-list a').evaluateAll(list => list.map(a => a.hash))
   assert.equal(places.length, 30)
   await checkImages()
