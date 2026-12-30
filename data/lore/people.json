@@ -2478,6 +2478,9 @@
   },
   {
     "id": "elwing",
+    "centerThumbnail": true,
+    "illustrationAlt": "Elwing touches a glowing jewel on her necklace as waves break behind her in the moonlight.",
+    "illustrationCaption": "In Bilbo’s song, a Silmaril shines at Elwing’s throat.",
     "name": "Elwing the White",
     "gateway": "Elwing",
     "aliases": ["Elwing", "Star-spray"],
@@ -2827,6 +2830,9 @@
   },
   {
     "id": "thingol",
+    "centerThumbnail": true,
+    "illustrationAlt": "A silver-haired elf in profile wears a grey cloak fastened with leaves beneath a canopy of beeches.",
+    "illustrationCaption": "Thingol Greycloak is the king of Doriath.",
     "name": "Thingol Greycloak",
     "gateway": "Thingol",
     "aliases": ["Elwë", "Elu Thingol", "Elwë Singollo", "Greycloak"],
@@ -2941,6 +2947,9 @@
   },
   {
     "id": "fingolfin",
+    "centerThumbnail": true,
+    "illustrationAlt": "Fingolfin looks straight ahead above a blue shield, his face framed by a silver helmet.",
+    "illustrationCaption": "An artist’s interpretation of Fingolfin, High King of the Noldor.",
     "name": "Fingolfin",
     "gateway": "Fingolfin",
     "aliases": ["Nolofinwë", "Aracáno"],
@@ -3694,6 +3703,9 @@
   },
   {
     "id": "glaurung",
+    "centerThumbnail": true,
+    "illustrationAlt": "A golden dragon turns a narrow, watchful eye towards us against dark red.",
+    "illustrationCaption": "An artist’s interpretation of Glaurung, the Gold-worm.",
     "name": "Glaurung",
     "gateway": "Glaurung",
     "aliases": ["Father of Dragons", "The Gold-worm"],
