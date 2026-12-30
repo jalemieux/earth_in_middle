@@ -231,14 +231,14 @@ export function articlePage(a:Entry,saved:boolean,links:ViewLinks){
     </header>
     <aside class="lr-rail${a.shelf==='Characters'?' lr-person':''}">
       ${plate?plate:a.place||storyRoute?mapFor(a,storyRoute):relatedImage||(anchor?mapFor(anchor):'')}
-      ${a.illustrationAlt&&!a.place&&location&&(a.shelf!=='Events'||altImage)?card(location):''}
+      ${a.illustrationAlt&&!a.place&&!storyRoute&&location&&(a.shelf!=='Events'||altImage)?card(location):''}
       ${records(a)}
       ${walk}
       ${a.when?`<button class="lr-travel lr-branch" data-lore="timeline">${icon('Clock',17)}Browse the timeline${icon('ChevronRight',16)}</button>`:''}
       ${kin(a.id).length?`<button class="lr-travel lr-branch" data-lore="family-${a.id}">${icon('Network',17)}Family tree${icon('ChevronRight',16)}</button>`:''}
       ${nav}
       ${a.illustrationAlt&&(a.shelf==='Characters'||a.shelf==='Events')&&anchor&&!altImage?mapFor(anchor):''}
-      ${a.place&&image?mapFor(a):''}
+      ${image&&(a.place||storyRoute)?mapFor(a,storyRoute):''}
       ${a.place?areaGuide(a,links):''}
       ${a.profile?travel(links.profile(a.id),'Character guide','PersonStanding'):''}
       ${route?travel(links.atlas('route='+route.id),'Follow the journey','Route'):''}
