@@ -127,7 +127,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-card img[data-crop="31% 50%"]{object-position:31% 50%}
 #lore-reader .lr-card img[data-crop="40% 50%"]{object-position:40% 50%}
 #lore-reader .lr-card img[data-crop="20% 50%"]{object-position:20% 50%}
-#lore-reader .lr-card img[data-crop="contain"]{object-fit:contain;object-position:center}
+#lore-reader :is(.lr-card,.lr-event) img[data-crop="contain"]{object-fit:contain;object-position:center}
 #lore-reader .lr-event img{flex:none;width:43px;height:48px;object-fit:cover;border-radius:7px;margin-right:8px}
 #lore-reader .lr-card i,#lore-reader .lr-source i{background:#293e3d;color:var(--gilt);display:grid;place-items:center}
 #lore-reader :is(.lr-card,.lr-source) small{display:block;font:425 12px/1.4 Inter,sans-serif;color:var(--fern);margin-top:3px}

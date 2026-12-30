@@ -384,6 +384,9 @@
   },
   {
     "id": "armenelos",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white trunk branches against shadowed arches in a sunlit courtyard surrounded by red tile roofs.",
+    "illustrationCaption": "An artist’s interpretation of Armenelos, with Nimloth the White Tree in the King’s Court.",
     "name": "Armenelos",
     "gateway": "Armenelos",
     "aliases": ["City of the Kings", "Armenelos the Golden", "Arminalêth"],
