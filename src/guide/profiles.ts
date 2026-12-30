@@ -258,9 +258,9 @@ export const profiles: Profile[] = [
     aliases: 'Captain of the White Tower Horn Gondor',
     story: 'Boromir has spent years protecting his city. He travels alone to ask the Elves about a strange dream. On the road south he has eight new friends to protect.',
     powers: [
-      ['Shield', 'Shield guard', 'He can block danger while smaller friends get away.'],
-      ['Volume2', 'Horn of Gondor', 'A blast from his great horn rings out across the hills.'],
-      ['BicepsFlexed', 'Mighty shoulders', 'He pushes through deep snow to clear a way for the hobbits.'],
+      ['Shield', 'Shield guard', 'He carries a shield alongside his sword when the Fellowship sets out from Rivendell.', [{ key: 'II3', label: 'Boromir’s gear' }]],
+      ['Volume2', 'Horn of Gondor', 'A blast from his great horn rings out across the hills.', [{ key: 'III1', label: 'The horn call' }]],
+      ['BicepsFlexed', 'Mighty shoulders', 'He carries Pippin on his back and pushes snow aside for those behind him.', [{ key: 'II3', label: 'Through the snow' }]],
     ],
     snag: 'He wants to protect his home so badly that the Ring can tempt him.',
     secret: 'He and his brother Faramir both heard the same riddle in their dreams.',
