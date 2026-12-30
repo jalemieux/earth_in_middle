@@ -4824,6 +4824,9 @@
   },
   {
     "id": "tolman-gardner",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing boy in a blue waistcoat cups his cheeks in both hands on a doorstep before a round green door.",
+    "illustrationCaption": "An artist’s interpretation of Tolman Gardner, the youngest of Sam and Rose’s thirteen children.",
     "setting": "bag-end",
     "name": "Tolman Gardner",
     "gateway": "Tolman Gardner",
@@ -5051,6 +5054,9 @@
   },
   {
     "id": "isengrim-iii",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An elderly hobbit with white sideburns faces the viewer, hands clasped on an oak table in front of bookshelves.",
+    "illustrationCaption": "An artist’s interpretation of Isengrim III, who succeeded his father Gerontius as Thain of the Shire.",
     "setting": "tuckborough",
     "name": "Isengrim Took III",
     "gateway": "Isengrim Took III",
@@ -5106,6 +5112,9 @@
   },
   {
     "id": "hildifons",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A traveller with a walking stick looks over his shoulder. A red blanket is strapped to his pack and a lane winds into mist.",
+    "illustrationCaption": "An artist’s interpretation of Hildifons Took setting out on the journey from which he never returned.",
     "setting": "region-the-shire",
     "name": "Hildifons Took",
     "gateway": "Hildifons Took",
@@ -5145,6 +5154,9 @@
   },
   {
     "id": "donnamira",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in blue and a man in a plum waistcoat turn towards one another laughing beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Donnamira Took, the middle daughter of the Old Took, with her husband Hugo Boffin.",
     "setting": "region-the-shire",
     "name": "Donnamira Took",
     "gateway": "Donnamira Took",
@@ -5238,6 +5250,9 @@
   },
   {
     "id": "pimpernel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit in green looks down at a small brass horn above an opened paper cracker under lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Pimpernel Took examining a tiny horn from a musical cracker at Bilbo’s party.",
     "setting": "tuckborough",
     "name": "Pimpernel Took",
     "gateway": "Pimpernel Took",
@@ -5251,6 +5266,9 @@
   },
   {
     "id": "pervinca",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A girl in yellow with two braids holds a red parcel tied with a wide cream bow. Tents rise beyond a white gate.",
+    "illustrationCaption": "An artist’s interpretation of Pervinca Took with a present at the white gate of Bilbo’s party.",
     "setting": "tuckborough",
     "name": "Pervinca Took",
     "gateway": "Pervinca Took",
