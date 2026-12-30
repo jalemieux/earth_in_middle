@@ -3313,6 +3313,9 @@
   },
   {
     "id": "orodreth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An Elf in red looks down at a gold crown with leaf-shaped points on a dark blue cushion.",
+    "illustrationCaption": "An artist’s interpretation of Orodreth receiving the crown of Nargothrond from Finrod.",
     "name": "Orodreth",
     "gateway": "Orodreth",
     "kind": "King of Nargothrond",
@@ -3373,6 +3376,9 @@
   },
   {
     "id": "mim",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-bearded Dwarf in a rust-red hood peers between two slabs of rock, gripping the edge of one.",
+    "illustrationCaption": "An artist’s interpretation of Mîm at the entrance to his hidden home.",
     "name": "Mîm",
     "gateway": "Mîm",
     "aliases": ["Mîm the Petty-dwarf"],
@@ -3441,6 +3447,9 @@
   },
   {
     "id": "manwe",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired figure in blue looks towards a snow-covered summit rising through the clouds.",
+    "illustrationCaption": "An artist’s interpretation of Manwë Súlimo, the Elder King of Bilbo’s song, high above the clouds.",
     "name": "Manwë Súlimo",
     "gateway": "Manwë",
     "aliases": ["Manwë", "Súlimo", "Elder King"],
@@ -3579,6 +3588,9 @@
   },
   {
     "id": "nienna",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bright tear runs down a bowed face beneath a grey veil. Two bare trunks rise behind her.",
+    "illustrationCaption": "An artist’s interpretation of Nienna mourning the loss of the Two Trees.",
     "name": "Nienna",
     "gateway": "Nienna",
     "aliases": ["Lady of mercy"],
@@ -3640,6 +3652,9 @@
   },
   {
     "id": "lorien-irmo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Irmo rests with eyes closed between violet irises, a lavender robe around his shoulders.",
+    "illustrationCaption": "An artist’s interpretation of Irmo, the Vala of dreams, in his gardens in Valinor.",
     "name": "Irmo of Lórien",
     "gateway": "Irmo",
     "aliases": ["Irmo", "Lórien", "Master of dreams"],
