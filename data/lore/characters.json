@@ -18,7 +18,7 @@
     "facts": [
       {"label": "Born", "value": "22 September 2968, Third Age", "sources": ["I1", "C"]},
       {"label": "Home", "value": "[bag-end], [hobbiton]", "sources": ["I1"]},
-      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BC"]}
     ]
   },
   {
@@ -61,7 +61,7 @@
     "facts": [
       {"label": "Born", "value": "22 September 2890, Third Age", "sources": ["I1", "C"]},
       {"label": "Homes", "value": "[bag-end] and [rivendell]", "sources": ["I1", "II1"]},
-      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BC"]}
     ]
   },
   {
@@ -72,9 +72,9 @@
     "kind": "One of the Istari",
     "text": [
       {"sources": ["Vala", "UIst"], "body": "Long before hobbits knew him for fireworks, the Maia Olórin went among the Elves, sometimes unseen. He learned pity and patience from Nienna. When he came to Middle-earth as one of the [istari/Wizards], he accepted the limits of an old body. He could tire, suffer and be afraid."},
-      {"sources": ["Rings", "UIst", "II2"], "heading": "A ring at the harbour", "body": "[cirdan/Círdan] saw something in the last of the arriving Wizards that the others did not. He gave Gandalf [narya], the Ring of Fire. Its gift suited the work ahead, sustaining courage in people who would have to resist [sauron] for themselves. In Gondor the name Mithrandir remembers the grey traveller they saw on their roads."},
-      {"sources": ["UEr", "H1", "II2"], "heading": "Why a hobbit and a dragon mattered", "body": "A meeting with [thorin/Thorin] at [bree] brought two worries together. The Dwarf wanted his home back. Gandalf feared what a dragon in the North might do if Sauron drew it into a war. His choice of [bilbo/Bilbo] for the company linked the fate of [erebor] to a much smaller home in the Shire."},
-      {"sources": ["I2", "II2", "III9"], "heading": "The test of fire", "body": "Gandalf spends years pursuing the history of Bilbo’s ring. In the archives of [minas-tirith] he finds a description written by [isildur]. Heating the Ring in Frodo’s hearth brings out the writing Isildur saw. Later, [saruman/Saruman’s] offer of partnership shows how dangerous the desire to control such a weapon has become."},
+      {"sources": ["B3", "VI9", "Rings", "UIst", "II2"], "heading": "A ring at the harbour", "body": "[cirdan/Círdan] saw something in the last of the arriving Wizards that the others did not. He gave Gandalf [narya], the Ring of Fire. Its gift suited the work ahead, sustaining courage in people who would have to resist [sauron] for themselves. In Gondor the name Mithrandir remembers the grey traveller they saw on their roads."},
+      {"sources": ["AD", "UEr", "H1", "II2"], "heading": "Why a hobbit and a dragon mattered", "body": "A meeting with [thorin/Thorin] at [bree] brought two worries together. The Dwarf wanted his home back. Gandalf feared what a dragon in the North might do if Sauron drew it into a war. His choice of [bilbo/Bilbo] for the company linked the fate of [erebor] to a much smaller home in the Shire."},
+      {"sources": ["I2", "II2"], "heading": "The test of fire", "body": "Gandalf spends years pursuing the history of Bilbo’s ring. In the archives of [minas-tirith] he finds a description written by [isildur]. Heating the Ring in Frodo’s hearth brings out the writing Isildur saw. Later, [saruman/Saruman’s] offer of partnership shows how dangerous the desire to control such a weapon has become."},
       {"sources": ["II5", "III5", "III6"], "heading": "The return", "body": "The battle with [balrog/Durin’s Bane] continues far below the bridge of [moria] and up the Endless Stair to [celebdil]. Gandalf dies and is sent back. When he meets the hunters in Fangorn his familiar voice is easier to recognise than his white clothes. His first urgent errand is to bring [theoden/Théoden] back into the affairs of his kingdom."},
       {"sources": ["VI7", "VI9"], "heading": "Leaving the work to others", "body": "On the road home Gandalf parts from the hobbits to visit [tom/Tom Bombadil]. They must put the Shire right themselves. At the [grey-havens] the keeper of Narya can at last wear it openly. The work of the Three is finished."},
       {"sources": ["IV5", "UIst", "V1"], "heading": "The names Faramir remembers", "body": "[faramir] remembers the visitor to his father’s archive listing his names. The list took him from Olórin in the West to Tharkûn among the [dwarves/Dwarves] and Incánus in the south. In the North, where the hobbits first met him, he was Gandalf. Hearing Mithrandir on the lips of a captain of Gondor gives [frodo/Frodo] a friend in unexpected country."}
@@ -82,9 +82,9 @@
     "bonds": [{"id": "cirdan", "label": "Entrusted him with the Ring of Fire"}, {"id": "saruman", "label": "Fellow Wizard and rival"}, {"id": "shadowfax", "label": "Companion on the roads of Rohan and Gondor"}],
     "links": ["glamdring", "radagast", "gwaihir", "white-council", "pippin"],
     "facts": [
-      {"label": "Order", "value": "[istari/The Istari]", "sources": ["UIst"]},
+      {"label": "Order", "value": "[istari/The Istari]", "sources": ["B3", "UIst"]},
       {"label": "Returned", "value": "14 February 3019, Third Age", "sources": ["BW", "III5"]},
-      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BC"]}
     ]
   },
   {
@@ -105,7 +105,7 @@
     "links": ["region-gondor", "dunedain", "one-ring", "boromir", "legolas", "gimli", "grey-company-party"],
     "facts": [
       {"label": "Born", "value": "1 March 2931, Third Age", "sources": ["B3", "A5"]},
-      {"label": "Crowned", "value": "1 May 3019 at [minas-tirith]", "sources": ["BW", "VI5"]},
+      {"label": "Crowned", "value": "1 May 3019 at [minas-tirith]", "sources": ["BC", "VI5"]},
       {"label": "Died", "value": "1 March 120, Fourth Age", "sources": ["BA", "A5"]}
     ]
   },
@@ -469,7 +469,7 @@
       {"sources": ["S5", "S9", "S15", "UGal"], "body": "A daughter of [finarfin/Finarfin] and [earwen/Eärwen], Galadriel grew up in [aman] in the light of the [two-trees/Two Trees]. In the published Silmarillion she crosses the grinding ice into Middle-earth. In [doriath] she learns from [melian] and meets [celeborn]. Their daughter [celebrian/Celebrían] will become the mother of [arwen/Arwen]."},
       {"sources": ["UGal", "Rings", "II7"], "heading": "The keeper of water", "body": "Galadriel wears [nenya], a ring with a white stone. In [region-lothlorien/Lórien] it helps her preserve something of the older world. When [frodo/Frodo] offers her the [one-ring/One Ring], he offers a way out of a terrible dilemma. Destroying it will end the power of the Three as surely as a victory for Sauron would put their bearers in his hands."},
       {"sources": ["II7", "II8", "VI9"], "heading": "What the companions take away", "body": "After refusing the Ring, she chooses unusually personal gifts. [sam/Sam] gets [garden-box/earth for his garden]. [gimli] asks for one hair and receives three. For Frodo she catches the light of [earendil/Eärendil] in water. The [phial/Phial of Galadriel] will shine in places where she herself has never set foot."},
-      {"sources": ["BW", "VI6", "VI9"], "heading": "The end of the Golden Wood", "body": "After the fall of Sauron the Elves cross the Anduin. Galadriel throws down the walls of [dol-guldur]. Two years later she sails from the [grey-havens]. Celeborn remains in Middle-earth for a time, and the wood slowly empties."},
+      {"sources": ["BW", "BC", "VI6", "VI9"], "heading": "The end of the Golden Wood", "body": "After the fall of Sauron the Elves cross the Anduin. Galadriel throws down the walls of [dol-guldur]. Two years later she sails from the [grey-havens]. Celeborn remains in Middle-earth for a time, and the wood slowly empties."},
       {"sources": ["Shib", "UGal", "II8"], "heading": "A father, a mother and a lover", "body": "[finarfin] called his daughter Artanis, a noble woman. Her mother [earwen] chose Nerwen, a name recalling her remarkable strength and stature. The name she preferred came from [celeborn/Celeborn]. It pictures the light of her hair gathered like a crown. Far away in another age [gimli] will ask for a single strand of that hair."}
     ],
     "bonds": [{"id": "celeborn", "label": "Husband and joint ruler of Lórien"}, {"id": "finrod", "label": "Brother and lord of Nargothrond"}, {"id": "celebrian", "label": "Daughter who sailed before her"}],
@@ -478,7 +478,7 @@
     "facts": [
       {"label": "Birthplace", "value": "[valinor] in the light of the [two-trees/Two Trees]", "sources": ["S5", "UGal"]},
       {"label": "Ring", "value": "[nenya], the Ring of Adamant", "sources": ["II7"]},
-      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BC"]}
     ]
   },
   {
@@ -521,7 +521,7 @@
     "facts": [
       {"label": "Order", "value": "[istari/The Istari]", "sources": ["UIst"]},
       {"label": "Seat", "value": "[isengard] from 2759, Third Age", "sources": ["B3"]},
-      {"label": "Killed", "value": "3 November 3019 at [bag-end]", "sources": ["VI8", "BW"]}
+      {"label": "Killed", "value": "3 November 3019 at [bag-end]", "sources": ["VI8", "BC"]}
     ]
   },
   {
@@ -541,7 +541,7 @@
     "links": ["ring-of-barahir"],
     "facts": [
       {"label": "Born", "value": "241, Third Age", "sources": ["B3"]},
-      {"label": "Wedding", "value": "Midsummer 3019 at [minas-tirith]", "sources": ["VI5", "BW"]},
+      {"label": "Wedding", "value": "Midsummer 3019 at [minas-tirith]", "sources": ["VI5", "BC"]},
       {"label": "Died", "value": "The winter after Aragorn, at [cerin-amroth]", "sources": ["A5"]}
     ]
   },
@@ -603,7 +603,7 @@
     "facts": [
       {"label": "Born", "value": "First Age, near the [mouths-sirion/Mouths of Sirion]", "sources": ["S24"]},
       {"label": "Founded", "value": "[rivendell] in 1697, Second Age", "sources": ["B2"]},
-      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BW"]}
+      {"label": "Sailed West", "value": "29 September 3021, Third Age", "sources": ["VI9", "BC"]}
     ]
   },
   {

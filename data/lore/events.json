@@ -1727,8 +1727,8 @@
     "setting": "dol-guldur",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["BW"], "body": "[celeborn] crosses Anduin with the host of Lórien. The fortress that has long poisoned the forest is taken. [galadriel] throws down its walls and opens the pits to the light. The annals give the date of the crossing but leave the work of destruction undated."},
-      {"sources": ["BW"], "heading": "A wood with a new name", "body": "On 6 April Celeborn meets [thranduil] in the forest. They call it Eryn Lasgalen, the Wood of Greenleaves. The north remains Thranduil’s and the south becomes East Lórien. The middle lands go to the Beornings and Woodmen."}
+      {"sources": ["BW", "BC"], "body": "[celeborn] crosses Anduin with the host of Lórien. The fortress that has long poisoned the forest is taken. [galadriel] throws down its walls and opens the pits to the light. The destruction began on 28 March. The annals give no date for its completion."},
+      {"sources": ["BW", "BC"], "heading": "A wood with a new name", "body": "On 6 April Celeborn meets [thranduil] in the forest. They call it Eryn Lasgalen, the Wood of Greenleaves. The north remains Thranduil’s and the south becomes East Lórien. The middle lands go to the Beornings and Woodmen."}
     ],
     "when": "3-3019-03-28",
     "date": "28 March – 6 April 3019",
@@ -1742,7 +1742,7 @@
     "setting": "field-of-cormallen",
     "kind": "After the battle",
     "text": [
-      {"sources": ["VI4", "BW"], "body": "[sam/Sam] wakes in a bed under the trees and sees a friend he believed dead in Moria. For the ceremony he and Frodo are asked to put on their worn travelling clothes again. The king bows to them before the assembled host."},
+      {"sources": ["VI4", "BC"], "body": "[sam/Sam] wakes in a bed under the trees and sees a friend he believed dead in Moria. For the ceremony he and Frodo are asked to put on their worn travelling clothes again. The king bows to them before the assembled host."},
       {"sources": ["VI4"], "heading": "A story they can hear", "body": "On the stairs above Minas Morgul, Sam wondered whether anyone would put their adventure into a tale. On the field in Ithilien a minstrel asks leave to sing it. At last the two hobbits can listen to their own story."}
     ],
     "when": "3-3019-04-08",
@@ -1757,7 +1757,7 @@
     "setting": "minas-tirith",
     "kind": "Return of the King",
     "text": [
-      {"sources": ["VI5", "BW"], "body": "At the gate [faramir] offers to surrender his office. [aragorn/Aragorn] gives him back the white rod, then waits for the people to accept him as king. The crown has come from the tombs. Frodo carries it forward and Gandalf sets it on the king’s head."},
+      {"sources": ["VI5", "BC"], "body": "At the gate [faramir] offers to surrender his office. [aragorn/Aragorn] gives him back the white rod, then waits for the people to accept him as king. The crown has come from the tombs. Frodo carries it forward and Gandalf sets it on the king’s head."},
       {"sources": ["VI5"], "heading": "Judgements of a new reign", "body": "The guard [beregond] must leave the Citadel for shedding blood in the Hallows. He is appointed captain of the guard of the man he saved. The sentence sends him with Faramir to Ithilien."}
     ],
     "when": "3-3019-05-01",
@@ -1772,7 +1772,7 @@
     "setting": "minas-tirith",
     "kind": "Return of the King",
     "text": [
-      {"sources": ["VI5", "BW", "A5"], "body": "On the eve of Midsummer a company from the North comes into the city. [elrond/Elrond] brings the last heirloom he withheld from the young Aragorn, the sceptre of Annúminas. His daughter has come to fulfil a promise made on a green hill nearly forty years earlier."},
+      {"sources": ["VI5", "BC", "A5"], "body": "On the eve of Midsummer a company from the North comes into the city. [elrond/Elrond] brings the last heirloom he withheld from the young Aragorn, the sceptre of Annúminas. His daughter has come to fulfil a promise made on a green hill nearly forty years earlier."},
       {"sources": ["A5", "VI6"], "heading": "The price at the end of summer", "body": "At Midsummer [aragorn/Aragorn] and [arwen/Arwen] marry. The friendship of Elves and Men is renewed in the royal house. For Elrond the price becomes clear when he and Arwen take leave of one another in the hills beneath the mountains."}
     ],
     "when": "3-3019-06-30",
@@ -1787,7 +1787,7 @@
     "setting": "barrowfield",
     "kind": "The journey home",
     "text": [
-      {"sources": ["VI6", "BW"], "body": "[theoden] comes home to Edoras on a golden bier. Riders pass round the new mound singing of their king. [merry/Merry] rides with them, weeps and makes his own farewell to the lord who received him as a son."},
+      {"sources": ["VI6", "BC"], "body": "[theoden] comes home to Edoras on a golden bier. Riders pass round the new mound singing of their king. [merry/Merry] rides with them, weeps and makes his own farewell to the lord who received him as a son."},
       {"sources": ["VI6"], "body": "At the feast [eomer] announces the betrothal of his sister [eowyn] to [faramir]. Before Merry goes, she gives him a silver horn from an older northern story. It will soon be heard far from Rohan."}
     ],
     "when": "3-3019-08-10",
@@ -1802,7 +1802,7 @@
     "setting": "bywater",
     "kind": "The journey home",
     "text": [
-      {"sources": ["VI8", "BW"], "body": "The [horn-of-mark] has called the neighbourhood to arms. [merry/Merry] and [pippin/Pippin] organise a trap on the road. [frodo/Frodo] tries to prevent needless killing. When the fighting ends nineteen hobbits are dead. A new mound above [bywater] will be kept green."},
+      {"sources": ["VI8", "BC"], "body": "The [horn-of-mark] has called the neighbourhood to arms. [merry/Merry] and [pippin/Pippin] organise a trap on the road. [frodo/Frodo] tries to prevent needless killing. When the fighting ends nineteen hobbits are dead. A new mound above [bywater] will be kept green."},
       {"sources": ["VI8"], "heading": "One last chance to go free", "body": "At [bag-end], Frodo spares [saruman] even after an attempt on his life. [grima] kills his former master and falls to hobbit arrows. The war ends on the doorstep. Putting the Shire back together will take a different set of skills."}
     ],
     "when": "3-3019-11-03",
@@ -1817,7 +1817,7 @@
     "setting": "hobbiton",
     "kind": "Third Age",
     "text": [
-      {"sources": ["VI9", "BW"], "body": "Sam spends the winter travelling the Shire planting trees. A grain of the [garden-box/earth Galadriel gave him] goes with each sapling. In the [party-field/Party Field] he plants the silver nut from the box. By spring a young [mallorn/mallorn] stands where the old tree was cut down."},
+      {"sources": ["VI9", "BC"], "body": "Sam spends the winter travelling the Shire planting trees. A grain of the [garden-box/earth Galadriel gave him] goes with each sapling. In the [party-field/Party Field] he plants the silver nut from the box. By spring a young [mallorn/mallorn] stands where the old tree was cut down."},
       {"sources": ["VI9"], "heading": "A crowded house", "body": "On 1 May [sam/Sam] and [rose-cotton] marry. Frodo’s solution to Sam’s worry about having to leave him is simple. Both of them will come to live at [bag-end]. In the abundant year there are weddings and children all over the Shire."}
     ],
     "when": "3-3020",
@@ -1832,7 +1832,7 @@
     "setting": "grey-havens",
     "kind": "End of the Third Age",
     "text": [
-      {"sources": ["VI9", "BW"], "body": "At [grey-havens] the keepers of the Three can at last wear their rings openly. [gandalf], [galadriel] and [elrond/Elrond] sail with [bilbo/Bilbo] and [frodo/Frodo]. The road that began in the Shire ends for two Ring-bearers on the far side of the sea."},
+      {"sources": ["VI9", "BC"], "body": "At [grey-havens] the keepers of the Three can at last wear their rings openly. [gandalf], [galadriel] and [elrond/Elrond] sail with [bilbo/Bilbo] and [frodo/Frodo]. The road that began in the Shire ends for two Ring-bearers on the far side of the sea."},
       {"sources": ["VI9"], "heading": "The return no one must make alone", "body": "Gandalf has sent word to Merry and Pippin. Three friends watch the ship dwindle and three ride home together. In time [sam/Sam] returns to the door where Rose puts their daughter into his arms."},
       {"sources": ["D", "BA"], "heading": "Reckonings differ", "body": "The departure marks the end of the age in the great narrative. Gondor reckons the Fourth Age from the preceding 25 March. The Shire keeps its own numbering."}
     ],

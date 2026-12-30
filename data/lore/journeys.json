@@ -174,7 +174,7 @@
     "aliases": ["The Ring-bearers depart", "Last ride", "Journey to the Havens"],
     "kind": "21 to 29 September 3021",
     "text": [
-      {"sources": ["VI9", "BW"], "body": "[frodo/Frodo] asks [sam/Sam] to come with him for a little way in September. He gives him a book with some blank pages at the end. When the friends set out from [bag-end] Sam still thinks the purpose of the journey is a visit to Rivendell."},
+      {"sources": ["VI9", "BC"], "body": "[frodo/Frodo] asks [sam/Sam] to come with him for a little way in September. He gives him a book with some blank pages at the end. When the friends set out from [bag-end] Sam still thinks the purpose of the journey is a visit to Rivendell."},
       {"sources": ["VI9"], "heading": "A birthday on the road", "body": "At [woody-end], on the birthday Frodo shares with Bilbo, they meet the last great company of Elves. [bilbo/Bilbo] has passed the Old Took in age. He is sleepy, but he remembers the occasion. Sam begins to understand where the travellers are really going."},
       {"sources": ["VI9"], "heading": "The last three on the quay", "body": "[gandalf] has made sure [merry/Merry] and [pippin/Pippin] come in time to ride back with Sam. The ship leaves on 29 September. The return journey receives only a few lines, ending with a warm room, [rose-cotton/Rose] and a child on her father’s lap."},
       {"sources": ["BA", "Pro"], "heading": "The pages left over", "body": "For Sam there are children, gardens, elections and the care of the [red-book/Red Book of Westmarch]. His descendants tell of a last journey of his own many years later, after he entrusted the book to [elanor/Elanor]."}
