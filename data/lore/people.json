@@ -2077,6 +2077,9 @@
   },
   {
     "id": "silmarien",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman in red holds a boy in blue against her cheek above a bay dotted with sails.",
+    "illustrationCaption": "An artist’s interpretation of Silmariën with her son Valandil, who became the first Lord of Andúnië.",
     "name": "Silmariën",
     "gateway": "Silmarien",
     "kind": "Daughter of Tar-Elendil",
@@ -2155,6 +2158,9 @@
   },
   {
     "id": "ar-gimilzor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-bearded king in a black robe with gold trim holds a slender golden sceptre upright beside his face.",
+    "illustrationCaption": "An artist’s interpretation of Ar-Gimilzôr holding the royal sceptre of Númenor.",
     "name": "Ar-Gimilzôr",
     "gateway": "Ar-Gimilzôr",
     "aliases": ["Tar-Telemnar"],
@@ -2658,6 +2664,9 @@
   },
   {
     "id": "lalaith",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A little girl with golden curls claps her hands beside a sunlit stream. She wears a yellow dress with a white collar.",
+    "illustrationCaption": "An artist’s interpretation of Urwen laughing beside the brook that gave her the nickname Lalaith.",
     "name": "Lalaith",
     "gateway": "Lalaith",
     "aliases": ["Urwen", "Laughter"],
@@ -2706,6 +2715,9 @@
   },
   {
     "id": "galdor-dor-lomin",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A blond man in mail and a green cloak holds a spear above a stone parapet. Snowy peaks rise behind him.",
+    "illustrationCaption": "An artist’s interpretation of Galdor the Tall, son of Hador, guarding the approaches to Hithlum.",
     "name": "Galdor the Tall",
     "gateway": "Galdor of Dor-lómin",
     "aliases": ["Galdor of Dor-lómin", "Galdor son of Hador"],
@@ -2898,6 +2910,9 @@
   },
   {
     "id": "nimloth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired Elf in teal looks over her shoulder beside a white waterfall in a sunlit wood.",
+    "illustrationCaption": "An artist’s interpretation of Nimloth of Doriath beside the falls of Lanthir Lamath in Ossiriand.",
     "name": "Nimloth of Doriath",
     "gateway": "Nimloth of Doriath",
     "aliases": ["Nimloth", "Nimloth the Fair"],
