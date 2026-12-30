@@ -602,6 +602,9 @@
   },
   {
     "id": "mallorn",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A broad silver-grey trunk rises into a canopy of golden leaves. Long branches sweep upwards at the ends.",
+    "illustrationCaption": "An artist’s interpretation of a mallorn in Lórien. Its leaves stay golden through winter.",
     "name": "The mallorn tree",
     "gateway": "Mallorn",
     "aliases": ["Mallorn", "Mellyrn", "Golden trees", "Malinornë"],
@@ -615,6 +618,9 @@
   },
   {
     "id": "athelas",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two long green leaves float in a shallow brown bowl. Steam curls above them.",
+    "illustrationCaption": "An artist’s study of athelas. Aragorn bruises two leaves and puts them into steaming water to help Faramir.",
     "name": "Athelas",
     "gateway": "Athelas",
     "aliases": ["Kingsfoil", "Asëa aranion", "King’s foil", "Healing herb"],

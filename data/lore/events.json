@@ -1394,6 +1394,9 @@
   },
   {
     "id": "battle-hornburg",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A king on a white horse carries a golden shield and long spear down the causeway. Riders follow through the dark gate.",
+    "illustrationCaption": "An artist’s interpretation of Théoden leading the charge from the Hornburg at dawn.",
     "name": "The Battle of the Hornburg",
     "gateway": "Battle of the Hornburg",
     "aliases": ["Battle of Helm’s Deep"],
@@ -1772,6 +1775,9 @@
   },
   {
     "id": "ring-destroyed",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark stone tower breaks apart above crumbling walls as smoke rolls across an orange sky.",
+    "illustrationCaption": "An artist’s interpretation of the towers Sam sees falling after Gollum falls into the fire with the One Ring.",
     "name": "The destruction of the One Ring",
     "gateway": "Downfall of Barad-dûr",
     "aliases": ["The fall of Sauron", "The end of the Ring", "The Cracks of Doom"],

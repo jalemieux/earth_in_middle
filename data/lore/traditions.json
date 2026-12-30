@@ -258,6 +258,9 @@
   },
   {
     "id": "thain",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A hobbit in a russet waistcoat raises a hand as neighbours gather on a grassy hillside.",
+    "illustrationCaption": "An artist’s interpretation of Thain Paladin rallying the Tooks. The Thain could call out the Shire in an emergency.",
     "name": "Thain of the Shire",
     "gateway": "Thain",
     "aliases": ["Thain", "Thainship", "Shire-thain", "Shire-moot", "Shire-muster"],
@@ -271,6 +274,9 @@
   },
   {
     "id": "mayor-shire",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two hobbits pass a bundle of letters tied with red cord and sealed with wax under a round window.",
+    "illustrationCaption": "An artist’s interpretation of the Mayor of Michel Delving handing letters to a messenger. The Mayor also served as Postmaster.",
     "name": "Mayor of Michel Delving",
     "gateway": "Mayor of Michel Delving",
     "aliases": ["Mayor of the Shire", "Mayor", "Postmaster", "First Shirriff"],
