@@ -661,6 +661,9 @@
   },
   {
     "id": "gamling",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A grey-haired warrior stretches out one hand and runs down rain-swept steps with two men behind him.",
+    "illustrationCaption": "An artist’s interpretation of Gamling calling to the men of the Westfold as he bounds down the Hornburg stair.",
     "setting": "helms-deep",
     "name": "Gamling",
     "gateway": "Gamling",
@@ -817,13 +820,16 @@
   },
   {
     "id": "dwalin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A broad Dwarf in a dark green hood looks up under heavy brows as he bends forward against a sunny garden.",
+    "illustrationCaption": "An artist’s interpretation of Dwalin at Bilbo’s door, his blue beard tucked into his golden belt.",
     "setting": "bag-end",
     "name": "Dwalin",
     "gateway": "Dwalin",
     "kind": "Dwarf of Durin’s Folk",
     "text": [
       {"sources": ["H1", "H2"], "body": "The first Dwarf through the door of [bag-end] has a blue beard tucked into a gold belt. Dwalin hangs up his green hood, settles down to tea and soon has company. On the road it is his spare hood and cloak that [bilbo/Bilbo] has to wear, comically large despite the small stature of both peoples."},
-      {"sources": ["AD", "H18"], "heading": "An earlier journey east", "body": "Years before the unexpected party, Dwalin and his elder brother crossed the mountains with [thrain/Thráin]. Their king vanished one night at the edge of the forest. Dwalin lived to see his son recover [erebor] and survived long into the Fourth Age."}
+      {"sources": ["AD", "H18"], "heading": "An earlier journey east", "body": "Years before the unexpected party, Dwalin and his elder brother crossed the mountains with [thrain/Thráin]. Their king vanished one night at the edge of the forest. Dwalin lived to see Thráin’s son Thorin recover [erebor] and survived long into the Fourth Age."}
     ],
     "bonds": [{"id": "balin", "label": "Older brother and fellow traveller"}, {"id": "thorin", "label": "Leader on the second expedition"}],
     "links": ["thorins-company", "region-blue-mountains"],
@@ -917,6 +923,9 @@
   },
   {
     "id": "dori",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A barefoot hobbit balances on a crouching Dwarf’s shoulders and reaches up to a branch at dusk.",
+    "illustrationCaption": "An artist’s interpretation of Dori helping Bilbo reach the lowest branch before the wolves catch them.",
     "setting": "erebor",
     "name": "Dori",
     "gateway": "Dori",
@@ -961,12 +970,15 @@
   },
   {
     "id": "bifur",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling red-bearded Dwarf holds a plate with a golden slice of tart and a small pot of red jam.",
+    "illustrationCaption": "An artist’s interpretation of Bifur with the raspberry jam and apple tart he asks for at Bag End.",
     "setting": "erebor",
     "name": "Bifur",
     "gateway": "Bifur",
     "kind": "Dwarf of Thorin’s company",
     "text": [
-      {"sources": ["H1", "H2", "H8"], "body": "Bifur tumbles through [bilbo/Bilbo]’s front door in the last group of visitors, with a yellow hood and a taste for raspberry jam and apple tart. He and [bofur] fetch clarinets when the music begins. The pair have a harder task among the spiders, supporting an exhausted [bombur] as the company fights its way out."},
+      {"sources": ["H1", "H2", "H8"], "body": "Bifur tumbles through [bilbo/Bilbo]’s front door in the last group of visitors. He asks for raspberry jam and apple tart. He and [bofur] fetch clarinets when the music begins. The pair have a harder task among the spiders, supporting an exhausted [bombur] as the company fights its way out."},
       {"sources": ["AD"], "heading": "A different family", "body": "The three kinsmen share the heritage of [moria] with the other Dwarves of the company. The genealogist singles them out as the three who are outside the royal line of [durin]."}
     ],
     "links": ["bofur", "bombur", "thorins-company"],
@@ -974,12 +986,15 @@
   },
   {
     "id": "bofur",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-bearded Dwarf in profile plays a black clarinet in front of a bright round window.",
+    "illustrationCaption": "An artist’s interpretation of Bofur playing the clarinet at Bag End.",
     "setting": "bag-end",
     "name": "Bofur",
     "gateway": "Bofur",
     "kind": "Dwarf of Thorin’s company",
     "text": [
-      {"sources": ["H1", "H7"], "body": "At [bag-end] Bofur can order refreshments on behalf of all three of his little group. At [beorns-hall] the three arrive together again, at the end of a long series of interruptions to Gandalf’s story. The next morning Bilbo wakes when Bofur trips over him."},
+      {"sources": ["H1", "H7"], "body": "At [bag-end] Bofur asks for mince pies and cheese. At [beorns-hall] Bifur and Bofur come in together, with Bombur close behind. The next morning Bilbo wakes when Bofur trips over him."},
       {"sources": ["H8", "H9"], "heading": "Looking after Bombur", "body": "Bofur and [bifur] support [bombur] during the escape from the spiders. Even after the company is free of the wood, there is still the work of opening barrels and finding everyone again."}
     ],
     "bonds": [{"id": "bombur", "label": "Brother"}, {"id": "bifur", "label": "Cousin and fellow clarinet player"}],
@@ -1119,6 +1134,9 @@
   },
   {
     "id": "thorin-stonehelm",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A helmeted Dwarf advances behind a round shield beside a taller swordsman. A mountain gate rises behind them.",
+    "illustrationCaption": "An artist’s interpretation of Thorin Stonehelm and Bard II driving the enemy from Dale.",
     "setting": "erebor",
     "name": "Thorin Stonehelm",
     "gateway": "Thorin III Stonehelm",
