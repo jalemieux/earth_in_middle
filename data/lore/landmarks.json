@@ -31,6 +31,9 @@
   },
   {
     "id": "sammath-naur",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A glowing red fissure cuts across a dark tunnel floor and up both sides. Its light reaches the high rock ceiling.",
+    "illustrationCaption": "An artist’s interpretation of the Sammath Naur as red light rises from the Crack of Doom.",
     "name": "Sammath Naur",
     "gateway": "Sammath Naur",
     "aliases": ["Chambers of Fire", "Cracks of Doom", "Crack of Doom"],
@@ -60,6 +63,9 @@
   },
   {
     "id": "endless-stair",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Pale stone steps coil down around a dark shaft, growing smaller and dimmer with each turn.",
+    "illustrationCaption": "An artist’s interpretation of the Endless Stair as it spiralled up to Durin’s Tower before the battle on the peak.",
     "name": "The Endless Stair",
     "gateway": "Endless Stair",
     "aliases": ["Durin’s Stair"],
@@ -286,13 +292,16 @@
   },
   {
     "id": "deeping-wall",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A stream runs towards the viewer from a broad low arch in a smooth stone wall spanning a gorge. Narrow slits pierce the parapet.",
+    "illustrationCaption": "An artist’s interpretation of the Deeping-stream flowing through the wide culvert beneath the Deeping Wall before the assault.",
     "name": "The Deeping Wall",
     "gateway": "Deeping Wall",
     "aliases": ["Deeping-wall", "Culvert of the Deeping-stream"],
     "kind": "Wall across the ravine",
     "text": [
-      {"sources": ["III7"], "body": "About twenty feet of sheer stone rise above the foot of the wall. On top, four men can walk abreast behind a parapet. Below it, a small opening for the stream is large enough to admit more than water."},
-      {"sources": ["III7"], "heading": "Two attempts", "body": "The first Orcs through the culvert are discovered and driven back. The defenders pile stones into the opening. What comes next breaks the masonry itself and cuts the defence in two. Some of the men are forced back towards the caves, others towards the fortress."},
+      {"sources": ["III7"], "body": "About twenty feet of sheer stone rise above the foot of the wall. On top, four men can walk abreast behind a parapet. The Deeping-stream flows out through a wide culvert beneath the wall."},
+      {"sources": ["III7"], "heading": "Two attempts", "body": "The first Orcs through the culvert are discovered and driven back. At Gimli’s direction the men of the Westfold block the inner end of the culvert, leaving only a narrow outlet for the stream. When the Orcs return, a blast tears a breach in the wall and cuts the defence in two. Some of the men are forced back towards the caves, others towards the fortress."},
       {"sources": ["III7", "III8"], "heading": "Counting in the dark", "body": "The breach parts [legolas] from [gimli]. Only after the battle does the Elf learn where his friend has been, how the contest between them has ended and what more important discovery the Dwarf has made behind the wall."}
     ],
     "setting": "helms-deep",
