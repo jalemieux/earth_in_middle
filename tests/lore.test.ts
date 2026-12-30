@@ -21,7 +21,7 @@ function checkText(s:string,origin:string){
   }
 }
 
-for(const shelf of ['Older lands','Peoples','Objects','Traditions','Characters','Events'] as const)test(shelf+' illustrations and descriptions match by article ID',()=>{
+for(const shelf of ['Landmarks','Journeys','Older lands','Peoples','Objects','Traditions','Characters','Events'] as const)test(shelf+' illustrations and descriptions match by article ID',()=>{
   const folder=new URL('../public/guide/'+shelf.toLowerCase().replaceAll(' ','-')+'/',import.meta.url)
   const files=existsSync(folder)?readdirSync(folder).filter(name=>name.endsWith('.webp')):[]
   const expected=byShelf(shelf).filter(a=>a.illustrationAlt?.trim()).map(a=>a.id+'.webp')

@@ -182,6 +182,8 @@
   },
   {
     "id": "buckland",
+    "illustrationAlt": "A ferry crosses the river on the left. Fields and round doors fill the strip beside a tall hedge bordering the Old Forest on the right.",
+    "illustrationCaption": "Buckland lies between the Brandywine and the High Hay.",
     "name": "Buckland",
     "gateway": "Buckland",
     "aliases": ["The Eastmarch", "Buckland of the Shire"],

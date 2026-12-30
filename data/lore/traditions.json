@@ -14,6 +14,8 @@
   },
   {
     "id": "shire-calendar",
+    "illustrationAlt": "Hobbits share fruit and bread beneath a striped awning at a sunny midsummer fair.",
+    "illustrationCaption": "At Lithe, between June and July, hobbits gather for the Free Fair on the White Downs.",
     "name": "The Shire calendar",
     "gateway": "Shire Calendar",
     "aliases": ["Shire-reckoning", "Shire Reckoning", "Lithe", "Yule", "Overlithe", "Midyear’s Day", "Shire dates"],
@@ -27,6 +29,8 @@
   },
   {
     "id": "beacons",
+    "illustrationAlt": "A guard and horse stand beside a beacon. Six more fires recede along the moonlit hills below the White Mountains.",
+    "illustrationCaption": "Beacon fires carry Gondor’s warning west towards Rohan.",
     "name": "The beacons of Gondor",
     "gateway": "Warning beacons of Gondor",
     "aliases": ["Warning beacons", "Beacon-hills of Anórien", "Seven beacons"],

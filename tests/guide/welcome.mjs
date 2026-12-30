@@ -53,6 +53,21 @@ export async function checkWelcomeLore(page, atlas) {
   await reader.locator('[data-lr=close]').click()
   await reader.waitFor({ state: 'hidden' })
 
+  // Subject art must leave both the route and the road usable.
+  for (const [shelf, id, stops] of [['Journeys', 'journey-fellowship', 29], ['Roads', 'road-great-east-road', 20]]) {
+    await lore.click()
+    await reader.locator(`[data-filter="${shelf}"]`).click()
+    await reader.locator(`.lr-card[data-lore="${id}"]`).click()
+    const rail = reader.locator('.lr-rail')
+    await rail.locator('img.lr-hero').evaluate(img => img.decode())
+    assert.ok(await rail.locator('figcaption').isVisible())
+    assert.equal(await rail.locator('.lr-map svg polyline').count(), 2)
+    assert.equal(await rail.locator('.lr-itinerary:not(.lr-vicinity) li[data-lr-step]').count(), stops)
+    if (shelf === 'Roads') assert.equal(await rail.locator('.lr-stop').count(), 6)
+    await reader.locator('[data-lr=close]').click()
+    await reader.waitFor({ state: 'hidden' })
+  }
+
   if (atlas === '/') return // Local Show on atlas opens the separate 3D viewer.
   await lore.click()
   const search = reader.locator('.lr-bar input')
