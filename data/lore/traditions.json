@@ -82,13 +82,16 @@
   },
   {
     "id": "quenya",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Under the stars, Frodo looks up as he speaks. Gildor leans towards him with a smile.",
+    "illustrationCaption": "Frodo greets Gildor in Quenya.",
     "name": "Quenya",
     "gateway": "Quenya",
     "aliases": ["High-elven", "High Speech", "Elven-latin"],
     "kind": "Language of the Eldar",
     "text": [
       {"sources": ["F", "S15"], "body": "The language brought back by the Noldor from Aman survived in Middle-earth as a language of learning, ceremony and song. Thingol’s ban after the news from Alqualondë hastened the use of the speech of the Grey-elves in daily life."},
-      {"sources": ["II8", "VI5"], "heading": "Where a traveller hears it", "body": "The song [galadriel] sings from the swan-ship as the boats leave Lórien is in Quenya. At the coronation of Aragorn, words first spoken by Elendil on reaching Middle-earth give the renewed kingdom a voice from the Second Age."},
+      {"sources": ["II8", "VI5"], "heading": "Where a traveller hears it", "body": "As the boats leave Lórien, [galadriel] sings in Quenya from the riverbank. At the coronation of Aragorn, words first spoken by Elendil on reaching Middle-earth give the renewed kingdom a voice from the Second Age."},
       {"sources": ["E"], "heading": "A script and a language", "body": "Quenya can be written in the letters of Fëanor. Those letters can write other languages too. The appearance of a line of writing alone tells a traveller very little about what it says."}
     ],
     "links": ["sindarin", "tengwar", "alqualonde"]
