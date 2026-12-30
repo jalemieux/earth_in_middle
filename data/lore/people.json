@@ -823,7 +823,7 @@
     "kind": "Dwarf of Durin’s Folk",
     "text": [
       {"sources": ["H1", "H2"], "body": "The first Dwarf through the door of [bag-end] has a blue beard tucked into a gold belt. Dwalin hangs up his green hood, settles down to tea and soon has company. On the road it is his spare hood and cloak that [bilbo/Bilbo] has to wear, comically large despite the small stature of both peoples."},
-      {"sources": ["AD", "H18"], "heading": "An earlier journey east", "body": "Years before the unexpected party, Dwalin and his elder brother crossed the mountains with [thrain/Thráin]. Their king vanished one night at the edge of the forest. Dwalin lived to see his son recover [erebor] and survived long into the Fourth Age."}
+      {"sources": ["AD", "H18"], "heading": "An earlier journey east", "body": "Years before the unexpected party, Dwalin and his elder brother crossed the mountains with [thrain/Thráin]. Their king vanished one night at the edge of the forest. Dwalin lived to see Thráin’s son Thorin recover [erebor] and survived long into the Fourth Age."}
     ],
     "bonds": [{"id": "balin", "label": "Older brother and fellow traveller"}, {"id": "thorin", "label": "Leader on the second expedition"}],
     "links": ["thorins-company", "region-blue-mountains"],
@@ -966,7 +966,7 @@
     "gateway": "Bifur",
     "kind": "Dwarf of Thorin’s company",
     "text": [
-      {"sources": ["H1", "H2", "H8"], "body": "Bifur tumbles through [bilbo/Bilbo]’s front door in the last group of visitors, with a yellow hood and a taste for raspberry jam and apple tart. He and [bofur] fetch clarinets when the music begins. The pair have a harder task among the spiders, supporting an exhausted [bombur] as the company fights its way out."},
+      {"sources": ["H1", "H2", "H8"], "body": "Bifur tumbles through [bilbo/Bilbo]’s front door in the last group of visitors. He asks for raspberry jam and apple tart. He and [bofur] fetch clarinets when the music begins. The pair have a harder task among the spiders, supporting an exhausted [bombur] as the company fights its way out."},
       {"sources": ["AD"], "heading": "A different family", "body": "The three kinsmen share the heritage of [moria] with the other Dwarves of the company. The genealogist singles them out as the three who are outside the royal line of [durin]."}
     ],
     "links": ["bofur", "bombur", "thorins-company"],
@@ -979,7 +979,7 @@
     "gateway": "Bofur",
     "kind": "Dwarf of Thorin’s company",
     "text": [
-      {"sources": ["H1", "H7"], "body": "At [bag-end] Bofur can order refreshments on behalf of all three of his little group. At [beorns-hall] the three arrive together again, at the end of a long series of interruptions to Gandalf’s story. The next morning Bilbo wakes when Bofur trips over him."},
+      {"sources": ["H1", "H7"], "body": "At [bag-end] Bofur asks for mince pies and cheese. At [beorns-hall] the three arrive together again, at the end of a long series of interruptions to Gandalf’s story. The next morning Bilbo wakes when Bofur trips over him."},
       {"sources": ["H8", "H9"], "heading": "Looking after Bombur", "body": "Bofur and [bifur] support [bombur] during the escape from the spiders. Even after the company is free of the wood, there is still the work of opening barrels and finding everyone again."}
     ],
     "bonds": [{"id": "bombur", "label": "Brother"}, {"id": "bifur", "label": "Cousin and fellow clarinet player"}],
