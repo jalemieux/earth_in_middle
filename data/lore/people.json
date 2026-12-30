@@ -2159,18 +2159,21 @@
   },
   {
     "id": "valandil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired boy looks down at a broken sword presented on red cloth beneath pale arches.",
+    "illustrationCaption": "An artist’s interpretation of Ohtar bringing the shards of Narsil to young Valandil in Rivendell.",
     "setting": "rivendell",
     "name": "Valandil of Arnor",
     "gateway": "Valandil (King of Arnor)",
     "aliases": ["Valandil", "Valandil son of Isildur"],
     "kind": "King of Arnor",
     "text": [
-      {"sources": ["UGlad", "A2"], "body": "Isildur’s youngest son was a child when the armies of the [last-alliance/Last Alliance] went south. He stayed with his mother at [rivendell]. The three elder boys were with their father on the march back. None survived the [disaster-gladden/Disaster of the Gladden Fields]."},
-      {"sources": ["UGlad", "B3"], "heading": "What arrived instead", "body": "Ohtar brought the broken sword of Elendil to the refuge. In the tenth year of the Third Age Valandil took up the kingship of the North. The kings in the South descended from his cousin [meneldil]."}
+      {"sources": ["A2", "II2", "B2", "B3"], "body": "Valandil, the fourth son of Isildur, was born in [rivendell]. He was still a child and stayed there when the armies of the [last-alliance/Last Alliance] went to war. His father and three elder brothers died in the [disaster-gladden/Disaster of the Gladden Fields]."},
+      {"sources": ["II2", "B3", "A2"], "heading": "What arrived instead", "body": "In the third year of the Third Age, Ohtar brought Valandil the shards of Narsil, Elendil’s sword. In the tenth year Valandil became King of Arnor. His cousin [meneldil] ruled Gondor."}
     ],
     "bonds": [{"id": "isildur", "label": "Father"}],
     "links": ["anduril", "annuminas"],
-    "facts": [{"label": "Birthplace", "value": "[rivendell], in 3430, Second Age", "sources": ["UGlad", "B2"]}, {"label": "Began to rule", "value": "10, Third Age", "sources": ["B3"]}, {"label": "Died", "value": "249, Third Age", "sources": ["A2"]}]
+    "facts": [{"label": "Birthplace", "value": "[rivendell]", "sources": ["A2"]}, {"label": "Began to rule", "value": "10, Third Age", "sources": ["B3"]}, {"label": "Died", "value": "249, Third Age", "sources": ["A2"]}]
   },
   {
     "id": "meneldil",
@@ -2542,6 +2545,9 @@
   },
   {
     "id": "galion",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red-clad Elf sleeps on folded arms beside two large flagons. Another Elf sleeps farther back among barrels.",
+    "illustrationCaption": "An artist’s interpretation of Galion and the chief guard asleep after drinking the king’s wine.",
     "setting": "elvenkings-halls",
     "name": "Galion",
     "gateway": "Galion",
@@ -4430,6 +4436,9 @@
   },
   {
     "id": "hasufel",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-grey horse races through pale grass. His rider bends down beside the flying black mane.",
+    "illustrationCaption": "An artist’s interpretation of Aragorn leaning low beside Hasufel’s neck to follow the trail.",
     "setting": "region-rohan",
     "name": "Hasufel",
     "gateway": "Hasufel",
@@ -4658,6 +4667,9 @@
   },
   {
     "id": "mablung-ranger",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired man in a green cloak laughs among sunlit ferns.",
+    "illustrationCaption": "An artist’s interpretation of Mablung of Ithilien laughing when Sam suggests the Rangers leave him to sleep.",
     "setting": "henneth-annun",
     "name": "Mablung of Ithilien",
     "gateway": "Mablung (Ranger of Ithilien)",
@@ -4672,6 +4684,9 @@
   },
   {
     "id": "gorhendad",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A barefoot hobbit in an ochre waistcoat leans on a spade in freshly cut turf above a winding river.",
+    "illustrationCaption": "An artist’s interpretation of Gorhendad Oldbuck beginning work on Brandy Hall after crossing the Brandywine.",
     "setting": "bucklebury",
     "name": "Gorhendad Oldbuck",
     "gateway": "Gorhendad Oldbuck",
@@ -4767,6 +4782,9 @@
   },
   {
     "id": "bilbo-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A girl with a golden braid cradles a sleeping baby in a cream blanket beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Elanor holding her baby brother Bilbo Gardner, the fifth son of Sam and Rose.",
     "setting": "bag-end",
     "name": "Bilbo Gardner",
     "gateway": "Bilbo Gardner",
