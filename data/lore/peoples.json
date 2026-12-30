@@ -1,6 +1,7 @@
 [
   {
     "id": "fellowship-of-the-ring",
+    "illustrationAlt": "A hobbit wearing a ring on a chain leads companions through snow.",
     "name": "The Fellowship of the Ring",
     "gateway": "Fellowship of the Ring",
     "aliases": ["Company of the Ring", "The Nine Walkers", "Fellowship"],
@@ -15,6 +16,7 @@
   },
   {
     "id": "thorins-company",
+    "illustrationAlt": "A Dwarf in blue and fur stands before companions and ponies in the mountains.",
     "name": "Thorin and Company",
     "gateway": "Thorin and Company",
     "aliases": ["Thorin’s company", "Company of Thorin Oakenshield", "The thirteen Dwarves"],
@@ -29,6 +31,7 @@
   },
   {
     "id": "three-hunters",
+    "illustrationAlt": "A swordsman, an archer and a Dwarf with an axe run across open grassland.",
     "name": "The Three Hunters",
     "gateway": "Three Hunters",
     "aliases": ["Hunters of the Orcs"],
@@ -42,6 +45,7 @@
   },
   {
     "id": "grey-company-party",
+    "illustrationAlt": "A hooded rider on a grey horse leads a company past ruins.",
     "name": "The Grey Company",
     "gateway": "Grey Company",
     "aliases": ["The Dúnedain of the North", "Grey Company of the North"],
@@ -55,6 +59,7 @@
   },
   {
     "id": "white-council",
+    "illustrationAlt": "A white-robed wizard sits with others around a round table in a library.",
     "name": "The White Council",
     "gateway": "White Council",
     "aliases": ["Council of the Wise"],
@@ -68,6 +73,7 @@
   },
   {
     "id": "ainur",
+    "illustrationAlt": "Figures in flowing white robes reach towards streams of starlight.",
     "name": "The Ainur",
     "gateway": "Ainur",
     "aliases": ["Holy Ones", "Ainu"],
@@ -80,6 +86,7 @@
   },
   {
     "id": "valar",
+    "illustrationAlt": "Two radiant figures rise above a gathering in the clouds.",
     "name": "The Valar",
     "gateway": "Valar",
     "aliases": ["Powers of the World", "Vala", "Valier", "Valar of the West", "Aratar"],
@@ -94,6 +101,7 @@
   },
   {
     "id": "maiar",
+    "illustrationAlt": "A luminous figure rises from the crest of a breaking wave.",
     "name": "The Maiar",
     "gateway": "Maiar",
     "aliases": ["Maia", "Lesser Ainur"],
@@ -107,6 +115,7 @@
   },
   {
     "id": "istari",
+    "illustrationAlt": "A wizard in a pointed hat carries a staff along a mountain path.",
     "name": "The Wizards",
     "gateway": "Wizards",
     "aliases": ["Istari", "Istar", "Ithryn", "Order of Wizards", "Five Wizards"],
@@ -120,6 +129,7 @@
   },
   {
     "id": "blue-wizards",
+    "illustrationAlt": "Two bearded travellers in blue carry staffs across golden hills.",
     "name": "The Blue Wizards",
     "gateway": "Blue Wizards",
     "aliases": ["Ithryn Luin", "Alatar", "Pallando", "Morinehtar", "Rómestámo", "The missing Wizards"],
@@ -133,6 +143,7 @@
   },
   {
     "id": "elves",
+    "illustrationAlt": "An Elf sits among white flowers by a starlit lake.",
     "name": "The Elves",
     "gateway": "Elves",
     "aliases": ["Firstborn", "Quendi", "Elvenkind", "Elf"],
@@ -146,6 +157,7 @@
   },
   {
     "id": "vanyar",
+    "illustrationAlt": "A golden-haired Elf plays a harp beneath sunlit leaves.",
     "name": "The Vanyar",
     "gateway": "Vanyar",
     "aliases": ["Fair Elves", "First Kindred"],
@@ -158,6 +170,7 @@
   },
   {
     "id": "noldor",
+    "illustrationAlt": "An Elf holds a blue jewel to the light at a workbench.",
     "name": "The Noldor",
     "gateway": "Noldor",
     "aliases": ["Deep Elves", "Noldo", "Golodhrim"],
@@ -171,6 +184,7 @@
   },
   {
     "id": "teleri",
+    "illustrationAlt": "An Elf reaches towards gulls above a rocky shore.",
     "name": "The Teleri",
     "gateway": "Teleri",
     "aliases": ["Lindar", "Third Kindred"],
@@ -183,6 +197,7 @@
   },
   {
     "id": "sindar",
+    "illustrationAlt": "A silver-haired Elf stands in a vaulted hall beside a waterfall.",
     "name": "The Sindar",
     "gateway": "Sindar",
     "aliases": ["Grey-elves", "Sinda", "Grey Elves"],
@@ -195,6 +210,7 @@
   },
   {
     "id": "silvan-elves",
+    "illustrationAlt": "A red-haired archer stands among golden branches near a tree platform.",
     "name": "The Silvan Elves",
     "gateway": "Silvan Elves",
     "aliases": ["Wood-elves", "Wood Elves", "Woodland Elves", "Galadhrim", "Tawarwaith"],
@@ -207,6 +223,7 @@
   },
   {
     "id": "half-elven",
+    "illustrationAlt": "A sailor steers beneath a bright star as a distant city glows.",
     "name": "The Half-elven",
     "gateway": "Half-elven",
     "aliases": ["Peredhil", "Peredhel", "Half-elves"],
@@ -220,6 +237,7 @@
   },
   {
     "id": "men",
+    "illustrationAlt": "A woman and child watch the sun set over a valley.",
     "name": "Men",
     "gateway": "Men",
     "aliases": ["Aftercomers", "Atani", "Secondborn", "Hildor", "Mortals"],
@@ -233,6 +251,7 @@
   },
   {
     "id": "edain",
+    "illustrationAlt": "A man holds a cup beside a campfire near a mountain homestead.",
     "name": "The Edain",
     "gateway": "Edain",
     "aliases": ["Three Houses of the Edain", "Atani", "Elf-friends"],
@@ -246,6 +265,7 @@
   },
   {
     "id": "faithful",
+    "illustrationAlt": "A sailor tends a white sapling aboard a ship.",
     "name": "The Faithful",
     "gateway": "Faithful",
     "aliases": ["Elendili", "Elf-friends of Númenor"],
@@ -258,6 +278,7 @@
   },
   {
     "id": "kings-men",
+    "illustrationAlt": "A crowned man surveys a harbour filled with white sails.",
     "name": "The King’s Men",
     "gateway": "King's Men",
     "aliases": ["Adûnâim", "King’s Men of Númenor"],
@@ -270,6 +291,7 @@
   },
   {
     "id": "dunedain",
+    "illustrationAlt": "A silver star fastens a traveller’s cloak above a coastal city.",
     "name": "The Dúnedain",
     "gateway": "Dúnedain",
     "aliases": ["Dúnadan", "Men of the West", "Rangers of the North", "Northern Dúnedain"],
@@ -283,6 +305,7 @@
   },
   {
     "id": "stewards",
+    "illustrationAlt": "A man in black holds a white rod before an empty throne.",
     "name": "The Stewards of Gondor",
     "gateway": "Ruling Stewards",
     "aliases": ["Ruling Stewards", "House of Húrin", "Arandur"],
@@ -296,6 +319,7 @@
   },
   {
     "id": "rangers-ithilien",
+    "illustrationAlt": "A masked archer hides among leaves near a waterfall.",
     "name": "The Rangers of Ithilien",
     "gateway": "Rangers of Ithilien",
     "aliases": ["Rangers of the South", "Rangers of Gondor"],
@@ -308,6 +332,7 @@
   },
   {
     "id": "eotheod",
+    "illustrationAlt": "A spearman on a chestnut horse rides above a winding river.",
     "name": "The Éothéod",
     "gateway": "Éothéod",
     "aliases": ["Horse-people", "Riders of the North"],
@@ -320,6 +345,7 @@
   },
   {
     "id": "rohirrim",
+    "illustrationAlt": "A rider on a white horse carries a green banner bearing a white horse.",
     "name": "The Rohirrim",
     "gateway": "Rohirrim",
     "aliases": ["Riders of Rohan", "Eorlingas", "Riders of the Mark", "Horse-lords"],
@@ -365,6 +391,7 @@
   },
   {
     "id": "dunlendings",
+    "illustrationAlt": "A spearman in a checked cloak watches over sheep on a hillside.",
     "name": "The Dunlendings",
     "gateway": "Dunlendings",
     "aliases": ["Hillmen of Dunland", "Wild Men of Dunland"],
@@ -377,6 +404,7 @@
   },
   {
     "id": "druedain",
+    "illustrationAlt": "A man peers through ferns beside a stone carved with spirals.",
     "name": "The Drúedain",
     "gateway": "Drúedain",
     "aliases": ["Drúath", "Woses", "Wild Men of the Woods", "Drughu"],
@@ -390,6 +418,7 @@
   },
   {
     "id": "lossoth",
+    "illustrationAlt": "A fur-clad traveller grips a staff beside a laden sled in the snow.",
     "name": "The Lossoth",
     "gateway": "Lossoth",
     "aliases": ["Snowmen of Forochel", "People of the Icebay"],
@@ -402,6 +431,7 @@
   },
   {
     "id": "oathbreakers",
+    "illustrationAlt": "A ghostly spearman stands beside a dark mountain entrance.",
     "name": "The Oathbreakers",
     "gateway": "Oathbreakers",
     "aliases": ["Dead Men of Dunharrow", "Sleepless Dead", "Army of the Dead", "Shadow Host", "Men of the Mountains"],
@@ -414,6 +444,7 @@
   },
   {
     "id": "corsairs",
+    "illustrationAlt": "A black-sailed ship with a serpent prow cuts through rough seas.",
     "name": "The Corsairs of Umbar",
     "gateway": "Corsairs of Umbar",
     "aliases": ["Corsairs", "Black ships", "Pirates of Umbar"],
@@ -426,6 +457,7 @@
   },
   {
     "id": "easterlings",
+    "illustrationAlt": "A mounted archer draws his bow beneath red banners.",
     "name": "Easterlings",
     "gateway": "Easterlings",
     "aliases": ["Men of the East", "Swarthy Men"],
@@ -438,6 +470,7 @@
   },
   {
     "id": "wainriders",
+    "illustrationAlt": "A helmeted driver holds the reins ahead of a line of covered wagons.",
     "name": "The Wainriders",
     "gateway": "Wainriders",
     "aliases": ["Wagon-people"],
@@ -450,6 +483,7 @@
   },
   {
     "id": "haradrim",
+    "illustrationAlt": "A warrior carries a sun-emblazoned shield beside a huge tusked beast.",
     "name": "The Haradrim",
     "gateway": "Haradrim",
     "aliases": ["Southrons", "Men of Harad", "Swertings"],
@@ -462,6 +496,7 @@
   },
   {
     "id": "hobbits",
+    "illustrationAlt": "A hobbit raises a mug at a lantern-lit feast.",
     "name": "Hobbits",
     "gateway": "Hobbits",
     "aliases": ["Halflings", "Periannath", "Holbytlan", "Stoors", "Harfoots", "Fallohides"],
@@ -475,6 +510,7 @@
   },
   {
     "id": "dwarves",
+    "illustrationAlt": "A red-bearded smith raises his hammer as sparks fly from the anvil.",
     "name": "Dwarves",
     "gateway": "Dwarves",
     "aliases": ["Khazâd", "Naugrim", "Seven Fathers"],
@@ -488,6 +524,7 @@
   },
   {
     "id": "ents",
+    "illustrationAlt": "A mossy tree shepherd rests a great wooden hand on a rock.",
     "name": "Ents",
     "gateway": "Ents",
     "aliases": ["Onodrim", "Onod", "Shepherds of the Trees", "Tree-herds"],
@@ -501,6 +538,7 @@
   },
   {
     "id": "entwives",
+    "illustrationAlt": "A tree woman reaches for a red apple among pink blossoms.",
     "name": "The Entwives",
     "gateway": "Entwives",
     "aliases": ["Entmaidens", "Fimbrethil", "Wandlimb"],
@@ -514,6 +552,7 @@
   },
   {
     "id": "huorns",
+    "illustrationAlt": "A dark tree spreads twisted roots and branches in a moonlit forest.",
     "name": "Huorns",
     "gateway": "Huorns",
     "aliases": ["Walking trees", "Shadow wood"],
@@ -526,6 +565,7 @@
   },
   {
     "id": "eagles",
+    "illustrationAlt": "A great eagle soars over snow-covered peaks with others below.",
     "name": "The Great Eagles",
     "gateway": "Great Eagles",
     "aliases": ["Eagles", "Eagles of Manwë"],
@@ -539,6 +579,7 @@
   },
   {
     "id": "mearas",
+    "illustrationAlt": "White horses gallop through a hillside meadow.",
     "name": "The Mearas",
     "gateway": "Mearas",
     "aliases": ["Great horses of Rohan", "Mearh"],
@@ -551,6 +592,7 @@
   },
   {
     "id": "nazgul",
+    "illustrationAlt": "A faceless rider in black emerges from the mist below a fortress.",
     "name": "The Nazgûl",
     "gateway": "Nazgûl",
     "aliases": ["The Nine", "Black Riders", "Ringwraiths", "Úlairi", "The Nine Riders"],
@@ -564,6 +606,7 @@
   },
   {
     "id": "half-orcs",
+    "illustrationAlt": "A helmeted soldier stands before a smoking tower and a black banner.",
     "name": "Half-orcs",
     "gateway": "Half-orcs",
     "aliases": ["Half-orc"],
@@ -595,6 +638,7 @@
   },
   {
     "id": "uruk-hai",
+    "illustrationAlt": "An armoured warrior bears a black shield marked with a white hand.",
     "name": "The Uruk-hai",
     "gateway": "Uruk-hai",
     "aliases": ["Uruks", "Uruk", "Great Orcs"],
@@ -607,6 +651,7 @@
   },
   {
     "id": "wargs",
+    "illustrationAlt": "A grey wolf bares its teeth above a pack on a moonlit ridge.",
     "name": "Wargs",
     "gateway": "Wargs",
     "aliases": ["Wild Wolves", "Wolf-riders"],
@@ -636,6 +681,7 @@
   },
   {
     "id": "dragons",
+    "illustrationAlt": "A golden dragon curls its claws around a hoard of coins.",
     "name": "Dragons",
     "gateway": "Dragons",
     "aliases": ["Great Worms", "Fire-drakes", "Cold-drakes", "Urulóki"],
@@ -649,6 +695,7 @@
   },
   {
     "id": "balrogs",
+    "illustrationAlt": "A horned shadow towers over stone steps, swinging a whip of fire.",
     "name": "Balrogs",
     "gateway": "Balrogs",
     "aliases": ["Valaraukar", "Valarauko", "Demons of Terror"],
@@ -661,6 +708,7 @@
   },
   {
     "id": "barrow-wights",
+    "illustrationAlt": "A pale hand reaches out of a moonlit burial mound.",
     "name": "Barrow-wights",
     "gateway": "Barrow-wights",
     "aliases": ["Wights", "Wight of the Barrow-downs"],
@@ -673,6 +721,7 @@
   },
   {
     "id": "mumakil",
+    "illustrationAlt": "A giant tusked beast carries a tower above marching soldiers.",
     "name": "Mûmakil",
     "gateway": "Oliphaunts",
     "aliases": ["Mûmak", "Oliphaunts", "Oliphaunt"],
@@ -685,6 +734,7 @@
   },
   {
     "id": "rangers-north",
+    "illustrationAlt": "A hooded ranger watches a winding road beneath a hilltop ruin.",
     "name": "The Rangers of the North",
     "gateway": "Rangers of the North",
     "aliases": ["Northern Rangers", "Rangers", "Rangers of Eriador"],
@@ -698,6 +748,7 @@
   },
   {
     "id": "harfoots",
+    "illustrationAlt": "A hobbit weaves a basket outside a round green door.",
     "name": "Harfoots",
     "gateway": "Harfoots",
     "aliases": ["Harfoot"],
@@ -711,6 +762,7 @@
   },
   {
     "id": "stoors",
+    "illustrationAlt": "A hobbit in a small boat holds up a freshly caught fish.",
     "name": "Stoors",
     "gateway": "Stoors",
     "aliases": ["Stoor", "Stoors of the Angle", "River-folk"],
@@ -724,6 +776,7 @@
   },
   {
     "id": "fallohides",
+    "illustrationAlt": "A curly-haired archer looks back as companions walk between birches.",
     "name": "Fallohides",
     "gateway": "Fallohides",
     "aliases": ["Fallohide"],
@@ -737,6 +790,7 @@
   },
   {
     "id": "eldar",
+    "illustrationAlt": "An Elf in a blue cloak looks west along a winding road at sunset.",
     "name": "The Eldar",
     "gateway": "Eldar",
     "aliases": ["Elda", "Elves of the Great Journey", "People of the Stars", "West-elves"],
@@ -750,6 +804,7 @@
   },
   {
     "id": "avari",
+    "illustrationAlt": "An archer looks up at the stars beside a woodland lake.",
     "name": "The Avari",
     "gateway": "Avari",
     "aliases": ["The Unwilling", "Avar", "Elves of the East"],
@@ -763,6 +818,7 @@
   },
   {
     "id": "nandor",
+    "illustrationAlt": "An archer in green looks up a rocky river towards snowy peaks.",
     "name": "The Nandor",
     "gateway": "Nandor",
     "aliases": ["Nando", "Followers of Lenwë", "Green-elves", "Laiquendi"],
@@ -777,6 +833,7 @@
   },
   {
     "id": "falmari",
+    "illustrationAlt": "A white ship with a swan prow sails past a harbour of arches.",
     "name": "The Falmari",
     "gateway": "Falmari",
     "aliases": ["Sea-elves", "Elves of the waves"],
@@ -790,6 +847,7 @@
   },
   {
     "id": "longbeards",
+    "illustrationAlt": "An arc of stars shines above a crowned Dwarf beside a mountain lake.",
     "name": "Durin’s Folk",
     "gateway": "Longbeards",
     "aliases": ["Longbeards", "House of Durin", "Sigin-tarâg", "Durin’s people"],
@@ -803,6 +861,7 @@
   },
   {
     "id": "petty-dwarves",
+    "illustrationAlt": "A hooded Dwarf carries a bundle of branches across rocky moorland.",
     "name": "The Petty-dwarves",
     "gateway": "Petty-dwarves",
     "aliases": ["Noegyth Nibin", "Nibin-nogrim", "Little Dwarves"],
@@ -815,6 +874,7 @@
   },
   {
     "id": "black-numenoreans",
+    "illustrationAlt": "A warrior in a purple cloak stands guard by a walled harbour.",
     "name": "The Black Númenóreans",
     "gateway": "Black Númenóreans",
     "aliases": ["Black Númenorean", "Men of the western havens in the South"],
@@ -828,6 +888,7 @@
   },
   {
     "id": "spiders",
+    "illustrationAlt": "A giant black spider crouches over webs stretched between trees.",
     "name": "The spiders of Mirkwood",
     "gateway": "Spiders of Mirkwood",
     "aliases": ["Great spiders", "Giant spiders", "Spiders", "Attercop"],
@@ -841,6 +902,7 @@
   },
   {
     "id": "nameless-things",
+    "illustrationAlt": "A long shadow curves beneath the water of a vast underground lake.",
     "name": "The nameless things",
     "gateway": "Nameless Things",
     "aliases": ["Things beneath Moria", "Nameless things of the deep"],
