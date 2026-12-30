@@ -4395,6 +4395,9 @@
   },
   {
     "id": "felarof",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white horse lowers his head towards a fair-haired youth in a green cloak against misty forested hills.",
+    "illustrationCaption": "An artist’s interpretation of the moment the white horse answers young Eorl’s call and receives the name Felaróf.",
     "setting": "edoras",
     "name": "Felaróf",
     "gateway": "Felaróf",
@@ -4505,6 +4508,9 @@
   },
   {
     "id": "sandyman",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A man in a yellow waistcoat raises a finger and leans across an inn table towards a grey-haired listener.",
+    "illustrationCaption": "An artist’s interpretation of Sandyman the miller disputing the Gaffer’s account at the Ivy Bush.",
     "setting": "hobbiton",
     "name": "Sandyman",
     "gateway": "Sandyman",
@@ -4714,6 +4720,9 @@
   },
   {
     "id": "daisy-gardner",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A small girl in blue holds a white daisy by her cheek as her father cradles her beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Daisy Gardner on her father Sam’s knee. She was the fourth daughter of Sam and Rose.",
     "setting": "bag-end",
     "name": "Daisy Gardner",
     "gateway": "Daisy Gardner",
@@ -4792,6 +4801,9 @@
   },
   {
     "id": "hamson",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit in a rust-coloured waistcoat carries a thick coil of rope over one shoulder beside a line of posts.",
+    "illustrationCaption": "An artist’s interpretation of Hamson Gamgee at Tighfield, where he joined his uncle Andwise in the rope trade.",
     "setting": "region-the-shire",
     "name": "Hamson Gamgee",
     "gateway": "Hamson Gamgee",
@@ -4819,6 +4831,9 @@
   },
   {
     "id": "daisy-gamgee",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A girl with a long brown plait leans over a picket gate towards a small curly-haired boy among red poppies.",
+    "illustrationCaption": "An artist’s interpretation of Daisy Gamgee with her younger brother Sam. She was eight years older than him.",
     "setting": "hobbiton",
     "name": "Daisy Gamgee",
     "gateway": "Daisy Gamgee",
@@ -4845,6 +4860,9 @@
   },
   {
     "id": "andwise",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An older hobbit shades his eyes under a straw hat. Three taut strands lead from a post towards a timber shed.",
+    "illustrationCaption": "An artist’s interpretation of Andwise Roper, Sam’s Uncle Andy, looking along the ropewalk near Tighfield.",
     "setting": "region-the-shire",
     "name": "Andwise Roper",
     "gateway": "Andwise Roper",
