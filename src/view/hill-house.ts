@@ -207,14 +207,18 @@ function fireplace(k:Kit) {
       // Soot clings to the underside and fades across the face of each wedge.
       const x=Math.abs(pos.getX(j)),y=pos.getY(j)-.42
       const radius=y<.6?x+.18:Math.hypot(x,y)
-      const light=(.31+.69*smooth(1.07,1.32,radius))*(.46+.54*smooth(-4.65,-4.14,pos.getZ(j)))
+      const light=(y<0?.76:.23+.77*smooth(1.07,1.32,radius))*(.46+.54*smooth(-4.65,-4.14,pos.getZ(j)))
       colors.push(tint.r*light,tint.g*light,tint.b*light)
     }
     block.setAttribute('color',new Float32BufferAttribute(colors,3))
     blocks.push(block)
   }
-  k.box('plaster',mortar,0,.21,-4.69,3.42,.26,1.86)
-  for(let i=-3;i<=3;i++)k.box('hearthStone',stone(),i*.49,.235,-4.69,.477,.276,1.88+rng()*.045)
+  k.box('plaster',mortar,0,.21,-4.70,3.39,.26,1.78)
+  const seams=[-1.71,-1.31,-.76,-.32,.29,.68,1.27,1.71]
+  for(let i=1;i<seams.length;i++){
+    const l=seams[i-1]+.013,r=seams[i]-.013,h=.355+rng()*.014
+    ashlar([[l,.11],[r,.11],[r,h-.035],[r-.027,h],[l+.045,h],[l,h-.022-rng()*.05]],1.63+rng()*.046)
+  }
   k.box('plaster',0x241c19,0,1,-5.49,2.25,1.52,.14)
   k.box('plaster',0x493026,0,.38,-4.82,1.95,.04,1.24)
   for(const s of [-1,1]){
@@ -265,11 +269,15 @@ function fireplace(k:Kit) {
   k.add('trim','iron',0x514538,-1.24,.685,-3.96,.29,.061,.29)
   k.ball('gold',brass,-1.24,.735,-3.96,.058)
   k.add('arc','iron',0x483e37,-1.24,.57,-3.96,.4,.63,.59)
-  for(let i=0;i<7;i++){
-    k.add('post','bark',0x583327,(rng()-.5)*.65,.48,-4.87+rng()*.39,.156,.88,.156,0,rng()-.5,1.57)
-    k.box('iron',0x392c25,(i-3)*.218,.48,-4.34,.034,.18,.04)
+  // A dark front log silhouettes against the coals, clear of the flame sheets.
+  for(let i=-6;i<=6;i++){
+    k.ball('flame',i%3?0xd43a09:0xff8621,i*.09,.45,-4.54,.112,.054+rng()*.05,.18)
   }
-  k.box('iron',0x372820,0,.51,-4.34,1.44,.044,.05)
+  k.add('post','bark',0x4a3023,.07,.66,-4.76,.18,.93,.18,0,.18,1.45)
+  k.add('post','bark',0x2a1c19,-.04,.596,-4.38,.165,1.09,.165,0,-.035,1.61)
+  for(const s of [-1,1])k.box('iron',0x281e19,s*.605,.56,-4.26,.077,.37,.09)
+  for(let i=-2;i<=2;i++)k.box('iron',0x302521,i*.21,.49,-4.26,.042,.18,.05)
+  k.box('iron',0x372820,0,.434,-4.26,1.26,.05,.07)
 }
 
 function vault(k:Kit) {

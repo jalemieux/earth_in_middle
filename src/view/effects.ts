@@ -60,7 +60,7 @@ export class Effects {
     }else if(s.id==='rivendell'){
       logFire(this.group,this.time,0,k.ground(0,hallZ)+hallFloor+.72,hallZ-9.16,4.84,3.14)
     }else if(s.id==='hobbiton'){
-      logFire(this.group,this.time,-50,k.ground(-50,-140)+.4,-144.61,1.24,.79)
+      logFire(this.group,this.time,-50,k.ground(-50,-140)+.4,-144.65,.91,.61)
       const mill=plan.buildings.find(b=>b.type==='mill')
       if(mill){
         const {x,z,water}=millProfile(mill,k.ground)
