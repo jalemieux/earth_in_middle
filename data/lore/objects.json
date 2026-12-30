@@ -472,6 +472,9 @@
   },
   {
     "id": "elendilmir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A five-pointed white jewel sits on a fine silver band below dark hair.",
+    "illustrationCaption": "An artist’s study of the Elendilmir, the white star that the northern kings wore on their brows.",
     "name": "Elendilmir",
     "gateway": "Star of Elendil",
     "aliases": ["Star of Elendil", "Star of the North", "Star of the North Kingdom"],
@@ -485,6 +488,9 @@
   },
   {
     "id": "sceptre",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A slender rod lies diagonally on red velvet, with a round foot and a fluted tip shaped like a bud.",
+    "illustrationCaption": "An artist’s study of the Sceptre of Annúminas, once the silver rod of the Lords of Andúnië.",
     "name": "Sceptre of Annúminas",
     "gateway": "Sceptre of Annúminas",
     "aliases": ["Silver rod", "Rod of the Lords of Andúnië", "Scepter of Annuminas"],
@@ -632,6 +638,9 @@
   },
   {
     "id": "gurthang",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A long black blade with a pale edge and straight crossguard lies on light linen among fallen leaves.",
+    "illustrationCaption": "An artist’s interpretation of Gurthang, Túrin’s Black Sword, before it broke.",
     "name": "Gurthang",
     "gateway": "Gurthang",
     "aliases": ["Anglachel", "Iron of Death", "Black Sword"],
@@ -661,6 +670,9 @@
   },
   {
     "id": "stone-of-erech",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A cloaked traveller stands beside a black dome on a windswept grassy hill. The top of the stone reaches his head.",
+    "illustrationCaption": "An artist’s view of the Stone of Erech. Half the globe lies buried, yet it stands as high as a man.",
     "name": "The Stone of Erech",
     "gateway": "Stone of Erech",
     "aliases": ["Black Stone of Erech", "Black Stone"],
