@@ -1320,6 +1320,9 @@
   },
   {
     "id": "fosco",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling hobbit in a red waistcoat stands beside a woman in lilac under a pear branch.",
+    "illustrationCaption": "An artist’s interpretation of Fosco Baggins with his wife Ruby Bolger, the parents of Dora, Drogo and Dudo.",
     "setting": "region-the-shire",
     "name": "Fosco Baggins",
     "gateway": "Fosco Baggins",
@@ -1332,6 +1335,9 @@
   },
   {
     "id": "dora",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white-haired hobbit peers over her spectacles as she writes with a long quill beside a bundle of letters and a wicker basket.",
+    "illustrationCaption": "An artist’s interpretation of Aunt Dora at her desk. After more than fifty years of advice by letter, Bilbo left her a wastepaper basket.",
     "setting": "bag-end",
     "name": "Dora Baggins",
     "gateway": "Dora Baggins",
@@ -1473,6 +1479,9 @@
   },
   {
     "id": "saradoc",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A hobbit in a russet waistcoat holds a boy close and points across the water beneath willow branches.",
+    "illustrationCaption": "An artist’s interpretation of Saradoc Brandybuck beside the river with his young son Merry.",
     "setting": "bucklebury",
     "name": "Saradoc Brandybuck",
     "gateway": "Saradoc Brandybuck",
@@ -1897,6 +1906,9 @@
   },
   {
     "id": "ecthelion",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A grey-haired man in dark robes holds a white rod. A silver star marks the cloak of the captain facing him.",
+    "illustrationCaption": "An artist’s interpretation of Ecthelion II, Ruling Steward of Gondor, listening to his captain Thorongil.",
     "setting": "minas-tirith",
     "name": "Ecthelion II",
     "gateway": "Ecthelion II",
@@ -5124,6 +5136,9 @@
   },
   {
     "id": "odovacar",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A laughing hobbit in a yellow waistcoat tilts his head towards a glowing red lantern beneath the pavilion roof.",
+    "illustrationCaption": "An artist’s interpretation of Odovacar Bolger looking up at the lanterns at Bilbo’s farewell party.",
     "setting": "hobbiton",
     "name": "Odovacar Bolger",
     "gateway": "Odovacar Bolger",
