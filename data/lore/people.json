@@ -3143,6 +3143,9 @@
   },
   {
     "id": "aredhel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired hunter in a silver-edged white hood looks up beneath tangled branches. Arrow feathers rise behind her shoulder.",
+    "illustrationCaption": "An artist’s interpretation of Aredhel entering the woods of Nan Elmoth.",
     "name": "Aredhel",
     "gateway": "Aredhel",
     "aliases": ["The White Lady of the Noldor", "Ar-Feiniel"],
@@ -3156,6 +3159,9 @@
   },
   {
     "id": "eol",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Beneath dark branches an Elf studies a curved sheet of black metal with a bright edge.",
+    "illustrationCaption": "An artist’s interpretation of Eöl examining galvorn, the black metal he made.",
     "name": "Eöl",
     "gateway": "Eöl",
     "aliases": ["The Dark Elf of Nan Elmoth"],
@@ -3186,6 +3192,9 @@
   },
   {
     "id": "nerdanel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An auburn-haired sculptor faces an unfinished pale stone bust. Chisel marks cover its shoulders.",
+    "illustrationCaption": "An artist’s interpretation of Nerdanel studying a sculpture in progress.",
     "name": "Nerdanel",
     "gateway": "Nerdanel",
     "aliases": ["Nerdanel the Wise"],
@@ -3232,6 +3241,9 @@
   },
   {
     "id": "celegorm",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A fair-haired hunter in green and a shaggy cream hound with one ear raised look in the same direction.",
+    "illustrationCaption": "An artist’s interpretation of Celegorm hunting with Huan before the hound helped Lúthien escape.",
     "name": "Celegorm",
     "gateway": "Celegorm",
     "aliases": ["Celegorm the Fair", "Tyelkormo"],
@@ -3258,6 +3270,9 @@
   },
   {
     "id": "curufin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired Elf in red studies an upright knife with an intact point, short guard and wooden grip.",
+    "illustrationCaption": "An artist’s interpretation of Curufin with Angrist before Beren took the knife.",
     "name": "Curufin",
     "gateway": "Curufin",
     "aliases": ["Curufin the Crafty", "Atarinkë"],
