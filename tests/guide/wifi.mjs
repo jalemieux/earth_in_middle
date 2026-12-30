@@ -22,10 +22,6 @@ for (const path of ['index.html', 'api/status', 'api/plan', 'api/export', 'world
 for (const path of ['', 'atlas/', 'api/plan', 'api/export']) {
   assert.equal((await request(path, { method: 'POST' })).status, 405, path)
 }
-const isildur = await request('guide/characters/isildur.webp')
-assert.equal(isildur.status, 200)
-assert.equal(isildur.headers.get('Content-Type'), 'image/webp')
-assert.deepEqual(Buffer.from(await isildur.arrayBuffer()), await readFile('public/guide/characters/isildur.webp'))
 const armies = await request('guide/events/battle-five-armies.webp')
 assert.equal(armies.status, 200)
 assert.equal(armies.headers.get('Content-Type'), 'image/webp')
@@ -35,7 +31,11 @@ assert.equal(terrain.status, 200)
 assert.equal(terrain.headers.get('Content-Encoding'), 'gzip')
 assert.equal((await request('world/tablet.webp', { method: 'HEAD' })).headers.get('Content-Type'), 'image/webp')
 const objects = JSON.parse(await readFile('data/lore/objects.json', 'utf8'))
-const paintings = objects.filter(item => item.illustrationAlt).map(item => 'objects/' + item.id)
+const people = JSON.parse(await readFile('data/lore/people.json', 'utf8'))
+const paintings = [
+  ...objects.filter(item => item.illustrationAlt).map(item => 'objects/' + item.id),
+  ...people.filter(item => item.illustrationAlt).map(item => 'characters/' + item.id)
+]
 const places = ['river-anduin', 'region-lothlorien', 'pelennor-fields', 'osgiliath', 'dale', 'road-great-east-road']
 for (const id of ['landmarks/buckland', 'journeys/journey-fellowship', 'traditions/beacons', 'traditions/shire-calendar', 'passages/frodo','older-lands/gondolin','peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings, ...places.map(id => 'places/' + id)]) {
   const path = 'guide/' + id + '.webp'

@@ -2631,6 +2631,9 @@
   },
   {
     "id": "turin",
+    "centerThumbnail": true,
+    "illustrationAlt": "Túrin rests his hand on a sword hilt, looking into the distance.",
+    "illustrationCaption": "Elrond names Túrin among the great Elf-friends of old.",
     "name": "Túrin Turambar",
     "gateway": "Túrin",
     "aliases": ["Túrin", "Turambar", "Neithan", "Mormegil", "The Black Sword", "Agarwaen"],
@@ -2753,6 +2756,9 @@
   },
   {
     "id": "luthien",
+    "centerThumbnail": true,
+    "illustrationAlt": "Lúthien lifts a blue sleeve embroidered with golden flowers as her dark hair streams behind her.",
+    "illustrationCaption": "Lúthien Tinúviel dances beside the Esgalduin.",
     "name": "Lúthien Tinúviel",
     "gateway": "Lúthien",
     "aliases": ["Lúthien", "Tinúviel", "Nightingale"],
@@ -2916,6 +2922,9 @@
   },
   {
     "id": "feanor",
+    "centerThumbnail": true,
+    "illustrationAlt": "Fëanor bends over three glowing jewels held below his face.",
+    "illustrationCaption": "Fëanor makes the three Silmarils with the light of the Two Trees.",
     "name": "Fëanor",
     "gateway": "Fëanor",
     "aliases": ["Curufinwë", "Fëanáro", "Spirit of Fire"],
@@ -2961,6 +2970,9 @@
   },
   {
     "id": "finrod",
+    "centerThumbnail": true,
+    "illustrationAlt": "A fair-haired elf in blue holds out a silver-coloured ring between finger and thumb.",
+    "illustrationCaption": "Finrod Felagund, king of Nargothrond, gives Barahir a ring.",
     "name": "Finrod Felagund",
     "gateway": "Finrod",
     "aliases": ["Felagund", "Nóm", "Findaráto"],
@@ -3433,6 +3445,9 @@
   },
   {
     "id": "morgoth",
+    "centerThumbnail": true,
+    "illustrationAlt": "Three bright jewels shine in an iron crown above Morgoth’s shadowed face.",
+    "illustrationCaption": "Morgoth bears the stolen Silmarils in his iron crown.",
     "name": "Morgoth",
     "gateway": "Morgoth",
     "aliases": ["Melkor", "The Black Enemy", "Bauglir"],
