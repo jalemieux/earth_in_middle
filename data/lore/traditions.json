@@ -132,7 +132,7 @@
     "kind": "Language of the Dwarves",
     "text": [
       {"sources": ["F", "Banks"], "body": "The [dwarves/Dwarves] traced their language to [aule/their Maker] and guarded it as one of their great possessions. Their everyday dealings with neighbours were often in other languages. Some outsiders learned Khuzdul through friendship, but the inner names of individual Dwarves were a closer secret."},
-      {"sources": ["II3", "II5", "II7"], "heading": "A traveller’s exceptions", "body": "[gimli] gives the Khuzdul names of the three mountains of Moria. The inscription on [chamber-of-mazarbul/Balin’s tomb] gives a rare written example. Later, [galadriel] speaks to Gimli using the Khuzdul names of the lake, the springs and the halls of Moria."}
+      {"sources": ["II3", "II4", "II5", "II7"], "heading": "A traveller’s exceptions", "body": "[gimli] gives the Khuzdul names of the three mountains of Moria. The inscription on [chamber-of-mazarbul/Balin’s tomb] gives a rare written example. Later, [galadriel] speaks to Gimli using the Khuzdul names of the lake, the springs and the halls of Moria."}
     ],
     "links": ["gimli", "galadriel", "cirth", "mirrormere", "chamber-of-mazarbul"]
   },
