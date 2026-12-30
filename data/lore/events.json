@@ -237,6 +237,9 @@
   },
   {
     "id": "war-wrath",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Dark peaks crumble around a bright cleft above spears and a white banner.",
+    "illustrationCaption": "The Host of Valinor breaks Thangorodrim at the end of the First Age.",
     "name": "The War of Wrath",
     "gateway": "War of Wrath",
     "aliases": ["Great Battle"],

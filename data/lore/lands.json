@@ -26,6 +26,9 @@
   },
   {
     "id": "aman",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "White sand curves between turquoise water and rolling green hills in the dawn light.",
+    "illustrationCaption": "An imagined view of the shores of Aman.",
     "name": "Aman",
     "gateway": "Aman",
     "aliases": ["The Blessed Realm", "The Undying Lands", "The Uttermost West"],
@@ -39,6 +42,9 @@
   },
   {
     "id": "valinor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A path winds through flowering meadows towards silver and golden trees beneath purple mountains.",
+    "illustrationCaption": "The Two Trees once lit the land of Valinor.",
     "name": "Valinor",
     "gateway": "Valinor",
     "aliases": ["Land of the Valar"],
@@ -52,6 +58,9 @@
   },
   {
     "id": "tol-eressea",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A slender white tower rises over a wooded island harbour and casts a pale reflection across blue water.",
+    "illustrationCaption": "The white tower of the Elves’ haven stands on Tol Eressëa.",
     "name": "Tol Eressëa",
     "gateway": "Tol Eressëa",
     "aliases": ["The Lonely Isle", "Eressëa", "Avallónë"],
