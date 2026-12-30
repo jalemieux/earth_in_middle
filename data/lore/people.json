@@ -979,7 +979,7 @@
     "gateway": "Bofur",
     "kind": "Dwarf of Thorin’s company",
     "text": [
-      {"sources": ["H1", "H7"], "body": "At [bag-end] Bofur asks for mince pies and cheese. At [beorns-hall] the three arrive together again, at the end of a long series of interruptions to Gandalf’s story. The next morning Bilbo wakes when Bofur trips over him."},
+      {"sources": ["H1", "H7"], "body": "At [bag-end] Bofur asks for mince pies and cheese. At [beorns-hall] Bifur and Bofur come in together, with Bombur close behind. The next morning Bilbo wakes when Bofur trips over him."},
       {"sources": ["H8", "H9"], "heading": "Looking after Bombur", "body": "Bofur and [bifur] support [bombur] during the escape from the spiders. Even after the company is free of the wood, there is still the work of opening barrels and finding everyone again."}
     ],
     "bonds": [{"id": "bombur", "label": "Brother"}, {"id": "bifur", "label": "Cousin and fellow clarinet player"}],
