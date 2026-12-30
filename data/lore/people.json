@@ -3796,6 +3796,9 @@
   },
   {
     "id": "eonwe",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired figure in white and blue raises an open hand and calls out on an empty shore.",
+    "illustrationCaption": "An artist’s interpretation of Eönwë, Manwë’s herald, welcoming Eärendil in the West.",
     "name": "Eönwë",
     "gateway": "Eönwë",
     "aliases": ["Herald of Manwë"],
@@ -4168,6 +4171,9 @@
   },
   {
     "id": "telchar",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red-bearded smith studies a bright upright blade by the light of a forge.",
+    "illustrationCaption": "An artist’s interpretation of Telchar inspecting Elendil’s sword, Narsil.",
     "name": "Telchar",
     "gateway": "Telchar",
     "aliases": ["Telchar of Nogrod"],

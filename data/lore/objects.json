@@ -106,6 +106,9 @@
   },
   {
     "id": "nine-rings",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Nine gold-coloured bands with small red stones lie on dark blue cloth in three rows of three.",
+    "illustrationCaption": "An artist’s study of the Nine Rings given to Men. Each ring bears a stone.",
     "name": "The Nine Rings",
     "gateway": "Nine Rings",
     "aliases": ["Rings of Men", "The Nine"],
@@ -309,6 +312,9 @@
   },
   {
     "id": "elven-rope",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A loose coil of silky grey rope rests on dark rock with one end trailing over the edge.",
+    "illustrationCaption": "An artist’s study of Sam’s Elven rope, made from hithlain in Lórien.",
     "name": "Sam’s Elven rope",
     "gateway": "Elven-rope",
     "aliases": ["Hithlain", "Elven rope", "Rope of Lórien"],
@@ -395,6 +401,9 @@
   },
   {
     "id": "horn-of-mark",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A green strap loops above a silver horn on wooden boards. A line of horsemen rides towards the wide mouth on the left.",
+    "illustrationCaption": "An artist’s study of the silver horn Éowyn gave Merry, with riders engraved along its curve.",
     "name": "Horn of the Mark",
     "gateway": "Horn of the Mark",
     "aliases": ["Horn of Rohan", "Merry’s horn", "Silver horn"],
