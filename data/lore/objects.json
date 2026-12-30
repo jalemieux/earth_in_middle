@@ -474,7 +474,7 @@
     "id": "elendilmir",
     "name": "Elendilmir",
     "gateway": "Star of Elendil",
-    "aliases": ["Star of Elendil", "Star of the North", "Star of the Dúnedain"],
+    "aliases": ["Star of Elendil", "Star of the North", "Star of the North Kingdom"],
     "kind": "Jewel of northern kingship",
     "text": [
       {"sources": ["UGlad"], "body": "The kings of Arnor wore a white stone bound with a fine band of [mithril]. When [isildur] tried to escape wearing the One Ring, the Elendilmir shone with an uncanny light on his invisible head. He covered it. The jewel vanished with him into the river."},
