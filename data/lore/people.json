@@ -1422,6 +1422,9 @@
   },
   {
     "id": "hildigrim",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two smiling hobbits in russet and pink lean together beneath an arch of red roses.",
+    "illustrationCaption": "An artist’s interpretation of Hildigrim Took with his wife Rosa Baggins, Adalgrim’s parents.",
     "setting": "region-the-shire",
     "name": "Hildigrim Took",
     "gateway": "Hildigrim Took",
@@ -1434,6 +1437,9 @@
   },
   {
     "id": "adalgrim",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A curly-haired hobbit in a blue waistcoat embraces a boy in gold and a younger girl in green beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Adalgrim Took with two of his five children, Paladin and Esmeralda.",
     "setting": "tuckborough",
     "name": "Adalgrim Took",
     "gateway": "Adalgrim Took",
@@ -1538,13 +1544,16 @@
   },
   {
     "id": "bell",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in blue kisses a curly-haired child on the forehead among tall sunflowers.",
+    "illustrationCaption": "An artist’s interpretation of Bell Goodchild holding her little son Sam.",
     "setting": "hobbiton",
     "name": "Bell Goodchild",
     "gateway": "Bell Goodchild",
     "aliases": ["Bell Gamgee"],
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["C", "I1"], "body": "At the Green Dragon it is [gaffer] who tells us about his youngest son’s taste for Elves and dragons. The long family tree [sam/Sam] left behind supplies his mother’s name. Bell Goodchild had six children, Hamson, Halfred, Daisy, May, Samwise and [marigold]."},
+      {"sources": ["C", "I1"], "body": "At the Ivy Bush it is [gaffer] who tells us about his youngest son’s taste for Elves and dragons. The long family tree [sam/Sam] left behind supplies his mother’s name. Bell Goodchild had six children, Hamson, Halfred, Daisy, May, Samwise and [marigold]."},
       {"sources": ["C", "VI9"], "body": "Brother and sister married into the same family. Sam married [rose-cotton] and Marigold married Rose’s brother [tom-cotton]."}
     ],
     "facts": [{"label": "Family", "value": "The Goodchilds and the Gamgees", "sources": ["C"]}, {"label": "Children", "value": "Six, including [sam/Sam] and [marigold]", "sources": ["C"]}]
@@ -1608,6 +1617,9 @@
   },
   {
     "id": "faramir-took",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A curly-haired hobbit in a blue waistcoat leans against a fence as two grey-haired riders follow a winding lane into the hills.",
+    "illustrationCaption": "An artist’s interpretation of Faramir Took watching his father Pippin ride away with Merry after passing the office of Thain to him.",
     "setting": "tuckborough",
     "name": "Faramir Took",
     "gateway": "Faramir Took I",
@@ -1790,6 +1802,9 @@
   },
   {
     "id": "brego",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A fair-haired king in a red cloak stands below a shining roof with carved horse heads.",
+    "illustrationCaption": "An artist’s interpretation of Brego, son of Eorl, before the Golden Hall he completed at Edoras.",
     "setting": "edoras",
     "name": "Brego",
     "gateway": "Brego",
