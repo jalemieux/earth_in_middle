@@ -539,12 +539,15 @@
   },
   {
     "id": "winged-crown",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A tall white helm rests on dark blue cloth. Two pearl and silver seabird wings curve up on either side of the bright summit jewel.",
+    "illustrationCaption": "An artist’s interpretation of the Crown of Gondor. Seven gems of adamant adorn the circlet, and a single jewel shines above them.",
     "name": "Crown of Gondor",
     "gateway": "Crown of Gondor",
     "aliases": ["Winged Crown", "White Crown", "Silver Crown"],
     "kind": "Crown of the South-kingdom",
     "text": [
-      {"sources": ["A4", "VI5"], "body": "The royal crown remembers a helmet worn in battle by a king of Men. The later crown kept the form of a high helm and bore white wings with silver and pearl, seven stars and a jewel at the top. When [earnur/Eärnur] rode away to Minas Morgul he left the crown behind."},
+      {"sources": ["A4", "VI5"], "body": "The royal crown remembers a helmet worn in battle by a king of Men. The later crown took the form of a high white helm with wings of silver and pearl, seven gems of adamant in the circlet and a single jewel at the summit. When [earnur/Eärnur] rode away to Minas Morgul he left the crown behind."},
       {"sources": ["VI5"], "heading": "The hands through which it passes", "body": "At the gate of Minas Tirith [faramir] brings out the crown. [aragorn/Aragorn] asks that the Ring-bearer bring it to [gandalf] and that the Wizard crown him. For the people assembled on the field the action puts two of the most important figures in the war in full view at last."}
     ],
     "links": ["minas-tirith", "coronation"]

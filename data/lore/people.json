@@ -5193,6 +5193,9 @@
   },
   {
     "id": "melilot",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Melilot swings her red skirt and lifts a brass bell. Everard kicks up a bare foot behind her, ringing another bell above the cheering guests.",
+    "illustrationCaption": "An artist’s interpretation of Melilot Brandybuck and Everard Took dancing the Springle-ring on a table while Bilbo is still giving his speech.",
     "setting": "hobbiton",
     "name": "Melilot Brandybuck",
     "gateway": "Melilot Brandybuck",
@@ -5272,6 +5275,9 @@
   },
   {
     "id": "berylla",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hobbit with pinned auburn curls and a rose dress looks out through a round window beside a jug of blue flowers.",
+    "illustrationCaption": "An artist’s interpretation of Berylla Boffin. She and Balbo Baggins had five children.",
     "setting": "region-the-shire",
     "name": "Berylla Boffin",
     "gateway": "Berylla Boffin",
