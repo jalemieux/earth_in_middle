@@ -830,6 +830,9 @@
   },
   {
     "id": "long-winter",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Snow blows across a steep ravine. Deep drifts rise into the dark arched gateway beneath a round stone tower.",
+    "illustrationCaption": "An artist’s interpretation of the Hornburg during the Long Winter, when snow covered Rohan for nearly five months.",
     "name": "The Long Winter",
     "gateway": "Long Winter",
     "aliases": ["Days of Dearth"],

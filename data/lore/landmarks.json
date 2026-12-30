@@ -168,6 +168,9 @@
   },
   {
     "id": "brandy-hall",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Rows of round yellow and red windows glow through blue mist above a winding path. Their reflections stretch across dark water.",
+    "illustrationCaption": "An artist’s interpretation of Brandy Hall from the Brandywine. The lights across Buck Hill belong to one enormous home.",
     "name": "Brandy Hall",
     "gateway": "Brandy Hall",
     "aliases": ["Buck Hill", "Great Hall of Buckland"],

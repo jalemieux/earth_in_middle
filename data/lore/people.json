@@ -144,6 +144,9 @@
   },
   {
     "id": "otho",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A grey-haired hobbit frowns over a pale sheet. Four red marks on the left and three on the right sit below the writing.",
+    "illustrationCaption": "An artist’s interpretation of Otho Sackville-Baggins checking Bilbo’s will. Seven witnesses have signed in red ink.",
     "setting": "bag-end",
     "name": "Otho Sackville-Baggins",
     "gateway": "Otho Sackville-Baggins",
@@ -268,6 +271,9 @@
   },
   {
     "id": "bungo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A smiling hobbit in a russet waistcoat rests his hands on a wooden rail. A curved hall lined with coat pegs stretches behind him.",
+    "illustrationCaption": "An artist’s interpretation of Bungo Baggins inside Bag End, the home he built for Belladonna with help from her money.",
     "setting": "bag-end",
     "name": "Bungo Baggins",
     "gateway": "Bungo Baggins",
@@ -310,6 +316,9 @@
   },
   {
     "id": "primula",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hobbit in blue smiles down at a curly-haired child leaning against her shoulder. A river runs behind them beneath willow branches.",
+    "illustrationCaption": "An artist’s interpretation of Primula Brandybuck with her young son Frodo beside the Brandywine.",
     "setting": "bucklebury",
     "name": "Primula Brandybuck",
     "gateway": "Primula Brandybuck",
@@ -704,6 +713,9 @@
   },
   {
     "id": "wulf",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired man in a red cloak sits between carved wooden horse heads in a firelit hall.",
+    "illustrationCaption": "An artist’s interpretation of Wulf seated in Meduseld after taking Edoras and declaring himself king.",
     "setting": "edoras",
     "name": "Wulf",
     "gateway": "Wulf",
@@ -2326,6 +2338,9 @@
   },
   {
     "id": "elrohir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired Elf in bright mail and a silver-grey cloak lowers a curved silver horn into an outstretched hand at night.",
+    "illustrationCaption": "An artist’s interpretation of Elrohir handing Aragorn a silver horn at the Stone of Erech.",
     "setting": "rivendell",
     "name": "Elrohir",
     "gateway": "Elrohir",
