@@ -1427,6 +1427,9 @@
   },
   {
     "id": "mirabella",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with a high bun looks to the right over a winding river. A red scarf streams behind her beneath willow leaves.",
+    "illustrationCaption": "An artist’s interpretation of Mirabella Took beside the Brandywine. She married Gorbadoc Brandybuck and was Primula’s mother.",
     "setting": "bucklebury",
     "name": "Mirabella Took",
     "gateway": "Mirabella Took",
@@ -1470,6 +1473,9 @@
   },
   {
     "id": "eglantine",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in green lifts a small curly-haired boy to her face. They touch noses and laugh beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Eglantine Banks with her youngest child, Peregrin Took.",
     "setting": "tuckborough",
     "name": "Eglantine Banks",
     "gateway": "Eglantine Banks",
@@ -1549,6 +1555,9 @@
   },
   {
     "id": "rosamunda",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A laughing woman in purple holds a cup in both hands beside a glowing orange lantern under a tent canopy.",
+    "illustrationCaption": "An artist’s interpretation of Rosamunda Took enjoying Bilbo’s farewell party under the lantern tree.",
     "setting": "region-the-shire",
     "name": "Rosamunda Took",
     "gateway": "Rosamunda Took",
@@ -1653,6 +1662,9 @@
   },
   {
     "id": "goldilocks",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with a long golden braid stands beside a smiling man in a blue waistcoat against sunlit hills.",
+    "illustrationCaption": "An artist’s interpretation of Goldilocks Gardner with her husband Faramir Took. They married in 1463 by Shire-reckoning.",
     "setting": "bag-end",
     "name": "Goldilocks Gardner",
     "gateway": "Goldilocks Gardner",
@@ -4197,6 +4209,9 @@
   },
   {
     "id": "ioreth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A tear runs down an elderly woman’s cheek as she leans over a dark-haired man on a pillow. Red light enters through an arched window.",
+    "illustrationCaption": "An artist’s interpretation of Ioreth weeping over Faramir at sunset as she recalls the saying about a king’s healing hands.",
     "setting": "minas-tirith",
     "name": "Ioreth",
     "gateway": "Ioreth",
