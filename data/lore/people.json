@@ -5041,6 +5041,9 @@
   },
   {
     "id": "isumbras-iv",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white-haired hobbit bends his head towards a boy whispering into his ear beside a round window.",
+    "illustrationCaption": "An artist’s interpretation of Isumbras IV listening to his young grandson Ferumbras. Both became Thain of the Shire.",
     "setting": "tuckborough",
     "name": "Isumbras Took IV",
     "gateway": "Isumbras Took IV",
@@ -5132,13 +5135,16 @@
   },
   {
     "id": "fortinbras-ii",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired hobbit in blue looks to the right while a younger man in green smiles beside him at a round door.",
+    "illustrationCaption": "An artist’s interpretation of Fortinbras II with his grown son Ferumbras, who succeeded him as Thain.",
     "setting": "tuckborough",
     "name": "Fortinbras Took II",
     "gateway": "Fortinbras Took II",
     "aliases": ["Fortinbras II"],
     "kind": "Thain of the Shire",
     "text": [
-      {"sources": ["C"], "body": "[isumbras-iv/Isumbras IV] had nine years as Thain. His son Fortinbras held the same office for forty-one. He had already married [lalia/Lalia Clayhanger] and become a father by the time he took up the duties."},
+      {"sources": ["C", "Letters214"], "body": "[isumbras-iv/Isumbras IV] had nine years as Thain. His son Fortinbras held the same office for forty-one. He had already married [lalia/Lalia Clayhanger] and become a father by the time he took up the duties."},
       {"sources": ["C", "Letters214"], "heading": "Two successions", "body": "When Fortinbras died, the title went to [ferumbras-iii/Ferumbras]. Control of the household went to his widow. The distinction between running the family and holding office mattered very much to the Tooks for the next twenty-two years."}
     ],
     "facts": [{"label": "Born", "value": "1278, Shire-reckoning", "sources": ["C"]}, {"label": "Thain", "value": "1339–1380, Shire-reckoning", "sources": ["C"]}]
@@ -5154,7 +5160,7 @@
     "aliases": ["Ferumbras III"],
     "kind": "Thain of the Shire",
     "text": [
-      {"sources": ["C", "I1"], "body": "Ferumbras was already Thain when he went to [bilbo/Bilbo’s] party. He was the son of [fortinbras-ii/Fortinbras II] and [lalia/Lalia], who continued to run the household long after the death of her husband."},
+      {"sources": ["C", "I1", "Letters214"], "body": "Ferumbras was already Thain when he went to [bilbo/Bilbo’s] party. He was the son of [fortinbras-ii/Fortinbras II] and [lalia/Lalia], who continued to run the household long after the death of her husband."},
       {"sources": ["Letters214"], "heading": "Master in his own house", "body": "A year after the party, an accident at the door of the [great-smials/Great Smials] at last made the Thain head of his own family. The account belongs to a draft letter, where Tolkien gives a much fuller glimpse of the domestic arrangements."},
       {"sources": ["C"], "heading": "A change of branch", "body": "Ferumbras had no children. When he died the office passed to his second cousin [paladin/Paladin], father of [pippin/Pippin]."}
     ],
@@ -5162,6 +5168,9 @@
   },
   {
     "id": "lalia",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "An elderly woman with silver hair piled high sits facing the viewer with her hands folded. A cream lace shawl lies over her plum dress.",
+    "illustrationCaption": "An artist’s interpretation of Lalia seated at home.",
     "setting": "tuckborough",
     "name": "Lalia Clayhanger",
     "gateway": "Lalia Clayhanger",
@@ -5172,7 +5181,7 @@
       {"sources": ["Letters214"], "heading": "The garden steps", "body": "By the end of her long life Lalia used a wheeled chair. One morning the chair tipped at the threshold and she fell down the steps to the garden. A story went round that [pearl/Pearl Took] was on duty that morning. Tolkien leaves the identity of the attendant to family gossip."},
       {"sources": ["Letters214"], "heading": "A question about presents", "body": "The story appears in a draft answer to a reader asking about birthday customs. In working out who had obligations to whom, Tolkien had occasion to describe the formidable authority a widow might retain in her family."}
     ],
-    "facts": [{"label": "Born", "value": "1283, Shire-reckoning", "sources": ["C"]}, {"label": "Died", "value": "1402, Shire-reckoning", "sources": ["C", "Letters214"]}],
+    "facts": [{"label": "Born", "value": "About 1283, Shire-reckoning (inferred from her age at death)", "sources": ["Letters214"]}, {"label": "Died", "value": "1402, Shire-reckoning, aged 119", "sources": ["Letters214"]}],
     "links": ["mathoms", "thain"]
   },
   {
@@ -5262,6 +5271,9 @@
   },
   {
     "id": "adelard",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired hobbit in a yellow waistcoat looks down at a cream tag tied below the curved handle of a folded umbrella.",
+    "illustrationCaption": "An artist’s interpretation of Adelard Took examining the umbrella Bilbo left him with a label attached.",
     "setting": "region-the-shire",
     "name": "Adelard Took",
     "gateway": "Adelard Took",
@@ -5276,6 +5288,9 @@
   },
   {
     "id": "everard",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A young hobbit in a green waistcoat dances with a brass bell raised beside his face. A dancer in red appears behind him under lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Everard Took ringing a bell as he and Melilot Brandybuck begin the Springle-ring during Bilbo’s speech.",
     "setting": "hobbiton",
     "name": "Everard Took",
     "gateway": "Everard Took",
@@ -5306,6 +5321,9 @@
   },
   {
     "id": "marmadas",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A seated hobbit in a russet waistcoat raises both hands to clap as a dancer in red twirls on a table behind him.",
+    "illustrationCaption": "An artist’s interpretation of Marmadas Brandybuck applauding his daughter Melilot at Bilbo’s party.",
     "setting": "hobbiton",
     "name": "Marmadas Brandybuck",
     "gateway": "Marmadas Brandybuck",
