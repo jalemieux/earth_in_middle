@@ -442,6 +442,7 @@
   },
   {
     "id": "last-alliance",
+    "illustrationAlt": "Two standard bearers march side by side beneath blue and red banners as ranks of Elves and Men wind through the hills.",
     "name": "The Last Alliance",
     "gateway": "Last Alliance of Elves and Men",
     "aliases": ["Last Alliance of Elves and Men"],
@@ -889,6 +890,7 @@
   },
   {
     "id": "battle-five-armies",
+    "illustrationAlt": "A great brown eagle dives with talons outstretched as goblins scramble down the rocky slopes of Erebor. More eagles follow.",
     "name": "The Battle of Five Armies",
     "gateway": "Battle of Five Armies",
     "aliases": ["Battle of the Five Armies"],
@@ -965,6 +967,7 @@
   },
   {
     "id": "farewell-party",
+    "illustrationAlt": "Hobbits duck at the supper tables as a dragon of red and gold sparks sweeps overhead between the tents.",
     "name": "Bilbo’s farewell party",
     "gateway": "Bilbo's Farewell Party",
     "aliases": ["A Long-expected Party", "Bilbo’s birthday"],
@@ -1539,6 +1542,7 @@
   },
   {
     "id": "battle-pelennor",
+    "illustrationAlt": "Théoden gallops ahead of the riders on white Snowmane, his gold shield catching the dawn. The green horse banner streams behind.",
     "name": "The Battle of the Pelennor Fields",
     "gateway": "Battle of the Pelennor Fields",
     "aliases": ["The ride of the Rohirrim", "Fall of the Witch-king"],
@@ -1796,6 +1800,7 @@
   },
   {
     "id": "battle-bywater",
+    "illustrationAlt": "Hobbits push a farm wagon across a sunken lane behind the ruffians while neighbours watch from the hedge banks.",
     "name": "The Battle of Bywater",
     "gateway": "Battle of Bywater",
     "aliases": ["The Scouring of the Shire", "Sharkey’s End"],
