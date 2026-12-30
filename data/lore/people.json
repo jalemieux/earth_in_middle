@@ -2819,6 +2819,9 @@
   },
   {
     "id": "huan",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A shaggy cream hound lifts one ear and turns his muzzle to the right among copper-coloured trees.",
+    "illustrationCaption": "An artist’s interpretation of Huan, the hound who understands speech.",
     "name": "Huan",
     "gateway": "Huan",
     "aliases": ["Hound of Valinor"],
@@ -3398,6 +3401,9 @@
   },
   {
     "id": "varda",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in white lifts a hand towards silver stars above snowy peaks. A line of stars shines in her dark hair.",
+    "illustrationCaption": "An artist’s interpretation of Varda raising her hand, inspired by Galadriel’s song.",
     "name": "Varda Elentári",
     "gateway": "Varda",
     "aliases": ["Elbereth", "Gilthoniel", "Elentári", "Fanuilos", "Varda"],
@@ -3550,6 +3556,9 @@
   },
   {
     "id": "mandos",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired figure in a charcoal mantle lowers his eyes beneath a stone arch lit from behind.",
+    "illustrationCaption": "An artist’s interpretation of Námo of Mandos listening to Lúthien’s plea.",
     "name": "Námo of Mandos",
     "gateway": "Mandos",
     "aliases": ["Mandos", "Námo", "Doomsman of the Valar"],
