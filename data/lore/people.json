@@ -1305,6 +1305,9 @@
   },
   {
     "id": "largo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired hobbit in a green cloak and rust waistcoat walks alone with a stick, turning towards a flowering hedge.",
+    "illustrationCaption": "An artist’s interpretation of Largo Baggins on a Shire lane. He was Mungo’s younger brother and Fosco’s father.",
     "setting": "region-the-shire",
     "name": "Largo Baggins",
     "gateway": "Largo Baggins",
@@ -1368,6 +1371,9 @@
   },
   {
     "id": "adamanta",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling hobbit with silver streaks in her curls embraces two girls in yellow and blue against a panelled wall.",
+    "illustrationCaption": "An artist’s interpretation of Adamanta Chubb with two of her daughters, Belladonna and Mirabella.",
     "setting": "tuckborough",
     "name": "Adamanta Chubb",
     "gateway": "Adamanta Chubb",
@@ -2043,6 +2049,9 @@
   },
   {
     "id": "aranarth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Beside a mast, a dark-haired man in a grey cloak points across the sea as a white-bearded Elf listens.",
+    "illustrationCaption": "An artist’s interpretation of Aranarth telling Círdan that his father, King Arvedui, has fled north.",
     "setting": "rivendell",
     "name": "Aranarth",
     "gateway": "Aranarth",
@@ -4179,6 +4188,9 @@
   },
   {
     "id": "gorbag",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A tusked Orc holds a blazing torch beneath ragged strands of web in a dark tunnel.",
+    "illustrationCaption": "An artist’s interpretation of Gorbag questioning Shagrat about who cut Shelob’s web.",
     "setting": "minas-morgul",
     "name": "Gorbag",
     "gateway": "Gorbag",
