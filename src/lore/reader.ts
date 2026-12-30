@@ -132,7 +132,9 @@ export class LoreReader {
           // Back may rebuild the guide instead of restoring the live dialog.
           this.remember()
           const {id,offset,expanded,stopsScroll}=this.active
-          const lorePosition={id,offset,expanded,stopsScroll,stack:illustrated?this.stack:undefined}
+          // Several controls can open the same destination. Remember the actual opener.
+          const travelIndex=illustrated?Array.from(this.area.querySelectorAll('[data-lr-travel]')).indexOf(travel):undefined
+          const lorePosition={id,travelIndex,limit:this.active.limit,offset,expanded,stopsScroll,stack:illustrated?this.stack:undefined}
           history.replaceState({...history.state,lorePosition},'')
           if(illustrated)this.finish()
           // Only this tab's visit gets a return address. Keep shared links unchanged.
@@ -254,11 +256,14 @@ export class LoreReader {
     const position=history.state?.lorePosition
     this.stack=[]
     if(position?.id===this.active.id){
-      const {stack,...passage}=position
+      const {stack,travelIndex,...passage}=position
       Object.assign(this.active,passage)
       this.stack=stack??[]
     }
     this.render()
+    if(position?.id===this.active.id&&position.travelIndex!=null){
+      this.area.querySelectorAll<HTMLElement>('[data-lr-travel]')[position.travelIndex]?.focus({preventScroll:true})
+    }
     if(this.active.relative)requestAnimationFrame(()=>this.area.querySelector('.lr-connection')?.scrollIntoView({block:'start'}))
   }
   private start(internal:boolean){
