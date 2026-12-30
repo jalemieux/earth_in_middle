@@ -560,13 +560,16 @@
   },
   {
     "id": "grond",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Heavy chains suspend a massive timber capped with the snarling head of a black steel wolf against firelit smoke.",
+    "illustrationCaption": "An artist’s interpretation of Grond swinging towards the Gate of Minas Tirith. The ram took its name from the ancient Hammer of the Underworld.",
     "name": "Grond, Hammer of the Underworld",
     "gateway": "Grond (battering ram)",
     "aliases": ["Grond", "The great ram", "Wolf’s head"],
     "kind": "Siege engine of Mordor",
     "text": [
       {"sources": ["S18", "V4"], "body": "The name belonged first to the great hammer with which [morgoth] fought Fingolfin at the doors of Angband. Thousands of years later the soldiers of Mordor give it to a battering ram with a head forged in the likeness of a ravening wolf."},
-      {"sources": ["V4", "V5"], "heading": "Three blows at the Gate", "body": "Immense beasts draw the ram up through the fighting. At the command of the [witch-king/Witch-king] it strikes until the doors break apart. The way into [minas-tirith] is open. Just then a cock crows somewhere in the city and horns sound from the north."}
+      {"sources": ["V4", "V5"], "heading": "At the Great Gate", "body": "Immense beasts draw the ram up through the fighting. The iron doors withstand the first stroke. Then the [witch-king/Witch-king] cries out three times. Grond strikes three more times, and on the last blow the doors break apart. The way into [minas-tirith] is open. Just then a cock crows somewhere in the city and horns sound from the north."}
     ],
     "links": ["pelennor-fields"]
   },
@@ -834,6 +837,9 @@
   },
   {
     "id": "evermind",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Three starry white flowers rise among green blades. Hundreds more fleck the grassy mound behind them.",
+    "illustrationCaption": "An artist’s interpretation of simbelmynë on Helm’s mound at Edoras. The little white flowers grow so thickly there that the mound looks covered in snow.",
     "name": "Simbelmynë",
     "gateway": "Simbelmynë",
     "aliases": ["Evermind", "Simbelmyne", "Uilos"],
@@ -841,7 +847,7 @@
     "text": [
       {"sources": ["III6"], "body": "In any season a traveller arriving at [edoras] can see white stars in the grass beneath the walls. [gandalf] gives the small flower a name in the Common Speech, Evermind. It grows where the Riders have buried their kings."},
       {"sources": ["AR"], "heading": "An old king’s mound", "body": "The thickest growth is on the mound of [helm/Helm Hammerhand]. The stories have him ranging alone through the snow outside his fortress with a great horn. The whiteness remains on his grave even in summer."},
-      {"sources": ["VI6"], "heading": "Among the mourners", "body": "When [theoden/Théoden] at last comes home from Gondor his burial adds another mound to the [barrowfield/field]. Twelve Riders circle it. [merry/Merry], who arrived in this land as a prisoner and leaves it a knight, says his farewell at the grave."}
+      {"sources": ["VI6"], "heading": "Among the mourners", "body": "When [theoden/Théoden] at last comes home from Gondor his burial adds another mound to the [barrowfield/field]. The Riders of the King’s House circle the mound on white horses, singing the song Gléowine composed for their king. [merry/Merry], who arrived in this land as a prisoner and leaves it a knight, says his farewell at the grave."}
     ],
     "links": ["theoden-burial", "rohirric"]
   },

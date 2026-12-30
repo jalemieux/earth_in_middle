@@ -741,6 +741,9 @@
   },
   {
     "id": "steward-rule",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hand withdraws from a winged white crown resting on grey folds above a carved stone edge.",
+    "illustrationCaption": "An artist’s interpretation of Eärnur leaving the crown in his father’s lap in the Houses of the Dead. When the king failed to return, Mardil ruled in his name.",
     "name": "The kingship falls silent",
     "gateway": "Eärnur",
     "aliases": ["Beginning of the Ruling Stewards"],
@@ -953,6 +956,9 @@
   },
   {
     "id": "death-smaug",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A red dragon banks above blazing roofs and their reflections. Light catches his gem-studded underside as the moon rises over the hills.",
+    "illustrationCaption": "An artist’s interpretation of Smaug turning low over burning Lake-town just before Bard shoots. The rising moon silvers his wings.",
     "name": "The last flight of Smaug",
     "gateway": "Smaug",
     "aliases": ["Destruction of Lake-town", "Death of Smaug"],
