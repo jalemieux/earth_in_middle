@@ -1,5 +1,6 @@
 import type { Icon } from './icons'
 import type { Profile } from './profiles'
+import { duelStory } from './duel'
 import { readings } from './pairings'
 
 export const scenes = [
@@ -339,14 +340,23 @@ export function compare(left: Profile, right: Profile, scene: Scene) {
     const [a, b, turningPoint] = exceptions.get([left.id, right.id, s.id].join(',')) ?? [takes[left.id][s.id], takes[right.id][s.id]]
     return { scene: s, turningPoint, ratings: [a[0], b[0]], reasons: [a[1], b[1]], margin: a[0] - b[0] }
   })
-  const { margin, reasons, ratings, turningPoint } = rows.find(r => r.scene.id === scene.id)!
+  const selected = rows.find(r => r.scene.id === scene.id)!
+  const { reasons, ratings } = selected
+  // With equal bridge scores, first look for a read of the attack, then speed, then force.
+  const edge = scene.id === 'duel' && !selected.margin
+    ? ['wits', 'speed', 'strength'].map(id => rows.find(r => r.scene.id === id)!).find(r => r.margin)
+    : undefined
+  const margin = edge ? Math.sign(edge.margin) : selected.margin
   const winner = margin === 0 ? undefined : margin > 0 ? left : right
+  const turningPoint = scene.id === 'duel' && winner
+    ? selected.turningPoint ?? duelStory(winner, winner === left ? right : left, edge?.scene.id)
+    : selected.turningPoint
   const bestForOther = (n: number) => margin ? -Math.sign(margin) * n : Math.abs(n)
   const alternative = rows.filter(r => r.scene.id !== scene.id)
     .sort((x, y) => bestForOther(y.margin) - bestForOther(x.margin))[0].scene
   const name = winner?.heading.startsWith('The ') ? 'The ' + winner.name : winner?.name
   const gap = Math.abs(margin)
-  const verdict = gap === 1 ? ' wins narrowly!' : gap === 2 ? ' has the edge!' : ' wins decisively!'
+  const verdict = gap === 1 || (scene.id === 'duel' && gap === 2) ? ' wins narrowly!' : gap === 2 ? ' has the edge!' : ' wins decisively!'
   return {
     winner, alternative, rows, reasons, ratings, turningPoint,
     title: !winner ? 'Too close to call!' : name + verdict,

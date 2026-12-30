@@ -172,11 +172,17 @@ test('all comparisons respect the selected challenge, never favor the first slot
         assert.equal(a.alternative, b.alternative)
         assert.notEqual(a.alternative, scene)
         const row = a.rows.find(r => r.scene === scene)!
-        assert.equal(a.winner, row.margin === 0 ? undefined : row.margin > 0 ? left : right)
+        if (scene.id === 'duel') {
+          assert.ok(a.winner && a.title.includes(a.winner.name))
+          assert.ok(a.turningPoint?.includes(left.name) && a.turningPoint.includes(right.name), a.turningPoint)
+          assert.match(a.turningPoint, /back/)
+          if (row.margin) assert.equal(a.winner, row.margin > 0 ? left : right)
+        } else assert.equal(a.winner, row.margin === 0 ? undefined : row.margin > 0 ? left : right)
         assert.equal(row.margin, row.ratings[0] - row.ratings[1])
         if (a.winner) {
           results.add(a.winner)
-          const otherWins = scenes.some(s => compare(left, right, s).winner === (a.winner === left ? right : left))
+          // Suggestions still use chart scores, not the bridge story’s tie breaker.
+          const otherWins = a.rows.some(r => a.winner === left ? r.margin < 0 : r.margin > 0)
           if (otherWins) assert.notEqual(compare(left, right, a.alternative).winner, a.winner)
         }
       }
@@ -203,4 +209,11 @@ test('the bridge rewards reach and fire while the race rewards a steady pace', (
   assert.match(hill.turningPoint!, /stride/)
   assert.match(compare(person('gimli'), person('legolas'), duel).title, /Gimli wins narrowly/)
   assert.match(compare(person('smaug'), person('bilbo'), duel).title, /Smaug wins decisively/)
+})
+
+test('Galadriel anticipates the mace even with equal Duel scores', () => {
+  const result = compare(person('witch-king'), person('galadriel'), scenes[0])
+  assert.deepEqual(result.ratings, [9, 9])
+  assert.equal(result.title, 'Galadriel wins narrowly!')
+  assert.match(result.turningPoint!, /Galadriel guesses.*Witch-king has to step back/)
 })
