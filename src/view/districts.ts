@@ -112,9 +112,9 @@ export class Districts {
       this.lamps[0].color.setHex(0xff9c52)
       lamp(0,-50,floor+.91,-143.74,3.15,.245+flicker)
       this.lamps[1].color.setHex(0xffba70).lerp(this.windowLight,day)
-      lamp(1,-47.59,floor+2.01,-139.41,6.6,.074+.068*day)
+      lamp(1,-47.53+1.14*day,floor+1.38+.15*day,-138.25-1.5*day,4.2,.061+.072*day)
       this.lamps[2].color.setHex(0xc9e3ff)
-      lamp(2,-50,floor+1.25,-132.94,7.7,.105*day+.26*light)
+      lamp(2,-50,floor+1.09-.56*light,-133.25,6.2,.036+.057*day+.29*light)
       const sky=this.landscape.skyLight
       sky.intensity+=(.24+.17*day-sky.intensity)*shelter
       this.landscape.sun.intensity*=1-shelter
@@ -256,7 +256,7 @@ export class Districts {
     if(layers.motion)this.inhabitantsTime=Date.now()/1000
     if(closest)this.population?.update(this.inhabitantsTime,dutyHours,(s.x-closest.x)*1000,(s.z-closest.z)*1000,
       layers.people&&layers.structures&&this.nav.span<1.52)
-    if(closest)this.doors.update((s.x-closest.x)*1000,(s.z-closest.z)*1000)
+    if(closest)this.doors.update((s.x-closest.x)*1000,(s.z-closest.z)*1000,layers.hours)
     this.illuminate(closest,time,Math.max(0,Math.sin(Math.PI*(layers.hours-6)/12)))
     if(this.effects){
       this.effects.update(time,layers.hours,layers.rivers,layers.structures||closest?.feature==='volcano')

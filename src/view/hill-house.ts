@@ -1,7 +1,7 @@
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
 import { barrel } from './rustic'
 import {
-  CanvasTexture, ClampToEdgeWrapping, Color, SRGBColorSpace, MeshBasicMaterial, PlaneGeometry, BufferGeometry, Float32BufferAttribute, DoubleSide, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, Path, Shape,
+  CanvasTexture, CircleGeometry, ClampToEdgeWrapping, Color, SRGBColorSpace, MeshBasicMaterial, PlaneGeometry, BufferGeometry, Float32BufferAttribute, DoubleSide, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, Path, Shape,
   type Object3D
 } from 'three'
 import { smooth, random, TAU } from '../world/math'
@@ -21,10 +21,82 @@ export interface Portal {
   x:number
   z:number
 }
+// Bake the view through the hillside window and its projected lattice once.
+// Only the tint and strength change as the atlas clock advances.
+function windowMaps(){
+  const paint=(draw:(c:CanvasRenderingContext2D)=>void)=>{
+    const canvas=document.createElement('canvas')
+    canvas.width=canvas.height=512
+    const c=canvas.getContext('2d')!
+    draw(c)
+    const map=new CanvasTexture(canvas)
+    map.colorSpace=SRGBColorSpace
+    return map
+  }
+  const garden=paint(c=>{
+    const sky=c.createLinearGradient(0,0,0,320)
+    sky.addColorStop(0,'#638da8')
+    sky.addColorStop(1,'#f5e6bc')
+    c.fillStyle=sky;c.fillRect(0,0,512,512)
+    const rng=random(83)
+    for(const [i,color] of ['#93a997','#738e65','#445e41'].entries()){
+      c.fillStyle=color
+      for(let x=0;x<512;x++){
+        const y=260+62*i+42*Math.sin(x*.012+i*3)
+        c.fillRect(x,y,1,512-y)
+        if(i&&rng()<.18){
+          c.beginPath();c.arc(x,y,4+rng()*17,0,TAU);c.fill()
+        }
+      }
+    }
+    c.filter='blur(7px)'
+    c.drawImage(c.canvas,0,0)
+  })
+  const pool=paint(c=>{
+    c.translate(256,256);c.rotate(-.46);c.scale(280,95)
+    const g=c.createRadialGradient(0,0,0,0,0,1)
+    g.addColorStop(0,'#daefff');g.addColorStop(1,'rgba(218,239,255,0)')
+    c.fillStyle=g;c.fillRect(-1,-1,2,2)
+    c.resetTransform()
+    c.globalCompositeOperation='destination-out'
+    c.filter='blur(4px)'
+    c.strokeStyle='rgba(0,0,0,.8)';c.lineWidth=9
+    for(const side of [-1,1])for(let x=-480;x<1024;x+=105){
+      c.beginPath();c.moveTo(x,0);c.lineTo(x+side*512,512);c.stroke()
+    }
+  })
+  return {
+    pane:new MeshBasicMaterial({map:garden}),
+    spill:new MeshBasicMaterial({map:pool,transparent:true,depthWrite:false}),
+    noon:new Color(0xffffff),night:new Color(0x13213b),twilight:new Color(0x6882b4)
+  }
+}
+let maps:ReturnType<typeof windowMaps>|undefined
+function deskLight(k:Kit){
+  if(typeof document==='undefined')return
+  maps??=windowMaps()
+  const pane=new Mesh(new CircleGeometry(.664,48),maps.pane)
+  pane.rotation.y=-Math.PI/2
+  pane.position.set(4.15,1.78,.14)
+  k.attach(pane)
+  // Keep the same projection across the raised sheet and the oak around it.
+  for(const [x,y,z,w,d,angle] of [[2.53,.936,.61,1.68,3.07,0],[2.47,.961,.67,1.02,.65,-.13]]){
+    const plane=new PlaneGeometry(w,d)
+    plane.rotateX(-Math.PI/2).rotateY(angle).translate(x,y,z)
+    const {position,uv}=plane.attributes
+    for(let i=0;i<position.count;i++)uv.setXY(i,(position.getX(i)-1.69)/1.68,1-(position.getZ(i)+.16)/1.68)
+    k.attach(new Mesh(plane,maps.spill))
+  }
+}
 export class Doors {
   entries:Portal[]=[]
   openness=0
-  update(x:number,z:number) {
+  update(x:number,z:number,hours=12) {
+    if(maps&&this.entries.length){
+      const sun=Math.sin(Math.PI*(hours-6)/12)
+      maps.pane.color.copy(maps.night).lerp(maps.twilight,smooth(-.3,0,sun)).lerp(maps.noon,Math.max(0,sun))
+      maps.spill.opacity=.52*Math.max(0,sun)
+    }
     for(const p of this.entries) {
       // Clear the full 2.51 m sweep before the walker reaches the leaf.
       const open=smooth(6.1,3.25,Math.hypot(p.x-x,p.z-z))
@@ -87,7 +159,9 @@ function arch(dx:number,y:number,z:number,r:number):Object3D {
 
 function lantern(k:Kit,x:number,y:number,z:number) {
   k.add('column','plaster',0x34291f,x,y-.17,z,.38,.071,.38)
-  k.add('column','glass',0xffcd69,x,y,z,.26,.355,.26)
+  k.add('column','glass',0xcd722e,x,y,z,.16,.34,.16)
+  k.ball('flame',0xffca73,x,y-.038,z,.178,.177,.178)
+  k.add('column','iron',0x423128,x,y+.1,z,.24,.023,.24)
   for(const v of [-1,1])for(const b of [-1,1])k.box('iron',0x352e28,x+.109*v,y,z+.109*b,.019,.43,.019)
   k.add('cone','plaster',0x423229,x,y+.28,z,.42,.22,.42)
   k.add('ring','gold',brass,x,y+.421,z,.12,.12,.4)
@@ -122,6 +196,7 @@ function correspondence(k:Kit) {
     k.add('column','plaster',cream,.48,.025,0,.058,.65,.058,Math.PI/2)
     k.add('column','plaster',0x983526,-.39,.008,.17,.093,.016,.093)
   })
+  k.add('column','plaster',0x523623,2.075,.937,1.255,.33,.003,.28)
   k.box('oak',frame,2.1,.95,1.24,.22,.03,.22)
   k.add('column','iron',0x28352e,2.1,1.02,1.24,.16,.13,.16)
   k.add('ring','gold',brass,2.1,1.09,1.24,.15,.15,.45,Math.PI/2)
@@ -415,7 +490,8 @@ function readingRoom(k:Kit,f:number) {
   panel(k,mergeGeometries(spines),'books')
   for(let j=0;j<4;j++)k.box('oak',oak,-3.68,1.29,-4.03+j*2.12,.84,2.53,.112)
   // Leaded round light above the desk, recessed behind the oak lining.
-  k.add('drum','plaster',0x96b2ba,4.14,1.78,.14,1.34,.04,1.34,0,0,Math.PI/2)
+  deskLight(k)
+  k.add('ring','oak',frame,4.12,1.78,.14,1.39,1.39,2,0,Math.PI/2)
   k.add('ring','joinery',0xffffff,4.06,1.78,.14,1.5,1.5,3,0,Math.PI/2)
   for(const sign of [-1,1])for(let i=-3;i<=3;i++){
     const offset=i*.163,span=Math.sqrt(.666**2-offset**2)
