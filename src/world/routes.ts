@@ -82,6 +82,7 @@ function itinerary(story:Story) {
 }
 export const routes=stories.map(itinerary)
 export type BookRoute=typeof routes[number]
+export const routeEndpoints=(r:BookRoute)=>r.stops[0].place.name+' → '+r.stops.at(-1)!.place.name
 export const routeIndex=new Map(routes.map(r=>[r.id,r]))
 export const splitRoutes=routes.filter(r=>r.stops[0].day>=0||r.id==='fellowship')
 export const startingRoutes=['fellowship','frodo-and-sam','three-hunters','merry-and-pippin','grey-company','gandalf-and-pippin']
