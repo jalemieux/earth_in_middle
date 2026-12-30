@@ -2118,6 +2118,9 @@
   },
   {
     "id": "erendis",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bright stone rests on the brow of a dark-haired woman in green beneath sunlit leaves.",
+    "illustrationCaption": "An artist’s interpretation of Erendis wearing Aldarion’s jewel among the trees she loved.",
     "name": "Erendis",
     "gateway": "Erendis",
     "aliases": ["Tar-Elestirnë", "Lady of the Star-brow", "Mariner’s Wife"],
@@ -2713,6 +2716,9 @@
   },
   {
     "id": "hador",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Wind lifts Hador’s golden hair above his russet cloak. A dragon’s head rises from the helm at his shoulder.",
+    "illustrationCaption": "An artist’s interpretation of Hador Goldenhead beside the Dragon-helm of his house.",
     "name": "Hador Goldenhead",
     "gateway": "Hador",
     "aliases": ["Hador Lórindol", "Hador"],
@@ -2771,6 +2777,9 @@
   },
   {
     "id": "emeldir",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in a rust-red cloak looks back over her shoulder at a woman and child following through misty hills.",
+    "illustrationCaption": "An artist’s interpretation of Emeldir leading families away from Dorthonion.",
     "name": "Emeldir the Manhearted",
     "gateway": "Emeldir",
     "aliases": ["Emeldir"],
@@ -2959,6 +2968,9 @@
   },
   {
     "id": "miriel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A silver-haired woman bends over a hoop, stitching gold flowers on deep red cloth.",
+    "illustrationCaption": "An artist’s interpretation of Míriel Serindë, Fëanor’s mother, at her embroidery.",
     "name": "Míriel Serindë",
     "gateway": "Míriel",
     "aliases": ["Míriel the Broideress", "Þerindë", "Míriel of the Noldor"],
@@ -3057,6 +3069,9 @@
   },
   {
     "id": "angrod",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A fair-haired Elf in a dark blue cloak looks right beneath pine branches towards snowy ridges.",
+    "illustrationCaption": "An artist’s interpretation of Angrod keeping watch in Dorthonion.",
     "name": "Angrod",
     "gateway": "Angrod",
     "aliases": ["Angaráto"],
