@@ -1117,7 +1117,7 @@
     "links": ["region-lothlorien"],
     "facts": [
       {"label": "Older dwelling", "value": "The house of [amroth] once stood here", "sources": ["II6"]},
-      {"label": "Betrothal", "value": "[pledge-lorien/Aragorn and Arwen] at midsummer in 2980", "sources": ["A5", "BW", "B3"]},
+      {"label": "Betrothal", "value": "[pledge-lorien/Aragorn and Arwen] at midsummer in 2980", "sources": ["A5", "B2980"]},
       {"label": "Last resting place", "value": "[arwen/Arwen] after the death of the King", "sources": ["A5"]}
     ]
   },

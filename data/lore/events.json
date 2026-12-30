@@ -944,7 +944,7 @@
     "kind": "Third Age",
     "text": [
       {"sources": ["A5", "B3"], "body": "After service in Rohan and Gondor and years of wandering, [aragorn/Aragorn] comes to Lórien. [galadriel] clothes him in silver and white. [arwen/Arwen] sees him again, now a man of years and experience. On [cerin-amroth] they pledge themselves to one another."},
-      {"sources": ["A5", "II6"], "body": "He gives her the ring of Barahir. Her father will consent only if Aragorn becomes king of both the northern and southern realms. Nearly forty years later Frodo sees him on the same hill, speaking to someone who is no longer there."}
+      {"sources": ["B2980", "A5", "II6"], "body": "He gives her the ring of Barahir. Her father will consent only if Aragorn becomes king of both the northern and southern realms. Nearly forty years later Frodo sees him on the same hill, speaking to someone who is no longer there."}
     ],
     "when": "3-2980",
     "date": "Midsummer 2980 · Third Age",
