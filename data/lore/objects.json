@@ -200,6 +200,9 @@
   },
   {
     "id": "orcrist",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bright sword with green jewels in its hilt lies point down the centre of a dark stepped stone slab.",
+    "illustrationCaption": "An artist’s study of Orcrist on Thorin’s tomb. Songs tell how the sword gleamed when enemies came near.",
     "name": "Orcrist",
     "gateway": "Orcrist",
     "aliases": ["Goblin-cleaver", "Biter", "Thorin’s sword"],
