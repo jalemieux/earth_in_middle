@@ -24,6 +24,13 @@ try {
   const el = selector => page.locator(selector)
   const action = name => el('[data-action="' + name + '"]:visible').first()
   const click = name => action(name).click()
+  const duelStory = async () => {
+    const paragraphs = el('.answer p.turning-point')
+    const text = await paragraphs.allInnerTexts()
+    assert.ok(text.length >= 1 && text.length <= 2 && text.every(line => line.trim()))
+    assert.equal(await el('.answer p.turning-point[data-read]').count(), text.length)
+    return text.join(' ')
+  }
   const visit = async fragment => {
     await page.goto(guide + fragment)
     await el('h1').first().waitFor()
@@ -189,7 +196,8 @@ try {
     for (const pair of ['galadriel,witch-king', 'witch-king,galadriel']) {
       await visit('#compare=' + pair + '&scene=duel')
       assert.equal(await el('.answer h2').innerText(), 'Galadriel wins narrowly!')
-      assert.match(await el('.turning-point[data-read]').innerText(), /Galadriel guesses.*Witch-king has to step back/)
+      assert.match(await duelStory(), /Galadriel guesses.*Witch-king has to step back/)
+      await checkReading(page, 'compare-' + pair.replace(',', '.') + '.duel')
       await overflow()
     }
     await visit('#compare=boromir,balrog&scene=duel')
@@ -224,7 +232,7 @@ try {
       await overflow()
     }
     assert.match(await el('.answer h2').innerText(), /Gimli/)
-    assert.equal(await el('.turning-point').count(), 1)
+    await duelStory()
     await checkReading(page, 'compare-legolas.gimli.duel')
     await el('.topic[data-scene="speed"]').click()
     assert.match(await el('.answer h2').innerText(), /Legolas/)
@@ -238,7 +246,7 @@ try {
       await overflow()
       assert.equal(await el('.topic[aria-current]').getAttribute('data-scene'), scene)
       await checkReading(page, 'compare-legolas.gimli.' + scene)
-      assert.equal(await el('.answer p').count(), 2)
+      assert.equal(await el('.reasons [data-read]').count(), 2)
     }
     await el('.subject.left a').click()
     await el('.back').click()
