@@ -169,7 +169,15 @@ async function check(browser, engine) {
     await go(profile,'.listen','guide-frodo')
     await button('pause').click()
     await slider.fill('10')
+    // A transient "closed" state is insufficient if a late resume reopens it.
+    await page.evaluate(()=>{
+      const ctx=window.voice.context
+      const resume=ctx.resume.bind(ctx)
+      const settled=()=>{window.resumeSettled=true}
+      ctx.resume=()=>resume().finally(settled)
+    })
     await button('pause').click()
+    await page.waitForFunction(()=>window.resumeSettled)
     await closed()
     assert.match(await el('.listen').textContent(),/Text only/)
     console.log(engine,'missing clip stopped playback and cleared the highlight')

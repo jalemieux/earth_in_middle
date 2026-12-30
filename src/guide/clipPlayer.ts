@@ -29,8 +29,15 @@ export class ClipPlayer {
     this.seek(0)
   }
 
+  // WebKit can finish a pending resume after close() and put the context
+  // back into the running state. Stop immediately, then check again when
+  // either outstanding state change completes.
+  private closeIfStopped = () => {
+    if (this.closed && this.context.state !== 'closed') void this.context.close().catch(() => {})
+  }
+
   private resume() {
-    void this.context.resume().catch(() => {
+    void this.context.resume().then(this.closeIfStopped, () => {
       if (!this.closed && !this.paused) this.events.failed()
     })
   }
@@ -139,7 +146,7 @@ export class ClipPlayer {
   setPaused(paused: boolean) {
     this.paused = paused
     if (paused) {
-      void this.context.suspend().catch(() => { if (!this.closed) this.interrupt() })
+      void this.context.suspend().then(this.closeIfStopped, () => { if (!this.closed) this.interrupt() })
     } else {
       this.resume()
       this.fill()
@@ -150,6 +157,6 @@ export class ClipPlayer {
     this.closed = true
     this.interrupt()
     this.parts.clear()
-    void this.context.close().catch(() => {})
+    this.closeIfStopped()
   }
 }
