@@ -500,7 +500,7 @@
   },
   {
     "id": "silmarils",
-    "centerThumbnail": true,
+    "thumbnailPosition": "center",
     "illustrationAlt": "Three luminous faceted jewels form a triangle on midnight blue velvet.",
     "illustrationCaption": "Fëanor preserved the light of the Two Trees in the three Silmarils.",
     "name": "The Silmarils",
@@ -517,6 +517,9 @@
   },
   {
     "id": "two-trees",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two trees stand side by side on a grassy mound, one shining silver and the other gold against a deep blue sky.",
+    "illustrationCaption": "Telperion and Laurelin gave light to the land of the Valar.",
     "name": "Two Trees of Valinor",
     "gateway": "Two Trees of Valinor",
     "aliases": ["Telperion", "Laurelin", "White Tree of Valinor", "Golden Tree"],

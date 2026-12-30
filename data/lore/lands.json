@@ -114,6 +114,9 @@
   },
   {
     "id": "angband",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A winding road leads to a dark gate below three smoking peaks against a red sky.",
+    "illustrationCaption": "An artist’s interpretation of the gates of Angband beneath Thangorodrim.",
     "name": "Angband",
     "gateway": "Angband",
     "aliases": ["The Iron Hell", "Angamando", "Thangorodrim"],

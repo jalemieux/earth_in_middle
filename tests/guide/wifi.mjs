@@ -37,7 +37,7 @@ const paintings = [
   ...people.filter(item => item.illustrationAlt).map(item => 'characters/' + item.id)
 ]
 const places = ['river-anduin', 'region-lothlorien', 'pelennor-fields', 'osgiliath', 'dale', 'road-great-east-road']
-for (const id of ['landmarks/buckland', 'journeys/journey-fellowship', 'traditions/beacons', 'traditions/shire-calendar', 'passages/frodo','older-lands/gondolin','peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings, ...places.map(id => 'places/' + id)]) {
+for (const id of ['landmarks/buckland', 'journeys/journey-fellowship', 'traditions/beacons', 'traditions/shire-calendar', 'passages/frodo','older-lands/angband','older-lands/gondolin','peoples/orcs', 'traditions/cirth', 'traditions/tengwar', ...paintings, ...places.map(id => 'places/' + id)]) {
   const path = 'guide/' + id + '.webp'
   const image = await request(path)
   assert.equal(image.status, 200, path)
