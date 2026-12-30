@@ -52,7 +52,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-ref:hover{color:#ffe4a8;border-bottom-style:solid}
 #lore-reader sup{line-height:1;white-space:normal}
 :is(#lore-reader,.profile-story) .lr-cite{display:inline-flex;align-items:center;justify-content:center;background:#e4cb8c18;
-  font:600 11px/1 Inter,sans-serif;color:#f0cf90;min-width:21px;height:21px;padding:0 4px;margin:0 2px 1px;border-radius:5px;vertical-align:1px}
+  font:600 13px/1 Inter,sans-serif;color:#f0cf90;min-width:26px;height:26px;padding:0 4px;margin:0 2px 1px;border-radius:5px;vertical-align:1px}
 #lore-reader .lr-cite:hover{color:#143232;background:#f1d398}
 #lore-reader .lr-note{margin:25px 0 6px;padding:16px 20px;border-left:2px solid #c7a76b;
   background:#1a2f31;color:#c6d7cc;font-size:14px;line-height:1.65}
@@ -62,12 +62,10 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-record{background:#1a2e30;border-radius:11px}
 #lore-reader .lr-rail .lr-record summary{padding:11px 14px;font-weight:540}
 #lore-reader .lr-facts{margin:0;padding:0 15px 6px}
-#lore-reader .lr-facts sup{display:inline-block;white-space:nowrap}
 #lore-reader .lr-facts div{padding:10px 0}
 #lore-reader .lr-facts div+div{border-top:1px solid var(--rule)}
 #lore-reader .lr-facts dt{color:var(--fern);font:550 11px/1.5 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 #lore-reader .lr-facts dd{margin:3px 0 0;color:var(--chalk);font:430 14px/1.55 Inter,sans-serif}
-#lore-reader .lr-facts .lr-cite{margin-left:0;min-width:19px;height:19px}
 #lore-reader .lr-article:not(:has(.lr-rail>*)){display:block;max-width:850px;margin:auto}
 #lore-reader .lr-hero,#lore-reader .lr-map,#lore-reader .lr-linked-image{display:block;width:100%;height:auto;border-radius:13px;
   border:1px solid #f2d9a536;object-fit:cover;overflow:hidden}
@@ -144,6 +142,7 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
 #lore-reader .lr-gateway:hover{text-decoration:underline}
 #lore-reader .lr-directory-title,#lore-reader .lr-chapter-links{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 #lore-reader .lr-chapter-links{margin:20px 0;color:var(--fern);font-size:13px;justify-content:flex-start}
+#lore-reader .lr-chapter .lr-overline{font-size:14px;letter-spacing:normal;text-transform:none}
 #lore-reader .lr-chapter .lr-lead{max-width:69ch;margin:18px 0}
 #lore-reader .lr-chapter .lr-tally{margin:32px 0 15px}
 #lore-reader .lr-context{margin-bottom:20px;padding:0 16px;border-radius:10px;background:#172d30}
@@ -245,7 +244,6 @@ html.reading-lore,html.reading-lore body{overflow:hidden;overscroll-behavior:non
   #lore-reader .lr-tabs svg{display:none}
   #lore-reader .lr-tally{margin:8px 0 12px}
   #lore-reader .lr-book{margin:10px 0}
-  :is(#lore-reader,.profile-story) .lr-cite{font-size:12px;height:24px;min-width:24px}
   #lore-reader .lr-event{flex-wrap:wrap;gap:1px}
   #lore-reader .lr-event time{flex:1 0 100%}
   #lore-reader .lr-event>svg{margin-left:14px}
