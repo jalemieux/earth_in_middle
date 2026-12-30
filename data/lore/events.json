@@ -91,6 +91,9 @@
   },
   {
     "id": "first-kinslaying",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Two hands pull a rope in opposite directions beneath a ship’s white swan prow.",
+    "illustrationCaption": "An artist’s interpretation of the struggle for the ships at Alqualondë.",
     "name": "The Kinslaying at Alqualondë",
     "gateway": "Kinslaying at Alqualondë",
     "aliases": ["First Kinslaying"],
