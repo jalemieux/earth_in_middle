@@ -30,6 +30,8 @@
   },
   {
     "id": "journey-fellowship",
+    "illustrationAlt": "Legolas waves as he runs across a snowdrift while Boromir and Aragorn struggle chest-deep behind him.",
+    "illustrationCaption": "On Caradhras, Legolas passes his companions on top of the snow.",
     "name": "The road of the Fellowship",
     "gateway": "Fellowship of the Ring",
     "aliases": ["Frodo’s flight", "The Nine Walkers", "The Fellowship", "The Ring goes south"],

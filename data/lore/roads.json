@@ -1,6 +1,8 @@
 [
   {
     "id": "road-great-east-road",
+    "illustrationAlt": "An ochre road crosses three stone arches over swirling water and winds into wooded hills.",
+    "illustrationCaption": "The Great East Road crosses the Hoarwell at the Last Bridge.",
     "gateway": "East Road",
     "aliases": ["East Road", "Great Road", "Dwarf Road"],
     "kind": "Ancient east–west road",

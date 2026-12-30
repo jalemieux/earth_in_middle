@@ -59,6 +59,8 @@ export async function checkWelcomeLore(page, atlas) {
     await reader.locator(`[data-filter="${shelf}"]`).click()
     await reader.locator(`.lr-card[data-lore="${id}"]`).click()
     const rail = reader.locator('.lr-rail')
+    await rail.locator('img.lr-hero').evaluate(img => img.decode())
+    assert.ok(await rail.locator('figcaption').isVisible())
     assert.equal(await rail.locator('.lr-map svg polyline').count(), 2)
     assert.equal(await rail.locator('.lr-itinerary:not(.lr-vicinity) li[data-lr-step]').count(), stops)
     if (shelf === 'Roads') assert.equal(await rail.locator('.lr-stop').count(), 6)
