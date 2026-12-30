@@ -223,6 +223,9 @@
   },
   {
     "id": "dor-lomin",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A winding track leads through heather to a thatched timber house beneath misty mountains.",
+    "illustrationCaption": "An artist’s interpretation of a homestead in Dor-lómin.",
     "name": "Dor-lómin",
     "gateway": "Dor-lómin",
     "aliases": ["Land of Hador"],

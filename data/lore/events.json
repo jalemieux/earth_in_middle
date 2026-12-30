@@ -71,6 +71,9 @@
   },
   {
     "id": "oath-feanor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "In torchlight, Fëanor lifts his face beside an upright blade, his red cloak streaming behind him.",
+    "illustrationCaption": "An artist’s interpretation of Fëanor swearing the oath he took with his sons.",
     "name": "The Oath of Fëanor",
     "gateway": "Oath of Fëanor",
     "aliases": ["Oath of the Sons of Fëanor"],
@@ -168,6 +171,9 @@
   },
   {
     "id": "nirnaeth",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A warrior in a red cloak raises an axe in a mountain pass as companions withdraw behind him.",
+    "illustrationCaption": "An artist’s interpretation of Húrin guarding the retreat at the Battle of Unnumbered Tears.",
     "name": "The Battle of Unnumbered Tears",
     "gateway": "Nirnaeth Arnoediad",
     "aliases": ["Nírnaeth Arnoediad", "Fifth Battle"],
@@ -416,6 +422,9 @@
   },
   {
     "id": "downfall-numenor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "White foam curls over the last visible peak beneath storm clouds.",
+    "illustrationCaption": "Faramir dreams of a dark wave rising over Númenor.",
     "name": "The Downfall of Númenor",
     "gateway": "Downfall of Númenor",
     "aliases": ["Akallabêth", "Fall of Númenor", "The Change of the World"],
