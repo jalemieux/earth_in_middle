@@ -865,12 +865,15 @@
   },
   {
     "id": "dis",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A Dwarf with dark braided hair and a short braided beard gathers two fair-haired boys under her arms. Both look up at her.",
+    "illustrationCaption": "An artist’s interpretation of Dís with her young sons Fíli and Kíli.",
     "setting": "erebor",
     "name": "Dís",
     "gateway": "Dís",
     "kind": "Dwarf of Erebor",
     "text": [
-      {"sources": ["AD", "H18"], "body": "Dís has the rare distinction of being named in the record of the Dwarves. Daughter of [thrain/Thráin], she belongs to the generation that lost its home to [smaug]. Her younger brother Frerin died in the war against the Orcs. Both her sons died at [erebor] beside her surviving brother."},
+      {"sources": ["AD", "H18"], "body": "Dís has the rare distinction of being named in the record of the Dwarves. Daughter of [thrain/Thráin], she belongs to the generation that lost its home to [smaug]. Her older brother Frerin died in the war against the Orcs. Both her sons died at [erebor] beside her surviving brother."},
       {"sources": ["AD"], "heading": "How much the annals tell", "body": "The appendix pauses here to discuss how rarely Dwarf women travel and how easily outsiders mistake them for men. It gives Dís a birth year, 2760 of the Third Age, and names her sons. Her husband’s name and her response to the news from Erebor are lost to us."}
     ],
     "bonds": [{"id": "fili", "label": "Elder son"}, {"id": "kili", "label": "Younger son"}, {"id": "thorin", "label": "Elder brother"}],
@@ -985,6 +988,9 @@
   },
   {
     "id": "bombur",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A laughing Dwarf with a red beard lifts a beater above a round drum, his other hand resting on the rim.",
+    "illustrationCaption": "An artist’s interpretation of Bombur playing the drum he brought from the hall at Bag End.",
     "setting": "erebor",
     "name": "Bombur",
     "gateway": "Bombur",
@@ -1218,6 +1224,9 @@
   },
   {
     "id": "thrush",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A nearly black bird with a spotted yellow breast bends its beak to a spiral shell on a grey stone in the grass.",
+    "illustrationCaption": "An artist’s interpretation of the old thrush knocking a snail against a stone near the hidden door of Erebor.",
     "setting": "erebor-hidden-door",
     "name": "The old thrush",
     "gateway": "Thrushes",
@@ -1353,6 +1362,9 @@
   },
   {
     "id": "dudo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A white-haired hobbit in a plum waistcoat rests his chin on clasped hands at a table under lanterns.",
+    "illustrationCaption": "An artist’s interpretation of Dudo Baggins at Bilbo’s farewell party.",
     "setting": "region-the-shire",
     "name": "Dudo Baggins",
     "gateway": "Dudo Baggins",
@@ -1365,6 +1377,9 @@
   },
   {
     "id": "longo",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-haired hobbit in a green waistcoat and a woman in blue smile at one another against sunlit yellow flowers.",
+    "illustrationCaption": "An artist’s interpretation of Longo Baggins and Camellia Sackville, the parents of Otho.",
     "setting": "region-the-shire",
     "name": "Longo Baggins",
     "gateway": "Longo Baggins",
