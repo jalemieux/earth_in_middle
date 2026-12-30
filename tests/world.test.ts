@@ -184,6 +184,36 @@ test('continuous paths lead from the bridge to the Hall of Fire and through the 
   }
 })
 
+test('Bag End opens before the swing and leaves a walkable return from the hearth',async()=>{
+  const {Doors}=await import('../src/view/hill-house')
+  const {Group}=await import('three')
+  const {interiors}=await import('../src/world/interiors')
+  const w=await loadWorld()
+  const plan=planSite(w.sites.find(p=>p.id==='hobbiton')!)
+  const b=plan.buildings[0],entry=interiors.hobbiton
+  const front=5.28*b.width/15
+  const doors=new Doors(),pivot=new Group()
+  doors.entries.push({pivot,x:b.x,z:b.z+front})
+  for(const side of [-1,1]){
+    for(const step of [.1,.5]){
+      for(let d=0;d<=11;d+=step){
+        const z=side===1?d-3:8-d
+        const x=b.x+side*.58
+        assert.ok(!obstructed(plan,x,b.z+z))
+        doors.update(x,b.z+z)
+        if(Math.abs(z-front)<2.6)assert.ok(pivot.rotation.y>=Math.PI/2)
+        if(z<=0)assert.equal(pivot.rotation.y,0)
+      }
+    }
+  }
+  for(let d=0;d<=3.5;d+=.1){
+    const heading=entry.heading*Math.PI/180
+    assert.ok(!obstructed(plan,entry.x-d*Math.sin(heading),entry.z+d*Math.cos(heading)))
+  }
+  for(const [x,z] of [[-1.28,5.2],[.84,6],[2.5,.6],[2.5,2.6],[-3.4,0],[0,-4]])
+    assert.ok(obstructed(plan,b.x+x,b.z+z))
+})
+
 test('farms, field boundaries and buildings are independent of view and export tiles',async()=>{
   const {farms,homestead,farmCollision,inPlot}=await import('../src/world/countryside')
   const {corridor}=await import('../src/world/network')

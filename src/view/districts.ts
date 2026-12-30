@@ -5,7 +5,7 @@ import { makeFarms } from './farm'
 import { hallM } from '../world/rohan'
 import { hallFloor, hallZ } from '../world/interiors'
 import { FogExp2, Group, PointLight, type Object3D, type Scene } from 'three'
-import { distance } from '../world/math'
+import { distance, smooth } from '../world/math'
 import { planSite, type Plan } from '../world/settlement'
 import { type Site } from '../world/refinement'
 import { type World } from '../world/terrain'
@@ -106,11 +106,16 @@ export class Districts {
     const flicker=Math.sin(time*4.21)*.02+Math.sin(time*10)*.015
     if(site.id==='hobbiton'&&Math.abs(x+50)<45&&Math.abs(z+140)<49) {
       const floor=this.ground(-50,-140)
-      const inside=Math.abs(x+50)<4.45&&z< -132.6&&z>-146&&y<floor+3.42
-      lamp(0,-50,floor+1.09,-143.73,5,.365+flicker)
-      lamp(1,-50,floor+2,-137.96,6,.234)
-      lamp(2,-52.06,floor+2,-130.66,4.21,.126+flicker)
-      if(inside){this.landscape.skyLight.intensity=.225;this.landscape.sun.intensity=0}
+      const shelter=Math.abs(x+50)<4.45&&z>-146&&y<floor+3.42?smooth(-131.9,-133.6,z):0
+      const light=day*this.doors.openness
+      this.lamps[0].color.setHex(0xff823b)
+      lamp(0,-50,floor+.94,-143.89,4.8,.44+flicker)
+      lamp(1,-48.12,floor+1.62,-138.34,5.8,.216)
+      this.lamps[2].color.setHex(0xc9e3ff)
+      lamp(2,-50,floor+1.25,-132.94,5.6,.31*light)
+      const sky=this.landscape.skyLight
+      sky.intensity+=(.17+.055*day-sky.intensity)*shelter
+      this.landscape.sun.intensity*=1-shelter
     } else if(site.id==='rivendell'&&Math.abs(x)<58&&Math.abs(z-hallZ)<60) {
       const floor=this.ground(0,hallZ)+hallFloor
       lamp(0,0,floor+2,hallZ-8.9,23,.42+flicker)
@@ -249,8 +254,8 @@ export class Districts {
     if(layers.motion)this.inhabitantsTime=Date.now()/1000
     if(closest)this.population?.update(this.inhabitantsTime,dutyHours,(s.x-closest.x)*1000,(s.z-closest.z)*1000,
       layers.people&&layers.structures&&this.nav.span<1.52)
+    if(closest)this.doors.update((s.x-closest.x)*1000,(s.z-closest.z)*1000)
     this.illuminate(closest,time,Math.max(0,Math.sin(Math.PI*(layers.hours-6)/12)))
-    if(closest)this.doors.update((s.x-closest.x)*1000,(s.z-closest.z)*1000,s.mode==='walk')
     if(this.effects){
       this.effects.update(time,layers.hours,layers.rivers,layers.structures||closest?.feature==='volcano')
     }

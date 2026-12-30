@@ -23,6 +23,8 @@ export function obstructed(plan:Plan,x:number,z:number) {
     if(b.type==='smial') {
       if(b===plan.buildings[0]&&plan.site.id==='hobbiton'){
         if(c>7.85)continue
+        // Inner tip of the open round door, just beyond the jamb.
+        if(c>4.84&&c<=5.5&&Math.abs(a+1.28)<.35)return true
         if(c>5.5&&Math.abs(a)<.739)continue
         if(c<=5.5&&a> -2.89&&a<3.78&&c> -4.74) {
           if(a>1.39&&a<3.56&&c> -1.13&&c<3.15)return true
