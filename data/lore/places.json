@@ -42,14 +42,14 @@
     "kind": "Village",
     "text": [
       {"sources": ["I2", "I3", "Shire"], "body": "Follow the [river-the-water/Water] east from [hobbiton] and it widens into Bywater Pool. A road south links the village to the [road-great-east-road/East Road]. Returning travellers can learn a good deal here before going home. The [green-dragon] is a favourite gathering place, and the Cotton family farms nearby."},
-      {"sources": ["VI8", "BW"], "heading": "A trap in a lane", "body": "On 3 November 3019 [merry/Merry] uses the high banks of the road to confine a much larger force of ruffians. Carts close the ends of the lane. Archers cover it from above. [frodo/Frodo] wants to accept surrender wherever possible, but a breakout turns the encounter into the Battle of Bywater."},
+      {"sources": ["VI8", "BC"], "heading": "A trap in a lane", "body": "On 3 November 3019 [merry/Merry] uses the high banks of the road to confine a much larger force of ruffians. Carts close the ends of the lane. Archers cover it from above. [frodo/Frodo] wants to accept surrender wherever possible, but a breakout turns the encounter into the Battle of Bywater."},
       {"sources": ["VI8", "VI9"], "heading": "The names left behind", "body": "Nineteen hobbits die. Their resting place on the hillside becomes the Battle Pit. The Cotton farm has a happier place in [sam/Sam’s] story. [rose-cotton/Rose], who has been waiting for him there, marries him the following spring."}
     ],
     "links": ["region-the-shire", "pippin", "saruman"],
     "facts": [
       {"label": "District", "value": "Westfarthing, east of [hobbiton]", "sources": ["Shire"]},
       {"label": "Inn", "value": "The [green-dragon]", "sources": ["H2", "I2"]},
-      {"label": "Battle", "value": "[battle-bywater/3 November 3019], the last fighting of the war in the Shire", "sources": ["BW", "VI8"]}
+      {"label": "Battle", "value": "[battle-bywater/3 November 3019], the last fighting of the war in the Shire", "sources": ["BC", "VI8"]}
     ]
   },
   {
@@ -758,14 +758,14 @@
     "text": [
       {"sources": ["B2", "Rings", "Map"], "body": "After the drowning of much of [beleriand], new shores formed on both sides of the [region-gulf-of-lhun/Gulf of Lhûn]. The Elves made harbours at its head in the first year of the Second Age. [cirdan/Círdan] kept them through two ages of the world."},
       {"sources": ["Rings", "UIst"], "heading": "A ship coming east", "body": "Most stories about Mithlond concern departures. One of its most important arrivals was a grey-haired stranger who appeared less imposing than the other messengers sent from the West. Círdan understood more of his errand than most. He entrusted [gandalf] with [narya], the Ring of Fire."},
-      {"sources": ["VI9", "BW"], "heading": "The ship of the Ring-bearers", "body": "On 29 September 3021 [sam/Sam] discovers that Frodo means to board the ship with Bilbo, Elrond, Galadriel and Gandalf. [merry/Merry] and [pippin/Pippin] arrive in time to say farewell. Gandalf arranged it so that Sam would have company all the long way back."},
+      {"sources": ["VI9", "BC"], "heading": "The ship of the Ring-bearers", "body": "On 29 September 3021 [sam/Sam] discovers that Frodo means to board the ship with Bilbo, Elrond, Galadriel and Gandalf. [merry/Merry] and [pippin/Pippin] arrive in time to say farewell. Gandalf arranged it so that Sam would have company all the long way back."},
       {"sources": ["Pro", "BA"], "heading": "Later crossings", "body": "Ships still sail after the end of the Third Age. [celeborn] lingers in Middle-earth. Long afterwards Sam’s descendants keep a tradition that after Rose died he too went down to the Havens and passed over the sea."}
     ],
     "links": ["journey-grey-havens", "tower-hills", "region-lindon"],
     "facts": [
       {"label": "Founded", "value": "At the beginning of the Second Age, year 1", "sources": ["B2"]},
       {"label": "Harbour", "value": "Both shores of the [region-gulf-of-lhun/Gulf of Lune], under [cirdan/Círdan]", "sources": ["Rings", "Map"]},
-      {"label": "Last voyage of the Ring-bearers", "value": "[departure-ringbearers/29 September 3021]", "sources": ["VI9", "BW"]}
+      {"label": "Last voyage of the Ring-bearers", "value": "[departure-ringbearers/29 September 3021]", "sources": ["VI9", "BC"]}
     ]
   },
   {
@@ -2376,14 +2376,14 @@
     "aliases": ["Cormallen"],
     "kind": "Field in Ithilien",
     "text": [
-      {"sources": ["VI4", "BW"], "body": "On 8 April [sam/Sam] wakes in a soft bed under trees. The last thing he remembers is the end of the world on [mount-doom]. Someone he saw fall into the chasm of Moria is sitting beside him, laughing. [gandalf] has to explain where they are and what day it is."},
+      {"sources": ["VI4", "BC"], "body": "On 8 April [sam/Sam] wakes in a soft bed under trees. The last thing he remembers is the end of the world on [mount-doom]. Someone he saw fall into the chasm of Moria is sitting beside him, laughing. [gandalf] has to explain where they are and what day it is."},
       {"sources": ["VI4"], "heading": "A story heard from the other side", "body": "The hobbits are asked to wear the very clothes in which they crossed Mordor. At the end of a long avenue of soldiers the King comes down from his throne to meet them. A minstrel asks leave to sing the tale of Frodo of the Nine Fingers. On the stairs of [cirith-ungol] Sam had once wondered whether anyone would remember his small part."},
       {"sources": ["VI4", "VI5"], "heading": "Before the coronation", "body": "[merry/Merry] and [pippin/Pippin] are serving in the liveries of two kingdoms. For a little while all the surviving members of the Company are together in the green country of [region-ithilien/Ithilien], with time to learn what happened to one another."}
     ],
     "links": ["frodo", "cair-andros"],
     "facts": [
       {"label": "Setting", "value": "[region-ithilien/Ithilien], near the Anduin and [cair-andros]", "sources": ["VI4"]},
-      {"label": "Honour paid", "value": "[honour-cormallen/8 April 3019], two weeks after the fall of Sauron", "sources": ["VI4", "BW"]}
+      {"label": "Honour paid", "value": "[honour-cormallen/8 April 3019], two weeks after the fall of Sauron", "sources": ["VI4", "BC"]}
     ]
   },
   {
