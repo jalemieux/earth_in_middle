@@ -210,6 +210,10 @@ test('Bag End opens before the swing and leaves a walkable return from the heart
     const heading=entry.heading*Math.PI/180
     assert.ok(!obstructed(plan,entry.x-d*Math.sin(heading),entry.z+d*Math.cos(heading)))
   }
+  assert.ok(obstructed(plan,b.x+3.55,b.z+5.10), 'cloak hood')
+  assert.ok(obstructed(plan,b.x+3.18,b.z+5.05), 'left peg')
+  assert.ok(!obstructed(plan,b.x+3.55,b.z+4.68), 'approach to cloak')
+  assert.ok(!obstructed(plan,b.x+2.6,b.z+5.10), 'beside peg rail')
   for(const [x,z] of [[-1.28,5.2],[.84,6],[2.5,.6],[2.5,2.6],[-3.4,0],[0,-4]])
     assert.ok(obstructed(plan,b.x+x,b.z+z))
 })

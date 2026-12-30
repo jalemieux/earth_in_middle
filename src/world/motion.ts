@@ -27,6 +27,8 @@ export function obstructed(plan:Plan,x:number,z:number) {
         if(c>4.84&&c<=5.5&&Math.abs(a+1.28)<.35)return true
         if(c>5.5&&Math.abs(a)<.739)continue
         if(c<=5.5&&a> -2.89&&a<3.78&&c> -4.74) {
+          // Leave camera clearance in front of the cloak and peg rail.
+          if(a>2.72&&c>4.7)return true
           if(a>1.39&&a<3.56&&c> -1.13&&c<3.15)return true
           if(Math.abs(a)<1.97&&c< -3.59)return true
           continue
