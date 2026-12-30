@@ -86,10 +86,10 @@ function arch(dx:number,y:number,z:number,r:number):Object3D {
 }
 
 function lantern(k:Kit,x:number,y:number,z:number) {
-  k.add('column','iron',0x383327,x,y-.17,z,.38,.071,.38)
+  k.add('column','plaster',0x34291f,x,y-.17,z,.38,.071,.38)
   k.add('column','glass',0xffcd69,x,y,z,.26,.355,.26)
   for(const v of [-1,1])for(const b of [-1,1])k.box('iron',0x352e28,x+.109*v,y,z+.109*b,.019,.43,.019)
-  k.add('cone','iron',0x4a3832,x,y+.28,z,.42,.22,.42)
+  k.add('cone','plaster',0x423229,x,y+.28,z,.42,.22,.42)
   k.add('ring','gold',brass,x,y+.421,z,.12,.12,.4)
 }
 function mantel(k:Kit) {
@@ -147,13 +147,13 @@ function floorShade() {
     c.fillStyle=g;c.fillRect(-1,-1,2,2)
     c.restore()
   }
-  shade(2.53,.61,1.56,2.79,.76)
-  shade(2.51,2.64,.8,.8,.74)
+  shade(2.53,.61,1.52,2.56,.38)
+  shade(2.51,2.64,.69,.69,.34)
   shade(0,-4.22,2.7,1.17,.88)
   for(let i=0;i<14;i++)shade(-3.36,-4+i*.48,.72,.82,.7)
   for(const a of [-1,1])for(const b of [-1,1]){
-    shade(2.53+a*.65,.61+b*1.35,.35,.35,.99)
-    shade(2.51+a*.26,2.64+b*.26,.21,.21,.99)
+    shade(2.53+a*.65,.61+b*1.35,.22,.22,.88)
+    shade(2.51+a*.26,2.64+b*.26,.14,.14,.86)
   }
   return bakedShade=new MeshBasicMaterial({
     map:new CanvasTexture(canvas),transparent:true,depthWrite:false
@@ -189,13 +189,20 @@ function fireplace(k:Kit) {
     shape.moveTo(points[0][0],points[0][1])
     for(const [x,y] of points.slice(1))shape.lineTo(x,y)
     shape.closePath()
-    const block=new ExtrudeGeometry(shape,{depth,bevelThickness:.012,bevelSize:.006,bevelSegments:1})
+    const block=new ExtrudeGeometry(shape,{depth,bevelThickness:.016,bevelSize:.007,bevelSegments:2})
     block.translate(0,0,-5.4)
     const uv=block.getAttribute('uv'),u=rng(),v=rng()
     for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/.8+u,uv.getY(i)/.8+v)
     const tint=new Color(stone())
     const colors=[]
-    for(let j=0;j<block.attributes.position.count;j++)colors.push(tint.r,tint.g,tint.b)
+    const pos=block.attributes.position
+    for(let j=0;j<pos.count;j++){
+      // Soot clings to the underside and fades across the face of each wedge.
+      const x=Math.abs(pos.getX(j)),y=pos.getY(j)-.42
+      const radius=y<.6?x+.18:Math.hypot(x,y)
+      const light=(.31+.69*smooth(1.07,1.32,radius))*(.46+.54*smooth(-4.65,-4.14,pos.getZ(j)))
+      colors.push(tint.r*light,tint.g*light,tint.b*light)
+    }
     block.setAttribute('color',new Float32BufferAttribute(colors,3))
     blocks.push(block)
   }
@@ -205,14 +212,22 @@ function fireplace(k:Kit) {
   k.box('plaster',0x493026,0,.38,-4.82,1.95,.04,1.24)
   for(const s of [-1,1]){
     k.box('plaster',mortar,s*1.2,1.08,-4.89,.58,1.44,1.26)
+    k.box('plaster',mortar,s*.795,1.485,-4.89,.33,.25,1.24)
     k.box('hearthStone',0x594539,s*.914,.85,-4.91,.07,.93,1.12)
+    // Scribe the top three courses to the outside radius of the arch.
+    const joints=[.38,.6+rng()*.035,.81+rng()*.034,1.025,1.25+rng()*.024,1.49+rng()*.025,1.765]
     for(let row=0;row<6;row++){
-      const split=row%2?.26+rng()*.16:.62
-      for(const [a,b] of [[0,split],[split,.62]]){
-        if(a===b)continue
-        const l=s*(.89+a+.01),r=s*(.89+b-.01),y=.39+row*.237
-        ashlar([[l,y],[r,y+.008*rng()],[r,y+.21],[l,y+.21+.009*rng()]],1.19+.048*rng())
+      const bottom=joints[row]+.013,top=joints[row+1]-.013
+      const edge=(y:number)=>row<3?.90:Math.sqrt(1.36**2-(y-.42)**2)
+      const right=1.51-rng()*.019
+      const split=row%2===0&&row<3?1.13+rng()*.14:right
+      const points=[[edge(bottom),bottom],[split,bottom+.014*rng()],[split,top],[edge(top),top]]
+      if(row>=3)for(let n=1;n<5;n++){
+        const y=top+(bottom-top)*n/5
+        points.push([edge(y),y])
       }
+      ashlar(points.map(([x,y])=>[s*x,y]),1.21+.045*rng())
+      if(split<right)ashlar([[s*(split+.025),bottom],[s*right,bottom],[s*right,top-.012*rng()],[s*(split+.025),top]],1.20+.05*rng())
     }
     k.box('joinery',frame,s*1.28,1.67,-4.12,.25,.36,.21)
     k.box('joinery',0xffffff,s*1.28,1.78,-4.04,.29,.14,.26)
@@ -220,17 +235,17 @@ function fireplace(k:Kit) {
   }
   for(let i=-5;i<=5;i++){
     const a=i*.18
-    const corner=(offset:number,r:number)=>[Math.sin(a+offset)*r,.42+Math.cos(a+offset)*r]
-    ashlar([corner(-.082,1.09),corner(.082,1.09),corner(.082,1.34),corner(-.082,1.34)],1.27+rng()*.04)
-  }
-  for(const s of [-1,1]){
-    ashlar([[s*.27,1.755],[s*.86,1.49],[s*.86,1.78],[s*.27,1.78]],1.22)
-    ashlar([[s*.66,1.54],[s*.86,1.32],[s*.86,1.47]],1.21)
+    const corner=(offset:number,r:number)=>{
+      // Cut the end wedges flat where they bear on the last straight course.
+      if(Math.abs(a+offset)>.97)return [Math.sign(a)*Math.sqrt(r*r-.618**2),1.038]
+      return [Math.sin(a+offset)*r,.42+Math.cos(a+offset)*r]
+    }
+    ashlar([corner(-.08,1.09),corner(.08,1.09),corner(.08,1.34),corner(-.08,1.34)],1.26+rng()*.055)
   }
   panel(k,mergeGeometries(blocks),'stone',true)
   k.box('plaster',mortar,0,1.68,-4.89,2.52,.34,1.38)
   k.box('oak',0x54301e,0,1.76,-4.28,2.85,.09,.44)
-  k.box('plaster',0xe0be95,0,2.59,-4.99,2.85,1.54,1.12)
+  k.box('limewash',0xe0be95,0,2.59,-4.99,2.85,1.54,1.12)
   for(const side of [-1,1]){
     k.box('boards',oak,side*2.79,.51,-5.51,2.75,.91,.15)
     k.box('joinery',0xffffff,side*2.79,1,-5.46,2.75,.105,.23)
@@ -284,9 +299,9 @@ function readingRoom(k:Kit,f:number) {
     k.box('hearthStone',tone,i*.59,.066,-5.52+j*.59,.581,.012,.581)
   }
   vault(k)
-  k.box('plaster',0xe6c299,0,1.72,-5.69,8.9,3.48,.23)
+  k.box('limewash',0xe6c299,0,1.72,-5.69,8.9,3.48,.23)
   for(const s of [-1,1]){
-    k.box('plaster',0xefd09e,s*4.31,1.72,.82,.29,3.5,13.34)
+    k.box('limewash',0xefd09e,s*4.31,1.72,.82,.29,3.5,13.34)
     k.box('oak',oak,s*4.12,.25,.82,.19,.52,13.4)
     k.box('boards',cocoa,s*2.97,1.55,6.47,.13,3.26,2.05)
     k.box('boards',0xc78859,s*3.62,1.62,5.47,1.33,3.4,.32)
@@ -328,6 +343,8 @@ function readingRoom(k:Kit,f:number) {
   const uv=runner.getAttribute('uv')
   for(let i=0;i<uv.count;i++)uv.setY(i,uv.getY(i)*4)
   panel(k,runner,'runner')
+  k.box('plaster',0x5f2821,0,.089,1.37,2.15,.032,9.58)
+  for(const side of [-1,1])k.box('plaster',0xb57749,side*1.066,.098,1.37,.021,.026,9.58)
   const spines:BufferGeometry[]=[]
   // Recessed backing, cornice and individual bound volumes.
   k.box('oak',0x4a2b20,-3.83,1.36,-.86,.14,2.24,6.41)
@@ -337,26 +354,43 @@ function readingRoom(k:Kit,f:number) {
     const h=.38+i*.513
     k.box('boards',cocoa,-3.67,h,-.86,.83,.113,6.47)
     if(i===4)break
-    for(let z=-3.92;z<2.26;){
-      const d=.063+rng()*.127
+    function volume(z:number,y:number,d:number,len:number,angle=0){
       const col=[0x98442e,0xc39c5c,0x512929,0x4d7662,0x37515f,0xd3855c][Math.floor(rng()*6)]
-      const len=.25+.13*rng()
-      k.box('plaster',col,-3.456,h+.07+len*.5,z,.43,len,d)
+      const x=-3.456-rng()*.042
+      k.box('plaster',col,x,y,z,.43,len,d,0,angle)
       const spine=new PlaneGeometry(d,len)
       spine.rotateY(Math.PI/2)
-      spine.translate(-3.237,h+.07+len*.5,z)
+      spine.rotateX(angle)
+      spine.translate(x+.219,y,z)
       const tile=Math.floor(rng()*16),uv=spine.getAttribute('uv')
       for(let j=0;j<uv.count;j++){
         uv.setXY(j,((tile%8)*256+8+240*uv.getX(j))/2048,((tile>>3)*512+8+496*uv.getY(j))/1024)
       }
       spines.push(spine)
-      z+=d+.027
+    }
+    for(let bay=0;bay<3;bay++){
+      let z=-3.96+bay*2.12
+      const end=z+1.98
+      if((bay===2&&i===2)||(bay===1&&i===0)){
+        for(let j=0;j<3;j++)volume(z+.21+rng()*.035,h+.094+j*.076,.074,.41-j*.034,Math.PI/2)
+        z+=.67
+      }
+      if((bay===1&&i===3)||(bay===2&&i===1)){
+        for(let j=0;j<3;j++)volume(z+.138+j*.124,h+.245,.099,.36,-.42)
+        z+=.51
+      }
+      while(z<end){
+        const d=.063+rng()*.11,len=.205+.18*rng()
+        if(z+d>end)break
+        volume(z+d/2,h+.058+len/2,d,len)
+        z+=d+.012
+      }
     }
   }
   panel(k,mergeGeometries(spines),'books')
   for(let j=0;j<4;j++)k.box('oak',oak,-3.68,1.29,-4.03+j*2.12,.84,2.53,.112)
   // Leaded round light above the desk, recessed behind the oak lining.
-  k.add('drum','plaster',0xdbf4ff,4.14,1.78,.14,1.34,.04,1.34,0,0,Math.PI/2)
+  k.add('drum','plaster',0x96b2ba,4.14,1.78,.14,1.34,.04,1.34,0,0,Math.PI/2)
   k.add('ring','joinery',0xffffff,4.06,1.78,.14,1.5,1.5,3,0,Math.PI/2)
   for(const sign of [-1,1])for(let i=-3;i<=3;i++){
     const offset=i*.163,span=Math.sqrt(.666**2-offset**2)

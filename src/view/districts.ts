@@ -112,7 +112,7 @@ export class Districts {
       this.lamps[0].color.setHex(0xff9c52)
       lamp(0,-50,floor+.91,-143.74,3.15,.245+flicker)
       this.lamps[1].color.setHex(0xffba70).lerp(this.windowLight,day)
-      lamp(1,-47.03,floor+1.86,-139.55,6.8,.082+.055*day)
+      lamp(1,-47.59,floor+2.01,-139.41,6.6,.074+.068*day)
       this.lamps[2].color.setHex(0xc9e3ff)
       lamp(2,-50,floor+1.25,-132.94,7.7,.105*day+.26*light)
       const sky=this.landscape.skyLight
