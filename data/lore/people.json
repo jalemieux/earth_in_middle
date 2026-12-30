@@ -3577,6 +3577,9 @@
   },
   {
     "id": "vana",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A blue bird sings among pink blossoms beside a woman with dark braids who lifts her face to listen.",
+    "illustrationCaption": "An artist’s interpretation of Vána the Ever-young. Flowers open and birds sing as she draws near.",
     "name": "Vána the Ever-young",
     "gateway": "Vána",
     "aliases": ["Vána"],
@@ -3590,6 +3593,9 @@
   },
   {
     "id": "tulkas",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A broad, golden-bearded man in a red tunic leans forward laughing, both hands raised and empty.",
+    "illustrationCaption": "An artist’s interpretation of Tulkas the Strong laughing as he prepares to wrestle.",
     "name": "Tulkas the Strong",
     "gateway": "Tulkas",
     "aliases": ["Tulkas", "Astaldo"],
@@ -3810,6 +3816,9 @@
   },
   {
     "id": "uinen",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Seaweed curls through dark hair as a woman holds her hand over a ripple in still turquoise water. Her face is reflected below.",
+    "illustrationCaption": "An artist’s interpretation of Uinen, Lady of the Seas, calming the water with her hand.",
     "name": "Uinen",
     "gateway": "Uinen",
     "aliases": ["Lady of the Seas"],
@@ -3839,6 +3848,9 @@
   },
   {
     "id": "arien",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman with flame-red hair gazes at a glowing golden fruit that lights her face against a dark sky.",
+    "illustrationCaption": "A symbolic interpretation of Arien beside Laurelin’s last fruit. She gives up her visible form to guide the Sun.",
     "name": "Arien",
     "gateway": "Arien",
     "aliases": ["Guide of the Sun"],
