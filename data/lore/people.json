@@ -5626,7 +5626,7 @@
     "kind": "Hobbit of the Shire",
     "text": [
       {"sources": ["C", "H1"], "body": "Laura’s eldest son built [bag-end], the hole where her grandson [bilbo/Bilbo] would spend most of his life. A younger son, [longo/Longo], became the father of the cousin who hoped to inherit it. Both the Bagginses and the Sackville-Bagginses could claim Laura as their grandmother."},
-      {"sources": ["C"], "heading": "The Grubb sisters", "body": "Laura and [mungo] had five children. Her sister Lavender married Otto Boffin. Their sons were first cousins who married sisters. Laura’s son Bungo married Belladonna Took, and Lavender’s son Hugo married Donnamira Took."}
+      {"sources": ["C"], "heading": "The Grubb sisters", "body": "Laura and [mungo] had five children. Her sister Lavender married Otto Boffin. Laura’s son Bungo and Lavender’s son Hugo were first cousins. Bungo married Belladonna Took, and Hugo married her sister Donnamira."}
     ],
     "facts": [{"label": "Husband", "value": "[mungo]", "sources": ["C"]}, {"label": "Sister", "value": "Lavender Grubb", "sources": ["C"]}]
   },
