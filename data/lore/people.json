@@ -2043,6 +2043,9 @@
   },
   {
     "id": "amandil",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey-haired man in an ochre cloak looks out to sea between a pale sail and a knotted rope.",
+    "illustrationCaption": "An artist’s interpretation of Amandil, last Lord of Andúnië, setting out to seek mercy.",
     "name": "Amandil",
     "gateway": "Amandil",
     "aliases": ["Last Lord of Andúnië"],
@@ -2183,6 +2186,9 @@
   },
   {
     "id": "tar-miriel",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in purple reaches up a steep rock face as a dark wave curls above her.",
+    "illustrationCaption": "An artist’s interpretation of Tar-Míriel climbing Meneltarma as the wave overtakes Númenor.",
     "name": "Tar-Míriel",
     "gateway": "Tar-Míriel",
     "aliases": ["Míriel of Númenor", "Ar-Zimraphel", "Zimraphel"],
@@ -2583,6 +2589,9 @@
   },
   {
     "id": "rian",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark braid falls over Rían’s shoulder as she leans towards white blossoms in dappled sunlight.",
+    "illustrationCaption": "An artist’s interpretation of Rían, who loved trees and flowers.",
     "name": "Rían",
     "gateway": "Rían",
     "kind": "Woman of the House of Bëor",
@@ -2644,6 +2653,9 @@
   },
   {
     "id": "nienor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Wrapped in a blue-grey cloak, a woman glances sideways through the rain, wet fair hair against her cheeks.",
+    "illustrationCaption": "An artist’s interpretation of Niënor in the rain before she is named Níniel.",
     "name": "Niënor",
     "gateway": "Niënor",
     "aliases": ["Níniel", "Nienor", "Tear-maiden", "Mourning"],
@@ -2715,6 +2727,9 @@
   },
   {
     "id": "beor",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-bearded man looks up in firelight beside the bright strings of a harp. A tent stands among dark trees behind him.",
+    "illustrationCaption": "An artist’s interpretation of Bëor waking as Finrod plays a harp.",
     "name": "Bëor the Old",
     "gateway": "Bëor",
     "aliases": ["Bëor", "Balan"],
