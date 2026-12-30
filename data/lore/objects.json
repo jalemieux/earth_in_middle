@@ -17,6 +17,9 @@
   },
   {
     "id": "rings-of-power",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two curved rows of nine and seven small rings sit above three larger jewelled bands and a single broad gold ring on plum cloth.",
+    "illustrationCaption": "A symbolic arrangement of the Rings of Power. The Nine, Seven and Three bear gems. The One is plain.",
     "name": "Rings of Power",
     "gateway": "Rings of Power",
     "aliases": ["Great Rings", "The Rings", "Twenty Rings"],
@@ -299,6 +302,9 @@
   },
   {
     "id": "elfstone",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A green stone catches the light between the outspread silver wings of an eagle brooch on red velvet.",
+    "illustrationCaption": "An artist’s study of the Elfstone, the green jewel in a silver eagle that Galadriel gave Aragorn.",
     "name": "The Elfstone",
     "gateway": "Elfstone",
     "aliases": ["Elessar", "Green Stone", "Stone of Eärendil"],

@@ -3795,6 +3795,9 @@
   },
   {
     "id": "bregolas",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Firelight catches a bearded man’s cheek as he looks across a ridge beneath pine branches.",
+    "illustrationCaption": "An artist’s interpretation of Bregolas on watch in Dorthonion as the Battle of Sudden Flame begins.",
     "name": "Bregolas",
     "gateway": "Bregolas",
     "kind": "Lord of the House of Bëor",
@@ -3894,6 +3897,9 @@
   },
   {
     "id": "tilion",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired figure in blue looks left towards a luminous white flower beside a silver bow.",
+    "illustrationCaption": "A symbolic portrait of Tilion, the hunter who guides Telperion’s last flower across the sky as the Moon.",
     "name": "Tilion",
     "gateway": "Tilion",
     "aliases": ["Guide of the Moon"],
@@ -3957,6 +3963,9 @@
   },
   {
     "id": "ancalagon",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A black dragon raises two broad wings against bright clouds, his long tail curling beneath him.",
+    "illustrationCaption": "An artist’s interpretation of Ancalagon the Black in flight.",
     "name": "Ancalagon the Black",
     "gateway": "Ancalagon",
     "aliases": ["Ancalagon"],
