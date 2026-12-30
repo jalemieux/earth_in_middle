@@ -39,7 +39,8 @@
     "aliases": ["Rosie Cotton", "Rose Gamgee", "Little Rosie"],
     "kind": "Hobbit of Bywater",
     "text": [
-      {"sources": ["VI3", "VI8"], "body": "When [sam/Sam] expects to die on Mount Doom he thinks of Rosie Cotton, dancing and ribbons in her hair. Rosie, meanwhile, has had the strong feeling in spring that he is alive and on his way home. By November she thinks he has taken an unconscionably long time about it."},
+      {"sources": ["VI3"], "body": "On the way to Mount Doom, [sam/Sam] remembers paddling in Bywater Pool with Rosie Cotton and her brothers."},
+      {"sources": ["VI8"], "body": "When Sam returns to Bywater in November, Rosie tells him she has been expecting him since spring. As he rides away, she runs down the steps to call after him."},
       {"sources": ["VI8", "VI9"], "heading": "Room at Bag End", "body": "Her family helps organise the resistance at [bywater]. Afterwards Sam cannot see how to marry Rose and still look after [frodo/Frodo]. Frodo sees no difficulty at all. The couple move into [bag-end] on their wedding day, 1 May 3020. Rose has a daughter the following March."},
       {"sources": ["BA", "C"], "heading": "Thirteen children", "body": "Elanor is followed by Frodo, Rose, Merry, Pippin, Goldilocks, Hamfast, Daisy, Primrose, Bilbo, Ruby, Robin and Tolman. Rose dies in 1482 by Shire-reckoning. Sam’s last journey begins that autumn."}
     ],
