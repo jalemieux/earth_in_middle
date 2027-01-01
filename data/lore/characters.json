@@ -697,8 +697,8 @@
     "kind": "Lady of the house by the Withywindle",
     "text": [
       {"sources": ["Bomb", "I6", "I7"], "body": "A poem known to the hobbits tells how the River-woman’s daughter caught [tom/Tom Bombadil] by his beard and pulled him into the [river-withywindle/Withywindle]. In the story Frodo knows her first as a voice answering Tom’s song from a house on the edge of the [old-forest]."},
-      {"sources": ["I7"], "heading": "A room full of lilies", "body": "Water-lilies in earthenware bowls surround Goldberry’s chair. She welcomes the travellers and laughs at the idea that Tom owns all the country he knows so well. Its living things belong to themselves. It is the first time since leaving home that Frodo feels safe enough to make up a song."},
-      {"sources": ["I7", "I8"], "heading": "A washing day", "body": "On a day of deep rain the hobbits hear singing above them while Tom tells stories of the wood. In the morning Frodo turns back for a farewell. Goldberry stands above the house and shows him the line of the hills before he sets out for the [barrow-downs]."}
+      {"sources": ["I7"], "heading": "A room full of lilies", "body": "Water-lilies in earthenware bowls surround Goldberry’s chair. She welcomes the travellers and firmly denies that Tom owns all the country he knows so well. Its living things belong to themselves. Her presence moves Frodo to greet her in a burst of verse that surprises him."},
+      {"sources": ["I7", "I8"], "heading": "A washing day", "body": "On a day of deep rain the hobbits hear her singing above them before Tom settles down to tell stories of the wood. In the morning Frodo turns back for a farewell. Goldberry stands above the house and shows him the line of the hills before he sets out for the [barrow-downs]."}
     ],
     "bonds": [{"id": "tom", "label": "Brings her lilies before the winter"}],
     "links": ["house-by-the-withywindle"],
