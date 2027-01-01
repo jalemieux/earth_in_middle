@@ -8,7 +8,7 @@
 
 | Start here | What to try |
 | --- | --- |
-| Races | Choose **Trolls** or **Orcs · Goblins** in the library. **All Peoples** opens the whole shelf. Try a chapter number, then **Previous reading** to return to the same passage. |
+| Races | Choose **Trolls** or **Orcs · Goblins** in the library. **All Races** opens the whole shelf. Try a chapter number, then **Previous reading** to return to the same passage. |
 | [Rivendell](http://127.0.0.1:4731/#lore=rivendell) | Follow Elrond’s name, check the date of the Council in **Quick facts**, or enter the Hall of Fire in 3D. |
 | [Sam’s garden box](http://127.0.0.1:4731/#lore=garden-box) | Follow the nut from Lórien to the Party Field. Look for its tree in the account of the following spring. |
 | [The Anduin](http://127.0.0.1:4731/#lore=river-anduin) | Open **Places along the way**. Point to a stop or move the keyboard focus to it to locate it on the small map. The place name opens its story. The map button takes you there. |
