@@ -909,6 +909,9 @@
   },
   {
     "id": "cram",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A broken biscuit and several pale, rough slabs lie on blue cloth beside a metal mug of water among rocks.",
+    "illustrationCaption": "An artist’s interpretation of a breakfast of cram and water near the Mountain. The Lake-men made these durable biscuits for long journeys.",
     "name": "Cram",
     "gateway": "Cram",
     "aliases": ["Biscuit of Dale"],
@@ -921,6 +924,9 @@
   },
   {
     "id": "honey-cakes",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Round brown cakes and a split cake with a golden crumb sit beside a honeycomb dripping into a red pot.",
+    "illustrationCaption": "An artist’s interpretation of Beorn’s twice-baked cakes beside a red earthenware pot of honey.",
     "name": "Honey-cakes",
     "gateway": "Honey-cakes",
     "aliases": ["Beorn’s cakes", "Twice-baked cakes"],
