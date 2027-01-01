@@ -783,7 +783,7 @@
     "aliases": ["Path in the Weather Hills"],
     "kind": "Ridge path",
     "text": [
-      {"sources": ["I11"], "body": "The [weathertop/Weather Hills] hide an old path that cleverly keeps to folds of ground where a traveller will be hard to see from below. [aragorn/Aragorn] knows that the walls and banks are the remains of work done in a time of war between the northern kingdoms."},
+      {"sources": ["I11"], "body": "The [weathertop/Weather Hills] hide an old path that cleverly keeps to folds of ground where a traveller will be hard to see from below. [aragorn/Aragorn] knows that the walls and banks are the remains of forts and walls that once defended the hills against Angmar."},
       {"sources": ["I11"], "heading": "The exposed summit", "body": "The concealment ends on the flat top of Amon Sûl. Looking down at the little black figures on the road, the companions realise too late how plainly their own heads must have shown against the sky."}
     ],
     "links": ["region-arthedain"],

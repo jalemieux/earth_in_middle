@@ -405,7 +405,7 @@
     "links": ["bucklebury"],
     "facts": [
       {"label": "House", "value": "[frodo/Frodo’s] new address in [buckland], away from the main village", "sources": ["I5"]},
-      {"label": "Attack", "value": "The [nazgul/Black Riders] find [fredegar/Fredegar Bolger] here on 30 September 3018", "sources": ["I11", "BW"]}
+      {"label": "Attack", "value": "The [nazgul/Black Riders] break in here on 30 September 3018, and [fredegar/Fredegar Bolger] escapes", "sources": ["I11", "BW"]}
     ]
   },
   {
@@ -539,8 +539,8 @@
     "aliases": ["The Pony", "Prancing Pony Inn"],
     "kind": "Inn at Bree",
     "text": [
-      {"sources": ["I9"], "body": "The sign at the corner of the road shows a white pony on its hind legs. The house runs back into Bree-hill so far that at the rear some ground-floor windows look almost level with the turf. A wing has rooms specially made for hobbits. The common room brings both sizes of guest together."},
-      {"sources": ["I9", "I10"], "heading": "A performance nobody forgets", "body": "As [pippin/Pippin] begins telling the company about Bilbo’s farewell party, [frodo/Frodo] jumps on a table to distract them. He sings about the Man in the Moon, dances and vanishes in the middle of a fall. A weather-beaten stranger by the fire has seen quite enough to know whom he has found."},
+      {"sources": ["I9"], "body": "The sign at the corner of the road shows a white pony on its hind legs. The house runs back into Bree-hill so far that at the rear the second-floor windows are level with the ground. A wing has rooms specially made for hobbits. The common room brings both sizes of guest together."},
+      {"sources": ["I9", "I10"], "heading": "A performance nobody forgets", "body": "As [pippin/Pippin] begins telling the company about Bilbo’s farewell party, [frodo/Frodo] jumps on a table to distract them. He sings about the Man in the Moon, dances and vanishes in the middle of a fall. A weather-beaten stranger in the shadows by the wall has seen quite enough to know whom he has found."},
       {"sources": ["I10", "I11"], "heading": "The lost letter and the empty beds", "body": "[barliman/Butterbur] remembers a letter from [gandalf] months too late. It gives the hobbits a way to test [aragorn/Strider’s] identity. They spend the night in their parlour. In the morning the bolsters laid out in their beds are slashed and their ponies are gone. [bob] finds one ill-treated animal for sale, [bill-the-pony/Bill]."},
       {"sources": ["VI7"], "heading": "A guest comes back", "body": "After losing the company at the [doors-of-durin], Bill finds his way to the Pony. Few pieces of news give [sam/Sam] greater pleasure on his return."}
     ],
@@ -575,7 +575,7 @@
       {"sources": ["I11", "A3", "UPal"], "body": "In the days of [elendil] a tower on the southernmost of the Weather Hills watched the East Road. Tradition places Elendil here looking for the arrival of [gil-galad] before the war of the [last-alliance/Last Alliance]. A great [palantiri/seeing-stone] in the tower could command a far wider view."},
       {"sources": ["A3"], "heading": "The price of a view", "body": "When Arnor split, the tower stood near the meeting of three kingdoms, each with a claim to the stone. In 1409 the army of Angmar burned the tower. Its defenders rescued the stone and took it to [fornost]. The ring of broken masonry on the summit survived another sixteen centuries."},
       {"sources": ["I11", "II2"], "heading": "A mark scratched in stone", "body": "[aragorn/Strider] finds a stone marked with what looks like a G and a number. He thinks [gandalf] may have been here three days earlier. The view from the bare top shows distant black specks on the road. It also exposes the watchers to eyes below."},
-      {"sources": ["I11", "I12", "II1"], "heading": "The wound in the hollow", "body": "The hobbits take shelter lower down. When the Riders approach, [frodo/Frodo] puts on the Ring and sees pale faces and crowns under the cloaks. The [witch-king/Witch-king of Angmar] strikes him in the shoulder. The point of the knife breaks off. Strider finds [athelas] to ease the pain, but the fragment keeps moving towards Frodo’s heart."},
+      {"sources": ["I11", "I12", "II1"], "heading": "The wound in the hollow", "body": "The hobbits take shelter lower down. When the Riders approach, [frodo/Frodo] puts on the Ring and sees pale faces and helms under the cloaks, with a crown on the tallest. The [witch-king/Witch-king of Angmar] strikes him in the shoulder. The point of the knife breaks off. Strider finds [athelas] to ease the pain, but the fragment keeps moving towards Frodo’s heart."},
       {"sources": ["Index", "Nomen", "I11", "II10"], "heading": "Two parts of Amon Sûl", "body": "Amon is a hill. The same word begins the names of [amon-hen] and [amon-lhaw] above the Anduin. Here the second word, sûl, gives the wind. Long after the fall of the watchtower, a traveller standing on that bare summit could still tell how the place came by its name."}
     ],
     "links": ["region-arthedain", "region-rhudaur", "region-cardolan"],
@@ -592,7 +592,7 @@
     "kind": "Stone crossing",
     "text": [
       {"sources": ["I12", "Map"], "body": "Three arches carry the East Road across the [river-hoarwell/Hoarwell]. The trees close in on the far side. For the travellers coming from [weathertop] it is a terrible place to meet an enemy. There is no easy ford they could use instead and [frodo/Frodo] is growing weaker every day."},
-      {"sources": ["I12"], "heading": "A message without words", "body": "[aragorn/Aragorn] goes ahead and finds a pale green stone on the bridge. He takes it as a favourable sign. Further on they meet [glorfindel], who left the token after driving the Riders away from the crossing. Beyond it he has had no luck finding the party. Strider has led them off the road into the [region-trollshaws/Trollshaws]."}
+      {"sources": ["I12"], "heading": "A message without words", "body": "[aragorn/Aragorn] goes ahead and finds a pale green stone on the bridge. He takes it as a favourable sign. Further on they meet [glorfindel], who left the token after driving the Riders away from the crossing. His search for the party then took days, because Strider had led them off the road into the [region-trollshaws/Trollshaws]."}
     ],
     "links": ["ford-of-bruinen"],
     "facts": [
@@ -624,7 +624,7 @@
     "aliases": ["Ford of Rivendell", "Bruinen Ford"],
     "kind": "River crossing",
     "text": [
-      {"sources": ["I12", "Map"], "body": "The road drops into a cutting and then opens onto a wide stony ford. On the far side the way rises into the country of [rivendell]. It is the last place on the journey where the pursuers can use their speed against a wounded rider."},
+      {"sources": ["I12", "Map"], "body": "The road drops into a cutting and then crosses a long flat mile to the ford. On the far side the way rises into the country of [rivendell]. It is the last place on the journey where the pursuers can use their speed against a wounded rider."},
       {"sources": ["I12", "II1"], "heading": "Nine horses at the water", "body": "[glorfindel] has given [frodo/Frodo] his horse Asfaloth. The horse gets him across. Frodo turns to face the Riders with a broken voice and a sword that breaks in his hand. The first of the Nine have entered the shallows when the [river-bruinen/river] rises."},
       {"sources": ["II1", "II3"], "heading": "Who made the white horses", "body": "The water answers to [elrond/Elrond]. [gandalf] adds a flourish of his own, riders and white horses in the foam. While the flood carries away the mounts and trappings of the [nazgul/Nine], their masters endure. Scouts search the country before the Council’s chosen company sets out."}
     ],

@@ -422,7 +422,7 @@
     "text": [
       {"sources": ["H3", "I12", "Map"], "body": "Water from the western side of the Misty Mountains runs down the deep valley of [rivendell]. A traveller coming from the west has to cross the [ford-of-bruinen/ford] before reaching the house. Farther downstream the Loudwater turns towards the [river-hoarwell/Hoarwell]."},
       {"sources": ["I12", "II1"], "heading": "A river under command", "body": "The horses of the Nine can enter the river. What they cannot master is the sudden flood called down by [elrond/Elrond]. In the water [frodo/Frodo] thinks he sees white riders. Later [gandalf] admits that he had a hand in shaping the appearance of the waves."},
-      {"sources": ["I12", "II1", "Nomen"], "heading": "A name to hear", "body": "Loudwater is the translation a traveller can use without knowing [sindarin/Sindarin]. At the [ford-of-bruinen/ford] the sound tells part of the story. A noise of rushing water grows while the Riders hesitate. What [frodo/Frodo] sees in the crests of the waves requires a second explanation, which he gets after he wakes in Elrond’s house."}
+      {"sources": ["I12", "II1", "Nomen"], "heading": "A name to hear", "body": "Loudwater is the translation a traveller can use without knowing [sindarin/Sindarin]. At the [ford-of-bruinen/ford] the sound tells part of the story. A noise of rushing water rises as the leading Rider advances. What [frodo/Frodo] sees in the crests of the waves requires a second explanation, which he gets after he wakes in Elrond’s house."}
     ],
     "links": ["glorfindel"],
     "facts": [
