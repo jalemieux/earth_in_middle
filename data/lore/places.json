@@ -43,7 +43,7 @@
     "text": [
       {"sources": ["I2", "I3", "Shire"], "body": "Follow the [river-the-water/Water] east from [hobbiton] and it widens into Bywater Pool. A road south links the village to the [road-great-east-road/East Road]. Returning travellers can learn a good deal here before going home. The [green-dragon] is a favourite gathering place, and the Cotton family farms nearby."},
       {"sources": ["VI8", "BC"], "heading": "A trap in a lane", "body": "On 3 November 3019 [merry/Merry] uses the high banks of the road to confine a much larger force of ruffians. Carts close the ends of the lane. Archers cover it from above. [frodo/Frodo] wants to accept surrender wherever possible, but a breakout turns the encounter into the Battle of Bywater."},
-      {"sources": ["VI8", "VI9"], "heading": "The names left behind", "body": "Nineteen hobbits die. Their resting place on the hillside becomes the Battle Pit. The Cotton farm has a happier place in [sam/Sam’s] story. [rose-cotton/Rose], who has been waiting for him there, marries him the following spring."}
+      {"sources": ["VI8", "VI9"], "heading": "The names left behind", "body": "Nineteen hobbits die. They are laid together in a grave on the hill-side. The dead ruffians go to an old sand-pit, afterwards called the Battle Pit. The Cotton farm has a happier place in [sam/Sam’s] story. [rose-cotton/Rose], who has been waiting for him there, marries him the following spring."}
     ],
     "links": ["region-the-shire", "pippin", "saruman"],
     "facts": [
@@ -137,7 +137,7 @@
       {"sources": ["Rings", "B2", "II2"], "body": "The mountain rises on the plain of [region-gorgoroth/Gorgoroth], close enough to [barad-dur] for a road to run between them. Sauron used its fire to make the [one-ring/One Ring] about Second Age 1600. The power needed to destroy the Ring determines the destination of the whole quest."},
       {"sources": ["II2", "Rings"], "heading": "An earlier choice", "body": "At the end of the Second Age [isildur] takes the Ring from the fallen Sauron. [elrond/Elrond] and [cirdan/Círdan] urge its destruction. Isildur keeps it as compensation for his father and brother. Elrond can report that decision to the Council thousands of years later because he was there."},
       {"sources": ["VI3"], "heading": "Where the road ends", "body": "The goal is an opening in the side of the mountain. The [orodruin-road/road] climbs in bends to a doorway above a precipice. Inside the Sammath Naur a cleft cuts across the floor of the passage. This is where [frodo/Frodo] stops, not at an open crater on the summit."},
-      {"sources": ["VI3", "VI4", "BW"], "heading": "25 March 3019", "body": "[gollum] seizes the Ring and falls into the fire. Across the plain the foundations of the Dark Tower give way. [sam/Sam] leads Frodo out of the chamber. The two are still on the mountainside when the Eagles reach them."},
+      {"sources": ["VI3", "VI4", "BW"], "heading": "25 March 3019", "body": "[gollum] seizes the Ring and falls into the fire. Across the plain the foundations of the Dark Tower give way. [sam/Sam] carries Frodo out to the door. The two get no farther than a low ashen hill at the Mountain’s foot before the Eagles reach them."},
       {"sources": ["Rings", "Index", "B2", "VI3"], "heading": "A warning across the plain", "body": "[sindarin/Sindarin] Orodruin describes a mountain blazing with fire. Amon Amarth, Mount Doom, belongs to a particular alarm. When the mountain flared up towards the end of the Second Age, the exiles of [numenor/Númenor] understood that their enemy had come back. [minas-morgul/Minas Ithil] was his first great target."}
     ],
     "links": ["region-mordor", "sauron", "mount-doom-foot", "gwaihir"],
@@ -758,7 +758,7 @@
     "text": [
       {"sources": ["B2", "Rings", "Map"], "body": "After the drowning of much of [beleriand], new shores formed on both sides of the [region-gulf-of-lhun/Gulf of Lhûn]. The Elves made harbours at its head in the first year of the Second Age. [cirdan/Círdan] kept them through two ages of the world."},
       {"sources": ["Rings", "UIst"], "heading": "A ship coming east", "body": "Most stories about Mithlond concern departures. One of its most important arrivals was a grey-haired stranger who appeared less imposing than the other messengers sent from the West. Círdan understood more of his errand than most. He entrusted [gandalf] with [narya], the Ring of Fire."},
-      {"sources": ["VI9", "BC"], "heading": "The ship of the Ring-bearers", "body": "On 29 September 3021 [sam/Sam] discovers that Frodo means to board the ship with Bilbo, Elrond, Galadriel and Gandalf. [merry/Merry] and [pippin/Pippin] arrive in time to say farewell. Gandalf arranged it so that Sam would have company all the long way back."},
+      {"sources": ["VI9", "BC"], "heading": "The ship of the Ring-bearers", "body": "On 29 September 3021 Frodo boards the ship with Bilbo, Elrond, Galadriel and Gandalf. [sam/Sam] has understood where they are bound since the meeting in the [woody-end]. [merry/Merry] and [pippin/Pippin] arrive in time to say farewell. Gandalf arranged it so that Sam would have company all the long way back."},
       {"sources": ["Pro", "BA"], "heading": "Later crossings", "body": "Ships still sail after the end of the Third Age. [celeborn] lingers in Middle-earth. Long afterwards Sam’s descendants keep a tradition that after Rose died he too went down to the Havens and passed over the sea."}
     ],
     "links": ["journey-grey-havens", "tower-hills", "region-lindon"],
@@ -2008,7 +2008,7 @@
     "kind": "Mountain above Minas Tirith",
     "text": [
       {"sources": ["V1", "South"], "body": "The eastern end of the [region-white-mountains/White Mountains] rises immediately behind the city. A long spur joins the Hill of Guard to the greater mass of Mindolluin. On that shoulder, outside the city’s western wall, the kings and stewards built their [rath-dinen/houses of the dead]."},
-      {"sources": ["VI5"], "heading": "A path for kings", "body": "[gandalf] takes [aragorn/Aragorn] up an old mountain path to a high place where the kings once went alone. Looking out, Aragorn can see the country he must govern without the Wizard’s help. Looking down at the snow just below him he spots a sapling of the [white-tree/White Tree]. The future of Gondor is suddenly something he can carry in his arms."}
+      {"sources": ["VI5"], "heading": "A path for kings", "body": "[gandalf] takes [aragorn/Aragorn] up an old mountain path to a high place where the kings once went alone. Looking out, Aragorn can see the country he must govern without the Wizard’s help. Turning to the stony slope that runs down from the snow behind him, he spots a sapling of the [white-tree/White Tree]. The future of Gondor is suddenly something he can carry in his arms."}
     ],
     "links": ["court-of-the-fountain"],
     "facts": [
@@ -2398,7 +2398,7 @@
       {"sources": ["Rings", "B2", "II2"], "body": "[sauron] began building in Mordor around Second Age 1000. The [one-ring/One Ring] was forged about six centuries later. The foundations of the tower were made with its power. When the victors in the [last-alliance/Last Alliance] pulled the fortress down they could not destroy those foundations while the Ring survived."},
       {"sources": ["B3", "Rings", "II2"], "heading": "A tower rebuilt", "body": "Sauron openly declared himself in Mordor in 2951 of the Third Age and began rebuilding. He held the [palantiri/stone] taken from Minas Ithil. It gave him a way to reach minds as far apart as Saruman’s at Orthanc and Denethor’s in the White City."},
       {"sources": ["VI2", "VI3"], "heading": "Two views from the ground", "body": "To the Orcs on the march the distant authority that issues impossible orders is Lugbúrz. On the last climb [frodo/Frodo] catches a far more personal glimpse of the tower through a break in the cloud. The watching power is turned away from him, looking north towards the [black-gate]."},
-      {"sources": ["VI3", "VI4"], "heading": "The fall", "body": "The loss of the Ring brings down the works built with it. The two hobbits see towers and battlements falling through the smoke. Far away the captains in front of the Morannon feel the change first in the armies that face them."}
+      {"sources": ["VI3", "VI4"], "heading": "The fall", "body": "The loss of the Ring brings down the works built with it. From the door of the Sammath Naur, Sam has a vision of towers and battlements falling. Far away the captains in front of the Morannon feel the change first in the armies that face them."}
     ],
     "links": ["mount-doom", "region-gorgoroth"],
     "facts": [
@@ -2546,7 +2546,7 @@
     "kind": "Last approach across Gorgoroth",
     "text": [
       {"sources": ["VI2", "VI3", "BW"], "body": "After escaping the march to the [isenmouthe], the hobbits make use of the road running east towards [barad-dur]. There is no more cover of any consequence between them and the mountain. [sam/Sam] begins to reckon their remaining water in mouthfuls and to understand what a journey with no provision for the return really means."},
-      {"sources": ["VI3"], "heading": "The weight of a cooking pot", "body": "Crossing the broken plain, Sam gives up his cooking gear piece by piece. He throws it into a deep crack because he cannot bear the thought of anyone in Mordor finding and using it. What little strength remains must carry them to the [mount-doom-foot/foot of the mountain]."}
+      {"sources": ["VI3"], "heading": "The weight of a cooking pot", "body": "Turning south across the broken plain, Sam gives up his cooking gear. He throws it into a deep fissure with the other discarded things, unwilling to leave it for any eyes to see. What little strength remains must carry them to the [mount-doom-foot/foot of the mountain]."}
     ],
     "links": ["region-gorgoroth"],
     "note": "The turn marks the hobbits’ departure from the eastward road. Sauron’s own road to the fire-chambers reaches the cone from another direction.",
@@ -2610,7 +2610,7 @@
     "kind": "Inland sea of Mordor",
     "text": [
       {"sources": ["Map", "South"], "body": "Several rivers come down from the mountain walls of Mordor into a long inland lake. Follow them across the southern part of the map. No channel is drawn carrying their water out to the ocean. The district around the lake is called [region-nurn/Nurn]."},
-      {"sources": ["VI2"], "heading": "Who feeds the armies", "body": "Marching through the ash in the north, [sam/Sam] wonders what keeps so many soldiers alive. The account looks beyond his field of vision for an answer. Around the waters of the south are fields worked by enslaved people. Long roads also bring supplies and tribute from other lands."},
+      {"sources": ["VI2"], "heading": "Who feeds the armies", "body": "Looking out over the northern plain from the Morgai, the hobbits wonder what keeps so many soldiers alive. The account looks beyond his field of vision for an answer. Around the waters of the south are fields worked by enslaved people. Long roads also bring supplies and tribute from other lands."},
       {"sources": ["VI5"], "heading": "A grant of land", "body": "After the war [aragorn/Aragorn] frees those held in slavery in Mordor and gives them the country beside the lake. One of the new King’s earliest decisions concerns people the travelling hobbits never meet."}
     ],
     "links": ["region-mordor"],

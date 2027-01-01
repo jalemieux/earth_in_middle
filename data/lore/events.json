@@ -1854,7 +1854,7 @@
     "setting": "minas-tirith",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["VI5", "BW"], "body": "From the walls above the houses where they are recovering, [eowyn] and [faramir] watch the East. A darkness rises like a wave above the mountains. Faramir thinks of the terrible dream of Númenor that has haunted his people. They hold hands without knowing what the sight means."},
+      {"sources": ["VI5", "BW"], "body": "From the walls above the houses where they are recovering, [eowyn] and [faramir] watch the East. A darkness rises like a wave above the mountains. Faramir thinks of the terrible dream of Númenor that has often come to him. They hold hands without knowing what the sight means."},
       {"sources": ["VI5"], "heading": "The wind turns", "body": "The shadow passes and sunlight returns. A great Eagle brings word of victory. It will take more days of waiting and another talk on the walls before Éowyn can decide what she wants to do with the life she has been given."}
     ],
     "when": "3-3019-03-25",
@@ -1932,7 +1932,7 @@
     "setting": "barrowfield",
     "kind": "The journey home",
     "text": [
-      {"sources": ["VI6", "BC"], "body": "[theoden] comes home to Edoras on a golden bier. Riders pass round the new mound singing of their king. [merry/Merry] rides with them, weeps and makes his own farewell to the lord who received him as a son."},
+      {"sources": ["VI6", "BC"], "body": "[theoden] comes home to Edoras on a golden bier. Riders pass round the new mound singing of their king. [merry/Merry] stands at the foot of the mound, weeps and makes his own farewell to the lord who received him as a son."},
       {"sources": ["VI6"], "body": "At the feast [eomer] announces the betrothal of his sister [eowyn] to [faramir]. Before Merry goes, she gives him a silver horn from an older northern story. It will soon be heard far from Rohan."}
     ],
     "when": "3-3019-08-10",
@@ -1948,7 +1948,7 @@
     "setting": "bywater",
     "kind": "The journey home",
     "text": [
-      {"sources": ["VI8", "BC"], "body": "The [horn-of-mark] has called the neighbourhood to arms. [merry/Merry] and [pippin/Pippin] organise a trap on the road. [frodo/Frodo] tries to prevent needless killing. When the fighting ends nineteen hobbits are dead. A new mound above [bywater] will be kept green."},
+      {"sources": ["VI8", "BC"], "body": "The [horn-of-mark] has called the neighbourhood to arms. [merry/Merry] and [pippin/Pippin] organise a trap on the road. [frodo/Frodo] tries to prevent needless killing. When the fighting ends nineteen hobbits are dead. Their grave on the hill-side is later marked with a great stone and a garden."},
       {"sources": ["VI8"], "heading": "One last chance to go free", "body": "At [bag-end], Frodo spares [saruman] even after an attempt on his life. [grima] kills his former master and falls to hobbit arrows. The war ends on the doorstep. Putting the Shire back together will take a different set of skills."}
     ],
     "when": "3-3019-11-03",

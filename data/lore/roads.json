@@ -383,7 +383,7 @@
     "kind": "Road to the fire",
     "text": [
       {"sources": ["VI3", "South"], "body": "A road runs west from the Dark Tower, approaches the Mountain over its eastern slopes and winds round the cone. It gives [sauron] access to the [mount-doom/Sammath Naur]. Eruptions destroy it over and over. Gangs of Orcs clear and rebuild it with rubble and ash."},
-      {"sources": ["VI3"], "heading": "Help from an enemy", "body": "[sam/Sam] sees the cut edge of the road above him when he is nearly done carrying Frodo. Once he has got them onto it the grade is kinder. One last turn brings them within reach of the door, and of [gollum]."}
+      {"sources": ["VI3"], "heading": "Help from an enemy", "body": "[sam/Sam] has carried Frodo more than half way up the base of the Mountain when he sees the cut edge of the road above him. Once he has got them onto it the grade is kinder. [gollum] attacks at a bend while they are still climbing. A last stretch then brings them to the door."}
     ],
     "links": ["mount-doom-foot"],
     "facts": [
@@ -459,7 +459,7 @@
     "kind": "Lane at Hobbiton",
     "text": [
       {"sources": ["I1", "I3"], "body": "A few steps separate the grand door of [bag-end] from the homes in Bagshot Row below. On the evening [frodo/Frodo] leaves the Hill, he hears the [gaffer/Gaffer] sending a persistent stranger away. Only later does it become clear how close the search has come."},
-      {"sources": ["VI8", "VI9"], "heading": "New neighbours", "body": "On the travellers’ return the old holes have been dug out. Improved homes take their place. The new row receives a name in memory of the battle and a second, more cheerful name in everyday speech, New Row."}
+      {"sources": ["VI8", "VI9"], "heading": "New neighbours", "body": "On the travellers’ return the old holes have been dug out. Improved homes take their place. Battle Gardens is suggested as a name, but the place is simply called New Row. A Bywater joke calls it Sharkey’s End."}
     ],
     "note": "Hill Lane is the short walk in the atlas. Bagshot Row is the named row of homes alongside the way.",
     "facts": [
@@ -596,7 +596,7 @@
     "aliases": ["Final climb", "Ascent of Mount Doom"],
     "kind": "Volcanic approach",
     "text": [
-      {"sources": ["VI3"], "body": "At the foot of [mount-doom] the hobbits have no packs to set down and almost nothing to drink. There is no proper path up the loose slope ahead of [sam/Sam]. What he can see from below is a line cut across the face of the mountain."},
+      {"sources": ["VI3"], "body": "At the foot of [mount-doom] the hobbits have little left to carry and almost nothing to drink. There is no proper path up the loose slope ahead of [sam/Sam]. What he can see from below is a line cut across the face of the mountain."},
       {"sources": ["VI3"], "heading": "The road above", "body": "The line belongs to [road-road-to-orodruin/Sauron’s road]. Getting [frodo/Frodo] onto it turns a nearly impossible scramble into one last climb on a firm surface. The last ambush is still ahead."}
     ],
     "note": "This track approximates the scramble from the plain up to the engineered road.",
