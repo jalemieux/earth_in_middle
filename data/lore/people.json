@@ -862,7 +862,7 @@
     "gateway": "Kíli",
     "kind": "Dwarf of Durin’s Folk",
     "text": [
-      {"sources": ["H4", "H8"], "body": "In a storm above the [high-pass], Kíli and [fili] bring back the cheering news of a dry cave. They have had a good look inside. The crack at the back which opens into [goblin-town] is beyond even their powers of observation. Later it is Kíli who reaches for the rope first when Fíli hooks the boat in Mirkwood."},
+      {"sources": ["H4", "H8"], "body": "In a storm above the [high-pass], Kíli and [fili] bring back the cheering news of a dry cave. They say they have explored it. The crack at the back which opens into [goblin-town] is beyond even their powers of observation. Later it is Kíli who reaches for the rope first when Fíli hooks the boat in Mirkwood."},
       {"sources": ["H10", "H18"], "heading": "First into town", "body": "The brothers come out of their barrels in surprisingly good spirits. They help free the others and accompany their uncle and [bilbo/Bilbo] to the bridge at [lake-town]. News of their deaths together comes to Bilbo only after the battle."}
     ],
     "bonds": [{"id": "dis", "label": "Mother"}, {"id": "thorin", "label": "Uncle and king"}],
@@ -931,7 +931,7 @@
     "gateway": "Dori",
     "kind": "Dwarf of Durin’s Folk",
     "text": [
-      {"sources": ["H4", "H6"], "heading": "The rescue nobody had planned", "body": "Dori carries [bilbo/Bilbo] on his back in the dark under the mountains and loses him in the rush of a goblin attack. He has plenty to say later about being treated as a porter. Then the wolves come, and Dori gets down from the safety of his tree so Bilbo can climb up him."},
+      {"sources": ["H4", "H6"], "heading": "The rescue nobody had planned", "body": "Dori carries [bilbo/Bilbo] on his back in the dark under the mountains and loses him in the rush of a goblin attack. Then the wolves come. Dori grumbles about being treated as a porter, but he gets down from the safety of his tree so Bilbo can climb up him."},
       {"sources": ["H6", "H8"], "body": "When the [eagles/Great Eagles] lift the company out of the trees, Bilbo catches Dori by the legs. For once it is fortunate that his rescuer is, by Thorin’s reckoning, the strongest of them all."}
     ],
     "bonds": [{"id": "bilbo", "label": "The smallest and most persistent passenger"}],
@@ -1113,7 +1113,7 @@
     "kind": "Orc commander",
     "text": [
       {"sources": ["H17", "AD"], "body": "Son of [azog], Bolg brings an army south from [mount-gundabad] after the death of the [great-goblin/Great Goblin]. While Elves, Men and Dwarves quarrel over a hoard, his forces pass through the mountains where few eyes can follow them."},
-      {"sources": ["H17", "H18"], "heading": "The guard around him", "body": "The long spears of Bolg’s bodyguard bring Thorin’s charge to a standstill. Even the coming of the Eagles leaves the battle in doubt. [beorn] returns in bear form, carries the wounded [thorin/Thorin] from the fighting, breaks the guard and crushes Bolg."}
+      {"sources": ["H17", "H18"], "heading": "The guard around him", "body": "The huge goblins of Bolg’s bodyguard, armed with scimitars, bring Thorin’s charge to a standstill. Even the coming of the Eagles leaves the battle in doubt. [beorn] returns in bear form, carries the wounded [thorin/Thorin] from the fighting, breaks the guard and crushes Bolg."}
     ],
     "links": ["erebor", "battle-five-armies", "orcs"],
     "facts": [{"label": "Army", "value": "Orcs from the North", "sources": ["H17"]}, {"label": "Killed", "value": "2941, by [beorn] at [erebor]", "sources": ["H17", "H18", "B3"]}]
@@ -1226,7 +1226,7 @@
     "aliases": ["Master of Esgaroth"],
     "kind": "Elected ruler",
     "text": [
-      {"sources": ["H10", "H14"], "body": "Trade governs the Master’s calculations. When [thorin/Thorin] claims his inheritance, the townspeople hear an old song coming true. Their Master sees an awkward party of visitors whom it will be a relief to send on their way. When the burning town calls for [bard/Bard] as king, he turns the crowd’s anger towards the Dwarves."},
+      {"sources": ["H10", "H14"], "body": "Trade governs the Master’s calculations. When [thorin/Thorin] claims his inheritance, the townspeople hear an old song coming true. Their Master sees an awkward party of visitors whom it will be a relief to send on their way. When the people of the ruined town call for [bard/Bard] as king, he turns the crowd’s anger towards the Dwarves."},
       {"sources": ["H19"], "heading": "The second hoard", "body": "Bard gives the Master gold for the relief of the people of [lake-town]. Taken by the same sickness that held Thorin, he flees with much of it. His companions desert him and he starves in the Waste. News of his end reaches Bilbo quietly, during a visit at home."}
     ],
     "links": ["battle-five-armies", "smaug"],
@@ -5996,7 +5996,7 @@
     "kind": "Stone-trolls of the Trollshaws",
     "text": [
       {"sources": ["H2"], "body": "A red light in the wet woods promises a fire and a hot supper. [bilbo/Bilbo] finds the supper roasting on spits and three enormous [trolls/trolls] complaining about the lack of variety in their diet. He decides to try his hand at picking William’s pocket. William’s purse is capable of raising the alarm on its own."},
-      {"sources": ["H2"], "heading": "Too many cooks", "body": "William is in favour of letting the little burglar live. Tom and Bert have other ideas. By the time [thorin/Thorin] arrives, his companions have been caught one after another and the question has become how to cook thirteen Dwarves. [gandalf] imitates the voices of the three cooks. Each hears the others object to perfectly good suggestions. The Sun comes up before the argument ends."},
+      {"sources": ["H2"], "heading": "Too many cooks", "body": "William is in favour of letting the little burglar live. Tom and Bert have other ideas. [thorin/Thorin] arrives last, after his companions have been caught one after another. Then the question becomes how to cook thirteen Dwarves. [gandalf] imitates the voices of the three cooks. Each hears the others object to perfectly good suggestions. The Sun comes up before the argument ends."},
       {"sources": ["H2", "H3", "H19"], "heading": "The missing key", "body": "Bilbo has managed to pick up a key that fell out of William’s pocket. Behind the stone door it opens are [glamdring], [orcrist] and a small blade that will become [sting]. On the return trip the wizard and the burglar recover the buried gold."},
       {"sources": ["I12"], "heading": "An old nest", "body": "[aragorn/Aragorn] can see what the two frightened young hobbits have missed. Birds have had time to nest on one of the figures in the [troll-clearing/clearing]. The old story has caught up with the travellers, and for a little while it makes the wounded [frodo/Frodo] laugh."}
     ],

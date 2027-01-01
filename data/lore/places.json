@@ -869,7 +869,7 @@
       {"sources": ["H3", "H4", "Wild"], "heading": "The stone-giants’ game", "body": "East of [rivendell], a long winding climb carries travellers high above the trees. In summer the lower valleys can be warm while a storm hurls hailstones across the upper paths."},
       {"sources": ["H4"], "body": "One stormy night [bilbo/Bilbo] peered out from under his blanket. A flash of lightning showed him stone-giants playing catch across the valley. Their balls were great rocks. Sometimes the giants threw them down into the dark. Bilbo could hear laughter and shouts echoing from the slopes."},
       {"sources": ["H4"], "body": "Hail blew in under the rock where [thorin/Thorin’s] company huddled. A dry cave seemed a much better shelter until a crack in the back wall opened and [orcs/goblins] came pouring through."},
-      {"sources": ["H4", "H6"], "heading": "An unexpected crossing", "body": "The captured company goes under the mountains through [goblin-town]. Escaping by the far door, the travellers discover that the tunnels have actually carried them a good part of the way across the range. They have emerged well to the north of the point they intended to reach."},
+      {"sources": ["H4", "H6"], "heading": "An unexpected crossing", "body": "The captured company goes under the mountains through [goblin-town]. Escaping by the far door, the travellers discover that the tunnels have actually carried them through to the other side of the range. They have emerged well to the north of the point they intended to reach."},
       {"sources": ["II1", "II2", "UGlad"], "heading": "A guarded road", "body": "This pass and the ford by the Carrock are vital links between the North and [region-rhovanion/Wilderland]. [gloin/Glóin] credits the [beornings/Beornings] with keeping them open, though as a paying customer he has something to say about their tolls."}
     ],
     "links": ["region-misty-mountains"],
@@ -884,7 +884,7 @@
     "aliases": ["Goblin Town", "Back Porch", "Gollum’s lake"],
     "kind": "Caverns",
     "text": [
-      {"sources": ["H4"], "body": "High in the mountains a perfectly dry cave serves as the front porch of a goblin settlement. Its moving wall opens onto a network of passages. The prisoners pass chambers full of working goblins before they are brought into the red light of the [great-goblin/Great Goblin’s] hall."},
+      {"sources": ["H4"], "body": "High in the mountains a perfectly dry cave serves as the front porch of a goblin settlement. Its moving wall opens onto a network of passages. The prisoners are whipped along the passages into the red light of the [great-goblin/Great Goblin’s] hall."},
       {"sources": ["H4", "H5"], "heading": "A lake below the tunnels", "body": "When the company runs, [bilbo/Bilbo] falls from Dori’s back and loses consciousness. He wakes alone. By touch he finds a small metal ring, then follows the sloping passage down to a lake. [gollum] rows over from an island, curious about the sound of a stranger at the water’s edge."},
       {"sources": ["H5", "H6"], "heading": "The back door", "body": "After the riddle contest, Bilbo follows Gollum towards a guarded exit. At a moment when killing his guide seems the only way past, he takes a flying leap instead. The buttons torn from his waistcoat as he squeezes out are a small price for getting into the open air."}
     ],
@@ -1160,13 +1160,13 @@
     "kind": "Rock in the Anduin",
     "text": [
       {"sources": ["H7", "Wild"], "body": "From the air the rock looks like a little island in the rushing [river-anduin/Great River]. On top is a flat space large enough for the [eagles/Eagles] to land their passengers. Someone has cut steps down the side. At the bottom there is a cave and, towards the eastern bank, a ford."},
-      {"sources": ["H7"], "heading": "Who named the rock", "body": "[gandalf] tells [bilbo/Bilbo] that the local name comes from a man who calls such things carrocks. This is [beorn], who cut the steps and sometimes stands high on the rock in another shape looking back towards the mountains."},
+      {"sources": ["H7"], "heading": "Who named the rock", "body": "[gandalf] tells [bilbo/Bilbo] that the local name comes from a man who calls such things carrocks. This is [beorn], who cut the steps and was once seen by the wizard sitting on top of it at night in bear shape, looking towards the mountains."},
       {"sources": ["II1"], "heading": "Keeping the road open", "body": "By the time of the war [grimbeorn] and his people guard the crossing. Travellers from Dale can reach the [high-pass] with some confidence, provided they are prepared to pay for the security of the road."}
     ],
     "links": ["beorns-hall", "beornings"],
     "facts": [
       {"label": "River", "value": "A great rock in the [river-anduin/Anduin] near a ford", "sources": ["H7"]},
-      {"label": "Stairway", "value": "Cut by [beorn], who often comes here", "sources": ["H7"]}
+      {"label": "Stairway", "value": "Cut by [beorn], who does not come here often", "sources": ["H7"]}
     ]
   },
   {
@@ -1279,7 +1279,7 @@
     "links": ["forest-gate", "woodland-glade", "road-elf-path"],
     "facts": [
       {"label": "Warning", "value": "Neither drink nor bathe here, on [beorn/Beorn’s] advice", "sources": ["H7", "H8"]},
-      {"label": "Traveller overcome", "value": "[bombur] falls in and wakes six days later with a vivid memory of a feast", "sources": ["H8"]}
+      {"label": "Traveller overcome", "value": "[bombur] falls in and wakes about a week later with a vivid memory of a feast", "sources": ["H8"]}
     ]
   },
   {
@@ -1289,7 +1289,7 @@
     "kind": "Forest clearing",
     "text": [
       {"sources": ["H8"], "body": "In a forest where even a patch of daylight has become rare, a ring of firelight among the trees looks irresistible. The travellers hear laughter and smell roast meat. Every time they try to step into the feast the lights go out. By the third attempt [thorin/Thorin] has disappeared."},
-      {"sources": ["H8", "H9"], "heading": "A burglar on his own", "body": "Alone in the dark, [bilbo/Bilbo] wakes in time to fight off a spider and give his sword the name [sting]. He has to find his friends, distract their captors and cut through the webs. No sooner are the Dwarves free than they fall into the hands of the [thranduil/Elvenking’s] people."}
+      {"sources": ["H8", "H9"], "heading": "A burglar on his own", "body": "Alone in the dark, [bilbo/Bilbo] wakes in time to fight off a spider and give his sword the name [sting]. He has to find his friends, distract their captors and cut through the webs. The day after they get free, the Dwarves fall into the hands of the [thranduil/Elvenking’s] people."}
     ],
     "links": ["elvenkings-halls", "enchanted-stream"],
     "note": "The company encounters several clearings. The pin gathers the woodland episode in one stretch of the forest.",
@@ -1321,14 +1321,14 @@
     "aliases": ["North of the forest"],
     "kind": "Forest margin",
     "text": [
-      {"sources": ["H18", "H19", "Wild"], "body": "Going home from [erebor], [bilbo/Bilbo] and [gandalf] decline the Elvenking’s invitation to travel back through the halls. They keep to the open country between the forest and the [region-grey-mountains/Grey Mountains]. It is a long way round, but this time they have mounts, company and the pleasure of choosing their own road."},
-      {"sources": ["H18"], "heading": "Looking back", "body": "[beorn] travels with them. From high ground Bilbo looks back towards the Lonely Mountain, now a very different place in his imagination from the destination marked on a map at [bag-end]. By midwinter he is a guest in Beorn’s warm hall again."}
+      {"sources": ["H18", "H19", "Wild"], "body": "Going home from [erebor], [bilbo/Bilbo] and [gandalf] decline the Elvenking’s invitation to stay a while in his halls. They keep to the open country between the forest and the [region-grey-mountains/Grey Mountains]. It is a long way round, but this time they have mounts, company and the pleasure of choosing their own road."},
+      {"sources": ["H18"], "heading": "Looking back", "body": "[beorn] travels with them. By midwinter Bilbo is a guest in Beorn’s warm hall again. In spring, from the high pass, he looks back towards the Lonely Mountain, now a very different place in his imagination from the destination marked on a map at [bag-end]."}
     ],
     "links": ["journey-bilbo-home", "beorns-hall"],
     "note": "The northern arc follows the description of the return journey. The marker identifies part of the route across open country.",
     "facts": [
       {"label": "Open country", "value": "Between the forest and the [region-grey-mountains/Grey Mountains]", "sources": ["Wild", "H18"]},
-      {"label": "Company on the road", "value": "[beorn] rides home with [gandalf] and [bilbo/Bilbo]", "sources": ["H18"]}
+      {"label": "Company on the road", "value": "[beorn] goes home with [gandalf] and [bilbo/Bilbo]", "sources": ["H18"]}
     ]
   },
   {
@@ -1338,7 +1338,7 @@
     "aliases": ["Valley of Dale", "Bardings"],
     "kind": "Town of the Northmen",
     "text": [
-      {"sources": ["H1", "H11", "H14"], "body": "Two arms of [erebor] shelter the valley where the [river-celduin/River Running] bends round the town. In the days of [girion] the smiths under the Mountain found customers and apprentices among their neighbours. The town was famous even for its toys. When [smaug] came, the bells of Dale were among the last things the refugees heard."},
+      {"sources": ["H1", "H11", "H14"], "body": "Two arms of [erebor] shelter the valley where the [river-celduin/River Running] bends round the town. In the days of [girion] the smiths under the Mountain found customers and apprentices among their neighbours. The town was famous even for its toys. When [smaug] came, all the bells of Dale were ringing."},
       {"sources": ["H14", "H18", "B3"], "heading": "A town built twice", "body": "For generations the ruins could be seen from the Mountain. [bard/Bard] uses part of the dragon’s treasure to rebuild the town. People come from the surrounding country to settle and for a while the story of a prosperous valley under a golden mountain comes true again."},
       {"sources": ["AD", "BW"], "heading": "The siege in the North", "body": "While Minas Tirith is under attack, an army out of the east advances on Dale. King [brand] falls outside the Mountain and [dain/Dáin] dies defending his body. The survivors take refuge inside Erebor. The sons of the two kings drive the attackers away after the fall of Sauron."}
     ],
@@ -1356,7 +1356,7 @@
     "kind": "Trading town",
     "text": [
       {"sources": ["H9", "H10"], "body": "A long wooden bridge runs out from the western shore of [long-lake] to houses built on piles. Boats can come up through the town to a market pool. The traders handle goods moving between the Woodland Realm and lands far to the south. In low water the remains of a greater town show through the shallows."},
-      {"sources": ["H10", "H11"], "heading": "A very public arrival", "body": "[thorin/Thorin] walks into a feast at the Master’s house and declares himself King under the Mountain. The Elven boatmen recognise escaped prisoners. The crowd outside remembers songs about rivers running with gold. The [master-of-lake-town/Master] soon decides to give the party a splendid send-off."},
+      {"sources": ["H10", "H11"], "heading": "A very public arrival", "body": "[thorin/Thorin] walks into the Master’s feast in a great hall and declares himself King under the Mountain. The Elven boatmen recognise escaped prisoners. The crowd outside remembers songs about rivers running with gold. The [master-of-lake-town/Master] soon decides to give the party a splendid send-off."},
       {"sources": ["H14", "H15"], "heading": "When the mountain lights up", "body": "[bard/Bard] orders the bridge cut and water made ready. [smaug] can burn roofs but the lake is too deep for him to land among the houses. His fall completes the town’s ruin. The first tasks for the survivors are to count the living, feed them and get them under cover before winter."},
       {"sources": ["H18", "H19"], "heading": "A different shore", "body": "With help from Dale and the Wood-elves the town is built again away from the bones of the dragon. Its old Master comes to grief after making off with gold intended for the people."}
     ],
@@ -1374,7 +1374,7 @@
     "kind": "Lake in Wilderland",
     "text": [
       {"sources": ["H9", "H10", "Wild"], "body": "For a traveller who has spent weeks under the trees, the first sight of the lake is startling. The opposite shore looks small and the ends are out of sight. Here the [river-forest-river/Forest River] coming out of Mirkwood meets the [river-celduin/River Running] from the Lonely Mountain."},
-      {"sources": ["H10", "H11"], "heading": "Two directions of trade", "body": "Downstream the route leads past falls and on towards the distant eastern lands. Upstream the river points towards the old market of [dale]. When the Dwarves set off from [lake-town], the boatmen help them to the upper end of the lake but prefer to leave the last approach to the mountain to the company."}
+      {"sources": ["H10", "H11"], "heading": "Two directions of trade", "body": "Downstream the route leads past falls and on towards the distant eastern lands. Upstream the river points towards the old market of [dale]. When the Dwarves set off from [lake-town], the boatmen row them up the lake and some miles up the river. They leave the last approach to the mountain to the company."}
     ],
     "links": ["dorwinion", "smaug"],
     "facts": [
@@ -1407,14 +1407,14 @@
     "aliases": ["Thrór’s Hall", "Feast hall"],
     "kind": "Royal hall in Erebor",
     "text": [
-      {"sources": ["H13"], "body": "[balin] knows the way from the depths of the Mountain back towards the Front Gate. He leads the company up to the hall where the kings and their people once held feasts and councils. Fire has twisted the doors. Benches, long tables and the remains of a meal have lain where they fell since the day the dragon came."},
-      {"sources": ["H13"], "heading": "Two halls and a river", "body": "The chamber near the gate is distinct from the deep hall of Thráin where [smaug] slept on the treasure. In the chamber of Thrór a spring pours from the rock and runs in a channel towards daylight. This is the beginning of the [river-celduin/River Running], the same water that will pass through Dale and into the Long Lake."}
+      {"sources": ["H13"], "body": "[thorin/Thorin] knows the way from the depths of the Mountain back towards the Front Gate. He leads the company up to the hall where the kings and their people once held feasts and councils. Fire has twisted the doors. Benches, long tables and the remains of a meal have lain where they fell since the day the dragon came."},
+      {"sources": ["H13"], "heading": "Two halls and a river", "body": "The chamber near the gate is distinct from the deep hall of Thráin where [smaug] slept on the treasure. Beyond further doors from the chamber of Thrór, a spring pours from the rock and runs in a channel towards daylight. This is the beginning of the [river-celduin/River Running], the same water that will pass through Dale and into the Long Lake."}
     ],
     "links": ["erebor", "dale"],
     "note": "The visible hall interprets the chamber’s architecture. The book describes a place the company finds in ruins.",
     "facts": [
       {"label": "Use", "value": "Feasts and councils of [thror/Thrór] near the Front Gate", "sources": ["H13"]},
-      {"label": "Spring", "value": "Source of the [river-celduin/River Running], channelled through the hall", "sources": ["H13"]}
+      {"label": "Spring", "value": "Source of the [river-celduin/River Running], just beyond the hall, channelled to the Front Gate", "sources": ["H13"]}
     ]
   },
   {

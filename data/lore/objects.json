@@ -214,8 +214,8 @@
     "aliases": ["Goblin-cleaver", "Biter", "Thorin’s sword"],
     "kind": "Blade of Gondolin",
     "text": [
-      {"sources": ["H3", "H4"], "body": "[thorin/Thorin] is pleased when Elrond tells him that his sword has already accounted for hundreds of goblins. He promises to keep it in work. It very nearly gets his whole company killed when the goblins recognise Biter before their chieftain."},
-      {"sources": ["H9", "H18"], "heading": "A gift at the burial", "body": "The Wood-elves take the sword when they imprison Thorin. After the battle their king [thranduil] lays it on his tomb. The Dwarves say it shines in the dark whenever enemies approach the Mountain. In death the blade keeps watch over the treasure the two kings quarrelled about."}
+      {"sources": ["H3", "H4"], "body": "[thorin/Thorin] is pleased when Elrond tells him that his sword is a famous blade, the Goblin-cleaver. He promises to keep it in honour. It very nearly gets his whole company killed when the goblins recognise Biter before their chieftain."},
+      {"sources": ["H9", "H18"], "heading": "A gift at the burial", "body": "The Wood-elves take the sword when they imprison Thorin. After the battle their king [thranduil] lays it on his tomb. Songs say it shines in the dark whenever enemies approach the Mountain. In death the blade keeps watch over the treasure the two kings quarrelled about."}
     ],
     "links": ["glamdring", "erebor"]
   },
