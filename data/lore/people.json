@@ -6012,7 +6012,7 @@
     "kind": "Lord of Lossarnach",
     "text": [
       {"sources": ["V1"], "body": "[bergil/Bergil] is waiting to see Forlong come in. The great horse, black helmet and long spear are all that a boy could have wished. The men behind the lord of [lossarnach/Lossarnach] carry heavy axes. What troubles the older watchers at the gate is how soon the column ends."},
-      {"sources": ["V1", "V6"], "heading": "The missing eight hundred", "body": "The city had hoped for two thousand. Forlong has brought two hundred. War is coming up the rivers behind him and his people have homes of their own to defend. On the [pelennor-fields/Pelennor] he fights his way towards the surrounded Riders. He is cut down alone after losing his horse."}
+      {"sources": ["V1", "V6"], "heading": "The missing eighteen hundred", "body": "The city had hoped for two thousand. Forlong has brought two hundred. War is coming up the rivers behind him and his people have homes of their own to defend. On the [pelennor-fields/Pelennor] he fights his way towards the surrounded Riders. He is cut down alone after losing his horse."}
     ],
     "facts": [{"label": "Command", "value": "Two hundred men of [lossarnach/Lossarnach]", "sources": ["V1"]}, {"label": "Died", "value": "15 March 3019, Third Age", "sources": ["V6", "BW"]}],
     "links": ["outlands-arrive", "battle-pelennor", "imrahil"]
