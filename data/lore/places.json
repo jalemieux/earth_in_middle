@@ -1688,8 +1688,8 @@
     "aliases": ["Ent-house", "Treebeard’s home"],
     "kind": "Home of an Ent",
     "text": [
-      {"sources": ["III4"], "body": "At the roots of [methedras] a falling stream makes a curtain before the sheltered end of a long hall open to the sky. Trees stand on either side. [treebeard] keeps stone jars, bowls and a bed of soft leaves here. The light in the room changes when he raises two vessels above his head."},
-      {"sources": ["III4"], "heading": "The news each side brings", "body": "[merry/Merry] and [pippin/Pippin] try to tell the story of their journey without giving away Frodo’s secret. Their host tells a much longer story about the search for the [entwives/Entwives] and asks what sort of gardens there are in the Shire. Their short account of Saruman’s doings helps him decide to call a meeting."},
+      {"sources": ["III4"], "body": "At the roots of [methedras] a falling stream makes a curtain before the sheltered end of a long hall open to the sky. Trees stand on either side. [treebeard] keeps stone jars, bowls and a bed deep in dried grass and bracken here. The light in the room changes when he holds his hands over two great vessels."},
+      {"sources": ["III4"], "heading": "The news each side brings", "body": "[merry/Merry] and [pippin/Pippin] try to tell the story of their journey without giving away Frodo’s secret. Their host tells a much longer story about the search for the [entwives/Entwives] and wonders whether any are to be found in the Shire. Their short account of Saruman’s doings helps him decide to call a meeting."},
       {"sources": ["III4", "III9", "VI6"], "heading": "An unexpected effect", "body": "The draughts the hobbits drink taste of growing things. By the time their old friends catch up with them the fit of their clothes has changed. Measuring themselves against the famous [bandobras/Bullroarer] becomes a real possibility."}
     ],
     "links": ["derndingle"],
@@ -1705,7 +1705,7 @@
     "kind": "Meeting place of the Ents",
     "text": [
       {"sources": ["III4", "BW", "D"], "body": "At the end of a lane between dark trees lies a green hollow surrounded by an evergreen hedge. Paths lead into it from several directions. Ents come down to their meeting on 30 February. The date is possible because the months of the [shire-calendar/Shire calendar] all have thirty days."},
-      {"sources": ["III4"], "heading": "Time enough to say a name", "body": "After a morning of rumbling speech [treebeard] can report that the assembly has agreed the newcomers are hobbits. [quickbeam], already certain of his own vote, shows the visitors the country of his rowan trees. His story of the trees felled by Orcs makes his decision easy to understand."},
+      {"sources": ["III4"], "heading": "Time enough to say a name", "body": "After a morning of rumbling speech [treebeard] can report that the assembly has agreed the newcomers are hobbits. [quickbeam], already certain of his own vote, takes the visitors walking and stops to sing to the rowans. His story of his own trees felled by Orcs makes his decision easy to understand."},
       {"sources": ["III4", "III9", "BW"], "heading": "A decision at last", "body": "On the afternoon of 2 March a great shout goes up. The Ents leave the hollow singing and march for [isengard]. In their wake a second and more silent army is moving through the trees."}
     ],
     "links": ["huorns", "region-fangorn"],

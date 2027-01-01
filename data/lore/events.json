@@ -1328,7 +1328,7 @@
     "text": [
       {"sources": ["II10", "III1", "BW"], "body": "At [parth-galen] the companions have to choose between Gondor and the eastern road. [boromir] follows [frodo/Frodo] into the trees and tries to take the Ring. Frodo escapes, reaches the seat on Amon Hen and resolves to leave alone. Sam works that out just in time to go with him."},
       {"sources": ["III1"], "heading": "Three roads", "body": "Orcs seize [merry/Merry] and [pippin/Pippin]. Boromir dies defending them after telling Aragorn what he did. The companions send his body over the falls. [aragorn/Aragorn] chooses pursuit of the captives over pursuit of the Ring."},
-      {"sources": ["III2", "IV1"], "body": "From here a single date in the annals can belong to events hundreds of miles apart. The western company will hear nothing certain of the two eastbound hobbits for nearly three weeks."}
+      {"sources": ["III2", "IV1"], "body": "From here a single date in the annals can belong to events hundreds of miles apart. Gandalf and Pippin will hear nothing certain of the two eastbound hobbits for nearly two weeks."}
     ],
     "when": "3-3019-02-26",
     "date": "26 February 3019",
@@ -1342,7 +1342,7 @@
     "setting": "fangorn-eaves",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["III3", "III4", "BW"], "body": "The Riders of Éomer surround the Orcs by the forest. [grishnakh] takes [merry/Merry] and [pippin/Pippin] aside, hoping to find what he thinks they carry. A Rider kills him before he can finish searching them. The hobbits crawl away under the horses."},
+      {"sources": ["III3", "III4", "BW"], "body": "The Riders of Éomer surround the Orcs by the forest. [grishnakh] takes [merry/Merry] and [pippin/Pippin] aside, hoping to find what he thinks they carry. A Rider kills him before he can finish searching them. The hobbits crawl away to the river and into the forest."},
       {"sources": ["III4"], "heading": "A meeting in the sunlight", "body": "In the forest they climb a rise and find themselves under examination by [treebeard]. Their account of the journey supplies a missing piece of his own understanding of what has been happening in Isengard."}
     ],
     "when": "3-3019-02-29",
