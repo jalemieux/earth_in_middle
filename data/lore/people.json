@@ -915,7 +915,7 @@
     "kind": "Dwarf of Durin’s Folk",
     "text": [
       {"sources": ["H1", "H2", "H8"], "body": "Óin and his younger brother [gloin] are skilled at making fires. Even they struggle to light one in the pouring rain. At the forest stream both brothers lend their strength to [fili] and [kili] as they haul a boat across the black water."},
-      {"sources": ["II2", "II5"], "heading": "The last way out", "body": "Óin left the restored kingdom to go with [balin] to [moria]. Nearly thirty years after the colony fell, Gandalf reads how an attempt to escape to the west found water against the doors. The [watcher-in-the-water/Watcher in the Water] took Óin. Frodo has only just escaped its grasp at that very spot."}
+      {"sources": ["II2", "II5"], "heading": "The last way out", "body": "Óin left the restored kingdom to go with [balin] to [moria]. Some twenty-five years after the colony fell, Gandalf reads how an attempt to escape to the west found water against the doors. The [watcher-in-the-water/Watcher in the Water] took Óin. Frodo has only just escaped its grasp at that very spot."}
     ],
     "bonds": [{"id": "gloin", "label": "Younger brother"}, {"id": "gimli", "label": "Nephew who hears the account"}],
     "links": ["doors-of-durin", "mazarbul-book", "thorins-company"],
@@ -2635,7 +2635,7 @@
     "gateway": "Lindir",
     "kind": "Elf of Rivendell",
     "text": [
-      {"sources": ["II1"], "body": "After [bilbo/Bilbo] recites his long poem about [earendil/Eärendil] in the Hall of Fire, Lindir wants to hear it again. Bilbo offers a different entertainment. Can the listeners tell which parts he wrote and which parts came from [aragorn/Aragorn]?"},
+      {"sources": ["II1"], "body": "After [bilbo/Bilbo] recites his long poem about [earendil/Eärendil] in the Hall of Fire, the Elves want to hear it again. They cannot yet answer his puzzle. Can they tell which parts he wrote and which parts came from [aragorn/Aragorn]?"},
       {"sources": ["II1"], "body": "The exchange that follows turns the hobbit’s assumptions about other peoples neatly around. To an immortal listener the differences between two kinds of short-lived mortals may seem very slight. Aragorn’s private contribution concerned a green stone."}
     ],
     "links": ["rivendell", "elfstone"],
