@@ -1319,7 +1319,7 @@
       {"sources": ["C", "I1"], "body": "Start at the top of the published Baggins tree and one marriage joins two familiar names. Balbo and [berylla] had five children. Follow their eldest son [mungo] to reach [bilbo/Bilbo]. Follow the younger son [largo] to reach [frodo/Frodo] one generation further down."},
       {"sources": ["I1", "C"], "heading": "The two ways round", "body": "By this line Bilbo and Frodo are second cousins once removed. The Tooks give them a shorter connection. Their mothers, [belladonna] and [primula], were aunt and niece. [gaffer/The Gaffer] has both calculations ready for the company at the [ivy-bush/Ivy Bush]."}
     ],
-    "facts": [{"label": "Born", "value": "1167, Shire-reckoning", "sources": ["C"]}, {"label": "Died", "value": "1258, Shire-reckoning", "sources": ["C"]}]
+    "facts": [{"label": "Born", "value": "1167, Shire-reckoning", "sources": ["C"]}]
   },
   {
     "id": "mungo",
