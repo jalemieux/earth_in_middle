@@ -97,7 +97,7 @@
     "kind": "Homes below the Hill",
     "text": [
       {"sources": ["I1", "I2"], "body": "Below [bag-end] a row of smaller holes has its own gardens, neighbours and very good sources of information about the family up the Hill. Number Three is the home of [gaffer] and his son [sam/Sam]. Plants and family history are both part of the Gaffer’s business."},
-      {"sources": ["I3"], "heading": "A visitor after dark", "body": "Just as Frodo is leaving, he overhears a stranger asking impatient questions down by the gate. The Gaffer’s answer sends the visitor towards Buckland. It gives the walking party a little time and leaves a Black Rider with an address to try."},
+      {"sources": ["I3"], "heading": "A visitor after dark", "body": "Just as Frodo is leaving, he overhears a stranger questioning the Gaffer at the end of Bagshot Row. The Gaffer’s answer sends the visitor towards Buckland. It gives the walking party a little time and leaves a Black Rider with an address to try."},
       {"sources": ["VI8", "VI9"], "heading": "New Row", "body": "The original homes are dug up during the occupation. Replacing them becomes one of the first jobs after the fighting. New Row acquires a second name, Sharkey’s End, which gives the destruction a place in the village’s everyday speech."}
     ],
     "setting": "hobbiton",

@@ -505,7 +505,7 @@
     "kind": "Road in the Marish",
     "text": [
       {"sources": ["Shire", "I4"], "body": "In the low country of the Marish the road is raised above the neighbouring fields. From the Causeway a lane turns east towards [bucklebury-ferry]. A cart coming out of the mist on the evening of 25 September carries the visitors from [bamfurlong]."},
-      {"sources": ["I4", "I5"], "heading": "A rider in the mist", "body": "[farmer-maggot/Farmer Maggot] gets down with a lantern to face a rider blocking the way. He has every reason to be brave. Fortunately this rider is a wet and anxious hobbit looking for his friends."}
+      {"sources": ["I4", "I5"], "heading": "A rider in the mist", "body": "[farmer-maggot/Farmer Maggot] jumps down in the dark to face a rider coming through the fog. He has every reason to be wary. Fortunately this rider is Merry, muffled against the cold mist and out looking for his friends."}
     ],
     "links": ["stock", "merry"],
     "note": "The atlas groups part of the Causeway with the final lane to the landing.",

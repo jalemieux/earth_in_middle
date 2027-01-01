@@ -345,7 +345,7 @@
     "aliases": ["Gildor", "Inglorion"],
     "kind": "Elf of the House of Finrod",
     "text": [
-      {"sources": ["I3"], "body": "Hearing [frodo/Frodo] greet his company in Quenya, Gildor discovers that Bilbo has taught his heir more than the neighbours would guess. He offers the three hobbits shelter in [woody-end] and is shaken to learn that Black Riders are in the Shire."},
+      {"sources": ["I3"], "body": "Hearing that Black Riders have overtaken the three hobbits, Gildor takes them under his company’s protection for the night in [woody-end]. When [frodo/Frodo] thanks him with a greeting in Quenya, the Elf finds that Bilbo has taught his heir well."},
       {"sources": ["I3", "I7", "I10"], "heading": "News that goes ahead", "body": "Gildor is careful about giving advice in a matter he cannot fully understand. He is much freer with warnings to friends. News of Frodo’s flight reaches both [tom/Tom Bombadil] and [aragorn/Strider]. The traveller has acquired allies before he knows he needs them."},
       {"sources": ["VI9"], "heading": "A farewell in the same wood", "body": "Three years later Gildor rides west in the great company that meets Frodo and Sam again among the trees."}
     ],

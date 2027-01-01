@@ -369,7 +369,7 @@
     "aliases": ["Maggot’s farm", "Marish"],
     "kind": "Farmstead",
     "text": [
-      {"sources": ["I4", "Shire"], "body": "Flood-prone land shapes the houses of the Marish. Instead of burrowing into a hillside, [farmer-maggot/Farmer Maggot] lives above ground inside a stout wall. Three dogs named Grip, Fang and Wolf guard the gate. [frodo/Frodo] last met them as a boy making off with mushrooms and has avoided the farm ever since."},
+      {"sources": ["I4", "Shire"], "body": "Flood-prone land shapes the houses of the Marish. Instead of burrowing into a hillside, [farmer-maggot/Farmer Maggot] lives above ground inside a stout wall. Three dogs named Grip, Fang and Wolf guard the gate. [frodo/Frodo] last met the farm’s dogs as a boy making off with mushrooms and has avoided the place ever since."},
       {"sources": ["I4"], "heading": "The reward for a thief", "body": "A hooded stranger on a black horse has already offered Maggot gold for information about a Baggins. Maggot sends him away. He gives the fugitives supper and drives them through the mist to [bucklebury-ferry]. Just before they cross, Frodo discovers what Mrs Maggot has put in a basket for him."}
     ],
     "links": ["stock", "woody-end"],
