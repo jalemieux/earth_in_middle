@@ -4,19 +4,24 @@ const bundled = import.meta.env?.MODE === 'portable'
 export const wifi = import.meta.env?.MODE === 'wifi'
 export const portable = bundled || wifi
 export const hasFullAtlas = !bundled && (!wifi || import.meta.env?.GUIDE_HAS_3D === 'yes')
+const indexed = import.meta.env?.GUIDE_INDEXED
 const packed: Record<string, string> | undefined = portable
-  ? JSON.parse(document.getElementById('guide-art')!.textContent!) : undefined
+  ? indexed ? {} : JSON.parse(document.getElementById('guide-art')!.textContent!) : undefined
 const urls = new Map<string, string>()
 
 export function art(path: string) {
   if (!packed || (wifi && (path.startsWith('/guide/') || path.startsWith('/narration/')))) return path
   let url = urls.get(path)
   if (!url) {
-    const bytes = Uint8Array.from(atob(packed[path]), c => c.charCodeAt(0))
+    // The trial keeps each payload in its own inert script until first use.
+    const node = indexed ? document.getElementById('asset:' + encodeURIComponent(path)) : null
+    const bytes = Uint8Array.from(atob(node ? node.textContent! : packed[path]), c => c.charCodeAt(0))
     const type = path.endsWith('.m4a') ? 'audio/mp4' : path.endsWith('.svg') ? 'image/svg+xml' : path.endsWith('.png') ? 'image/png' : 'image/webp'
     url = URL.createObjectURL(new Blob([bytes], { type }))
     urls.set(path, url)
-    delete packed[path]
+    // Blob URLs belong to this document and support revisits after removal.
+    if (node) node.remove()
+    else delete packed[path]
   }
   return url
 }
