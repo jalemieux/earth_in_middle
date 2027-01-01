@@ -857,6 +857,9 @@
   },
   {
     "id": "smaug-arrives",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A red dragon crouches beside a dark stone gateway above a rushing river veiled in steam.",
+    "illustrationCaption": "An artist’s interpretation of Smaug waiting outside the Great Gate during his attack on the Lonely Mountain in 2770 of the Third Age.",
     "name": "The dragon takes the Mountain",
     "gateway": "Smaug",
     "aliases": ["Sack of Erebor", "Destruction of Dale"],
@@ -917,13 +920,16 @@
   },
   {
     "id": "unexpected-party",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A dark-bearded dwarf in blue plays a golden harp while other dwarves listen in firelight.",
+    "illustrationCaption": "An artist’s interpretation of Thorin playing his golden harp at Bag End on the evening of the unexpected party.",
     "name": "An unexpected party",
     "gateway": "An Unexpected Party",
     "aliases": ["The unexpected party", "The dinner at Bag End"],
     "setting": "bag-end",
     "kind": "The Quest of Erebor",
     "text": [
-      {"sources": ["H1", "UEr"], "body": "A meeting in [bree] brings a wizard worried about a dragon together with a Dwarf who wants his home back. In its wake [gandalf] visits a prosperous hobbit and leaves a sign on his green door. Thirteen guests, instruments and a mountain of washing-up follow."},
+      {"sources": ["H1", "AD"], "body": "A meeting in [bree] brings a wizard worried about a dragon together with a Dwarf who wants his home back. In its wake [gandalf] visits a prosperous hobbit and leaves a sign on his green door. Thirteen Dwarves and the wizard come to tea, with instruments and a mountain of washing-up to follow."},
       {"sources": ["H1", "H2"], "heading": "An agreement in writing", "body": "The Dwarves offer [bilbo/Bilbo] a share of the profits, travelling expenses and provision for a funeral if required. When he sets off for the [green-dragon] he has time to fetch very little else."}
     ],
     "when": "3-2941-04",
@@ -932,6 +938,9 @@
   },
   {
     "id": "riddles",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A curly-haired hobbit holds a dim blade low over the rocks. Across dark water a pale-eyed figure leans over the rim of a boat.",
+    "illustrationCaption": "An artist’s interpretation of the opening riddles. Bilbo sits on the shore of the underground lake as Gollum speaks from his boat.",
     "name": "The riddle game",
     "gateway": "Riddles in the Dark",
     "aliases": ["Riddles in the Dark"],
@@ -997,13 +1006,16 @@
   },
   {
     "id": "bilbo-homecoming",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Two hobbits carry a tall wooden chair past a gate with a black and red notice. A crowd fills the open round doorway.",
+    "illustrationCaption": "An artist’s interpretation of the auction at Bag End. Bilbo returns on 22 June 2942 to find most of his belongings already sold.",
     "name": "The auction at Bag End",
     "gateway": "The Last Stage",
     "aliases": ["Bilbo’s homecoming"],
     "setting": "bag-end",
     "kind": "Third Age",
     "text": [
-      {"sources": ["H19"], "body": "On his return [bilbo/Bilbo] finds his possessions being sold. He has been presumed dead. The relatives most interested in his home already have measurements for their furniture. A long spell of legal trouble follows, and he buys much of his own property back."},
+      {"sources": ["H19"], "body": "On his return [bilbo/Bilbo] finds his possessions being sold. He has been presumed dead. His cousins the Sackville-Bagginses are still measuring his rooms to see whether their own furniture will fit. A long spell of legal trouble follows, and he buys much of his own property back."},
       {"sources": ["H19", "I1"], "body": "Not all the losses trouble him equally. His reputation for complete respectability is gone, and he no longer misses it. The fate of a collection of silver spoons will still be on his mind at his next great party."}
     ],
     "when": "3-2942-06-22",
