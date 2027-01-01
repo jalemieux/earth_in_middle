@@ -902,7 +902,7 @@
     "aliases": ["Ent draught", "Ent water", "Ent-draught"],
     "kind": "Drink of Fangorn",
     "text": [
-      {"sources": ["III4"], "body": "What [treebeard] serves in his house looks at first like water. The taste is another matter. The two hobbits remember the smell of a forest after rain, and feel the drink working all the way down to their toes. A later draught has different qualities, more like a meal."},
+      {"sources": ["III4"], "body": "What [treebeard] serves in his house looks at first like water. The taste is another matter. The two hobbits remember the smell of a distant wood on a cool night breeze, and feel the drink working up from their toes to the tips of their hair. A later draught has different qualities, more like a meal."},
       {"sources": ["III9", "Pro"], "heading": "A change of height", "body": "When they meet their friends again amid the wreckage of [isengard], [merry/Merry] and [pippin/Pippin] seem to have grown. The Shire records eventually set them beside the great [bandobras/Bullroarer] in the very short list of exceptionally tall hobbits."}
     ],
     "links": ["wellinghall", "ents", "region-fangorn"]
