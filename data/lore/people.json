@@ -88,7 +88,7 @@
     "aliases": ["Tolman Cotton", "Tom Cotton", "Farmer Tom"],
     "kind": "Farmer of Bywater",
     "text": [
-      {"sources": ["VI8", "C"], "body": "The Cottons have known [sam/Sam] long enough to recognise him even when he rides up in mail. In the days since the travellers left, Farmer Cotton has watched [lotho] buy land and send goods away. He can tell Merry exactly how the Shire fell under the control of the ruffians."},
+      {"sources": ["VI8", "C"], "body": "The Cottons have known [sam/Sam] long enough to recognise him even when he rides up in mail. In the time since the travellers left, Farmer Cotton has watched [lotho] buy land and send goods away. He can tell Merry exactly how the Shire fell under the control of the ruffians."},
       {"sources": ["VI8"], "heading": "A farm becomes headquarters", "body": "The farmer and his sons help block the roads, raise neighbours and set a trap in the village. Supper, news and a place to sleep at the farm are as important to the resistance as the bows hidden in the hedges."}
     ],
     "bonds": [{"id": "rose-cotton", "label": "Daughter"}],
@@ -104,7 +104,7 @@
     "kind": "Conspirator of Crickhollow",
     "text": [
       {"sources": ["I5", "I11"], "body": "Fredegar knows about the Ring. What he has no wish to know any better is the [old-forest/Old Forest]. He agrees to stay at [crickhollow] with Frodo’s old clothes and a cover story. When danger comes to the front door he is quick enough to get out of the back and bring Buckland to arms."},
-      {"sources": ["VI8"], "heading": "A very different hiding place", "body": "In the hills near [brockenborings] he leads a band resisting the Chief. Captured and sent to the Lockholes, he is in such a state at his release that [pippin/Pippin] has to help him walk. Pippin teases him about the dangers he tried to avoid by staying at home."}
+      {"sources": ["VI8"], "heading": "A very different hiding place", "body": "In the hills near [brockenborings] he leads a band resisting the Chief. Captured and sent to the Lockholes, he is too weak to walk at his release and has to be carried out. Pippin teases him about the dangers he tried to avoid by staying at home."}
     ],
     "bonds": [{"id": "estella", "label": "Younger sister who marries Merry"}, {"id": "frodo", "label": "Friend whose new address he guards"}],
     "facts": [{"label": "Born", "value": "1380, Shire-reckoning", "sources": ["C"]}, {"label": "Watch", "value": "Guarded [crickhollow] in 3018", "sources": ["I5", "I11"]}]
@@ -377,7 +377,7 @@
     "text": [
       {"sources": ["I9", "I10"], "body": "The proprietor of the [prancing-pony/Prancing Pony] can keep track of a crowded inn, four unexpected hobbit guests and every detail of supper. He forgets to arrange delivery of a single letter from [gandalf]. It was meant to get [frodo/Frodo] safely out of the Shire months earlier."},
       {"sources": ["I11", "II2"], "heading": "The cost of a mistake", "body": "After the stables are emptied, Butterbur pays for [bill-the-pony] and compensates the travellers for their missing animals. They turn up later in the care of Tom Bombadil and eventually bring the innkeeper a profit. Gandalf’s blessing on his beer helps business too."},
-      {"sources": ["VI7"], "heading": "A king he knows", "body": "On the return journey Butterbur is delighted to hear good news of the King until he learns just which of his old customers is on the throne."}
+      {"sources": ["VI7"], "heading": "A king he knows", "body": "On the return journey Butterbur is wary of talk about a King and wants Bree let alone. He is astonished to learn that the King is his old customer Strider."}
     ],
     "bonds": [{"id": "nob", "label": "Hobbit who helps run the inn"}, {"id": "aragorn", "label": "Long regarded as a suspicious customer"}],
     "links": ["bree"],
@@ -1616,7 +1616,7 @@
     "aliases": ["Mistress Cotton", "Mrs Cotton", "Lily Cotton"],
     "kind": "Hobbit of Bywater",
     "text": [
-      {"sources": ["VI8", "C"], "body": "The woman in the farmhouse who recognises a familiar voice under a soldier’s gear is Mistress Cotton. [sam/Sam]’s first concern is to get [gaffer] to safety. Lily can tell him where he is living now, and the meeting brings him face to face with [rose-cotton] again."},
+      {"sources": ["VI8", "C"], "body": "When [sam/Sam] trots up in mail, Mistress Cotton stands at the farmhouse door with [rose-cotton/Rosie] while Nibs guards them with a hay-fork. The two women stare at him in silence until he greets them. She tells him they are keeping nicely, or would be if it were not for the thieving ruffians."},
       {"sources": ["C"], "body": "Lily Brown married [tolman-cotton]. Their sons are known in the family by the short names [tom-cotton/Tom], [jolly/Jolly], [nick/Nick] and [nibs/Nibs]."}
     ],
     "links": ["bywater", "battle-bywater"],
@@ -4623,7 +4623,7 @@
     "aliases": ["Hob the Shirriff"],
     "kind": "Shirriff of Buckland",
     "text": [
-      {"sources": ["VI8"], "body": "When four armed travellers arrive at the [brandywine-bridge/bridge], one of the Shirriffs guarding it recognises [merry/Merry]. To be recognised in return by a Brandybuck makes it very hard for Hob to go on treating these particular arrivals as dangerous strangers."},
+      {"sources": ["VI8"], "body": "When four armed travellers arrive at the [brandywine-bridge/bridge], [merry/Merry] recognises one of the hobbits guarding it and calls him by name. Being known to a Brandybuck makes it very hard for Hob to go on treating these particular arrivals as dangerous strangers."},
       {"sources": ["VI8"], "heading": "Two kinds of authority", "body": "The newcomers still expect hospitality. Hob explains why a house full of hobbits cannot produce the supper and welcome one would once have found here. Food and fuel now go where the Chief’s people send them."}
     ],
     "links": ["merry", "robin-smallburrow"],
