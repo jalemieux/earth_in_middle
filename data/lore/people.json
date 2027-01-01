@@ -5931,6 +5931,9 @@
   },
   {
     "id": "adalgar",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling father in green sits beside a young woman in blue. Two young men lean in behind them beneath flowering vines.",
+    "illustrationCaption": "An artist’s interpretation of Adalgar Bolger with his children Rudigar, Rudibert and Ruby.",
     "setting": "bucklebury",
     "name": "Adalgar Bolger",
     "gateway": "Adalgar Bolger",
@@ -5971,6 +5974,9 @@
   },
   {
     "id": "jessamine",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in blue cradles a curly-haired boy in yellow beside a round window framed by white flowers.",
+    "illustrationCaption": "An artist’s interpretation of Jessamine Boffin holding her young son Odovacar Bolger.",
     "setting": "region-the-shire",
     "name": "Jessamine Boffin",
     "gateway": "Jessamine Boffin",
@@ -6409,15 +6415,18 @@
   },
   {
     "id": "pelendur",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A silver-haired man in red leans over a table and points to a letter with a red wax seal as others listen.",
+    "illustrationCaption": "An artist’s interpretation of Pelendur advising the Council of Gondor against Arvedui’s claim to the crown.",
     "setting": "minas-tirith",
     "name": "Pelendur",
     "gateway": "Pelendur",
     "kind": "Steward of Gondor",
     "text": [
       {"sources": ["A4"], "body": "With [ondoher/Ondoher] and his sons dead, [arvedui/Arvedui] claimed the crown. Pelendur was the leading voice against him. The northern prince traced his right through Isildur and through his marriage to [firiel/Fíriel]. Gondor’s council held that the crown belonged to the male line of Anárion."},
-      {"sources": ["A2", "A4"], "heading": "The office that passed to a son", "body": "The victorious general [earnil/Eärnil] was chosen king. Pelendur continued as Steward. In his own house another succession was taking shape. From his time the stewardship passed from father to son."}
+      {"sources": ["A2", "A4"], "heading": "An office kept in the family", "body": "The victorious general [earnil/Eärnil] was chosen king. Pelendur continued as Steward. After his days the stewardship became hereditary like a kingship, passing from father to son or nearest kin."}
     ],
-    "facts": [{"label": "Office", "value": "Steward during the dispute over the crown", "sources": ["A4"]}, {"label": "Successor", "value": "His son [vorondil]", "sources": ["A2", "A4"]}],
+    "facts": [{"label": "Office", "value": "Steward during the dispute over the crown", "sources": ["A4"]}, {"label": "Successor", "value": "[vorondil]", "sources": ["A2", "A4"]}],
     "links": ["stewards"]
   },
   {
@@ -6571,13 +6580,16 @@
   },
   {
     "id": "goldwine",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A bearded rider in a green cloak sits on a dark horse as other horses graze across sunlit grassland.",
+    "illustrationCaption": "An artist’s interpretation of Goldwine, sixth king of Rohan, riding in a time of peace.",
     "setting": "region-rohan",
     "name": "Goldwine",
     "gateway": "Goldwine",
     "kind": "Sixth King of Rohan",
     "text": [
-      {"sources": ["AR"], "body": "A year before the death of [aldor/Aldor], his great-grandson Goldwine already had a son. In the space of one king’s lifetime, four further generations of the royal house had been born."},
-      {"sources": ["AR"], "heading": "The western marches", "body": "Goldwine followed [freawine/Fréawine] and ruled for nineteen years. It was in the reign of his son [deor/Déor] that riders going to investigate raids in the west found enemies established inside [isengard/Isengard]."}
+      {"sources": ["AR"], "body": "Goldwine was born in 2619, while [aldor/Aldor] was still king. [deor/Déor], who later followed Goldwine as king, was born in 2644, a year before Aldor died."},
+      {"sources": ["AR"], "heading": "The western marches", "body": "Goldwine followed [freawine/Fréawine] and ruled for nineteen years. Déor came after him. In Déor’s time the Dunlendings raided often over the Isen, and in 2710 they occupied the deserted ring of [isengard/Isengard]."}
     ],
     "facts": [{"label": "Born", "value": "2619, Third Age", "sources": ["AR"]}, {"label": "Reigned", "value": "2680–2699, Third Age", "sources": ["AR"]}],
     "links": ["barrowfield"]
