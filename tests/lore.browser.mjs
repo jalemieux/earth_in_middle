@@ -165,7 +165,7 @@ async function check(browser,offline){
       await title('Lore library')
     }
     await click('.lr-races [data-lore-shelf="Peoples"]')
-    await title('Peoples')
+    await title('Races')
     await type('Goblins')
     assert.equal(await pick('.lr-card').getAttribute('data-lore'),'orcs')
     await read('library')
@@ -204,7 +204,7 @@ async function check(browser,offline){
     await pick('.lr-bar input').press('ArrowDown')
     assert.ok(await races.evaluate(el=>el===document.activeElement))
     await page.keyboard.press('Enter')
-    await title('Peoples')
+    await title('Races')
     await back()
     assert.equal(await pick('.lr-bar input').inputValue(),'races')
     await type('twelve silver pennies')

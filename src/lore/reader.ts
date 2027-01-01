@@ -24,6 +24,9 @@ const shortcuts=['library','books','saved','timeline']
 const illustrations=['rivendell','gandalf','bag-end','galadriel','minas-tirith','frodo','moria','smaug']
 const button=(name:string,attr:string,sym:Parameters<typeof icon>[0])=>`<button ${attr} title="${name}" aria-label="${name}">${icon(sym,19)}</button>`
 
+// The Races links open the Peoples shelf, which also holds companies and orders.
+const shelfName=(shelf:string)=>shelf==='Peoples'?'Races':shelf
+
 /** A single reader for the full atlas, illustrated guide and its offline export.
  * The overlay owns one browser entry. Linked readings have an internal stack
  * so closing the reader always takes the visitor back to the original view. */
@@ -521,7 +524,7 @@ export class LoreReader {
       <option value="">A–Z</option>${letters.map(c=>`<option ${c===letter?'selected':''} value="${c}">${c}</option>`).join('')}</select>${icon('ChevronDown',15)}</label>`:''
     if(time&&query)result.sort((a,b)=>a.when!.localeCompare(b.when!))
     const ages=[['','All periods'],...periods.filter(([code])=>dated.some(e=>periodOf(e.when!,code)))]
-    this.title=saved?'Saved readings':time?'Timeline':filter==='All'?'Lore library':filter
+    this.title=saved?'Saved readings':time?'Timeline':filter==='All'?'Lore library':shelfName(filter)
     const list=result.slice(0,limit)
     const chapters=id==='library'&&filter==='All'&&query.trim().length>=3?chaptersMatching(query):[]
     const features=!query&&!saved&&!time&&!letter&&filter==='All'
@@ -540,7 +543,7 @@ export class LoreReader {
         <strong>Races</strong>
         <button class="lr-chip" data-lore="trolls">Trolls</button>
         <button class="lr-chip" data-lore="orcs">Orcs · Goblins</button>
-        <button class="lr-chip" data-lore="library" data-lore-shelf="Peoples">All Peoples ${icon('ChevronRight',15)}</button>
+        <button class="lr-chip" data-lore="library" data-lore-shelf="Peoples">All Races ${icon('ChevronRight',15)}</button>
       </div>`:''}
       ${intro.length?`<div class="lr-voice-title">${icon('Volume2',16)} Listen with the Archivist</div>
       <div class="lr-covers">${intro.map(id=>{
@@ -550,12 +553,12 @@ export class LoreReader {
         return `<div><button data-lore="${id}"><img alt="" src="${picture(id)}"><span>${esc(e.name)}</span></button>
           <button data-read-lore="${id}" class="lr-cover-play" title="${play}" aria-label="${play}">${icon('Play',13)}${duration}</button></div>`
       }).join('')}</div>`:''}
-      ${saved||id==='timeline'?'':`<div class="lr-tabs" role="group" aria-label="Type of entry">${tabs.map(s=>`<button data-lr="filter" data-filter="${s}" aria-pressed="${filter===s}">${s==='All'?'':icon(symbol[s as Shelf],15)}${s}</button>`).join('')}</div>`}
+      ${saved||id==='timeline'?'':`<div class="lr-tabs" role="group" aria-label="Type of entry">${tabs.map(s=>`<button data-lr="filter" data-filter="${s}" aria-pressed="${filter===s}">${s==='All'?'':icon(symbol[s as Shelf],15)}${shelfName(s)}</button>`).join('')}</div>`}
       ${time?`<div class="lr-ages" role="group" aria-label="Period">${ages.map(([code,name])=>`<button class="lr-chip" data-lr="period" data-period="${code}" aria-pressed="${period===code}">${name}</button>`).join('')}</div>
         ${!period||['0','1'].includes(period)?'<p class="lr-dating">Early events are in narrative order. The first sunrise separates the two earliest sections of the timeline.</p>':''}`:''}
       <div class="lr-tally">${browse}<span role="status">${saved&&!result.length?'Select Save on a reading to keep it here.':count(result.length,time?'event':'result')+(query?' matching “'+esc(query)+'”':'')}</span>
         ${!saved&&!features?' <button data-lr="copy">'+icon('Share2',15)+' Copy link</button>':''}</div>
-      ${id==='library'&&filter==='All'&&/^races?$/i.test(query.trim())?`<button class="lr-chip lr-match" data-lore="library" data-lore-shelf="Peoples">Explore races in Peoples · Trolls, Orcs and more ${icon('ChevronRight',16)}</button>`:''}
+      ${id==='library'&&filter==='All'&&/^races?$/i.test(query.trim())?`<button class="lr-chip lr-match" data-lore="library" data-lore-shelf="Peoples">Explore Races · Trolls, Orcs and more ${icon('ChevronRight',16)}</button>`:''}
       ${chapters.length?`<button class="lr-chip lr-match" data-lore="${chapters.length===1?'chapter-'+chapters[0].key:'books'}" data-lore-query="${chapters.length===1?'':esc(query)}">${icon('BookOpen',16)}${chapters.length===1?esc(chapters[0].title):chapters.length+' matches in the books'}${icon('ChevronRight',16)}</button>`:''}
       ${time?list.map((e,i)=>`${i&&e.when![0]===list[i-1].when![0]?'':'<h3>'+periods.find(([p])=>p===e.when![0])?.[1]+'</h3>'}${timeRow(e,this.links)}`).join(''):'<div class="lr-grid">'+list.map(e=>card(e,query?searchCaption(e,query):undefined)).join('')+'</div>'}
       ${result.length>list.length?`<button data-lr="more" class="lr-chip lr-more">Show more · ${(result.length-list.length).toLocaleString('en')} left</button>`:''}
