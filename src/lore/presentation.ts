@@ -12,6 +12,8 @@ export const symbol:Record<Shelf,Icon>={
   Characters:'PersonStanding',Places:'MapPin',Landmarks:'House',Regions:'Mountain',Rivers:'Waves',Roads:'Route',
   Peoples:'Landmark',Objects:'Sparkles',Events:'Clock',Journeys:'Footprints','Older lands':'Globe',Traditions:'BookOpen'
 }
+// The Races links open the Peoples shelf, which also holds companies and orders.
+export const shelfName=(shelf:string)=>shelf==='Peoples'?'Races':shelf
 const landscapes=new Set('bag-end barad-dur beorns-hall bucklebury caras-galadhon celebdil eastemnet edoras elvenkings-halls erebor goblin-town henneth-annun house-by-the-withywindle isengard lake-town minas-morgul minas-tirith mount-doom region-the-shire rhosgobel rivendell shelobs-lair tuckborough wellinghall'.split(' '))
 const views=new Set('black-gate bree fen-hollen great-chamber grey-havens high-flet pelargir rath-dinen rauros'.split(' '))
 const scene:Record<string,string>={moria:'duel','region-rohan':'speed','region-mirkwood':'stealth','erebor-hidden-door':'wits','helms-deep':'strength',hobbiton:'magic'}
@@ -291,6 +293,6 @@ export function chapterPage(source:Citation,reading?:Entry){
     <div class="lr-tally">${list.length+(list.length===1?' entry':' entries')} citing this source</div>
     ${shelves.flatMap(s=>{
       const matches=list.filter(a=>a.shelf===s)
-      return matches.length?[`<h3>${s}</h3><div class="lr-grid">${matches.map(e=>card(e)).join('')}</div>`]:[]
+      return matches.length?[`<h3>${shelfName(s)}</h3><div class="lr-grid">${matches.map(e=>card(e)).join('')}</div>`]:[]
     }).join('')}</div>`
 }

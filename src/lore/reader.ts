@@ -8,7 +8,7 @@ import { articles, books, byShelf, count, entries, initial, library, lookup, sea
 import { chaptersMatching, sources } from './books'
 import { kin } from './kinship'
 import { familyIndex, familyTree, kinPath } from './families'
-import { articlePage, card, citationButton, picture, chapterPage, symbol, timeRow, type ViewLinks } from './presentation'
+import { articlePage, card, citationButton, picture, chapterPage, symbol, timeRow, shelfName, type ViewLinks } from './presentation'
 import { fresh, periodOf, periods, readingAt, readingLink, withoutReader, type Visit } from './navigation'
 
 const key='middle-earth/lore/saved/v1'
@@ -23,9 +23,6 @@ const idFromHash=()=>new URLSearchParams(location.hash.slice(1)).get('lore')
 const shortcuts=['library','books','saved','timeline']
 const illustrations=['rivendell','gandalf','bag-end','galadriel','minas-tirith','frodo','moria','smaug']
 const button=(name:string,attr:string,sym:Parameters<typeof icon>[0])=>`<button ${attr} title="${name}" aria-label="${name}">${icon(sym,19)}</button>`
-
-// The Races links open the Peoples shelf, which also holds companies and orders.
-const shelfName=(shelf:string)=>shelf==='Peoples'?'Races':shelf
 
 /** A single reader for the full atlas, illustrated guide and its offline export.
  * The overlay owns one browser entry. Linked readings have an internal stack
