@@ -411,7 +411,7 @@
     ],
     "bonds": [{"id": "bill-the-pony", "label": "Animal he mistreated and sold"}],
     "links": ["bree"],
-    "facts": [{"label": "Home", "value": "At the east end of [bree]", "sources": ["I11"]}, {"label": "Last seen", "value": "Driven away from [brandywine-bridge]", "sources": ["VI8"]}]
+    "facts": [{"label": "Home", "value": "The last house before the South-gate of [bree]", "sources": ["I11"]}, {"label": "Last seen", "value": "Driven away from [brandywine-bridge]", "sources": ["VI8"]}]
   },
   {
     "id": "bill-the-pony",
@@ -4515,7 +4515,7 @@
     "kind": "Pony of the Withywindle",
     "text": [
       {"sources": ["I8", "I11"], "body": "Tom Bombadil’s pony goes free for much of the year. When Tom calls for the hobbits’ lost ponies after their adventure on the Downs, Fatty Lumpkin comes with them. A friendship struck up in the grass will matter all the way to Bree."},
-      {"sources": ["I11"], "heading": "The second escape", "body": "Driven from the inn’s stables, the ponies eventually find their way back to their friend. Tom keeps an eye on them and passes word to [barliman]. The innkeeper recovers some of the cost of the disastrous night."}
+      {"sources": ["I11"], "heading": "The second escape", "body": "Driven from the inn’s stables, the ponies eventually find their way back to their friend. Tom keeps an eye on them and later sends them on to [barliman]. The innkeeper recovers some of the cost of the disastrous night."}
     ],
     "links": ["tom", "barrow-downs", "prancing-pony"],
     "facts": [{"label": "Home", "value": "The land of [tom] near the [old-forest]", "sources": ["I8"]}, {"label": "Friends", "value": "The wandering ponies of the hobbits", "sources": ["I8", "VI7"]}]
@@ -4610,7 +4610,7 @@
     "kind": "Gatekeeper of Bree",
     "text": [
       {"sources": ["I9"], "body": "At the western gate an unexpected party from the Shire attracts more questions than the travellers care to answer. The man with the lantern takes a particular interest in the hobbits’ names. A figure climbs over the gate after he lets them through."},
-      {"sources": ["I9", "VI7"], "heading": "Who may come in", "body": "Harry turns up at the inn as well. A year later [barliman] has reason to think that Harry and Bill Ferny helped dangerous strangers into the village. Bree has taken to guarding its gates in earnest."}
+      {"sources": ["I9", "I10", "VI7"], "heading": "Who may come in", "body": "[aragorn/Strider] has watched the Black Riders speak with Harry and leave him white and shaking. A year later [barliman] has reason to think that Harry and Bill Ferny helped dangerous strangers into the village. Bree has taken to guarding its gates in earnest."}
     ],
     "links": ["bill-ferny", "bree-land", "prancing-pony"],
     "facts": [{"label": "Duty", "value": "Kept the west gate of [bree]", "sources": ["I9"]}, {"label": "Road", "value": "The [road-great-east-road]", "sources": ["I9", "Map"]}]
