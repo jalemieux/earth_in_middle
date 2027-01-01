@@ -53,7 +53,7 @@
     "text": [
       {"sources": ["V2"], "body": "Thirty Rangers answer a summons from Rivendell, all [halbarad] can gather at short notice. [elladan] and [elrohir] ride with them. Each Ranger wears a silver star. The long staff borne by Halbarad carries a standard wrapped in black."},
       {"sources": ["V2", "V9"], "heading": "A company grows", "body": "With [aragorn/Aragorn], Legolas and Gimli they take the road under the mountains. The Dead answer them. In the south the living rally too, until the few riders who seemed such slight help to Théoden can bring an army by ship to the city."},
-      {"sources": ["V6"], "body": "The standard opens at the river. On the field where the king at last shows his colours, Halbarad dies carrying them."}
+      {"sources": ["V6"], "body": "The standard opens at the river. Halbarad carries the king’s colours ashore. He falls in the battle and never returns to the North."}
     ],
     "links": ["journey-grey-company", "dunedain", "paths-of-the-dead", "pelargir", "battle-pelennor"]
   },
@@ -439,7 +439,7 @@
     "kind": "The unquiet dead",
     "text": [
       {"sources": ["V2"], "body": "The Men of the Mountains had worshipped Sauron before the coming of [isildur]. They pledged service to Isildur and then would not fight their former lord. The king’s curse left them no rest until a second summons should come."},
-      {"sources": ["V2", "V9"], "heading": "What the dead could do", "body": "From [erech] the dead host follows the living through the southern vales. At Pelargir their presence alone is enough to empty the ships. Legolas cannot say whether their blades could still bite. Aragorn releases them there. The fleet that reaches the Pelennor is crewed by living men."}
+      {"sources": ["V2", "V9"], "heading": "What the dead could do", "body": "From [erech] the dead host follows the living through the southern vales. At Pelargir their presence alone is enough to empty the ships. Gimli cannot say whether their blades could still bite. Aragorn releases them there. The fleet that reaches the Pelennor is crewed by living men."}
     ],
     "links": ["king-dead", "stone-of-erech", "paths-of-the-dead", "journey-grey-company"]
   },

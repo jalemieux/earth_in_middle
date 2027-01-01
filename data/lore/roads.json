@@ -287,7 +287,7 @@
     "kind": "Road across the southern fiefs",
     "text": [
       {"sources": ["South", "V2", "V9"], "body": "Going east from [erech] means crossing a sequence of rivers coming down from the White Mountains. The fords by [calembel], the passage at [ethring] and the contested crossing at [linhir] mark the progress of Aragorn’s company as clearly as dates."},
-      {"sources": ["V9", "V6"], "heading": "Where the riders change course", "body": "The road can carry a traveller on through Lebennin towards Minas Tirith. [aragorn/Aragorn] has another plan. At [pelargir] he takes ships for the last leg. [angbor] leads men on foot to reinforce the city behind him."}
+      {"sources": ["V9", "V6"], "heading": "Where the riders change course", "body": "The road can carry a traveller on through Lebennin towards Minas Tirith. [aragorn/Aragorn] has another plan. At [pelargir] he takes ships for the last leg. [angbor] rides at the head of the men who march to reinforce the city behind him."}
     ],
     "links": ["journey-grey-company", "river-erui"],
     "note": "Gondor Road joins several stretches of the southern road network under one atlas name.",
