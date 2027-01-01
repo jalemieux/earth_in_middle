@@ -1548,7 +1548,7 @@
     "setting": "erech",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["V2", "BW"], "body": "At daybreak [aragorn/Aragorn] takes his people into the mountain. No attack comes in the dark, but a host follows. By evening the living riders reach [erech]. A silver horn sounds and the black standard is unfurled in darkness."},
+      {"sources": ["V2", "BW"], "body": "At daybreak [aragorn/Aragorn] takes his people into the mountain. No attack comes in the dark, but a host follows. Just before midnight the living riders reach [erech]. A silver horn sounds and the black standard is unfurled in darkness."},
       {"sources": ["V2"], "heading": "The heir names his terms", "body": "The king of the dead acknowledges the summons. The oath made to Isildur can at last be fulfilled. Those who follow to [pelargir] and clear the south of the enemy will be released."}
     ],
     "when": "3-3019-03-08",
@@ -1623,7 +1623,7 @@
     "setting": "pelargir",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["V9", "BW"], "body": "At [pelargir] the sight of the approaching Dead breaks the resistance of the Corsairs. In Legolas’s recollection it is impossible to say whether any of their weapons can still wound. Terror alone empties the ships."},
+      {"sources": ["V9", "BW"], "body": "At [pelargir] the sight of the approaching Dead breaks the resistance of the Corsairs. In Gimli’s recollection it is impossible to say whether any of their weapons can still wound. Terror alone empties the ships."},
       {"sources": ["V9"], "heading": "Free men at the oars", "body": "[aragorn/Aragorn] declares the oath fulfilled. The shadow host disappears. Men of the southern fiefs and freed captives take the fleet upriver, with barely time to reach [minas-tirith] before the city falls."}
     ],
     "when": "3-3019-03-13",
@@ -1700,7 +1700,7 @@
     "setting": "rath-dinen",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["V4", "V7", "BW"], "body": "While the city fights, [denethor/Denethor] orders a pyre for himself and the son he believes beyond saving. [pippin/Pippin] leaves to find Gandalf. He sends [beregond] ahead, and the guard breaks the law he has sworn to uphold in order to keep the torch away."},
+      {"sources": ["V4", "V7", "BW"], "body": "While the city fights, [denethor/Denethor] orders a pyre for himself and the son he believes beyond saving. [pippin/Pippin] leaves to find Gandalf. He has already told [beregond], and the guard breaks the law he has sworn to uphold in order to keep the torch away."},
       {"sources": ["V7"], "heading": "The stone in his hands", "body": "[faramir] is carried out alive. Denethor reveals a seeing stone. He has seen the black fleet and thinks it confirms his despair. He dies holding the stone as the dome of the House of the Stewards collapses."}
     ],
     "when": "3-3019-03-15",
@@ -1820,8 +1820,8 @@
     "setting": "black-gate",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["V10", "BW"], "body": "The [mouth-of-sauron/Mouth of Sauron] shows the captains possessions taken from Frodo. Gandalf recognises the bluff in the terms he offers, though he cannot know how the coat or cloak came into the enemy’s hands. The army draws up on two low hills before the gate."},
-      {"sources": ["V10", "VI4"], "heading": "Two endings to a battle", "body": "[pippin/Pippin] brings down a troll and hears a cry about Eagles before the weight falls on him. By the time he can learn the outcome, the ground has opened before the gate and the mind directing the hosts of Mordor has gone."}
+      {"sources": ["V10", "BW"], "body": "The [mouth-of-sauron/Mouth of Sauron] shows the captains tokens taken from the two hobbits. Gandalf recognises the bluff in the terms he offers, though he cannot know how the coat or cloak came into the enemy’s hands. The army has drawn up on two great hills of rubble before the gate."},
+      {"sources": ["V10", "VI4"], "heading": "Two endings to a battle", "body": "[pippin/Pippin] brings down a troll, and the weight falls on him. As his senses fail he hears a cry about Eagles. By the time he can learn the outcome, the ground has opened before the gate and the mind directing the hosts of Mordor has gone."}
     ],
     "when": "3-3019-03-25",
     "date": "25 March 3019",

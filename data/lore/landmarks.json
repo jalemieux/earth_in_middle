@@ -347,7 +347,7 @@
     "kind": "Wood above Dunharrow",
     "text": [
       {"sources": ["V2", "V3"], "body": "Beyond the last standing stones on the Firienfeld, the road disappears into a dark grove beneath the Haunted Mountain. At the far side of the wood lies a great single stone and the entrance to a passage under the mountains."},
-      {"sources": ["V2"], "heading": "The horses at the door", "body": "Fear can undo the expedition before it begins. The horses of the Rangers follow their masters. [arod], who carries [legolas] and [gimli], refuses the passage until the Elf speaks to him in his own tongue. The Dwarf later finds it hard to explain how he himself followed."},
+      {"sources": ["V2"], "heading": "The horses at the door", "body": "Fear can undo the expedition before it begins. The horses of the Rangers follow their masters. [arod], who carries [legolas] and [gimli], refuses the passage until the Elf covers his eyes and sings to him. The Dwarf later finds it hard to explain how he himself followed."},
       {"sources": ["AR", "V2"], "heading": "A promise kept too well", "body": "Long before the Grey Company, [baldor] had taken the same road to fulfil a boast. The remains of an armed man beside a closed door deep inside the mountain recall the story of the lost heir."}
     ],
     "setting": "dunharrow",
@@ -413,7 +413,7 @@
     "kind": "Entrance to the first circle",
     "text": [
       {"sources": ["V1"], "body": "The lower gate looks straight out over the [pelennor-fields]. Visitors coming through it see the rock of the city rise far above them like a ship’s prow. The road upwards has to change direction again and again to find the openings in the inner walls."},
-      {"sources": ["V4", "V5"], "heading": "The last minutes of the night", "body": "The ram [grond/Grond] reaches the gate. The Witch-king speaks as the ram strikes and the doors break. Only Gandalf on Shadowfax stands in the open way. Two sounds interrupt the encounter, a cock crowing somewhere in the town and horns answering from the north."},
+      {"sources": ["V4", "V5"], "heading": "The last minutes of the night", "body": "The ram [grond/Grond] reaches the gate. The Witch-king cries words of power as the ram strikes and the doors break. Only Gandalf on Shadowfax stands in the open way. Two sounds interrupt the encounter, a cock crowing somewhere in the town and horns answering from the north."},
       {"sources": ["VI5", "AD"], "heading": "A new beginning", "body": "The entrance becomes the place where Faramir asks the people to recognise their king. After the war the Dwarves of [glittering-caves/Aglarond] make gates of steel and mithril to replace the broken ones."}
     ],
     "setting": "minas-tirith",
@@ -479,7 +479,7 @@
     "text": [
       {"sources": ["V4", "V7"], "body": "A street on the far side of the city leads down to the burial houses between the hill and the mountain. Inside the house of his fathers [denethor/Denethor] has the bearers put the sick Faramir on a stone table. He orders a fire prepared for both of them."},
       {"sources": ["V7"], "heading": "The locked door", "body": "[pippin/Pippin] runs for help. He tells [beregond] what is happening and goes in search of [gandalf]. Beregond leaves his post without orders and holds the door against the servants carrying fire. Every minute he wins counts towards saving [faramir]."},
-      {"sources": ["V7"], "heading": "What is left", "body": "The fire destroys the house. The dome falls and the head of the Steward’s rod lies broken. His son is carried away to the [houses-of-healing/Houses of Healing]."}
+      {"sources": ["V7"], "heading": "What is left", "body": "The fire destroys the house. Denethor breaks the rod of his office and casts the pieces into the flames. By the time the dome falls, his son has been carried out towards the [houses-of-healing/Houses of Healing]."}
     ],
     "setting": "rath-dinen",
     "links": ["fen-hollen", "pyre-denethor", "beregond", "faramir"]
@@ -634,8 +634,8 @@
     "aliases": ["Mouths of Anduin", "Anduin’s Mouths", "The Ethir"],
     "kind": "Delta of the Great River",
     "text": [
-      {"sources": ["South", "V1"], "body": "Below [pelargir/Pelargir] the great line of the [river-anduin/Anduin] splits into channels before it reaches the Bay of Belfalas. The long island of [tolfalas/Tolfalas] lies off their mouths. From this country of shifting water come some of the least heavily armed of the defenders of Minas Tirith."},
-      {"sources": ["V1", "V9"], "heading": "A war along the waterways", "body": "The fishermen of the Ethir who march into the city are a small part of the strength of the river country. The danger keeping their neighbours at home becomes clear when [legolas/Legolas] tells the story of the [corsairs/Corsairs] and the capture of their fleet."}
+      {"sources": ["South", "V1"], "body": "Below [pelargir/Pelargir] the great line of the [river-anduin/Anduin] splits into channels before it reaches the Bay of Belfalas. The long island of [tolfalas/Tolfalas] lies off their mouths. From this country of shifting water a hundred or more fisherfolk, spared from the ships, come to help defend Minas Tirith."},
+      {"sources": ["V1", "V9"], "heading": "A war along the waterways", "body": "The fishermen of the Ethir who march into the city are a small part of the strength of the river country. The danger keeping their neighbours at home becomes clear when [gimli] and [legolas/Legolas] tell the story of the [corsairs/Corsairs] and the capture of their fleet."}
     ],
     "setting": "tolfalas",
     "facts": [{"label": "People", "value": "Fisherfolk of the mouths of Anduin", "sources": ["V1"]}, {"label": "Offshore", "value": "[tolfalas] in the [region-bay-of-belfalas/Bay of Belfalas]", "sources": ["South"]}],

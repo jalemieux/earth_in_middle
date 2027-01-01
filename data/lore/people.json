@@ -484,7 +484,7 @@
     "text": [
       {"sources": ["V1", "V4", "A4"], "body": "The brother of [finduilas], Imrahil comes to the aid of his sister’s house with mounted knights and men on foot under the swan banner of [dol-amroth]. During the retreat from the river he leads the sortie that brings his nephew [faramir] back into the city."},
       {"sources": ["V6", "V8"], "heading": "The bright surface of a vambrace", "body": "The Riders carrying [eowyn/Éowyn] from the battlefield believe she is dead. Imrahil raises the polished armour of his wrist to her lips. A faint mist appears. His insistence on sending her quickly to the healers saves a life across the lines of two royal families."},
-      {"sources": ["V9", "AR"], "heading": "A link between three peoples", "body": "At the last debate [legolas] recognises in the Prince a trace of the Elven ancestry his house claims. Later the Prince’s daughter [lothiriel/Lothíriel] marries the new king of Rohan."}
+      {"sources": ["V9", "AR"], "heading": "A link between three peoples", "body": "Before the last debate [legolas] recognises in the Prince a trace of the Elven ancestry his house claims. Later the Prince’s daughter [lothiriel/Lothíriel] marries the new king of Rohan."}
     ],
     "bonds": [{"id": "finduilas", "label": "Sister"}, {"id": "lothiriel", "label": "Daughter"}, {"id": "faramir", "label": "Nephew"}],
     "facts": [{"label": "Born", "value": "2955, Third Age", "sources": ["Dol"]}, {"label": "Seat", "value": "[dol-amroth] on the coast of Gondor", "sources": ["V1", "Dol"]}, {"label": "Died", "value": "34, Fourth Age", "sources": ["Dol"]}]
@@ -781,7 +781,7 @@
     "aliases": ["Ghan buri Ghan", "Ghân", "Headman of the Woses"],
     "kind": "Leader of the Drúedain",
     "text": [
-      {"sources": ["V5"], "body": "When the Riders find the road to Minas Tirith blocked, their scouts bring in a man who knows both the number of the enemy and the number of the Riders themselves. He has counted them. Ghân’s offer is to guide the riders through Stonewain Valley before dawn."},
+      {"sources": ["V5"], "body": "When the Riders find the road to Minas Tirith blocked, their scouts bring in a man who knows both the number of the enemy and the number of the Riders themselves. He has counted them. Ghân’s offer is to guide the riders through Stonewain Valley, out of the enemy’s sight."},
       {"sources": ["V5"], "heading": "The price of guidance", "body": "He wants the invaders destroyed. He also wants the Riders to cease hunting his people. [theoden/Théoden] gives his word. At the end of the journey the headman is one of the first to notice a change in the wind, long before the darkness lifts."},
       {"sources": ["VI6"], "heading": "The answer of the drums", "body": "On the way back [aragorn/Aragorn] gives the [druadan-forest/forest] to Ghân and his folk in perpetuity. One last roll of drums acknowledges the gift."}
     ],
@@ -1877,7 +1877,7 @@
     "kind": "Heir of Brego",
     "text": [
       {"sources": ["V3", "AR"], "body": "At the feast opening [meduseld], Baldor swore to walk the [paths-of-the-dead]. In 2570 he passed the door at [dunharrow] and disappeared. The memory remained vivid enough for Théoden to tell the story nearly four and a half centuries later."},
-      {"sources": ["V2", "V3"], "heading": "The shut door", "body": "In the dark [aragorn/Aragorn] finds the remains of a richly armed man beside a locked stone door. Fingernails and sword have broken against the stone. The king’s old story gives the reader a possible name for him. Aragorn has no time to investigate."}
+      {"sources": ["V2", "V3"], "heading": "The shut door", "body": "In the dark [aragorn/Aragorn] finds the remains of a richly armed man beside a locked stone door. His finger-bones still claw at the cracks, and a broken sword lies by him. The king’s old story gives the reader a possible name for him. Aragorn has no time to investigate."}
     ],
     "bonds": [{"id": "brego", "label": "Father who waited for his return"}],
     "links": ["oathbreakers"],
@@ -4254,7 +4254,7 @@
     "aliases": ["Ioreth of Lossarnach"],
     "kind": "Woman of the Houses of Healing",
     "text": [
-      {"sources": ["V8"], "body": "Ioreth, the eldest of the women working in the [houses-of-healing/Houses of Healing], remembers a saying about the hands of a king. [gandalf] hears her and acts on it. When [aragorn/Aragorn] asks for athelas she knows the herb by its ordinary name and remembers it growing in the country where she was born."},
+      {"sources": ["V8"], "body": "Ioreth, the eldest of the women working in the [houses-of-healing/Houses of Healing], remembers a saying about the hands of a king. [gandalf] hears her and acts on it. When [aragorn/Aragorn] asks for athelas she knows the herb by its ordinary name and has seen it growing in the woods."},
       {"sources": ["VI5"], "heading": "The news travels", "body": "By the coronation she is telling a visiting kinswoman all about the new king and the hobbits. Interruptions from trumpets and ceremony repeatedly threaten to spoil her account. The great public moment is seen, for a few lines, through the eyes of someone in the crowd."}
     ],
     "links": ["minas-tirith", "athelas", "coronation"],
@@ -4412,7 +4412,7 @@
     "gateway": "Windfola",
     "kind": "Horse of the Mark",
     "text": [
-      {"sources": ["V3", "V5", "V6"], "body": "A grey horse leaves [dunharrow] with two riders. One is the young soldier Dernhelm. The other is [merry/Merry], hidden under the rider’s cloak because the king has told him to stay behind. Both are going to war against orders."},
+      {"sources": ["V3", "V5", "V6"], "body": "A grey horse leaves [edoras] with two riders. One is the young soldier Dernhelm. The other is [merry/Merry], hidden under the rider’s cloak because the king has told him to stay behind. Both are going to war against orders."},
       {"sources": ["V6"], "body": "When terror takes the horses at the approach of the winged creature, Windfola throws both riders and runs. The companions left on foot beside the king are the two people no one meant to bring to this field."}
     ],
     "bonds": [{"id": "eowyn", "label": "The rider called Dernhelm"}],
@@ -4502,7 +4502,7 @@
     "kind": "Horse of Aragorn",
     "text": [
       {"sources": ["V2"], "body": "One of the most welcome sights among the riders from the North is [aragorn/Aragorn]’s own horse. The loan of a mount from the herds of Rohan has carried him a long way. [halbarad]’s people bring him Roheryn for the hardest ride yet."},
-      {"sources": ["V2"], "body": "The Rangers’ horses have seen the terror of the North. With their masters beside them they take the dark path under the mountain, where even the light-footed Arod needs reassurance."}
+      {"sources": ["V2"], "body": "The Rangers’ horses love their riders. With their masters beside them they take the dark path under the mountain, where even the light-footed Arod needs reassurance."}
     ],
     "links": ["grey-company-party", "paths-of-the-dead", "hasufel"],
     "facts": [{"label": "Rider", "value": "[aragorn/Aragorn], Chieftain of the Dúnedain", "sources": ["V2"]}, {"label": "Brought south", "value": "By the [grey-company-party/Grey Company]", "sources": ["V2"]}]
@@ -6012,7 +6012,7 @@
     "kind": "Lord of Lossarnach",
     "text": [
       {"sources": ["V1"], "body": "[bergil/Bergil] is waiting to see Forlong come in. The great horse, black helmet and long spear are all that a boy could have wished. The men behind the lord of [lossarnach/Lossarnach] carry heavy axes. What troubles the older watchers at the gate is how soon the column ends."},
-      {"sources": ["V1", "V6"], "heading": "The missing eight hundred", "body": "The city had hoped for a thousand. Forlong has brought two hundred. War is coming up the rivers behind him and his people have homes of their own to defend. On the [pelennor-fields/Pelennor] he fights his way towards the surrounded Riders. He is cut down alone after losing his horse."}
+      {"sources": ["V1", "V6"], "heading": "The missing eighteen hundred", "body": "The city had hoped for two thousand. Forlong has brought two hundred. War is coming up the rivers behind him and his people have homes of their own to defend. On the [pelennor-fields/Pelennor] he fights his way towards the surrounded Riders. He is cut down alone after losing his horse."}
     ],
     "facts": [{"label": "Command", "value": "Two hundred men of [lossarnach/Lossarnach]", "sources": ["V1"]}, {"label": "Died", "value": "15 March 3019, Third Age", "sources": ["V6", "BW"]}],
     "links": ["outlands-arrive", "battle-pelennor", "imrahil"]
@@ -6073,7 +6073,7 @@
     "kind": "Lord of the Morthond valley",
     "text": [
       {"sources": ["V1", "V2", "South"], "body": "A stranger coming down from the [paths-of-the-dead/Paths of the Dead] sees a valley of scattered lights below the mountains. This is [blackroot-vale/Duinhir’s country]. Many of its defenders are far to the east. Duinhir has taken five hundred bowmen to the city."},
-      {"sources": ["V1", "V6"], "heading": "The men beside him", "body": "Both of the tall young men who accompany him through the gate are his sons. When the horsemen cannot come near the [mumakil/mûmakil], [duilin/Duilin] and [derufin/Derufin] take their archers in close. Both sons are killed."}
+      {"sources": ["V1", "V6"], "heading": "The men beside him", "body": "Both of the young men who accompany him through the gate are his sons. When the horsemen cannot come near the [mumakil/mûmakil], [duilin/Duilin] and [derufin/Derufin] take their archers in close. Both sons are killed."}
     ],
     "facts": [{"label": "Home", "value": "The valley of the [river-morthond/Morthond]", "sources": ["V1", "V2"]}, {"label": "Company", "value": "Five hundred bowmen", "sources": ["V1"]}],
     "links": ["outlands-arrive", "battle-pelennor"]
@@ -6100,7 +6100,7 @@
     "aliases": ["Derufin of Morthond"],
     "kind": "Archer of Blackroot Vale",
     "text": [
-      {"sources": ["V1"], "body": "Derufin and his brother [duilin/Duilin] stand out among five hundred archers. The watchers at the city gate see two sons as tall as their father, the lord of [blackroot-vale/Blackroot Vale]. Within a few days both will be dead."},
+      {"sources": ["V1"], "body": "Derufin and his brother [duilin/Duilin] stand out among five hundred archers. The watchers at the city gate see two sons beside their tall father, the lord of [blackroot-vale/Blackroot Vale]. Within a few days both will be dead."},
       {"sources": ["V6"], "heading": "The ground the horses refuse", "body": "The horses will not go near the [mumakil/mûmakil]. Men on foot can get much closer. The brothers bring the archers of their valley so close that the beasts trample them. The later roll of the dead remembers the two together."}
     ],
     "facts": [{"label": "Father", "value": "[duinhir]", "sources": ["V1"]}, {"label": "Died", "value": "15 March 3019 on the [pelennor-fields/Pelennor]", "sources": ["V6", "BW"]}],

@@ -1575,7 +1575,7 @@
     "text": [
       {"sources": ["V2", "V3"], "body": "From the floor of Harrowdale a zigzag road climbs a sheer wall. At the turns sit squat figures of men with their hands on their knees. They are the Púkel-men. At the top the road opens onto a green shelf high enough for people and horses to camp beyond easy reach of an invader."},
       {"sources": ["V2", "V3"], "heading": "Where two journeys part", "body": "[eowyn/Éowyn] brings the people of Edoras to the refuge. [aragorn/Aragorn] arrives with the [grey-company-party/Grey Company] and tells her he means to take the road under the mountain. When she asks to come, he reminds her of the people entrusted to her. The stone-lined way beyond camp leads into a dark wood and the [paths-of-the-dead]."},
-      {"sources": ["V3", "V5"], "heading": "A rider without a name", "body": "Here a red arrow brings the summons of Gondor to [theoden/Théoden]. The King leaves early with the men he can gather. [merry/Merry] has been ordered to stay behind. A slight rider who calls himself Dernhelm quietly offers to carry him."}
+      {"sources": ["V3", "V5"], "heading": "A rider without a name", "body": "Here a red arrow brings the summons of Gondor to [theoden/Théoden]. The King leaves early with the men he can gather. [merry/Merry] has been ordered to stay behind. At [edoras] a slight rider who calls himself Dernhelm quietly offers to carry him."}
     ],
     "links": ["druedain"],
     "facts": [
@@ -1990,7 +1990,7 @@
     "aliases": ["Pelennor", "Rammas Echor", "Townlands"],
     "kind": "Enclosed farmlands",
     "text": [
-      {"sources": ["V1", "V4", "South"], "body": "Between [minas-tirith] and the river lies a patchwork of farms, orchards, barns and small streams. An outer wall, the Rammas Echor, encloses these townlands. It comes close to the city in the north and sweeps far out towards [osgiliath] in the east. The road from the river runs on a raised causeway."},
+      {"sources": ["V1", "V4", "South"], "body": "Between [minas-tirith] and the river lies a patchwork of farms, orchards, barns and small streams. An outer wall, the Rammas Echor, encloses these townlands. It comes closest to the city in the south-east and sweeps farthest out to the north-east, where the road from [osgiliath] comes in. The road from the river runs on a raised causeway."},
       {"sources": ["V4", "V5"], "heading": "A wall opened twice", "body": "The enemy bursts through on the eastern side. Sappers leave gaps in the northern stretch as well. When the [rohirrim/Rohirrim] emerge from the forest road, their scouts find a way onto the field through the very breaches their enemies have made."},
       {"sources": ["V6"], "heading": "Three turns of the battle", "body": "[theoden/Théoden] breaks the northern lines at dawn. The [witch-king/Witch-king of Angmar] brings him down and is himself overthrown by [eowyn/Éowyn] and [merry/Merry]. Black sails at the [harlond-gondor/Harlond] seem to announce the end of all hope until the wind unfolds a standard sewn far away in [rivendell]."},
       {"sources": ["V8", "VI5"], "heading": "After the fighting", "body": "The wounded go up to the Houses of Healing. Weeks later the King waits outside the city on the same plain. Before the gate the people are asked whether he may enter as their king."}
@@ -2022,7 +2022,7 @@
     "aliases": ["Harlond of Gondor", "South Haven of Minas Tirith"],
     "kind": "Docks on the Anduin",
     "text": [
-      {"sources": ["V1", "South"], "body": "Where the great wall of the [pelennor-fields/Pelennor] approaches the Anduin south of the city, quays serve vessels coming up from the coast. Like the distant [harlond] of Lindon the name means South Haven. Here the harbour lies on a river many days from the sea."},
+      {"sources": ["V1", "South"], "body": "Where the great wall of the [pelennor-fields/Pelennor] approaches the Anduin south-east of the city, quays serve vessels coming up from the coast. Like the distant [harlond] of Lindon the name means South Haven. Here the harbour lies on a river many days from the sea."},
       {"sources": ["V6", "V9"], "heading": "The banner on the foremost ship", "body": "On 15 March black sails appear coming up from [pelargir]. The ships belong to the Corsairs of Umbar, but their crews have changed. The banner of [aragorn/Aragorn] opens above the foremost deck. Men from the southern fiefs pour ashore at the very place the enemy expected to receive reinforcements."}
     ],
     "links": ["journey-grey-company"],
@@ -2102,7 +2102,7 @@
     "kind": "Town of Lamedon",
     "text": [
       {"sources": ["V2", "South"], "body": "Above the fords of the [river-ciril/Ciril] a small hill carries the town of Calembel. A road coming out of the Blackroot Vale runs by it on the way to the next river east. In the war most of the men able to bear arms have already gone down to defend the coast."},
-      {"sources": ["V2", "BW"], "heading": "An empty town", "body": "On the ride from [erech] the rumour of a king leading the dead runs ahead of the horses. The remaining inhabitants flee to the hills. At the fords the riders look back and see that their followers are no longer quite invisible in daylight. The host goes on towards [ethring]."}
+      {"sources": ["V2", "BW"], "heading": "An empty town", "body": "On the ride from [erech] the rumour of a king leading the dead runs ahead of the horses. The remaining inhabitants flee to the hills. No dawn comes the next day, and the company rides on into the darkness with the Dead behind it. Their way leads on towards [ethring]."}
     ],
     "links": ["angbor"],
     "facts": [
@@ -2163,7 +2163,7 @@
     "kind": "Island at the mouths of Anduin",
     "text": [
       {"sources": ["South", "Map"], "body": "The long island stands out from the coast between the [ethir-anduin/many mouths] of the [river-anduin/Anduin] and the open [region-bay-of-belfalas/bay]. The delta behind it is the Ethir Anduin. The broken coast on the map explains why the river’s last miles look so different from the single great channel at Minas Tirith."},
-      {"sources": ["V1", "V9"], "heading": "A seaward frontier", "body": "Among the [outlands-arrive/companies] [pippin/Pippin] sees reaching the White City are fisherfolk from the Ethir, bringing little of the equipment of great lords. The danger to their homes is very real. Ships from [umbar] have already found their way into the rivers of the southern lands."}
+      {"sources": ["V1", "V9"], "heading": "A seaward frontier", "body": "Among the [outlands-arrive/companies] [pippin/Pippin] sees reaching the White City are fisherfolk from the Ethir, a hundred or more who could be spared from the ships. The danger to their homes is very real. Ships from [umbar] have already found their way into the rivers of the southern lands."}
     ],
     "links": ["pelargir"],
     "facts": [
