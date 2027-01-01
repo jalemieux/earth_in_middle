@@ -4562,7 +4562,7 @@
     "aliases": ["Miller Sandyman", "Old Sandyman"],
     "kind": "Keeper of the Old Mill",
     "text": [
-      {"sources": ["I1"], "body": "The miller knows what story the company at the [ivy-bush/Ivy Bush] wants to hear about the Baggins family. There is a suggestion that the drowning of Frodo’s parents might have involved a push. The Gaffer is furious to hear it put that way."},
+      {"sources": ["I1"], "body": "The miller knows what story the company at the [ivy-bush/Ivy Bush] wants to hear about the Baggins family. There is a suggestion that the drowning of Frodo’s parents might have involved a push. The Gaffer does not care to hear it put that way."},
       {"sources": ["I2", "VI8"], "heading": "Two generations", "body": "Seventeen years later it is the younger Sandyman arguing with the younger Gamgee in a different public house. By the end of the war the water-wheel, the living it provided and the relationship between the two families have all changed."}
     ],
     "bonds": [{"id": "ted-sandyman", "label": "Son"}],
@@ -5398,7 +5398,7 @@
     "kind": "Hobbit of the Shire",
     "text": [
       {"sources": ["I1", "C"], "body": "A present from [bilbo/Bilbo] awaits Adelard at Bag End. It is an umbrella with a label on it. Bilbo has known too many of his own unlabelled umbrellas disappear in this particular direction."},
-      {"sources": ["I1"], "heading": "After the party", "body": "Adelard is among the many visitors who arrive to investigate the disappearance of the host and to see what he has left them. What becomes of the other umbrellas shows just how well Bilbo understood his guests."}
+      {"sources": ["I1"], "heading": "For his very own", "body": "The label says the umbrella is for Adelard’s very own. He has already carried off many that had no label. Bilbo has evidently been keeping count."}
     ],
     "facts": [{"label": "Born", "value": "1328, Shire-reckoning", "sources": ["C"]}, {"label": "Sons", "value": "Reginard and [everard/Everard]", "sources": ["C"]}],
     "links": ["mathoms", "flambard"]
