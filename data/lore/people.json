@@ -5224,6 +5224,9 @@
   },
   {
     "id": "isengar",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A young hobbit with a streaming red scarf grips a rope beside a pale sail and looks out across blue waves.",
+    "illustrationCaption": "An artist’s interpretation of Isengar Took, who was said to have gone to sea in his youth.",
     "setting": "region-the-shire",
     "name": "Isengar Took",
     "gateway": "Isengar Took",
@@ -5657,6 +5660,9 @@
   },
   {
     "id": "lily-baggins",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A woman in a blue bonnet and a man in a green waistcoat smile beneath an arch of red roses.",
+    "illustrationCaption": "An artist’s interpretation of Lily Baggins with her husband Togo Goodbody.",
     "setting": "region-the-shire",
     "name": "Lily Baggins",
     "gateway": "Lily Baggins",
@@ -5702,6 +5708,9 @@
   },
   {
     "id": "tanta",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A dark-haired woman in red kisses the forehead of a sleeping child wrapped in a cream blanket.",
+    "illustrationCaption": "An artist’s interpretation of Tanta Hornblower cradling her son Fosco Baggins.",
     "setting": "region-the-shire",
     "name": "Tanta Hornblower",
     "gateway": "Tanta Hornblower",
@@ -5776,6 +5785,9 @@
   },
   {
     "id": "menegilda",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A woman in teal stands beside a river with an arm around each of two boys looking up at her.",
+    "illustrationCaption": "An artist’s interpretation of Menegilda Goold with her sons Saradoc and Merimac Brandybuck.",
     "setting": "bucklebury",
     "name": "Menegilda Goold",
     "gateway": "Menegilda Goold",
@@ -5875,6 +5887,9 @@
   },
   {
     "id": "bingo",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Bingo in burgundy and Chica in blue lean towards a laughing child stretching out both arms beneath a round window.",
+    "illustrationCaption": "An artist’s interpretation of Bingo Baggins with his wife Chica Chubb and their young son Falco.",
     "setting": "region-the-shire",
     "name": "Bingo Baggins",
     "gateway": "Bingo Baggins",
@@ -5886,6 +5901,9 @@
   },
   {
     "id": "falco",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "A smiling father in yellow holds a girl’s legs as she raises a red poppy above a meadow.",
+    "illustrationCaption": "An artist’s interpretation of Falco Chubb-Baggins carrying his daughter Poppy on his shoulders.",
     "setting": "hobbiton",
     "name": "Falco Chubb-Baggins",
     "gateway": "Falco Chubb-Baggins",
