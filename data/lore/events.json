@@ -1024,6 +1024,9 @@
   },
   {
     "id": "sauron-declares",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A wooden crane lifts a single dark block above unfinished courses of stone. Workers stand on scaffolds against an orange sky.",
+    "illustrationCaption": "An artist’s interpretation of the rebuilding of Barad-dûr. In 2951 of the Third Age Sauron began again on the surviving foundations.",
     "name": "The Dark Tower rises again",
     "gateway": "Barad-dûr",
     "aliases": ["Sauron declares himself"],
@@ -1103,6 +1106,9 @@
   },
   {
     "id": "fire-test",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "Fine orange strokes shine on both sides of a gold band in a cupped palm. Iron tongs lie by the fire.",
+    "illustrationCaption": "An artist’s interpretation of Gandalf’s test at Bag End. The Ring is cool in Frodo’s palm, but fiery writing appears inside and out.",
     "name": "The writing in the fire",
     "gateway": "The Shadow of the Past",
     "aliases": ["Gandalf tests the Ring"],
@@ -1118,6 +1124,9 @@
   },
   {
     "id": "gandalf-imprisoned",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A grey wizard folds his arms between two black pinnacles. His cloak streams sideways above the polished stone.",
+    "illustrationCaption": "An artist’s interpretation of Gandalf held on the summit of Orthanc, exposed to the wind above the smoke of Isengard.",
     "name": "The prisoner on Orthanc",
     "gateway": "Orthanc",
     "aliases": ["Betrayal of Saruman"],
@@ -1133,13 +1142,16 @@
   },
   {
     "id": "leaving-shire",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A hobbit in a floppy brown hat bends under a large pack. Two companions wait at a wooden gate between hedges at dusk.",
+    "illustrationCaption": "An artist’s interpretation of Sam catching up with Frodo and Pippin at the lane gate below the Hill on the evening of 23 September 3018.",
     "name": "The last evening at Bag End",
     "gateway": "Three is Company",
     "aliases": ["Frodo leaves Bag End"],
     "setting": "bag-end",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["I3", "BW"], "body": "The sale is complete and the furniture has gone ahead to Buckland. [frodo/Frodo], [sam/Sam] and [pippin/Pippin] walk quietly out of Hobbiton. A rider in black has been asking the gardener’s father about the departing owner."},
+      {"sources": ["I3", "BW"], "body": "The sale of Bag End will take effect at midnight. The furniture and goods that Frodo did not sell have already gone ahead to Buckland. [frodo/Frodo], [sam/Sam] and [pippin/Pippin] slip away without going through the village. A rider in black has been asking the gardener’s father about the departing owner."},
       {"sources": ["I3", "I5"], "heading": "Two plans for a departure", "body": "Frodo thinks he is concealing his true intentions even from his friends. [merry/Merry] has already helped organise a conspiracy to prevent him from making the journey alone."}
     ],
     "when": "3-3018-09-23",
