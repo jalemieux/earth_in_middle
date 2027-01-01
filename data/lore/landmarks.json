@@ -28,7 +28,7 @@
     "kind": "Hall of Khazad-dûm",
     "text": [
       {"sources": ["II4"], "body": "High pillars run away into darkness. The edge of Gandalf’s light is a poor guide to the size of the room. The Company spends its last night in [moria] here. By morning the travellers will know what became of the Dwarves who tried to reclaim the city."},
-      {"sources": ["II5"], "heading": "An address in a lost city", "body": "A fragment of the record left by [balin/Balin]’s people says that they took the twenty-first hall of the North end to live in, and it mentions a shaft. [gandalf/Gandalf] infers that this hall is on the Seventh Level. The Company has already felt a chill draught through the eastern arch and seen morning light high above it."},
+      {"sources": ["II4", "II5"], "heading": "An address in a lost city", "body": "A fragment of the record left by [balin/Balin]’s people says that they took the twenty-first hall of the North end to live in, and it mentions a shaft. [gandalf/Gandalf] infers that this hall is on the Seventh Level. The Company has already felt a chill draught through the eastern arch and seen morning light high above it."},
       {"sources": ["II4", "II5"], "heading": "A morning of discoveries", "body": "Light from above makes the shape of the roof and the ranks of pillars visible. Exploring a passage off the hall brings the Company to the [chamber-of-mazarbul], where the record and the tomb explain the silence."}
     ],
     "setting": "moria",
