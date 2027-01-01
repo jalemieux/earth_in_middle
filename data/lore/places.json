@@ -293,7 +293,7 @@
     "kind": "Southfarthing village",
     "text": [
       {"sources": ["Pro"], "body": "Hobbits smoked various herbs before Tobold Hornblower grew true [pipe-weed] in his gardens in Shire year 1070. His home in the warm Southfarthing gave its name to Longbottom Leaf. How Old Toby got the plant was one of the things he would never tell."},
-      {"sources": ["Pro", "III9", "VI8"], "heading": "What a barrel can tell you", "body": "[merry/Merry] later traces the plant’s history through Bree to the warmer lands of Gondor. During the war he makes a different discovery. Barrels of leaf with the Hornblower mark and a recent Shire date have reached [isengard]. Back home the travellers learn how much produce [lotho] was sending south in secret."}
+      {"sources": ["Pro", "III9", "VI8"], "heading": "What a barrel can tell you", "body": "[merry/Merry] later traces the plant’s history through Bree to the warmer lands of Gondor. During the war he and Pippin make a different discovery. Barrels of leaf with the Hornblower mark and a recent Shire date have reached [isengard]. Back home the travellers learn how much produce [lotho] was sending south in secret."}
     ],
     "links": ["road-southfarthing-road", "bree"],
     "facts": [
@@ -1721,7 +1721,7 @@
     "kind": "Woodland boundary",
     "text": [
       {"sources": ["III2", "III3"], "body": "At the meeting of grass and woodland the riders of [eomer/Éomer] surround the Orc band carrying [merry/Merry] and [pippin/Pippin]. In the confusion a captor with private designs on the prisoners drags them away from the camp. The hobbits slip their bonds and crawl under the first trees."},
-      {"sources": ["III5"], "heading": "Reading a passage in the grass", "body": "The [three-hunters/Hunters] find scraps of rope, a leaf of lembas and marks that tell [aragorn/Aragorn] a very short person stood still for a meal in the middle of a battle. Following the trail into Fangorn brings them face to face with a white figure they take for Saruman."}
+      {"sources": ["III5"], "heading": "Reading a passage in the grass", "body": "The [three-hunters/Hunters] find scraps of rope, a leaf of lembas and marks that tell [aragorn/Aragorn] a very short person stopped for a meal in the middle of a battle. Following the trail into Fangorn brings them face to face with a white figure they take for Saruman."}
     ],
     "links": ["river-entwash", "treebeard", "gandalf"],
     "note": "This is the stretch of forest margin approached by both parties. Their separate paths through the trees are approximate.",
@@ -1736,9 +1736,9 @@
     "aliases": ["Heather Hill"],
     "kind": "Hill above the Isen",
     "text": [
-      {"sources": ["III11", "BW"], "body": "The last low hill at the foot of the Misty Mountains gives [theoden/Théoden’s] company a sheltered place to camp on the night of 5 March. They have ridden only a short way from Isengard. The heather is soft enough for a tired hobbit to sleep in. [pippin/Pippin] cannot stop thinking about the globe he picked up at Orthanc."},
+      {"sources": ["III11", "BW"], "body": "The last low hill at the foot of the Misty Mountains gives [theoden/Théoden’s] company a sheltered place to camp on the night of 5 March. They have ridden only a short way from Isengard. Old bracken makes a bed for the tired hobbits. [pippin/Pippin] cannot stop thinking about the globe he picked up at Orthanc."},
       {"sources": ["III11"], "heading": "A stone for a stone", "body": "Pippin slips the [palantiri/palantír] out from under Gandalf’s arm and leaves a stone of much the same size. Looking into it puts him in direct contact with [sauron]. The Dark Lord jumps to a conclusion about the prisoner and gives him no time to say more."},
-      {"sources": ["III11", "V1"], "heading": "Two journeys begin", "body": "A winged shadow passes over the camp. [gandalf] gives the stone to [aragorn/Aragorn] and rides away with Pippin on [shadowfax]. The stone will soon pass on a message quite different from the one sent that night."}
+      {"sources": ["III11", "V1"], "heading": "Two journeys begin", "body": "[gandalf] has just given the stone to [aragorn/Aragorn] when a winged shadow passes over the camp. The Wizard rides away with Pippin on [shadowfax]. The stone will soon pass on a message quite different from the one sent that night."}
     ],
     "links": ["journey-gandalf-and-pippin"],
     "facts": [

@@ -646,7 +646,7 @@
     "kind": "Orc soldiers",
     "text": [
       {"sources": ["A4", "F"], "body": "The strong black Uruks appear in the wars of Gondor centuries before Saruman’s attack on Rohan. Their name comes from the Black Speech. In use it distinguishes the larger fighting Orcs from lesser kinds whom they contemptuously call slaves."},
-      {"sources": ["III3", "III7"], "heading": "The White Hand", "body": "The company under [ugluk] claims the name with pride. Its members wear the mark of Isengard, keep moving in sunlight and treat the quarrelsome northerners with scorn. At the Hornburg the defenders meet troops disciplined enough to raise their shields together under the wall."}
+      {"sources": ["III3", "III7"], "heading": "The White Hand", "body": "The company under [ugluk] claims the name with pride. Its members wear the mark of Isengard, keep moving in sunlight and treat the quarrelsome northerners with scorn. At the Hornburg the defenders meet troops disciplined enough to raise their shields together before the gates."}
     ],
     "links": ["orcs", "saruman", "isengard", "battle-hornburg", "black-speech"]
   },

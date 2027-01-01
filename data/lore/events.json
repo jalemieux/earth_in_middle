@@ -1328,7 +1328,7 @@
     "text": [
       {"sources": ["II10", "III1", "BW"], "body": "At [parth-galen] the companions have to choose between Gondor and the eastern road. [boromir] follows [frodo/Frodo] into the trees and tries to take the Ring. Frodo escapes, reaches the seat on Amon Hen and resolves to leave alone. Sam works that out just in time to go with him."},
       {"sources": ["III1"], "heading": "Three roads", "body": "Orcs seize [merry/Merry] and [pippin/Pippin]. Boromir dies defending them after telling Aragorn what he did. The companions send his body over the falls. [aragorn/Aragorn] chooses pursuit of the captives over pursuit of the Ring."},
-      {"sources": ["III2", "IV1"], "body": "From here a single date in the annals can belong to events hundreds of miles apart. Gandalf and Pippin will hear nothing certain of the two eastbound hobbits for nearly two weeks."}
+      {"sources": ["III2", "IV1"], "body": "From here a single date in the annals can belong to events hundreds of miles apart. Gandalf and Pippin will hear nothing certain of the two eastbound hobbits for about two weeks."}
     ],
     "when": "3-3019-02-26",
     "date": "26 February 3019",
@@ -1470,7 +1470,7 @@
     "setting": "isengard",
     "kind": "War of the Ring",
     "text": [
-      {"sources": ["III10", "BW"], "body": "High above the flooded ring of [isengard], [saruman] tries to separate the visitors by offering each a different settlement. Théoden refuses peace on those terms. [gandalf] offers his old superior a way out, if he will surrender his staff and the keys."},
+      {"sources": ["III10", "BW"], "body": "High above the ruined ring of [isengard], [saruman] tries to separate the visitors by offering each a different settlement. Théoden refuses peace on those terms. [gandalf] offers his old superior a way out, if he will surrender his staff and the Key of Orthanc."},
       {"sources": ["III10", "III11"], "heading": "One thing does leave the tower", "body": "The offer is refused. Gandalf breaks the staff and removes Saruman from the order. [grima] throws a heavy globe from above. Of all the people present it is [pippin/Pippin] who runs to recover it."}
     ],
     "when": "3-3019-03-05",

@@ -4371,8 +4371,8 @@
     "gateway": "Beechbone",
     "kind": "Ent of Fangorn",
     "text": [
-      {"sources": ["III9"], "body": "[pippin/Pippin] singles out one tall, handsome Ent among the attackers of [isengard]. A blast of fire from below catches Beechbone and he burns. For a moment the onlookers think that the other Ents are turning in retreat."},
-      {"sources": ["III9"], "body": "Instead their anger breaks loose. The stonework comes apart and even the tower rings under the assault. The little story of one Ent explains the change in the battle as well as any description of the machinery below the ground."}
+      {"sources": ["III9"], "body": "[pippin/Pippin] singles out one tall, handsome Ent among the attackers of [isengard]. A blast of fire from below catches Beechbone and he burns."},
+      {"sources": ["III9"], "body": "The sight sends the other Ents into a fury. The stonework comes apart and even the tower rings under the assault. The little story of one Ent explains the change in the battle as well as any description of the machinery below the ground."}
     ],
     "links": ["fall-isengard", "ents"],
     "facts": [{"label": "Kind", "value": "[ents/Ent] of Fangorn", "sources": ["III9"]}, {"label": "Fell", "value": "In the [fall-isengard/attack on Isengard]", "sources": ["III9"]}]
