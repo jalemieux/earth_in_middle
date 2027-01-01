@@ -98,8 +98,8 @@
     "aliases": ["Chamber of Records", "Hall of Records", "Balin’s Tomb"],
     "kind": "Archive",
     "text": [
-      {"sources": ["II4", "II5"], "body": "A door in the north wall of the Twenty-first Hall leads to a square chamber. High above it a shaft admits a narrow beam of daylight. The light falls on the one thing here that [gimli] can read at once, the white stone marking the grave of his kinsman [balin]."},
-      {"sources": ["II5"], "heading": "The last pages", "body": "A damaged book lies among the broken chests. Different hands record the hopes of a new colony, the discovery of [mithril], the death of its lord and the closing of the exits. [gandalf] recognises [ori/Ori’s] handwriting near the end. He gives the book to Gimli to take back to Dáin if he can."},
+      {"sources": ["II4", "II5"], "body": "Beyond the north arch of the Twenty-first Hall, a door off a wide corridor opens into a square chamber. A wide shaft high in its eastern wall lets in daylight. The light falls on the one thing here that [gimli] can read at once, the white stone marking the grave of his kinsman [balin]."},
+      {"sources": ["II5"], "heading": "The last pages", "body": "A damaged book lies among the broken chests. Different hands record the hopes of a new colony, the discovery of [mithril], the death of its lord and the closing of the exits. [gimli] recognises [ori/Ori’s] handwriting near the end. [gandalf] gives him the book to take back to Dáin if he can."},
       {"sources": ["II5"], "heading": "The record repeats itself", "body": "The companions hear the same danger approaching that they have just read about. They bar the western entrance and escape through the other door. It is here that a spear thrust reveals how much protection Bilbo’s light coat has given Frodo."}
     ],
     "links": ["moria", "mirrormere", "frodo", "dain"],
@@ -995,7 +995,7 @@
     "aliases": ["West-gate of Moria", "West-door", "Doors of Moria", "Elven Door"],
     "kind": "Western entrance",
     "text": [
-      {"sources": ["II4"], "body": "[narvi] made the doors. [celebrimbor] drew the signs on them in ithildin, a substance that answers to moonlight and starlight. The designs bring together the emblems of three houses, the hammer and anvil of Durin, the trees of the High Elves and the star of the house of [feanor/Fëanor]."},
+      {"sources": ["II4"], "body": "[narvi] made the doors. [celebrimbor] drew the signs on them in ithildin, a substance that answers to moonlight and starlight. The designs bring together the hammer and anvil of Durin, the trees of the High Elves and the star of the house of [feanor/Fëanor]."},
       {"sources": ["II4"], "heading": "A very easy password", "body": "[gandalf] reads the inscription as an invitation to a friend who knows what to say. [merry/Merry] has already asked the important question about the wording. When Gandalf realises the inscription supplies the very word required, speaking the Elvish word for friend opens the gate."},
       {"sources": ["II4", "II5"], "heading": "The lake at their backs", "body": "Someone has dammed the [river-sirannon/Sirannon]. The water leaves barely enough room to reach the wall. Something in the lake takes [frodo/Frodo] by the ankle. [sam/Sam] cuts him free. As the Company scrambles inside, the [watcher-in-the-water/Watcher] drags the doors shut and blocks them with trees."},
       {"sources": ["AD", "II5"], "heading": "An earlier trap", "body": "The last pages of the book from the [chamber-of-mazarbul] tell what happened when [oin/Óin] tried to escape this way. The water had risen then too."}
@@ -1014,13 +1014,13 @@
     "kind": "Eastern entrance",
     "text": [
       {"sources": ["AD"], "body": "At the head of the valley of Azanulbizar the road once led into the oldest home of Durin’s people. It was here that [azog] killed [thror/Thrór]. In the great battle outside the gate nine years later, [dain/Dáin] killed Azog on the steps and looked into the darkness beyond."},
-      {"sources": ["II5"], "heading": "The way out", "body": "Behind these gates lies the second hall of Old Moria. A narrow [bridge-khazad-dum/bridge] crosses a gulf at its inner end, a defence against armies coming in from the east. The Company must cross it in the opposite direction with a [balrog/Balrog] close behind."},
-      {"sources": ["II5", "II6"], "heading": "Into daylight", "body": "[aragorn/Aragorn] leads the survivors past the stunned guards. Outside they find sunshine, open sky and a clear path downhill. It is only once there is ground beneath them and no enemy in sight that they have time to understand who is missing."}
+      {"sources": ["II5"], "heading": "The way out", "body": "Behind these gates lies the First Hall. Farther in, beyond a road and a stair, a narrow [bridge-khazad-dum/bridge] crosses a gulf to the Second Hall, a defence against armies coming in from the east. The Company must cross it in the opposite direction with a [balrog/Balrog] close behind."},
+      {"sources": ["II5", "II6"], "heading": "Into daylight", "body": "[aragorn/Aragorn] leads the survivors past the fleeing guards. Outside they find sunshine, open sky and a clear path downhill. It is only once there is ground beneath them and no enemy in sight that they have time to understand who is missing."}
     ],
     "links": ["dimrill-dale", "moria"],
     "facts": [
       {"label": "Battle outside", "value": "[battle-azanulbizar/Azanulbizar], Third Age 2799", "sources": ["AD"]},
-      {"label": "Threshold", "value": "Beyond the [bridge-khazad-dum/bridge] and the Second Hall on the way out into [dimrill-dale]", "sources": ["II5", "II6"]}
+      {"label": "Threshold", "value": "Beyond the Second Hall, the [bridge-khazad-dum/bridge] and the First Hall on the way out into [dimrill-dale]", "sources": ["II5", "II6"]}
     ]
   },
   {
@@ -1110,7 +1110,7 @@
     "aliases": ["Mound of Amroth", "Elanor and niphredil"],
     "kind": "Hill of remembrance",
     "text": [
-      {"sources": ["II6", "UGal"], "body": "Two rings of trees stand on the green hill where [amroth] once had a house high in a mallorn. The ground is bright even in winter with golden elanor and pale niphredil. [haldir/Haldir] takes [frodo/Frodo] and [sam/Sam] up to a platform from which they can see both the lights of [caras-galadhon] and a shadow across the river."},
+      {"sources": ["II6", "UGal"], "body": "Two rings of trees stand on the green hill where [amroth] once had a house high in a mallorn. The ground is bright even in winter with golden elanor and pale niphredil. [haldir/Haldir] takes [frodo/Frodo] and [sam/Sam] up to a platform from which they can see both the distant trees of [caras-galadhon] and a shadow across the river."},
       {"sources": ["II6", "A5"], "heading": "Aragorn’s farewell", "body": "At the foot of a tree [aragorn/Aragorn] seems to Frodo suddenly young and dressed in white. Decades earlier he and [arwen/Arwen] promised themselves to one another on this hill. The words he speaks as he leaves are addressed to someone Frodo cannot see. He never returns here alive."},
       {"sources": ["A5"], "heading": "One last winter", "body": "After Aragorn dies, Arwen leaves Gondor. The people who filled the wood are gone. She walks here alone through the winter and dies on Cerin Amroth before the next spring."}
     ],
@@ -1144,7 +1144,7 @@
     "kind": "Land between rivers",
     "text": [
       {"sources": ["II6", "Map"], "body": "As the [river-silverlode/Silverlode] bends towards the [river-anduin/Anduin], the two rivers enclose a narrowing tongue of land. [haldir/Haldir] translates its name as the Gore. To reach it the travellers have to walk a rope over the Silverlode. The sentries can whisk the crossing away in a moment."},
-      {"sources": ["II6"], "heading": "An argument about trust", "body": "There is another condition. [gimli] alone must go blindfolded. He will accept this only if [legolas] shares the indignity. [aragorn/Aragorn] settles the question by asking everyone, himself included, to wear a blindfold. A message from the city at last permits them all to walk with open eyes."},
+      {"sources": ["II6"], "heading": "An argument about trust", "body": "There is another condition. [gimli] alone must go blindfolded. He refuses. [aragorn/Aragorn] settles the question by asking everyone, himself and [legolas] included, to wear a blindfold. A message from the city at last permits them all to walk with open eyes."},
       {"sources": ["II8"], "heading": "At the joining of the waters", "body": "The point where the rivers meet is the last land of Lórien the Company sees from close by. After the farewell meal and the giving of gifts, the current takes three small boats out onto the Great River."}
     ],
     "links": ["caras-galadhon"],
@@ -1843,7 +1843,7 @@
     "aliases": ["Hill of Sight", "Seat of Seeing", "Hill of the Eye"],
     "kind": "Hill of watch",
     "text": [
-      {"sources": ["II10"], "body": "An ancient stair climbs from [parth-galen] to a paved platform. Four pillars stand at the corners and a stone seat rests on many steps. The builders of Gondor chose a hill from which the approaches to the lake and the country beyond could be watched."},
+      {"sources": ["II10"], "body": "An ancient stair climbs from [parth-galen] to a paved platform. In the middle a high seat stands on four carved pillars, reached by a stair of many steps. The builders of Gondor chose a hill from which the approaches to the lake and the country beyond could be watched."},
       {"sources": ["II10"], "heading": "Two voices and a decision", "body": "[frodo/Frodo] reaches the seat wearing the Ring. For an instant he sees war gathering in lands impossibly far apart. His sight is drawn towards [barad-dur]. Something there is looking back. Between the pressure to yield and a voice urging him to take off the Ring he finds just enough freedom to choose."},
       {"sources": ["III1", "III5"], "heading": "The second visitor", "body": "[aragorn/Aragorn] climbs the same hill and sees little that can help him find his companions. The horn of [boromir] calls him away. Only when the Hunters meet [gandalf] in Fangorn do we learn who struggled with the Dark Tower on Frodo’s behalf."}
     ],
@@ -1875,7 +1875,7 @@
     "kind": "Island crag",
     "text": [
       {"sources": ["II9", "South"], "body": "Out of the southern end of [nen-hithoel] rises a sheer island of stone with trees growing high above the water. The river divides to pass it and then plunges over [rauros]. From the north the rock seems to stand between the two hills of watch like a third and even taller tower."},
-      {"sources": ["II9", "III1"], "heading": "An unvisited height", "body": "[aragorn/Aragorn] knows the local tradition that no living creature has set foot there. The Company makes camp beneath [amon-hen] instead. When the funeral boat of [boromir] is committed to the current, it is towards the island and the falls that the three companions watch it go."}
+      {"sources": ["II9", "III1"], "heading": "An unvisited height", "body": "[aragorn/Aragorn] knows the local tradition that no man or beast has ever set foot there. The Company makes camp beneath [amon-hen] instead. When the funeral boat of [boromir] is committed to the current, it is towards the island and the falls that the three companions watch it go."}
     ],
     "links": ["amon-lhaw"],
     "note": "The atlas allows a flight over the summit. Its surface is an interpretation of a height seen from below.",

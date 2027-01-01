@@ -2606,7 +2606,7 @@
     "aliases": ["Rúmil"],
     "kind": "Border guard of Lórien",
     "text": [
-      {"sources": ["II6"], "body": "Rúmil is one of the brothers on watch near the [river-nimrodel] when the travellers emerge from Moria. The guards are close enough to hear [legolas] discussing the danger of the woods before he knows they are there."},
+      {"sources": ["II6"], "body": "Rúmil is one of the brothers on watch near the [river-nimrodel] when the travellers emerge from Moria. The guards hear [legolas]’s voice across the stream, and then his song, before he knows they are there."},
       {"sources": ["II6"], "body": "Few words are exchanged with the strangers. [haldir/Haldir] has learned their language through travel. His brothers have little occasion to use it. Their other skill, misleading intruders with imitated voices, helps draw the pursuing Orcs away."}
     ],
     "links": ["orophin", "high-flet"],
