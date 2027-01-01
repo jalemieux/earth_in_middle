@@ -494,13 +494,16 @@
   },
   {
     "id": "realms-exile",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Three dark spheres beneath lakeside towers on the left face four beneath a river city and arched bridge on the right.",
+    "illustrationCaption": "An artist’s symbolic interpretation of the founding of Arnor and Gondor in 3320 of the Second Age. Three seeing stones went to the North and four to the South.",
     "name": "Arnor and Gondor are founded",
     "gateway": "Realms in Exile",
     "aliases": ["Foundation of Arnor", "Foundation of Gondor"],
     "kind": "Second Age",
     "text": [
-      {"sources": ["B2", "Rings"], "body": "The sea casts [elendil] up in the north and his sons in the south. They find lands already familiar to Númenórean mariners. Arnor has its seat by Lake Evendim. Gondor has its capital on a bridge across Anduin."},
-      {"sources": ["Rings", "UPal"], "body": "The seven seeing stones let the rulers speak across mountain ranges. A seedling carried through the wreck of Númenor takes root in the court of Minas Ithil."}
+      {"sources": ["A1", "B2", "II2"], "body": "The sea casts [elendil] up in the north and his sons in the south. They find lands already familiar to Númenórean mariners. Elendil rules from Annúminas by Lake Evendim. Gondor’s chief city is Osgiliath, with the Anduin flowing through it."},
+      {"sources": ["III11", "A1", "B2"], "body": "The seven seeing stones let the rulers speak across great distances. Three are in the North and four are in Gondor. The exiles also bring a seedling from Númenor. Long afterwards Sauron takes Minas Ithil and burns the White Tree there."}
     ],
     "when": "2-3320",
     "date": "3320 · Second Age",
@@ -711,6 +714,9 @@
   },
   {
     "id": "bane-awakes",
+    "thumbnailPosition": "contain",
+    "illustrationAlt": "Dwarves carrying heavy packs walk away from a dark doorway in the mountains. A bearded traveller in ochre leans on a staff.",
+    "illustrationCaption": "An artist’s interpretation of the Dwarves fleeing Khazad-dûm in 1981 of the Third Age. Most went north.",
     "name": "The Dwarves leave Khazad-dûm",
     "gateway": "Durin's Bane",
     "aliases": ["Fall of Khazad-dûm"],
