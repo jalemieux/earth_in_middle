@@ -1,6 +1,9 @@
 [
   {
     "id": "hall-of-fire",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A bright fire lights two carved pillars and a low stool. Arches recede into shadow beyond the hearth.",
+    "illustrationCaption": "An artist’s interpretation of Rivendell’s Hall of Fire in a quiet hour. The hearth burns all year.",
     "name": "The Hall of Fire",
     "gateway": "Hall of Fire",
     "aliases": ["Fire Hall"],
@@ -16,13 +19,16 @@
   },
   {
     "id": "twenty-first-hall",
+    "thumbnailPosition": "center",
+    "illustrationAlt": "A slanting beam crosses a vast hall of stone pillars. A second, fainter light shows through an arch on the left.",
+    "illustrationCaption": "An artist’s interpretation of morning in Moria’s Twenty-first Hall. Pale light enters high above the eastern arch.",
     "name": "The Twenty-first Hall",
     "gateway": "Twenty-first Hall",
     "aliases": ["Twenty First Hall", "Hall of the Twenty-first"],
     "kind": "Hall of Khazad-dûm",
     "text": [
       {"sources": ["II4"], "body": "High pillars run away into darkness. The edge of Gandalf’s light is a poor guide to the size of the room. The Company spends its last night in [moria] here. By morning the travellers will know what became of the Dwarves who tried to reclaim the city."},
-      {"sources": ["II5"], "heading": "An address in a lost city", "body": "The record of [balin/Balin]’s people identifies the Twenty-first Hall in the North End on the Seventh Level. The colonists had good air and a clear shaft. Their words give a working address to what otherwise seems a trackless world under stone."},
+      {"sources": ["II4", "II5"], "heading": "An address in a lost city", "body": "A fragment of the record left by [balin/Balin]’s people says that they took the twenty-first hall of the North end to live in, and it mentions a shaft. [gandalf/Gandalf] infers that this hall is on the Seventh Level. The Company has already felt a chill draught through the eastern arch and seen morning light high above it."},
       {"sources": ["II4", "II5"], "heading": "A morning of discoveries", "body": "Light from above makes the shape of the roof and the ranks of pillars visible. Exploring a passage off the hall brings the Company to the [chamber-of-mazarbul], where the record and the tomb explain the silence."}
     ],
     "setting": "moria",
