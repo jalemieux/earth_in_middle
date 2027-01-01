@@ -171,7 +171,7 @@
     "aliases": ["Brandy Hall", "Buck Hill", "Buckland"],
     "kind": "Village and family seat",
     "text": [
-      {"sources": ["I5", "Pro"], "body": "The many windows in Buck Hill belong to one enormous home. Gorhendad Oldbuck led his family across the [river-baranduin/Brandywine], began digging Brandy Hall and changed the family name to Brandybuck. The descendants kept on digging. By Frodo’s day three great front doors give entrance to a household of upwards of a hundred."},
+      {"sources": ["I5", "Pro"], "body": "The many windows in Buck Hill belong to one enormous home. Gorhendad Oldbuck led his family across the [river-baranduin/Brandywine], began digging Brandy Hall and changed the family name to Brandybuck. The descendants kept on digging. By Frodo’s day the Hall has three large front doors, many side doors and about a hundred windows."},
       {"sources": ["I1", "I5", "C"], "heading": "Cousins on the far bank", "body": "The village grew up under the hill. The Master of the Hall is also Master of Buckland and commands respect even among the farmers on the opposite bank. After his parents drowned, [frodo/Frodo] grew up in this busy household. His cousin [merry/Merry], a future Master, knows both the paths through Buckland and the way under its great Hedge."},
       {"sources": ["I4", "I5", "I11"], "heading": "A country between two borders", "body": "A [bucklebury-ferry/ferry] connects the settlement to the Marish. On the other side of the narrow country the High Hay is kept thick against the [old-forest]. Local habits such as boating, locking the doors at night and sounding a horn in danger make good sense between those two neighbours."}
     ],
@@ -308,7 +308,7 @@
     "kind": "Stone bridge",
     "text": [
       {"sources": ["Pro", "A3", "Shire"], "body": "The Bridge of Stonebows was already here when the brothers [marcho-and-blanco/Marcho and Blanco] led hobbits west out of Bree. Their agreement with the king required their people to keep the bridge and roads in repair. The crossing gave them a starting point for measuring the size of their new country."},
-      {"sources": ["I5", "I6"], "heading": "A long way round", "body": "When the Black Rider comes to the bank opposite [bucklebury-ferry], a horse can cross by making the long detour north to this bridge. [merry/Merry] has already arranged to leave the ferry tied up on the Buckland side. The hobbits will take a still less obvious way out through the Hedge."},
+      {"sources": ["I5", "I6"], "heading": "A long way round", "body": "When the Black Rider comes to the bank opposite [bucklebury-ferry], a horse can cross by making the long detour north to this bridge. [merry/Merry] ties the ferry up on the Buckland side. The hobbits will take a still less obvious way out through the Hedge."},
       {"sources": ["VI8"], "heading": "The locked gate", "body": "On the way home they find spikes, gates and a guardhouse blocking the road. [sam/Sam] recognises the voice of old Hob Hayward on duty. Soon [merry/Merry] and [pippin/Pippin] are over the gate. What looked like protection from strangers is keeping the inhabitants of the Shire under guard."}
     ],
     "links": ["river-baranduin", "road-great-east-road", "frogmorton"],

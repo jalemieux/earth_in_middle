@@ -4718,7 +4718,7 @@
     "kind": "Founder of Buckland",
     "text": [
       {"sources": ["I5", "B3"], "body": "A family from the [marish/Marish] looked across the Brandywine and decided to live on the far bank. Gorhendad led them over. The name he adopted, Brandybuck, commemorated the crossing in a form every descendant could carry."},
-      {"sources": ["I5"], "heading": "A hole with room to grow", "body": "At Buck Hill the family began to dig [brandy-hall]. The household grew outwards as well as inwards. By Frodo’s day a village of holes and houses had spread along the river below the Hall. Gorhendad’s successor as [master-buckland/Master] had neighbours on both sides who would listen to him."}
+      {"sources": ["I5"], "heading": "A hole with room to grow", "body": "At Buck Hill the family began to dig [brandy-hall]. The household grew outwards as well as inwards. By Frodo’s day a village of holes and houses had spread in the banks and slopes behind the Hall. Gorhendad’s successor as [master-buckland/Master] had neighbours on both sides who would listen to him."}
     ],
     "links": ["bucklebury", "buckland", "thain", "gorbadoc"],
     "facts": [{"label": "Crossing", "value": "Third Age 2340, or 740 by [shire-calendar/Shire-reckoning]", "sources": ["B3"]}, {"label": "House", "value": "First of the Brandybucks of [buckland]", "sources": ["I5"]}]
