@@ -232,7 +232,7 @@ try{
   await action('publish').waitFor({timeout:54000})
   await click('publish')
   assert.equal((await state()).patches[0].id,'hobbiton')
-  await page.goto(origin)
+  await page.goto(origin+'?atlas')
   await page.reload()
   await click('discover')
   await click('tab:Regions')

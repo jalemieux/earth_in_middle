@@ -1,6 +1,6 @@
 # Running and extending the atlas
 
-[Open the atlas](http://127.0.0.1:4731/) · [Visitor guide](../README.md) · [Architecture](architecture.md) · [Credits](credits.md)
+[Open the atlas](http://127.0.0.1:4731/?atlas) · [Visitor guide](../README.md) · [Architecture](architecture.md) · [Credits](credits.md)
 
 ## First launch
 

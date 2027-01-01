@@ -8,7 +8,7 @@ process.chdir(fileURLToPath(new URL('..', import.meta.url)))
 const port=Number(process.env.ATLAS_PORT||4731)
 if(!Number.isInteger(port)||port<1||port>65535)throw Error('Invalid local port.')
 const origin='http://127.0.0.1:'+port+'/'
-const entry=process.argv.includes('--characters')?'characters.html':process.argv.includes('--music')?'?music':''
+const entry=process.argv.includes('--characters')?'characters.html':process.argv.includes('--music')?'?music':'?atlas'
 const [major,minor]=process.versions.node.split('.').map(Number)
 if(major<22||(major===22&&minor<13))throw Error('Update Node.js to 22.13 or newer to open the atlas.')
 

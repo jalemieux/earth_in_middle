@@ -212,7 +212,7 @@ try {
   assert.ok(Math.abs(Number(await el('#story-time').inputValue()) - distance) < .001)
   await tap('a#brand')
   await el('.welcome').waitFor()
-  await tap('.welcome a.gold')
+  await tap('.realms a[href="#characters"]')
   assert.equal(await el('.card').count(), 36)
   await tap('.card a[href="#character=frodo"]')
   await tap('.place')

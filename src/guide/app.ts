@@ -209,6 +209,21 @@ document.addEventListener('keydown', event => {
   else people[0]?.focus()
 })
 
+// Header menus close on a choice, a click elsewhere or Escape. This runs before the
+// lore reader takes the click.
+window.addEventListener('click', event => {
+  for (const menu of top.querySelectorAll<HTMLDetailsElement>('.menu[open]')) {
+    const target = event.target as Element
+    if (!menu.contains(target) || target.closest('a')) menu.open = false
+  }
+}, true)
+top.addEventListener('keydown', event => {
+  const menu = (event.target as Element).closest<HTMLDetailsElement>('.menu[open]')
+  if (event.key !== 'Escape' || !menu) return
+  menu.open = false
+  menu.querySelector('summary')!.focus()
+})
+
 document.addEventListener('click', event => {
   if (event.defaultPrevented) return
   const element = event.target as Element

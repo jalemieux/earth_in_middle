@@ -43,7 +43,7 @@ export function passages(id: string): (Passage | string)[] {
   }
   if (id === 'welcome' || id === 'welcome-offline') {
     const copy = welcomeCopy(id === 'welcome')
-    return [copy.heading, copy.intro, copy.explore, copy.lore, copy.examples, copy.atlas, copy.journey, copy.prompt,
+    return [copy.heading, copy.intro, copy.lore, copy.examples, copy.atlas, copy.journey, copy.prompt,
       ...copy.stories.flatMap(s => [s.title, s.text])]
   }
   if (id.startsWith('guide-')) {

@@ -104,6 +104,20 @@ html { scroll-padding-top: 83px }
   content: ''; width: 8px; height: 8px; background: var(--gold); transform: rotate(45deg);
   position: absolute; bottom: -4px; left: calc(50% - 4px); z-index: 1;
 }
+.menu { display: flex; position: relative }
+.mast summary {
+  display: flex; gap: 8px; align-items: center; cursor: pointer; list-style: none;
+  font-weight: 540; font-size: .98rem; color: #d6ddd8; white-space: nowrap;
+}
+.mast summary::-webkit-details-marker { display: none }
+.mast summary:hover, .mast summary[aria-current], .menu[open] summary { color: var(--gold) }
+.menu > div {
+  position: absolute; top: 100%; left: 50%; transform: translateX(-50%); display: grid; min-width: 220px;
+  max-height: calc(100dvh - 120px); overflow: auto; padding: 6px 0;
+  background: #09171b; border: 1px solid #dfc18866; border-radius: 0 0 12px 12px; box-shadow: 0 12px 24px #0008;
+}
+.mast nav .menu a { min-height: 44px; padding: 0 18px }
+.mast nav .menu a::before, .mast nav .menu a::after { content: none }
 .atlas-link {
   justify-self: end; padding-inline: 16px; gap: 9px; min-height: 41px;
   color: #efddae; border-color: #e3bd786b; font-size: .9rem; font-weight: 550;
@@ -834,3 +848,10 @@ html:has(dialog[open]) { overflow: hidden }
   color: #afbbb4;
 }
 .matches .name .lr-audio[data-available=true], .lr-extra-people .lr-audio[data-available=true] { color: var(--gold) }
+
+/* Phone menus span the masthead so neither runs off the screen. */
+@media (max-width: 740px) {
+  .mast nav { position: relative }
+  .menu { position: static }
+  .menu > div { left: 0; right: 0; transform: none }
+}

@@ -31,6 +31,10 @@ try {
     assert.equal(await el('.answer p.turning-point[data-read]').count(), text.length)
     return text.join(' ')
   }
+  const nav = async hash => {
+    await el('#header summary').last().click()
+    await el('#header [href="' + hash + '"]').click()
+  }
   const visit = async fragment => {
     await page.goto(guide + fragment)
     await el('h1').first().waitFor()
@@ -58,12 +62,27 @@ try {
       cancel: () => { window.phrases = [] },
     } })
   })
+  // The bare address is the guide. Atlas links stay on the atlas.
+  for (const [path, landed] of [['', guide], ['?atlas', root + '?atlas'], ['#route=bilbo', root + '#route=bilbo']]) {
+    const tab = await browser.newPage()
+    await tab.goto(root + path)
+    await tab.waitForURL(landed)
+    await tab.close()
+  }
   await visit('')
   assert.match(await el('h1').textContent(), /Welcome to Middle-earth/)
-  assert.equal(await el('.open-atlas').getAttribute('href'), '/')
+  assert.equal(await el('.open-atlas').getAttribute('href'), '/?atlas')
+  // Every section is one click from the welcome page.
+  for (const [name, title] of [['Places', 'Lore library'], ['Races', 'Lore library'], ['Family trees', 'Family'], ['Timeline', 'Timeline'], ['By book', 'book']]) {
+    await page.getByRole('navigation', { name: 'Lore sections' }).getByRole('link', { name, exact: true }).click()
+    await el('#lore-reader[open]').waitFor()
+    await el('#lore-reader [data-lr=close]').click()
+  }
+  assert.equal(await page.getByRole('navigation', { name: 'Atlas sections' }).getByRole('link', { name: 'Visit places' }).getAttribute('href'), '/#places')
+  assert.equal(await page.getByRole('navigation', { name: 'Atlas sections' }).getByRole('link', { name: 'Book journeys' }).getAttribute('href'), '/#route=all')
   assert.equal(await page.getByRole('link', { name: 'Plan your own journey' }).getAttribute('href'), '/#directions')
   await checkWelcomeLore(page, '/')
-  assert.equal(await el('.atlas-link').getAttribute('href'), '/')
+  assert.equal(await el('.atlas-link').getAttribute('href'), '/?atlas')
   assert.equal(await el('.paths a').count(), 3)
   await click('listen')
   await page.waitForFunction(() => window.narration?.currentTime > 0)
@@ -75,7 +94,7 @@ try {
   assert.ok(await page.evaluate(() => window.narration.paused && !window.narration.getAttribute('src')))
   assert.equal(await page.evaluate(() => window.phrases.length), 0)
   await el('.back').click()
-  await el('.welcome a.gold').click()
+  await el('.realms a[href="#characters"]').click()
   const links = await el('.card a').evaluateAll(items => items.map(a => a.hash))
   assert.equal(links.length, 36)
   assert.equal(new Set(links).size, links.length)
@@ -97,7 +116,7 @@ try {
       await result.click()
       await el('.bio').waitFor()
       assert.equal(new URL(page.url()).hash, '#character=' + id)
-      await el('nav [href="#characters"]').click()
+      await nav('#characters')
       await click('clear')
     }
   }
@@ -110,22 +129,22 @@ try {
   await search.fill('No such hero')
   await click('reset')
   assert.equal(await el('.card').count(), links.length)
-  await el('nav [href="#favorites"]').click()
+  await nav('#favorites')
   await page.reload()
   await el('.favorite-pair').waitFor()
   assert.equal(await el('.card').count(), 2)
   await el('.favorite-pair').click()
   assert.match(page.url(), /compare=aragorn,eowyn/)
-  await el('nav [href="#characters"]').click()
+  await nav('#characters')
   await search.fill('Legoals')
   await search.press('Enter')
   await el('.bio').waitFor()
   assert.match(await el('h1').textContent(), /Legolas/)
   await click('favorite:legolas')
-  await el('nav [href="#characters"]').click()
+  await nav('#characters')
   await click('clear')
   await click('favorite:gimli')
-  await el('nav [href="#favorites"]').click()
+  await nav('#favorites')
   await el('.favorite-pair').click()
   assert.equal(await el('#picker .portrait').count(), 4)
   await click('choose:eowyn')
@@ -138,7 +157,7 @@ try {
   assert.equal(await el('.ideas a').count(), 3)
   await el('.ideas a').first().click()
   assert.doesNotMatch(page.url(), /compare=gimli,legolas|compare=legolas,gimli/)
-  await el('nav [href="#favorites"]').click()
+  await nav('#favorites')
   await click('favorite:legolas')
   await click('favorite:gimli')
   await click('favorite:eowyn')
@@ -254,7 +273,7 @@ try {
     assert.match(page.url(), /compare=legolas,gimli&scene=magic/)
     await click('shuffle')
     assert.doesNotMatch(page.url(), /legolas,gimli/)
-    await el('nav [href="#characters"]').click()
+    await nav('#characters')
     await overflow()
     for (const hash of links) {
       await visit(hash)
@@ -289,7 +308,7 @@ try {
   await click('discover')
   await el('.character-guide').click()
   await el('.welcome').waitFor()
-  await el('.welcome a.gold').click()
+  await el('.realms a[href="#characters"]').click()
   await el('.spotlight').waitFor()
   assert.deepEqual(errors, [])
   console.log('Verified Bag End, Bilbo’s route and the atlas Explore link. No browser errors.')

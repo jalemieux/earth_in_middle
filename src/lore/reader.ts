@@ -153,7 +153,8 @@ export class LoreReader {
       if(!target||!id||e.defaultPrevented)return
       if(target instanceof HTMLAnchorElement&&(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey))return
       e.preventDefault()
-      if(!this.open)this.opener=target
+      // A header menu closes on choice, so focus returns to its summary.
+      if(!this.open)this.opener=target.closest('.menu')?.querySelector('summary')??target
       else if(this.area.contains(target))target.focus({preventScroll:true})
       this.show(id,target.dataset.loreQuery,target.dataset.loreShelf)
       if(target.hasAttribute('data-read-lore')){
