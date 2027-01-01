@@ -536,7 +536,7 @@
     "aliases": ["Path from the East-gate"],
     "kind": "Mountain descent",
     "text": [
-      {"sources": ["II5", "II6"], "body": "The survivors run from the [east-gate/eastern gates] into sunshine, cross a little stream and descend towards the valley road. At [mirrormere], [gimli] takes a short detour to show the hobbits the place where Durin first saw his crown."},
+      {"sources": ["II5", "II6"], "body": "The survivors run from the [east-gate/eastern gates] into sunshine and go down the old road into the valley. At [mirrormere], [gimli] takes a short detour to show the hobbits the place where Durin first saw his crown."},
       {"sources": ["II6"], "heading": "The stair above", "body": "High at the head of the dale, waterfalls come down beside the route from the Redhorn Pass. If the snow had allowed a crossing, the Company might have reached these same waters with all nine members alive."}
     ],
     "note": "The atlas uses Dimrill Stair for its playable descent to the lake. The stair from the mountain pass lies higher up the dale.",

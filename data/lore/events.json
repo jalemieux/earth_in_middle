@@ -1249,7 +1249,7 @@
     "kind": "War of the Ring",
     "text": [
       {"sources": ["II5", "BW"], "body": "The company leaves Balin’s tomb under attack. A spear thrust should have killed [frodo/Frodo]. The mail shirt under his clothes saves him. A far greater terror comes out of the fire behind the Orcs."},
-      {"sources": ["II5"], "heading": "The defence of one narrow span", "body": "The [balrog] cannot pass while [gandalf] holds the bridge. The wizard breaks the stone beneath it. A last stroke of the whip catches him by the knees and drags him down. [aragorn/Aragorn] leads eight survivors into the sunlight of [dimrill-dale]."}
+      {"sources": ["II5"], "heading": "The defence of one narrow span", "body": "The [balrog] cannot pass while [gandalf] holds the bridge. The wizard breaks the stone beneath it. A last stroke of the whip catches him by the knees and drags him down. [aragorn/Aragorn] leads the survivors into the sunlight of [dimrill-dale]."}
     ],
     "when": "3-3019-01-15",
     "date": "15 January 3019",

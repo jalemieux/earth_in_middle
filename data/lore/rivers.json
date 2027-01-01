@@ -83,7 +83,7 @@
     "kind": "River of the Golden Wood",
     "text": [
       {"sources": ["II6", "Map"], "body": "Below [mirrormere] a spring wells from the ground. It is the source of the stream [gimli] knows as Kibil-nâla and the Elves call Celebrant. The Company follows its valley down towards Lórien. The [river-nimrodel/Nimrodel] comes in on the way."},
-      {"sources": ["II6", "II8"], "heading": "Walking on water", "body": "The border guards know how to carry a rope over the river. They stretch two more for the companions to hold. [legolas] crosses the first as if he were on a path. Farther downstream the travellers return to the water in boats. The current carries them past the last shore of Lórien into the [river-anduin/Anduin]."}
+      {"sources": ["II6", "II8"], "heading": "Walking on water", "body": "The border guards know how to carry a rope over the river. They stretch two more for the companions to hold. [legolas] says he can walk the single rope without them. Farther downstream the travellers return to the water in boats. The current carries them past the last shore of Lórien into the [river-anduin/Anduin]."}
     ],
     "links": ["the-naith"],
     "facts": [
