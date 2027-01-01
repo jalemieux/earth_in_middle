@@ -211,7 +211,7 @@
     "text": [
       {"sources": ["I5"], "body": "What began as the hole of a single family grew into a hill full of rooms. From the river at night the windows look like a succession of lights in different tiers. The village of [bucklebury] gathered around the home of the Master."},
       {"sources": ["I1", "C"], "heading": "A house full of relations", "body": "[primula] was a daughter of the Master, Gorbadoc. After her death the young Frodo lived here among a great many cousins. The move to a comfortable home with just one older relative seems to the Gaffer an excellent escape from overcrowding."},
-      {"sources": ["I5", "I6"], "heading": "A useful destination", "body": "News of strangers crossing the ferry can spread quickly. On the night the four hobbits reach Buckland it is important that anyone asking about Frodo should hear about his new house at [crickhollow]."}
+      {"sources": ["I5", "I6"], "heading": "A useful destination", "body": "Frodo’s move is no secret in Buckland. By the night the four hobbits arrive, it is pretty generally known that he is coming to live at [crickhollow]. Merry warns that in daylight even a Black Rider asking for him might be let through."}
     ],
     "setting": "bucklebury",
     "links": ["buckland", "merry", "gorbadoc"]
