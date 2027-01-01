@@ -445,7 +445,7 @@
     "kind": "House at the forest edge",
     "text": [
       {"sources": ["I6", "I7"], "body": "Beyond the willows the ground climbs. Lamplight comes through the windows of a house under the downs, and a second voice answers [tom/Tom’s] singing. [goldberry] has a meal waiting. The four guests have a room to themselves with mattresses, warm blankets and slippers laid out for them."},
-      {"sources": ["I7", "II2"], "heading": "Dreams before the rain", "body": "That night [frodo/Frodo] sees a man on a tower carried away by an eagle. He will only understand the scene at the [council-of-elrond/Council of Elrond]. [merry/Merry] hears water closing in and [pippin/Pippin] dreams of roots. Sam sleeps contentedly through it all."},
+      {"sources": ["I7", "II2"], "heading": "Dreams before the rain", "body": "That night [frodo/Frodo] sees a man on a tower carried away by an eagle. He will only understand the scene at the [council-of-elrond/Council of Elrond]. [merry/Merry] hears water closing in and [pippin/Pippin] dreams that he is back inside the willow. Sam sleeps contentedly through it all."},
       {"sources": ["I7", "I8", "VI9"], "heading": "A promise to remember", "body": "Tom teaches the travellers a rhyme for calling him in need. They will use it very soon. Frodo’s last dream here, of light beyond a curtain of rain, will take the length of the whole story to come back to him."}
     ],
     "links": ["river-withywindle", "old-forest", "barrow-downs"],
