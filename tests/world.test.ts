@@ -184,6 +184,80 @@ test('continuous paths lead from the bridge to the Hall of Fire and through the 
   }
 })
 
+test('Bag End keeps its export pane, batches the spines and maps the runner between the hearth and sill',async()=>{
+  const {Doors,mainHouse}=await import('../src/view/hill-house')
+  const {Kit}=await import('../src/view/kit')
+  const {Mesh}=await import('three')
+  const w=await loadWorld()
+  const b=planSite(w.sites.find(p=>p.id==='hobbiton')!).buildings[0]
+  const kit=new Kit(()=>0,b.seed)
+  mainHouse(kit,b,5.28*b.width/15,new Doors())
+  const room=kit.flush()
+  // In the Node export a ray through an opening in the leading must hit glass before the wall.
+  const {Raycaster,Vector3}=await import('three')
+  room.updateMatrixWorld(true)
+  const ray=new Raycaster(new Vector3(3.8,1.90,.17),new Vector3(1,0,0))
+  const [pane]=ray.intersectObject(room)
+  assert.ok(Math.abs(pane.point.x-4.12)<.001,'desk pane at x=4.12, hit '+pane.point.x)
+  const panels=(name:string)=>room.children.filter(m=>m instanceof Mesh&&m.material.map?.name===name)
+  const books=panels('bag-end-books')
+  assert.equal(books.length,1)
+  assert.ok(books[0] instanceof Mesh)
+  const pos=books[0].geometry.getAttribute('position')
+  const uv=books[0].geometry.getAttribute('uv')
+  const tiles:number[]=[]
+  const slopes=[]
+  for(let i=0;i<pos.count;i+=4){
+    const tile=Math.floor(uv.getX(i)*8)+8*Math.floor(uv.getY(i)*2)
+    assert.ok(!tiles.slice(-2).includes(tile),'distinct neighbouring bindings')
+    tiles.push(tile)
+    const dy=pos.getY(i)-pos.getY(i+2),dz=pos.getZ(i)-pos.getZ(i+2)
+    slopes.push(Math.abs(Math.atan2(dz,dy)))
+  }
+  assert.ok(slopes.some(a=>a>.2&&a<.6),'leaning books')
+  assert.ok(slopes.some(a=>Math.abs(a-Math.PI/2)<.01),'horizontal stack')
+  const [runner]=panels('bag-end-runner')
+  assert.ok(runner instanceof Mesh)
+  runner.geometry.computeBoundingBox()
+  const {min,max}=runner.geometry.boundingBox!
+  assert.ok(Math.abs(min.z+3.42)<.001&&Math.abs(max.z-6.16)<.001)
+  assert.deepEqual(Array.from(runner.geometry.attributes.uv.array),[0,4,1,4,0,0,1,0])
+})
+
+test('Bag End opens before the swing and leaves a walkable return from the hearth',async()=>{
+  const {Doors}=await import('../src/view/hill-house')
+  const {Group}=await import('three')
+  const {interiors}=await import('../src/world/interiors')
+  const w=await loadWorld()
+  const plan=planSite(w.sites.find(p=>p.id==='hobbiton')!)
+  const b=plan.buildings[0],entry=interiors.hobbiton
+  const front=5.28*b.width/15
+  const doors=new Doors(),pivot=new Group()
+  doors.entries.push({pivot,x:b.x,z:b.z+front})
+  for(const side of [-1,1]){
+    for(const step of [.1,.5]){
+      for(let d=0;d<=11;d+=step){
+        const z=side===1?d-3:8-d
+        const x=b.x+side*.58
+        assert.ok(!obstructed(plan,x,b.z+z))
+        doors.update(x,b.z+z)
+        if(Math.abs(z-front)<2.6)assert.ok(pivot.rotation.y>=Math.PI/2)
+        if(z<=0)assert.equal(pivot.rotation.y,0)
+      }
+    }
+  }
+  for(let d=0;d<=3.5;d+=.1){
+    const heading=entry.heading*Math.PI/180
+    assert.ok(!obstructed(plan,entry.x-d*Math.sin(heading),entry.z+d*Math.cos(heading)))
+  }
+  assert.ok(obstructed(plan,b.x+3.55,b.z+5.10), 'cloak hood')
+  assert.ok(obstructed(plan,b.x+3.18,b.z+5.05), 'left peg')
+  assert.ok(!obstructed(plan,b.x+3.55,b.z+4.68), 'approach to cloak')
+  assert.ok(!obstructed(plan,b.x+2.6,b.z+5.10), 'beside peg rail')
+  for(const [x,z] of [[-1.28,5.2],[.84,6],[2.5,.6],[2.5,2.6],[-3.4,0],[0,-4]])
+    assert.ok(obstructed(plan,b.x+x,b.z+z))
+})
+
 test('farms, field boundaries and buildings are independent of view and export tiles',async()=>{
   const {farms,homestead,farmCollision,inPlot}=await import('../src/world/countryside')
   const {corridor}=await import('../src/world/network')

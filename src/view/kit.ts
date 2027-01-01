@@ -2,7 +2,7 @@ import { spray } from './mallorn'
 import { craft } from './craft-geometry'
 import { hullRight,hullLeft,shipDeck,sailCloth,pennant } from './marine-geometry'
 import {
-  BoxGeometry, BufferGeometry, Color, CylinderGeometry, DodecahedronGeometry, DoubleSide,
+  SRGBColorSpace, BoxGeometry, BufferGeometry, Color, CylinderGeometry, DodecahedronGeometry, DoubleSide,
   Euler, Float32BufferAttribute, Group, IcosahedronGeometry, InstancedMesh, Material, Matrix4,
   Mesh, type Object3D, MeshBasicMaterial, MeshLambertMaterial, MeshStandardMaterial, Quaternion, SphereGeometry,
   TorusGeometry, Vector3,
@@ -12,9 +12,10 @@ import { random } from '../world/math'
 
 export type Vec=[number,number,number]
 export type Ink=number|string|Color
-export type Surface='plaster'|'masonry'|'stone'|'oak'|'boards'|'slate'|'thatch'|'glass'|'gold'|'sod'|'rock'|'bark'|'iron'|'leaves'|'cobble'|'flame'|'water'|'lava'|'foam'|'basalt'
+export type Surface='limewash'|'hearthStone'|'joinery'|'plaster'|'masonry'|'stone'|'oak'|'boards'|'slate'|'thatch'|'glass'|'gold'|'sod'|'rock'|'bark'|'iron'|'leaves'|'cobble'|'flame'|'water'|'lava'|'foam'|'basalt'
 const matCache=new Map<Surface,Material>()
 export const tiled:Partial<Record<Surface,[string,number,boolean?]>>={
+  limewash:['bag-end-stone',1.7], hearthStone:['bag-end-stone',.8], joinery:['bag-end-oak',1.2],
   masonry:['byzantine_stone_wall',6], stone:['mossy_stone_wall',3.4,true], oak:['medieval_wood',2.5,true],
   boards:['oak_wood_planks',3], slate:['roof_slates_02',3], thatch:['reed_roof_03',3],
   sod:['leafy_grass',3],rock:['dark_rock_02',7,true],bark:['bark_willow',3.1],cobble:['grassy_cobblestone',3,true]
@@ -26,9 +27,12 @@ export function material(surface:Surface) {
   if(tex) {
     const [name,size,normal]=tex
     const m=new MeshStandardMaterial({map:sampler(name),roughness:.89,normalMap:normal?sampler(name+'-normal'):null})
+    if(name.startsWith('bag-end-'))m.map!.colorSpace=SRGBColorSpace
     m.normalScale.setScalar(.42)
     // Maintain physical texel density on differently scaled instances.
     m.onBeforeCompile=s=>{
+      if(surface==='limewash')s.fragmentShader=s.fragmentShader.replace('#include <map_fragment>',
+        'diffuseColor.rgb *= .71 + .68 * texture2D(map, vMapUv).g;')
       s.vertexShader=s.vertexShader.replace('#include <uv_vertex>',`
         #include <uv_vertex>
         #ifdef USE_INSTANCING
@@ -40,7 +44,7 @@ export function material(surface:Surface) {
           #endif
         #endif`)
     }
-    m.customProgramCacheKey=()=>name
+    m.customProgramCacheKey=()=>surface
     mat=m
   }else if(['glass','flame','lava'].includes(surface))mat=new MeshBasicMaterial()
   else if(surface==='basalt')mat=new MeshStandardMaterial({roughness:.69,metalness:.13})

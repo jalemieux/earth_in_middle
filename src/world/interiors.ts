@@ -23,8 +23,8 @@ export const interiors:Record<string,Interior>={
   'chamber-of-mazarbul':{title:'Chamber of Mazarbul',x:-7,z:0,heading:90,pitch:-5},
   'mount-doom':{title:'Sammath Naur',x:500.32,z:1.65,heading:-89,pitch:22},
   'rivendell':{title:'Hall of Fire',x:1.8,z:-31,heading:-8,pitch:-9},
-  'hobbiton':{title:'Bag End',x:-50.72,z:-135.3,heading:6,pitch:6},
-  'bag-end':{title:'Bag End',x:-.72,z:4.7,heading:6,pitch:6}
+  'hobbiton':{title:'Bag End',x:-50.25,z:-135.3,heading:6,pitch:6},
+  'bag-end':{title:'Bag End',x:-.25,z:4.7,heading:6,pitch:6}
 }
 export const hallFloor=5.75
 export const hallZ=-38
