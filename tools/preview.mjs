@@ -59,7 +59,7 @@ async function inspectPass(browser,origin,prior,patch){
         layers:{hours:15,motion:false,people:false},saved:[],routes:[],patches
       }))
     },prior)
-    const home=await page.goto(origin)
+    const home=await page.goto(origin+'?atlas')
     if(!home?.ok())throw Error('The preview server returned '+home?.status())
     await page.locator('#loading.ready').waitFor({state:'attached'})
     await page.addStyleTag({content:'#interface,#annotations,#loading{opacity:0!important;pointer-events:none!important}'})

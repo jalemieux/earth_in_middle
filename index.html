@@ -7,12 +7,7 @@
     <meta name="description" content="A three-dimensional atlas of Middle-earth in the Third Age. Explore the landscape, follow journeys and measure paths across the world.">
     <link rel="icon" href="/mountains.svg">
     <title>Middle-earth · Atlas of the Third Age</title>
-    <script>
-      // The bare address opens the guide. Links to the atlas carry a hash, ?atlas or ?music.
-      // Reload and Back keep an atlas that has since cleared its hash.
-      if (location.pathname === '/' && !location.hash && !/[?&](atlas|music)\b/.test(location.search) &&
-        performance.getEntriesByType('navigation')[0]?.type === 'navigate') location.replace('/characters.html')
-    </script>
+    <script src="/home.js"></script>
   </head>
   <body>
     <main id="atlas" aria-label="Atlas of Middle-earth">

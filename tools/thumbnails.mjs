@@ -10,7 +10,7 @@ try {
   const page=await browser.newPage({viewport:{width:768,height:448}})
   page.on('pageerror',e=>{throw e})
   await page.routeWebSocket('**/*',()=>{})
-  await page.goto(process.env.ATLAS_DEV_URL??'http://127.0.0.1:5198/')
+  await page.goto(process.env.ATLAS_DEV_URL??'http://127.0.0.1:5198/?atlas')
   await page.waitForFunction(()=>window.atlas?.landscape?.detailReady)
   const featured=await page.evaluate(async()=>(await import('/src/ui/panels.ts')).featured)
   const views=await page.evaluate(async()=>(await import('/src/world/viewpoints.ts')).viewpoints.map(v=>'view-'+v.id))

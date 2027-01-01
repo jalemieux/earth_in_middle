@@ -39,7 +39,7 @@ function fileFor(path) {
   if (/^\/assets\/[a-zA-Z0-9_-]+\.(?:js|css|woff2)$/.test(path)) return 'dist' + path
   if (/^\/world\/(?:(?:overview|atlas|index)\.webp|(?:environment|(?:overview|regional|detail)\/\d{1,2}-\d{1,2})\.bin\.gz)$/.test(path))
     return 'generated/' + path.slice(7)
-  if (path === '/mountains.svg' || path === '/earth.json'
+  if (path === '/mountains.svg' || path === '/earth.json' || path === '/home.js'
       || /^\/guide\/(?:(?:places|landmarks|journeys|scenes|spots|portraits|passages|older-lands|peoples|objects|traditions|characters|events)\/)?[a-z0-9-]+\.webp$/.test(path)
       || /^\/views\/(?:tour\/)?[a-z0-9-]+\.webp$/.test(path)
       || /^\/materials\/[a-z0-9_-]+\.jpg$/.test(path)

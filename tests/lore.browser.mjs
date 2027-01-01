@@ -106,7 +106,8 @@ async function check(browser,offline){
   try{
     if(!offline){
       await page.goto(origin+'characters.html')
-      await page.locator('#header [data-lore=library]').click()
+      await page.locator('#header summary').last().click()
+      await page.locator('#header [data-lore=library]:not([data-lore-shelf])').click()
       await read('bag-end')
       await title('Bag End')
       await pick('.lr-record').evaluate(el=>el.open=false)
@@ -321,7 +322,8 @@ async function check(browser,offline){
       assert.equal(new URL(page.url()).hash,'#place=rivendell&mode=inside')
     }
     await page.goto((offline?guide:origin+'characters.html')+'#characters')
-    await page.locator('#header [data-lore=library]').click()
+    await page.locator('#header summary').last().click()
+    await page.locator('#header [data-lore=library]:not([data-lore-shelf])').click()
     await title('Lore library')
     await close()
     assert.equal(new URL(page.url()).hash,'#characters')
@@ -357,14 +359,16 @@ async function check(browser,offline){
         return set.call(this,key,value)
       }
     })
-    await page.locator('#header [data-lore=library]').click()
+    await page.locator('#header summary').last().click()
+    await page.locator('#header [data-lore=library]:not([data-lore-shelf])').click()
     await type('garden box')
     await page.keyboard.press('Enter')
     await title('Sam’s garden box')
     await click('[data-lr="mark"]')
     assert.match(await pick('output').textContent(),/this tab only/)
     await close()
-    await page.locator('#header [data-lore=library]').click()
+    await page.locator('#header summary').last().click()
+    await page.locator('#header [data-lore=library]:not([data-lore-shelf])').click()
     await read('saved')
     await read('garden-box')
     await click('.lr-story [data-lore="party-field"]')
