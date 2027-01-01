@@ -25,7 +25,7 @@
       {"sources": ["H1", "H2", "UEr"], "body": "[gandalf] wanted a quiet expedition. [thorin/Thorin] wanted a kingdom back. The result was a party of thirteen Dwarves with one remarkably unprepared burglar. Bilbo’s eventual contract suggested a fourteenth share of the profits. The wizard could offer no guarantee there would be any."},
       {"sources": ["H1", "AD"], "heading": "The first seven", "body": "[dwalin] and [balin] were brothers, as were [oin] and [gloin]. The youngest Dwarves, [fili] and [kili], were the sons of Thorin’s sister. Those six and Thorin are the members whose places in the royal family are set out in detail."},
       {"sources": ["H1", "AD"], "heading": "The other six", "body": "[dori], [nori] and [ori] were more distant kin and played flutes together. [bifur], [bofur] and [bombur] came of the Dwarves of Moria but belonged to a different line. Their contribution to the music at Bag End was two clarinets and a drum."},
-      {"sources": ["H18", "II1"], "body": "Ten Dwarves survived the battle. Three of those ten later left with the colony bound for Moria. With [bilbo/Bilbo] present at the feast, Glóin can still give Frodo a report on the others in Rivendell."}
+      {"sources": ["H18", "II1"], "body": "Ten Dwarves survived the battle. Three of those ten later left with the colony bound for Moria. At the feast in Rivendell, Glóin can still give Frodo a report on the others."}
     ],
     "links": ["journey-bilbo", "journey-bilbo-home", "battle-five-armies", "balin-colony"]
   },

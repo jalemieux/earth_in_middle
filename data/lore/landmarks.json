@@ -9,7 +9,7 @@
     "aliases": ["Fire Hall"],
     "kind": "Hall in the House of Elrond",
     "text": [
-      {"sources": ["II1"], "body": "A fire burns here throughout the year. In the daytime anyone who wants quiet for thought can find it in this hall. On a feast night the seats fill and, as the firelight takes over, a room in [rivendell] becomes a place where very distant events can seem present again."},
+      {"sources": ["II1"], "body": "A fire burns here throughout the year. On ordinary days anyone who wants quiet for thought can find it in this hall. On a feast night the seats fill and, as the firelight takes over, a room in [rivendell] becomes a place where very distant events can seem present again."},
       {"sources": ["II1"], "heading": "An unexpected poet", "body": "[frodo/Frodo] recognises an old hobbit by the hearth. [bilbo/Bilbo] has a poem to finish, a project that seems to make [aragorn/Aragorn] unusually cautious. The subject is [earendil/Eärendil], father of the master of the house. Strider’s contribution is a green stone."},
       {"sources": ["II1", "IV10"], "heading": "A memory that travels", "body": "As Frodo listens, the words and music carry him into a waking dream. Much later, in darkness on the borders of Mordor, [sam/Sam] reaches for an invocation of Elbereth that he heard in this hall."}
     ],
