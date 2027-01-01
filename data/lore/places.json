@@ -1423,7 +1423,7 @@
     "aliases": ["Hills of Iron"],
     "kind": "Eastern Dwarf settlement",
     "text": [
-      {"sources": ["AD", "B3"], "body": "When the cold-drakes drove the Dwarves from the Grey Mountains, the sons of Dáin I went separate ways. [thror/Thrór] led many back to Erebor. His brother Grór established a power in the Iron Hills. A generation later warriors from this eastern branch of the family turned the tide of battle outside Moria."},
+      {"sources": ["AD", "B3"], "body": "When the cold-drakes drove the Dwarves from the Grey Mountains, the sons of Dáin I went separate ways. [thror/Thrór] led many back to Erebor. His brother Grór established a power in the Iron Hills. Some two centuries later warriors from this eastern branch of the family turned the tide of battle outside Moria."},
       {"sources": ["H15", "H17", "H18"], "heading": "Five hundred on foot", "body": "At the request of [thorin/Thorin], the ravens carry a message east to [dain/Dáin], Grór’s grandson. His Dwarves make an extraordinary forced march carrying heavy armour and their own provisions. They reach [erebor] in time to fight alongside the very people they expected to drive away."}
     ],
     "links": ["river-carnen", "battle-five-armies"],
@@ -1507,7 +1507,7 @@
     "kind": "Graves of the kings",
     "text": [
       {"sources": ["III6", "AR"], "body": "When the companions reach [edoras], there are sixteen mounds outside the gate. Nine belong to the line that began with [eorl/Eorl] and ended with [helm/Helm Hammerhand]. Seven belong to the descendants of Helm’s sister, beginning with [frealaf/Fréaláf]. White flowers called [evermind/simbelmynë] grow on the turf in every season."},
-      {"sources": ["VI6", "AR"], "heading": "The eighth grave in the second row", "body": "When [theoden/Théoden] is brought home, the Riders of the King’s House ride round his grave on white horses. Together they sing of Théoden. Gléowine, his minstrel, composed the song and never made another. [merry/Merry] stands at the foot of the mound and says goodbye in his own language. A new line of kings begins in turn with a sister’s son, [eomer/Éomer]."}
+      {"sources": ["VI6", "AR"], "heading": "The eighth grave in the second row", "body": "When [theoden/Théoden] is brought home, the Riders of the King’s House ride round his grave on white horses. Together they sing of Théoden. Gléowine, his minstrel, composed the song and never made another. [merry/Merry] stands at the foot of the mound, weeps and says farewell. A new line of kings begins in turn with a sister’s son, [eomer/Éomer]."}
     ],
     "links": ["meduseld"],
     "facts": [
@@ -1813,7 +1813,7 @@
     "aliases": ["Pillars of the Kings", "Gates of Argonath", "Gates of Gondor"],
     "kind": "River monuments",
     "text": [
-      {"sources": ["A4", "II9"], "body": "King [romendacil/Rómendacil II] fortified the western bank of the [river-anduin/Anduin] against attack from the east. At the entrance to [nen-hithoel] he set up two colossal figures of the founders of Gondor, [isildur] and [anarion/Anárion]. Each holds an axe and raises a hand towards anyone approaching from the north."},
+      {"sources": ["A4", "II9"], "body": "As regent, [romendacil/Rómendacil II] fortified the western bank of the [river-anduin/Anduin] against attack from the east. At the entrance to [nen-hithoel] he set up two colossal figures of the founders of Gondor, [isildur] and [anarion/Anárion]. Each holds an axe and raises a hand towards anyone approaching from the north."},
       {"sources": ["II9"], "heading": "The returning heir", "body": "[frodo/Frodo] crouches in the little boat under the sheer cliffs. The man steering him through the narrow water seems to have changed. For a moment he sees in [aragorn/Aragorn] the exile returning to his own country. The statues are worn, their old frontier no longer secure, but they still have power over the imagination of a king."}
     ],
     "links": ["region-gondor"],

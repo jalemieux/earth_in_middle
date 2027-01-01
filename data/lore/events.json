@@ -673,7 +673,7 @@
     "setting": "osgiliath",
     "kind": "Third Age",
     "text": [
-      {"sources": ["B3", "A4"], "body": "Sickness travels out of the east, through the southern kingdoms and north into Eriador. In [osgiliath] [telemnar/King Telemnar] and his children die. [tarondor/Tarondor], his nephew, moves his household to Minas Anor. The shortage of men brings an end to the close watch on Mordor."},
+      {"sources": ["B3", "A4"], "body": "Sickness travels out of the east, through the southern kingdoms and north into Eriador. [osgiliath] suffers especially. [telemnar/King Telemnar] and his children die. [tarondor/Tarondor], his nephew, moves his household to Minas Anor. The shortage of men brings an end to the close watch on Mordor."},
       {"sources": ["A3"], "heading": "An emptier North", "body": "The last of the [dunedain/Dúnedain] of Cardolan perish. Soon after, evil spirits enter the tombs on the [barrow-downs]. The hobbits of the newly founded Shire suffer great loss too, though they survive as a people."}
     ],
     "when": "3-1635",
@@ -706,7 +706,7 @@
     "kind": "Third Age",
     "text": [
       {"sources": ["A3", "A4", "B3"], "body": "The relief fleet of [earnur] comes too late for [arvedui]. With the Elves of Lindon, survivors of the North and a force from Rivendell, the southern army catches the host of Angmar on the plain west of [fornost]. A sweep of cavalry cuts off the retreat."},
-      {"sources": ["A4"], "heading": "The prophecy", "body": "The enemy captain escapes. [glorfindel] warns Eärnur against pursuit and speaks of a death beyond the power of a man to bring about. Nearly a thousand years later a hobbit and a woman meet the [witch-king/Witch-king of Angmar] before the walls of Gondor."}
+      {"sources": ["A4"], "heading": "The prophecy", "body": "The enemy captain escapes. [glorfindel] warns Eärnur against pursuit and speaks of a death beyond the power of a man to bring about. More than a thousand years later a hobbit and a woman meet the [witch-king/Witch-king of Angmar] before the walls of Gondor."}
     ],
     "when": "3-1975",
     "date": "1975 · Third Age",

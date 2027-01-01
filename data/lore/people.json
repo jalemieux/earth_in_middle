@@ -468,7 +468,7 @@
     "aliases": ["Finduilas", "Finduilas of Gondor"],
     "kind": "Lady of Gondor",
     "text": [
-      {"sources": ["A4", "B3"], "body": "A daughter of Prince Adrahil of [dol-amroth], Finduilas married [denethor/Denethor] in 2976. The people of Minas Tirith loved her. In the high stone city she missed the sea and the open south. She lived in the shadow of Mordor for only twelve years."},
+      {"sources": ["A4", "B3"], "body": "A daughter of Prince Adrahil of [dol-amroth], Finduilas married [denethor/Denethor] in 2976. Denethor loved her dearly. In the high stone city she missed the sea and the open south. She lived in the shadow of Mordor for only twelve years."},
       {"sources": ["A4", "V1"], "heading": "What her sons lost", "body": "[boromir] was ten when his mother died and [faramir] was five. Their father became a sterner and more solitary man. Their mother’s brother [imrahil/Imrahil] lived to ride into the city in their hour of need."}
     ],
     "bonds": [{"id": "denethor", "label": "Husband"}, {"id": "boromir", "label": "Elder son"}, {"id": "faramir", "label": "Younger son"}, {"id": "imrahil", "label": "Brother"}],
@@ -1030,7 +1030,7 @@
     "aliases": ["Durin I", "Durin", "Father of the Longbeards"],
     "kind": "First of the Seven Fathers",
     "text": [
-      {"sources": ["AD", "S2"], "body": "The eldest of the fathers of the [dwarves] woke alone at [mount-gundabad]. His wanderings brought him to a pool beneath the mountains. There he saw a crown of stars above his reflected head and chose the valley for his home. The halls he began would grow into [moria]."},
+      {"sources": ["AD", "S2"], "body": "A late account says the eldest of the fathers of the [dwarves] woke alone at [mount-gundabad]. His wanderings brought him to a pool beneath the mountains. There he saw a crown of stars above his reflected head and chose the valley for his home. The halls he began would grow into [moria]."},
       {"sources": ["II4", "AD"], "heading": "A crown still visible", "body": "[gimli] sings of a world young enough to have mountains without names. When he finally shows Frodo [mirrormere], the stars are still there, visible in full daylight. The crown awaits the waking of Durin again."},
       {"sources": ["AD"], "heading": "Seven lives", "body": "His people gave the founder’s name to heirs so like him that they believed their father returned. Durin VI was killed when the miners woke the [balrog]. The genealogy looks forward to a seventh, called the Last."}
     ],
@@ -1064,7 +1064,7 @@
     "kind": "King under the Mountain",
     "text": [
       {"sources": ["AD", "H1"], "body": "After dragons drove his family from the [region-grey-mountains], Thrór returned to [erebor]. His brother Grór went east to the [iron-hills]. Trade between the two and the growth of [dale] made the Mountain a prize worth crossing the Waste for. [smaug] took it in 2770."},
-      {"sources": ["AD", "H1"], "heading": "Two inheritances", "body": "Thrór escaped with a key and a map. Years later, impoverished and restless, he gave his son the last of the [seven-rings/Seven Rings] still in Dwarf hands and set off with one companion, Nár. The open gate of [moria] tempted him inside. [azog] sent his head out to Nár with an insult carved into it."},
+      {"sources": ["AD", "H1"], "heading": "Two inheritances", "body": "Thrór escaped with a key and a map. Years later, impoverished and restless, he gave his son the last of the [seven-rings/Seven Rings] still in Dwarf hands and set off with one companion, Nár. The open gate of [moria] tempted him inside. [azog] flung his body out to Nár, with the name Azog branded on the severed head."},
       {"sources": ["AD"], "body": "The map eventually brought his grandson home. The ring led his son towards a quite different door, in [dol-guldur]."}
     ],
     "bonds": [{"id": "thrain", "label": "Son and heir in exile"}, {"id": "thorin", "label": "Grandson who carries the key"}],
@@ -1097,7 +1097,7 @@
     "gateway": "Azog",
     "kind": "Orc chieftain of Moria",
     "text": [
-      {"sources": ["AD"], "body": "In 2790 [thror] entered [moria] in the belief that he was coming home. Azog killed him, cut his own name into the dead king’s forehead and threw a purse of small coins after the head as payment to the messenger. That name gave the scattered houses of the Dwarves a single enemy."},
+      {"sources": ["AD"], "body": "In 2790 [thror] entered [moria] in the belief that he was coming home. Azog killed him, branded his own name on the dead king’s forehead and threw a small bag of coins at the messenger as his fee. That name gave the scattered houses of the Dwarves a single enemy."},
       {"sources": ["AD"], "heading": "Nine years later", "body": "At the [east-gate] Azog killed Náin of the Iron Hills. Only then did he see the rout of his army. Náin’s young son caught him before he could get back inside. The purse went into Azog’s mouth."}
     ],
     "bonds": [{"id": "dain", "label": "Náin’s son and avenger"}, {"id": "bolg", "label": "Son who later marched on Erebor"}],
@@ -1316,7 +1316,7 @@
     "gateway": "Balbo Baggins",
     "kind": "Hobbit of the Shire",
     "text": [
-      {"sources": ["C", "I1"], "body": "Start at the top of the published Baggins tree and one marriage joins two familiar names. Balbo and [berylla] had five children. Follow their eldest son [mungo] to reach [bilbo/Bilbo]. Follow the younger son [largo] to reach [frodo/Frodo] one generation further down."},
+      {"sources": ["C", "I1"], "body": "Start at the top of the published Baggins tree and one marriage joins two familiar names. Balbo and [berylla] had five children. Follow their eldest son [mungo] to reach [bilbo/Bilbo]. Follow the youngest son [largo] to reach [frodo/Frodo] one generation further down."},
       {"sources": ["I1", "C"], "heading": "The two ways round", "body": "By this line Bilbo and Frodo are second cousins once removed. The Tooks give them a shorter connection. Their mothers, [belladonna] and [primula], were aunt and niece. [gaffer/The Gaffer] has both calculations ready for the company at the [ivy-bush/Ivy Bush]."}
     ],
     "facts": [{"label": "Born", "value": "1167, Shire-reckoning", "sources": ["C"]}, {"label": "Married", "value": "[berylla/Berylla Boffin]", "sources": ["C"]}]
@@ -1539,7 +1539,7 @@
     "aliases": ["Saradoc Scattergold"],
     "kind": "Master of Buckland",
     "text": [
-      {"sources": ["C", "BA"], "body": "Son of [rorimac] and Menegilda Goold, Saradoc became Master of Buckland seven years after the farewell party. He and [esmeralda] had one son, [merry/Merry]. When that son returned from war in the South, he had more than twenty years to wait before succeeding his father."},
+      {"sources": ["C", "BA"], "body": "Son of [rorimac] and Menegilda Goold, Saradoc became Master of Buckland seven years after the farewell party. He and [esmeralda] had one son, [merry/Merry]. When that son returned from war in the South, he had thirteen years to wait before succeeding his father."},
       {"sources": ["C", "BA"], "body": "The two Masters earned different bynames. Saradoc is remembered as Scattergold. His son became the Magnificent."}
     ],
     "links": ["bucklebury"],
@@ -1719,7 +1719,7 @@
     ],
     "bonds": [{"id": "elfstan", "label": "Son"}],
     "links": ["red-book", "sam"],
-    "facts": [{"label": "Home", "value": "Greenholm in the Westfarthing", "sources": ["BA"]}, {"label": "Office", "value": "Warden of the Westmarch from Shire year 1455", "sources": ["BA"]}]
+    "facts": [{"label": "Home", "value": "Greenholm on the Far Downs", "sources": ["BA"]}, {"label": "Office", "value": "Warden of the Westmarch from Shire year 1462", "sources": ["BA"]}]
   },
   {
     "id": "elfstan",
@@ -1892,7 +1892,7 @@
     "kind": "Daughter of Gram",
     "text": [
       {"sources": ["AR"], "body": "The succession to [region-rohan] turns on this daughter of King [gram/Gram]. In the [long-winter/Long Winter] her brother [helm] and both his sons died. The man who drove the usurper from [meduseld] and restored the royal house was Hild’s son."},
-      {"sources": ["AR"], "body": "The new line is counted separately in the annals. Its first king bears his mother’s name in his own, [frealaf]."}
+      {"sources": ["AR"], "body": "The new line is counted separately in the annals. Its first king, [frealaf], is also called Hildeson after his mother."}
     ],
     "links": ["wulf", "edoras"],
     "facts": [{"label": "House", "value": "The [rohirrim/Rohirrim] of the line of Eorl", "sources": ["AR"]}, {"label": "Son", "value": "[frealaf], founder of the second line", "sources": ["AR"]}]
@@ -1967,7 +1967,7 @@
     "aliases": ["Elfwine"],
     "kind": "Son of Éomer",
     "text": [
-      {"sources": ["AR", "Dol"], "body": "Elfwine was born of the marriage of [eomer] and [lothiriel], daughter of the Prince of Dol Amroth. The wedding took place in the year after the war. In their son the new royal line of Rohan and the maritime house of Belfalas meet."},
+      {"sources": ["AR", "Dol"], "body": "Elfwine was born of the marriage of [eomer] and [lothiriel], daughter of the Prince of Dol Amroth. The wedding took place in the last year of the Third Age. In their son the new royal line of Rohan and the maritime house of Belfalas meet."},
       {"sources": ["AR"], "body": "The account of the Mark carries Éomer’s reign into the Fourth Age. Elfwine’s name takes the family history one generation beyond the riders who knew the Fellowship."}
     ],
     "bonds": [{"id": "imrahil", "label": "Maternal grandfather"}],
@@ -2039,7 +2039,7 @@
     "aliases": ["Arathorn son of Arador"],
     "kind": "Chieftain of the Dúnedain",
     "text": [
-      {"sources": ["A5"], "body": "Dírhael thought Arathorn too old and stern for his young daughter, and foresaw an early death for him. His wife Ivorwen drew the opposite conclusion from the danger. If a child of this marriage was to be born, there was little time to lose."},
+      {"sources": ["A5"], "body": "Dírhael thought his daughter too young to marry the stern Arathorn, and foresaw an early death for him. His wife Ivorwen drew the opposite conclusion from the danger. If a child of this marriage was to be born, there was little time to lose."},
       {"sources": ["A3", "A5"], "heading": "A short succession", "body": "Arathorn married [gilraen/Gilraen] in 2929, succeeded [arador] the next year and became a father in 2931. On a ride against Orcs with the sons of Elrond two years later, an arrow took him in the eye. He was sixty."}
     ],
     "bonds": [{"id": "aragorn", "label": "Son fostered in Rivendell"}, {"id": "elladan", "label": "Companion on the fatal ride"}, {"id": "elrohir", "label": "Companion on the fatal ride"}],
@@ -2058,7 +2058,7 @@
     "kind": "Woman of the northern Dúnedain",
     "text": [
       {"sources": ["A5", "B3"], "body": "Gilraen married [arathorn] in 2929. Four years later, widowed, she took their son into [rivendell]. There [elrond/Elrond] took the boy as his own and concealed his name, for the Enemy was looking for the heir of Isildur. In the house he was called Estel, hope."},
-      {"sources": ["A5"], "heading": "What hope cost", "body": "Gilraen was the first to hear of her son’s love for [arwen/Arwen]. She understood the price it would exact from Elrond. Many years later she went back to her own people. Her last exchange with her son turns on the two meanings of the name she had given up so much to protect."},
+      {"sources": ["A5"], "heading": "What hope cost", "body": "Gilraen was the first to hear of her son’s love for [arwen/Arwen]. She feared that Elrond would not approve. A few years later she went back to her own people. Her last exchange with her son turns on the two meanings of the name she had given up so much to protect."},
       {"sources": ["B3"], "body": "She died in 3007, twelve years before his coronation."}
     ],
     "bonds": [{"id": "aragorn", "label": "Son known as Estel"}],
@@ -3990,7 +3990,7 @@
     "gateway": "Náin II",
     "kind": "King of Durin’s Folk",
     "text": [
-      {"sources": ["AD", "B3"], "body": "In Náin’s time most of the Longbeards had gathered in the [region-grey-mountains]. The northern wastes still held dragons. In 2570 they began to trouble the Dwarves again. Náin died in 2585 and left his son [dain-i] a kingdom already at war."},
+      {"sources": ["AD", "B3"], "body": "In Náin’s time most of the Longbeards had gathered in the [region-grey-mountains]. The northern wastes still held dragons. About 2570 they began to trouble the Dwarves again. Náin died in 2585 and left his son [dain-i] a kingdom already at war."},
       {"sources": ["AD"], "heading": "The two branches", "body": "The elder line leads to Thorin Oakenshield and Dáin Ironfoot. The younger, through [borin], leads to Balin of Moria and Gimli of the Fellowship."}
     ],
     "links": ["thorin", "balin", "gimli"],
@@ -4444,7 +4444,7 @@
     "kind": "First of the Mearas of the Mark",
     "text": [
       {"sources": ["AR"], "body": "The white stallion killed [leod] by throwing him. His young son [eorl/Eorl] claimed the horse’s service as the price of his father’s death. Felaróf submitted. He understood human speech and Eorl needed neither bit nor bridle to ride him."},
-      {"sources": ["AR"], "body": "Together they made the ride that changed the fate of Gondor. They fell together in battle in the Wold. The first of the mounds outside [edoras] holds the first king of Rohan and his horse."}
+      {"sources": ["AR"], "body": "Together they made the ride that changed the fate of Gondor. Eorl fell in battle in the Wold. The first of the mounds outside [edoras] holds the first king of Rohan and his horse."}
     ],
     "links": ["mearas", "shadowfax", "battle-celebrant", "the-wold"],
     "facts": [{"label": "Rider", "value": "[eorl/Eorl] the Young", "sources": ["AR"]}, {"label": "Line", "value": "Ancestor of the [mearas/Mearas]", "sources": ["AR"]}]
@@ -4802,7 +4802,7 @@
     "aliases": ["Primrose Gamgee"],
     "kind": "Hobbit of Bag End",
     "text": [
-      {"sources": ["C", "VI9"], "body": "One sister carries the name of a golden star-shaped flower from Lórien. Another, [daisy-gardner/Daisy], shares a name with her aunt. Primrose adds a third flower to the names [sam/Sam] and Rose chose for their daughters."},
+      {"sources": ["C", "VI9"], "body": "One sister carries the name of a golden star-shaped flower from Lórien. Another, [daisy-gardner/Daisy], shares a name with her aunt. Primrose adds another flower to the names [sam/Sam] and Rose chose for their daughters."},
       {"sources": ["C"], "body": "Primrose comes between Daisy and [bilbo-gardner/Bilbo] on the family tree. The dates beside the three names cover just four years of a very full household."}
     ],
     "facts": [{"label": "Born", "value": "1435, Shire-reckoning", "sources": ["C"]}, {"label": "Family", "value": "Ninth child of Sam and [rose-cotton], fifth daughter", "sources": ["C"]}]
@@ -5333,7 +5333,7 @@
     "kind": "Hobbit of the Shire",
     "text": [
       {"sources": ["C"], "body": "Pervinca was the youngest of the three daughters of [paladin/Paladin] and [eglantine/Eglantine]. Her younger brother [pippin/Pippin] was born five years after her."},
-      {"sources": ["C", "I1"], "body": "The record places all four children among the guests in the great pavilion at [bilbo/Bilbo’s] birthday. Another cousin their age, [melilot/Melilot Brandybuck], was to make a more conspicuous appearance during the speech."}
+      {"sources": ["C", "I1"], "body": "The record places all four children among the guests in the great pavilion at [bilbo/Bilbo’s] birthday. Another young guest, [melilot/Melilot Brandybuck], was to make a more conspicuous appearance during the speech."}
     ],
     "facts": [{"label": "Born", "value": "1385, Shire-reckoning", "sources": ["C"]}, {"label": "Elder sisters", "value": "[pearl/Pearl] and [pimpernel/Pimpernel]", "sources": ["C"]}]
   },
@@ -6264,7 +6264,7 @@
     "aliases": ["Daughter of Vidugavia"],
     "kind": "Northwoman and queen of Gondor",
     "text": [
-      {"sources": ["A4"], "body": "A princess of the Northmen came south with [valacar/Valacar], bringing a household and a son called Vinitharya. The people of Gondor admired her beauty and courage. Her place of birth and the length of her life became matters of state."},
+      {"sources": ["A4"], "body": "A princess of the Northmen came south with [valacar/Valacar], with their son Vinitharya. She was a fair and noble lady. Her race and the shortness of her life became matters of state."},
       {"sources": ["A4"], "heading": "What the years showed", "body": "Vidumavi died before her long-lived husband. Opponents of the marriage claimed her son would weaken the royal line. [eldacar/Eldacar] returned from exile, outlived his rival and reached an age comparable to those of the kings before him."}
     ],
     "facts": [{"label": "Father", "value": "[vidugavia]", "sources": ["A4"]}, {"label": "Country of origin", "value": "[region-rhovanion]", "sources": ["A4"]}],
@@ -6306,7 +6306,7 @@
     "aliases": ["Castamir", "Captain of Ships", "The Usurper"],
     "kind": "King of Gondor during the Kin-strife",
     "text": [
-      {"sources": ["A4"], "body": "With the fleet behind him and a claim of his own through a younger branch of the royal house, Castamir took the throne from [eldacar/Eldacar]. What happened at [osgiliath/Osgiliath] turned even some of the victor’s friends against him. He had the captive prince [ornendil/Ornendil] killed."},
+      {"sources": ["A4"], "body": "With the fleet behind him and a claim of his own through a younger branch of the royal house, Castamir took the throne from [eldacar/Eldacar]. What happened at [osgiliath/Osgiliath] was long remembered against him. He had the captive prince [ornendil/Ornendil] killed."},
       {"sources": ["A4"], "heading": "A capital on the coast", "body": "Castamir wanted his seat of government at [pelargir/Pelargir]. When Eldacar came south to reclaim the kingdom the inland provinces welcomed him. Castamir died fighting at the [river-erui/Erui]. His sons and much of the fleet survived. In their hands Umbar became a base for war against Gondor."}
     ],
     "facts": [{"label": "Reigned", "value": "1437–1447, Third Age", "sources": ["A2", "A4"]}, {"label": "Power base", "value": "The fleet and the southern ports", "sources": ["A4"]}],
@@ -6345,7 +6345,7 @@
     "gateway": "Telemnar",
     "kind": "King of Gondor",
     "text": [
-      {"sources": ["A4"], "body": "His father Minardil was killed at [pelargir/Pelargir] in a raid by the descendants of [castamir/Castamir]. Telemnar began to equip a fleet against [umbar/Umbar]. Before his preparations could bear fruit, the [great-plague/Great Plague] came out of the east."},
+      {"sources": ["A4"], "body": "His father Minardil was killed at [pelargir/Pelargir] in a raid by the descendants of [castamir/Castamir]. Soon after Telemnar became king, the [great-plague/Great Plague] came out of the east."},
       {"sources": ["A4", "B3"], "heading": "A household lost", "body": "The king and all his children died. The [white-tree/White Tree] died too, though a sapling survived. The task of restoring a devastated kingdom fell to Telemnar’s nephew [tarondor/Tarondor]."}
     ],
     "facts": [{"label": "Reigned", "value": "1634–1636, Third Age", "sources": ["A2"]}, {"label": "Father", "value": "Minardil", "sources": ["A2", "A4"]}],

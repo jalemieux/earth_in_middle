@@ -297,7 +297,7 @@
     "aliases": ["Dúnadan", "Men of the West", "Rangers of the North", "Northern Dúnedain"],
     "kind": "Númenóreans and their descendants",
     "text": [
-      {"sources": ["A1", "A2", "F"], "body": "The name means Men of the West. The survivors of the Downfall established kingdoms on either side of the Misty Mountains, carrying with them the use of Elvish names, a tradition of long life and the memory of an island their children would never see."},
+      {"sources": ["A1", "A2", "F"], "body": "The name means Men of the West. The survivors of the Downfall established kingdoms in the North-west of Middle-earth, carrying with them the use of Elvish names, a tradition of long life and the memory of an island their children would never see."},
       {"sources": ["A3", "Pro"], "heading": "Keepers of a vanished country", "body": "In the North the royal line survived as chieftains after the fall of Arthedain. [rivendell] kept the heirlooms and fostered the heirs. [rangers-north/Rangers] walked the roads and guarded the Shire so quietly that its people mostly knew nothing of the protection."},
       {"sources": ["I10", "II2", "VI7"], "heading": "A reputation at Bree", "body": "The innkeeper warns the hobbits about Strider. At the Council, Aragorn can explain what that mistrust costs. When the Rangers leave for the war, the people of [bree] have a chance to learn what their absence means."}
     ],
@@ -715,7 +715,7 @@
     "aliases": ["Wights", "Wight of the Barrow-downs"],
     "kind": "Spirits of the Downs",
     "text": [
-      {"sources": ["A3", "B3"], "body": "After plague destroyed the last people of Cardolan, evil spirits came out of Angmar and entered the old mounds. The dead of the North had been buried there long before. The histories distinguish the intruders from the people whose tombs they occupied."},
+      {"sources": ["A3", "B3"], "body": "After plague destroyed the last of the Dúnedain of Cardolan, evil spirits came out of Angmar and entered the old mounds. The dead of the North had been buried there long before. The histories distinguish the intruders from the people whose tombs they occupied."},
       {"sources": ["I8"], "heading": "A memory in the dark", "body": "When [merry/Merry] wakes from the spell in the barrow he speaks for a moment as if he had fallen in battle against men of Carn Dûm. [tom] brings the hobbits out, breaks the spell on the treasure and gives them blades forged in the old war."}
     ],
     "links": ["barrow-downs", "barrow-blades", "region-cardolan", "carn-dum"]
