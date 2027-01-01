@@ -21,7 +21,7 @@
     "aliases": ["Bilbo’s journey home", "Back Again"],
     "kind": "Winter 2941 to June 2942",
     "text": [
-      {"sources": ["H17", "H18"], "body": "The journey begins with a farewell. [thorin/Thorin] and [bilbo/Bilbo] make peace while there is still time. The Dwarves offer Bilbo a reward far larger than he can conveniently carry. He settles for two small chests, one of silver and one of gold."},
+      {"sources": ["H17", "H18"], "body": "The journey begins with a farewell. [thorin/Thorin] and [bilbo/Bilbo] make peace while there is still time. [bard/Bard] offers Bilbo a reward far larger than he can conveniently carry. He settles for two small chests, one of silver and one of gold."},
       {"sources": ["H18"], "heading": "A different way round the forest", "body": "Bilbo, Gandalf and [beorn] travel north of Mirkwood. There is no need to go back into the darkness of the trees. They spend midwinter in Beorn’s hall and wait for the spring before crossing the mountains again."},
       {"sources": ["H19"], "heading": "The auction at Bag End", "body": "At [rivendell] Bilbo hears what Gandalf was doing while the Dwarves were in the forest. On the road west they recover gold they buried near the trolls. The real surprise awaits in the Shire. On 22 June he gets back to [bag-end] in time to interrupt the sale of his own possessions."},
       {"sources": ["H19", "I1"], "heading": "A traveller comes to stay", "body": "It takes years to put his affairs in order. News from the Mountain comes with a visit from [balin] and [gandalf]. For the rest of Bilbo’s long stay in the Shire the road can bring old friends to his door."}

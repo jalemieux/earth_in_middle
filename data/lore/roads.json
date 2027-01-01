@@ -673,7 +673,7 @@
     "kind": "Trail on the Lonely Mountain",
     "text": [
       {"sources": ["H11", "H13"], "body": "A guard post on [ravenhill] looks down towards the ruins of Dale. On the Mountain above, the company searches among ledges and grassy shelves for the [erebor-hidden-door/hidden door]. They need a place where the last light of the setting sun can reach the wall."},
-      {"sources": ["H12", "H13"], "heading": "A path cut off", "body": "When [smaug] attacks the ledge he cuts off the very retreat the Dwarves were counting on. They reach Ravenhill again only after crossing the Mountain from the inside."}
+      {"sources": ["H12", "H13"], "heading": "A path cut off", "body": "When [smaug] attacks the ledge he cuts off the very retreat the Dwarves were counting on. They reach Ravenhill only after crossing the Mountain from the inside."}
     ],
     "note": "The atlas supplies an exterior trail on the spur. The books describe separate parts of the search and escape.",
     "facts": [

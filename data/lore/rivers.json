@@ -484,13 +484,13 @@
     "aliases": ["River Running", "Running River", "Celduin"],
     "kind": "River of Dale",
     "text": [
-      {"sources": ["H13", "Wild"], "body": "The river begins inside the [great-chamber/Great Chamber of Thrór]. It runs out through the Front Gate, bends around [dale] and feeds the [long-lake/Long Lake]. South of the falls below the lake the waters travel on towards the plains and ultimately the [sea-of-rhun/Sea of Rhûn]."},
+      {"sources": ["H13", "Wild"], "body": "The river begins inside the Mountain, just beyond the [great-chamber/Great Chamber of Thrór]. It runs out through the Front Gate, bends around [dale] and feeds the [long-lake/Long Lake]. South of the falls below the lake the waters travel on towards the plains and ultimately the [sea-of-rhun/Sea of Rhûn]."},
       {"sources": ["H9", "H10"], "heading": "A trade route in a song", "body": "Wine and other goods travel towards Lake-town from the south. Barrels move between the lake and the Elvenking’s cellars. When a song promises that the river will run with gold again, the listeners have very good reasons to want the old exchanges between Mountain, lake and forest restored."},
       {"sources": ["Map", "AD"], "heading": "The country of the Bardings", "body": "The [river-carnen/Redwater] joins the river on the eastern plain. In the days of King Brand the growing power of Dale reached towards these waters and brought the kingdom into conflict with allies of Mordor."}
     ],
     "links": ["lake-town", "dorwinion"],
     "facts": [
-      {"label": "Source", "value": "A spring in the [great-chamber/Great Chamber of Thrór] under the Lonely Mountain", "sources": ["H13"]},
+      {"label": "Source", "value": "A spring just beyond the [great-chamber/Great Chamber of Thrór] under the Lonely Mountain", "sources": ["H13"]},
       {"label": "Towns", "value": "[dale] and [lake-town] on the upper route", "sources": ["H10", "Map"]},
       {"label": "Destination", "value": "The [sea-of-rhun/Sea of Rhûn] after the [river-carnen/Redwater] joins it", "sources": ["Map"]}
     ]
@@ -501,8 +501,8 @@
     "aliases": ["Forest River of Mirkwood"],
     "kind": "River of the Woodland Realm",
     "text": [
-      {"sources": ["Wild", "H9"], "body": "From the Grey Mountains the river flows under the trees of northern Mirkwood. It receives the black [enchanted-stream/Enchanted Stream] and passes the stone bridge before the great doors of the [elvenkings-halls/Elvenking’s Halls]. Inside the hill a channel of water gives the cellars an outlet."},
-      {"sources": ["H9", "H10"], "heading": "An unpromising voyage", "body": "[bilbo/Bilbo] rides outside a barrel while the Dwarves suffer inside theirs. Raft-elves gather the barrels and lash them together. When the river widens at last, Bilbo sees the Lonely Mountain over the trees and understands where the next and much harder part of his job will begin."}
+      {"sources": ["Wild", "H9"], "body": "From the Grey Mountains the river flows under the trees of northern Mirkwood. It receives the black [enchanted-stream/Enchanted Stream] and passes under the bridge before the great doors of the [elvenkings-halls/Elvenking’s Halls]. Inside the hill a channel of water gives the cellars an outlet."},
+      {"sources": ["H9", "H10"], "heading": "An unpromising voyage", "body": "[bilbo/Bilbo] rides outside a barrel while the Dwarves suffer inside theirs. Raft-elves gather the barrels and lash them together. When the trees end and the river spreads into marshes, Bilbo sees the Lonely Mountain and understands where the next and much harder part of his job will begin."}
     ],
     "links": ["long-lake"],
     "facts": [
