@@ -1,4 +1,4 @@
-import { art, fullAtlasLink, hasFullAtlas } from './art'
+import { art, atlasLink, fullAtlasLink, hasFullAtlas } from './art'
 import { escapeHTML as esc } from '../ui/icons'
 import { comparisonLink, groups, matches, openingPair, person, spotlights, suggestedPair, type Group, type Page, type Pair } from './catalog'
 import { icon } from './icons'
@@ -13,6 +13,20 @@ export function furtherReading(pool: Profile[], { query, group }: Filters) {
   return lookup(query, biographies, true).filter(a => !visible.has(a.id))
 }
 
+// The header menus and the welcome page list the same sections.
+export function loreSections() {
+  const shelf = (name: string, label: string) => `<a href="#lore=library" data-lore="library" data-lore-shelf="${name}">${label}</a>`
+  const reading = (id: string, label: string) => `<a href="#lore=${id}" data-lore="${id}">${label}</a>`
+  return `<a href="#characters">Characters</a>${shelf('Places', 'Places')}${shelf('Peoples', 'Races')}` +
+    reading('families', 'Family trees') + reading('timeline', 'Timeline') + reading('books', 'By book')
+}
+
+// The offline guide has one illustrated map in place of the 3D destinations.
+export function atlasSections() {
+  const link = (target: string, label: string) => `<a href="${hasFullAtlas ? fullAtlasLink(target) : atlasLink()}">${label}</a>`
+  return link('route=all', 'Book journeys') + link('places', 'Visit places')
+}
+
 export function header(page: Page, pair: Pair) {
   const compare = page.type === 'profile' && page.profile !== pair.left && page.profile !== pair.right
     ? suggestedPair(page.profile) : pair
@@ -21,10 +35,19 @@ export function header(page: Page, pair: Pair) {
   return `<div class="wrap mast">
     <a class="brand" href="#welcome" aria-label="Middle-earth home"${active('welcome')}><img src="${art('/mountains.svg')}" width="54" height="42" alt="">Middle-earth</a>
     <nav aria-label="Guide">
-      <a href="#characters"${active('characters')}>${icon('BookOpen', 21)} Characters</a>
-      <a href="#lore=library" data-lore="library" aria-label="Lore library">${icon('ScrollText',20)} Lore</a>
-      <a href="${comparisonLink(compare)}"${active('compare')}>${icon('Swords', 22)} 1 vs 1</a>
-      <a href="#favorites"${active('favorites')}>${icon('Heart', 20)} Favorites</a>
+      <details class="menu" name="mast-menu">
+        <summary>${icon('Map', 20)} Atlas ${icon('ChevronDown', 15)}</summary>
+        <div>${atlasSections()}${hasFullAtlas ? `<a href="${fullAtlasLink('directions')}">Plan your own journey</a>` : ''}</div>
+      </details>
+      <details class="menu" name="mast-menu">
+        <summary${['characters', 'profile', 'compare', 'favorites'].includes(page.type) ? ' aria-current="true"' : ''}>${icon('ScrollText', 20)} Lore ${icon('ChevronDown', 15)}</summary>
+        <div>
+          <a href="#lore=library" data-lore="library">All lore</a>
+          ${loreSections().replace('href="#characters"', 'href="#characters"' + active('characters'))}
+          <a href="${comparisonLink(compare)}"${active('compare')}>1 vs 1</a>
+          <a href="#favorites"${active('favorites')}>Favorites</a>
+        </div>
+      </details>
     </nav>
     <div class="mast-tools">
       <a class="atlas-link" aria-label="${atlasTitle}" href="${fullAtlasLink()}"${hasFullAtlas ? '' : active('atlas')}>${icon('Map', 19)} <span>${atlasTitle}</span> ${icon('ArrowUpRight', 15)}</a>

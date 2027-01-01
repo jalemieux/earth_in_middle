@@ -2,6 +2,7 @@ import './welcome.css'
 import { art, atlasLink, fullAtlasLink, hasFullAtlas, portable, wifi } from './art'
 import { comparisonLink, person, suggestedPair } from './catalog'
 import { listenButton } from './detail'
+import { atlasSections, loreSections } from './gallery'
 import { icon } from './icons'
 import { welcomeCopy } from './welcomeCopy'
 
@@ -64,14 +65,18 @@ export function welcomePage() {
           </div>
           <h1 data-read>${copy.heading.replace('Middle-earth','<span>Middle-earth</span>')}</h1>
           <p data-read>${copy.intro.replace(/The Hobbit|The Lord of the Rings/g,'<em>$&</em>')}</p>
-          <div class="actions">
-            <a class="gold" href="#characters" data-read><span>${copy.explore.replace('Explore ','<span class="explore-verb">Explore </span>')}</span> ${icon('ArrowRight', 19)}</a>
-            <button class="gold" data-lore="library" aria-describedby="lore-examples" data-read>${icon('BookOpen', 19)} ${copy.lore}</button>
-          </div>
-          <p id="lore-examples" data-read>${copy.examples}</p>
-          <div class="actions">
-            <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${copy.atlas}</a>
-            ${copy.journey ? `<a class="outline" href="${fullAtlasLink('directions')}" data-read>${icon('Route', 19)} ${copy.journey}</a>` : ''}
+          <div class="realms">
+            <section aria-labelledby="realm-lore">
+              <h2 id="realm-lore">Lore</h2>
+              <button class="gold" data-lore="library" aria-describedby="lore-examples" data-read>${icon('BookOpen', 19)} ${copy.lore}</button>
+              <p id="lore-examples" data-read>${copy.examples}</p>
+              <nav aria-label="Lore sections">${loreSections()}</nav>
+            </section>
+            <section aria-labelledby="realm-atlas">
+              <h2 id="realm-atlas">Atlas</h2>
+              <a class="outline open-atlas" href="${fullAtlasLink()}" data-read>${icon('Map', 21)} ${copy.atlas}</a>
+              <nav aria-label="Atlas sections">${atlasSections()}${copy.journey ? `<a href="${fullAtlasLink('directions')}" data-read>${copy.journey}</a>` : ''}</nav>
+            </section>
           </div>
         </div>
         ${wifi ? joinCode(art('/join.png'), new URL(location.href)) : ''}

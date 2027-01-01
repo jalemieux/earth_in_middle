@@ -2,7 +2,7 @@
 
 Explore the landscape, plan an overland journey, follow the book itineraries or step into a settlement. The atlas runs locally on this Mac.
 
-Double-click **[Open Middle-earth.command](Open%20Middle-earth.command)**. The launcher checks the terrain, updates the app if necessary and opens [the atlas](http://127.0.0.1:4731/). Reopening it reuses the running server. The [character guide](docs/character-guide.md) has its own launcher.
+Double-click **[Open Middle-earth.command](Open%20Middle-earth.command)**. The launcher checks the terrain, updates the app if necessary and opens [the atlas](http://127.0.0.1:4731/?atlas). Reopening it reuses the running server. The [character guide](docs/character-guide.md) has its own launcher.
 
 ## Start with the soundtrack
 

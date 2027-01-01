@@ -30,10 +30,10 @@ export function art(path: string) {
 // served separately, so opening a character never starts a terrain download.
 export function atlasLink(target = '') {
   if (portable) return target ? '#atlas&' + target : '#atlas'
-  return target ? '/#' + target : '/'
+  return target ? '/#' + target : '/?atlas'
 }
 
 export function fullAtlasLink(target = '') {
   if (!hasFullAtlas) return atlasLink(target)
-  return (wifi ? '/atlas/' : '/') + (target ? '#' + target : '')
+  return (wifi ? '/atlas/' : target ? '/' : '/?atlas') + (target ? '#' + target : '')
 }

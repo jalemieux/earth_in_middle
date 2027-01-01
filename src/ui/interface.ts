@@ -127,6 +127,12 @@ export class Interface {
       }catch{this.toast('This region link is invalid or belongs to another atlas version.')}
       return
     }
+    if(query.has('places')){
+      this.close()
+      this.tab='Places'
+      this.show('discover')
+      return
+    }
     const view=viewpoints.find(v=>v.id===query.get('view'))
     if(view){this.openView(view,true);return}
     if(query.has('directions')||query.has('from')||query.has('to')){
