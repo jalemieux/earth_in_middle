@@ -334,7 +334,7 @@
     "aliases": ["Southward Road", "Great South Road", "Road to Harad"],
     "kind": "North–south road in Ithilien",
     "text": [
-      {"sources": ["IV3", "IV4", "IV7"], "body": "This long road links the country of the [black-gate] with the crossings of the Poros and Harnen. [gollum] leads the hobbits south near it, careful to keep them hidden. Companies from Harad are marching the opposite way. One of them runs into [faramir/Faramir’s] ambush."},
+      {"sources": ["IV3", "IV4", "IV7"], "body": "This long road links the country of the [black-gate] with the crossings of the Poros and Harnen. [gollum] leads the hobbits south along its northern stretch, travelling by night. Companies from Harad are marching the opposite way. One of them runs into [faramir/Faramir’s] ambush."},
       {"sources": ["V10"], "heading": "A deliberate announcement", "body": "On the way back north the captains of the West have heralds sound trumpets and proclaim the return of the King. Each day they announce their whereabouts to the enemy to give two unseen travellers a little more room to move."}
     ],
     "links": ["crossroads", "north-ithilien", "crossings-of-harnen"],

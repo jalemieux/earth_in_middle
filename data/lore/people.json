@@ -4684,7 +4684,7 @@
     "kind": "Ranger of Ithilien",
     "text": [
       {"sources": ["IV4"], "body": "When the Rangers hurry away to prepare their ambush, [mablung-ranger/Mablung] and Damrod stay to guard two very unusual captives. Their conversation fills in the history of an old road. Armies from the South are using a highway made long ago by Gondor."},
-      {"sources": ["IV4"], "heading": "An unexpected arrival", "body": "The sound of fighting comes through the trees. A huge animal crashes out into the open, throwing men from its back. Sam’s delight at seeing an Oliphaunt is a great deal simpler than the Rangers’ response to a war beast running loose."}
+      {"sources": ["IV4"], "heading": "An unexpected arrival", "body": "The sound of fighting comes through the trees. A huge animal crashes out into the open, the wreck of a war tower on its back. Sam’s delight at seeing an Oliphaunt is a great deal simpler than the Rangers’ response to a war beast running loose."}
     ],
     "facts": [{"label": "Company", "value": "[rangers-ithilien]", "sources": ["IV4"]}, {"label": "Posting", "value": "The ambush near the [road-harad-road]", "sources": ["IV4"]}],
     "links": ["sam", "mumakil", "faramir"]
