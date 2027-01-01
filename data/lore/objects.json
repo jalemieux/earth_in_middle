@@ -663,7 +663,7 @@
     "aliases": ["Longbottom Leaf", "Old Toby", "Southern Star", "Westmansweed", "Galenas", "Tobacco"],
     "kind": "Herb of the Southfarthing",
     "text": [
-      {"sources": ["Pro"], "body": "[merry/Merry] wrote a small history of the subject after his travels. Tobold Hornblower first grew the prized plant in [longbottom] in Shire year 1070. Merry traced the trail farther back through Bree and down to Gondor, where people valued the fragrant flowers and knew the plant as a herb brought over the sea."},
+      {"sources": ["Pro"], "body": "[merry/Merry] wrote a small history of the subject after his travels. Tobold Hornblower first grew the prized plant in [longbottom] in Shire year 1070. Merry traced the trail farther back through Bree and down to Gondor, where people called it sweet galenas and valued it only for its fragrant flowers. He suspected that the Men of Westernesse had first brought it over the sea."},
       {"sources": ["Pro", "III9"], "heading": "Where the custom spread", "body": "The [prancing-pony/Prancing Pony] stands at the meeting of roads used by Dwarves, Rangers, hobbits and at least one Wizard fond of blowing smoke-rings. Trade travelled a long way from Bree and the Southfarthing. Even the victorious hunters at Isengard can enjoy a pipe of leaf grown in the Shire."},
       {"sources": ["III9", "VI8"], "heading": "The significance of a date", "body": "The Hornblower marks and year on Saruman’s barrels make them evidence of recent dealings inside the Shire. A comfortable reminder of home turns out to be an early warning that home is in trouble."}
     ],
