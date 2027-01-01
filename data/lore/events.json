@@ -1358,7 +1358,7 @@
     "kind": "War of the Ring",
     "text": [
       {"sources": ["IV1", "BW"], "body": "The hobbits have spent days going in circles among the eastern ridges. The figure creeping down the cliff behind them knows a way through. [sam/Sam] struggles with him and Frodo brings out Sting. A rope tied round his ankle causes [gollum] real distress."},
-      {"sources": ["IV1"], "body": "[frodo/Frodo] will not permit him to swear on the Ring. He allows him to swear by it. The distinction matters on the last climb to the fire, when Frodo reminds him how treacherously the Ring may hold him to his promise."}
+      {"sources": ["IV1", "IV3"], "body": "[frodo/Frodo] will not permit him to swear on the Ring. He allows him to swear by it. The distinction matters at the Black Gate, where Frodo reminds him how treacherously the Ring may hold him to his promise."}
     ],
     "when": "3-3019-02-29",
     "date": "29 February 3019",
@@ -1609,7 +1609,7 @@
     "kind": "War of the Ring",
     "text": [
       {"sources": ["IV9", "IV10", "BW"], "body": "The travellers have escaped the tunnel when [shelob] catches Frodo in the open. [gollum] attacks Sam at the same moment. Sam breaks away and faces the spider with his master’s sword and the light from Lórien."},
-      {"sources": ["IV10"], "heading": "The choice of Master Samwise", "body": "Convinced Frodo is dead, [sam/Sam] takes the Ring to continue the journey. He hears two Orc captains discussing the body. Shelob’s victims are still alive when she stores them. Sam turns back and reaches a shut door."}
+      {"sources": ["IV10"], "heading": "The choice of Master Samwise", "body": "Convinced Frodo is dead, [sam/Sam] takes the Ring to continue the journey. He turns back when Orcs find Frodo. Following them, he hears their captains say that Shelob’s victims are still alive when she stores them. The chase ends at a shut gate."}
     ],
     "when": "3-3019-03-13",
     "date": "13 March 3019",

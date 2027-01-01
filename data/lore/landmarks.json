@@ -508,7 +508,7 @@
     "aliases": ["Straight Stair", "Winding Stair", "Stairs of the Pass"],
     "kind": "Ascent above the Morgul Vale",
     "text": [
-      {"sources": ["IV8"], "body": "The first staircase goes straight up between walls of rock. The second is longer, turning repeatedly across the mountainside, with openings that show the road still far below. The danger of falling comes before the travellers have even seen the creature that guards the way."},
+      {"sources": ["IV8"], "body": "The first staircase goes straight up between walls of rock. The second is longer, turning repeatedly across the mountainside and at one point running to the edge of a chasm, with the road far below. The danger of falling comes before the travellers have even seen the creature that guards the way."},
       {"sources": ["IV8"], "heading": "A story without an ending yet", "body": "At a resting place above the stairs [sam/Sam] recognises a connection between the story of Beren and the light in the glass Frodo carries. For a little while the two hobbits imagine what it would be like to hear someone tell the story of their own journey."},
       {"sources": ["IV8", "Letters246"], "heading": "An almost invisible decision", "body": "When [gollum] comes back he sees the two asleep and reaches out to Frodo. Sam wakes, sees the movement and speaks sharply. Tolkien later singled out this meeting as a moment when the end of the tale might have changed."}
     ],

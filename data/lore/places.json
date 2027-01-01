@@ -2362,7 +2362,7 @@
     "aliases": ["Northern Ithilien"],
     "kind": "Woodlands east of the Anduin",
     "text": [
-      {"sources": ["IV4", "IV5"], "body": "The country north of the road to the Morgul Vale is full of the remains of gardens. Olives, bay, juniper and herbs still thrive. [sam/Sam] finds most of what he needs for a stew here, except the potatoes he tries to persuade [gollum] to fetch."},
+      {"sources": ["IV4", "IV5"], "body": "The country north of the road to the Morgul Vale is full of the remains of gardens. Olives, bay, juniper and herbs still thrive. [sam/Sam] finds most of what he needs for a stew here, but no potatoes, and [gollum] does not even know what they are."},
       {"sources": ["IV4"], "heading": "A battle seen from the ground", "body": "Smoke from the cooking fire brings [faramir/Faramir’s] Rangers to the little camp. They are preparing an ambush on the road. When a man of [region-harad/Harad] falls close beside him, Sam wonders what his name was and whether he really wanted to leave home. A moment later he sees his first [mumakil/oliphaunt]."},
       {"sources": ["V10"], "heading": "Travelling the other way", "body": "Within a fortnight the army of the West is on the same northern road, making as much noise as possible to draw the attention of [sauron]. The country in which small cooking fires had to be hidden now rings with heralds announcing a king."}
     ],
@@ -2413,8 +2413,8 @@
     "aliases": ["Morannon", "Towers of the Teeth", "Carchost", "Narchost"],
     "kind": "Northern entrance to Mordor",
     "text": [
-      {"sources": ["IV3", "A4"], "body": "Where two great mountain ranges come together a narrow opening leads into [udun/Udûn]. Sauron closes it with the Morannon. The two watchtowers outside it have a different history. Gondor built them after the Last Alliance to prevent an enemy ever coming out of Mordor again."},
-      {"sources": ["IV3"], "heading": "A gate that opens", "body": "[frodo/Frodo], [sam/Sam] and [gollum] see companies of Men arriving from the south. The gate opens to admit them. Frodo is prepared to try to go in too. Faced with the prospect of returning to the hands of his tormentors, Gollum reveals that he knows a second way."},
+      {"sources": ["IV3", "A4"], "body": "Where two great mountain ranges come together a narrow opening leads into [udun/Udûn]. Sauron closes it with the Morannon. The two watchtowers outside it have a different history. Gondor built them after the Last Alliance to stop Sauron returning to his old realm."},
+      {"sources": ["IV3"], "heading": "A gate that opens", "body": "[frodo/Frodo], [sam/Sam] and [gollum] reach the gate at dawn, and Frodo means to go in. Faced with the prospect of returning to the hands of his tormentors, Gollum reveals that he knows a second way. Meanwhile companies of Men march in to swell Sauron’s forces, first from the East and later from the South."},
       {"sources": ["V10"], "heading": "What the messenger carries", "body": "Before these gates the [mouth-of-sauron/Mouth of Sauron] shows [gandalf] a coat of mithril, an Elven cloak and a small sword. Those who recognise the belongings have no way of knowing what the enemy has really learned about their owners. Gandalf takes the tokens and refuses the terms."},
       {"sources": ["VI4"], "heading": "The last stand", "body": "[pippin/Pippin] goes down under a troll as the Eagles arrive. For an instant he thinks he knows how his story ends from the one Bilbo told. It is [gimli] who will find him under the heap of bodies."}
     ],
@@ -2467,8 +2467,8 @@
     "aliases": ["Torech Ungol", "Great Spider’s tunnel"],
     "kind": "Tunnel in the Mountains of Shadow",
     "text": [
-      {"sources": ["IV9"], "body": "The main passage rises gently, with smaller tunnels branching into the blackness. There is a smell of long decay and eventually a great opening to one side. By the time [frodo/Frodo] and [sam/Sam] sense something following them, [gollum] has slipped away."},
-      {"sources": ["IV9"], "heading": "Two gifts tested together", "body": "Sam remembers the [phial/glass] from Lórien. Its light reveals the eyes of [shelob] and drives her back. At the mouth of the tunnel daylight comes through a dense web. Sam’s blade cannot cut it. [sting], forged in Gondolin in the First Age, passes clean through."},
+      {"sources": ["IV9"], "body": "The main passage climbs steadily, with smaller tunnels branching into the blackness. There is a smell of long decay and eventually a great opening to one side. By the time [frodo/Frodo] and [sam/Sam] sense something following them, [gollum] has slipped away."},
+      {"sources": ["IV9"], "heading": "Two gifts tested together", "body": "Sam remembers the [phial/glass] from Lórien. Its light reveals the eyes of [shelob] and drives her back. At the mouth of the tunnel a dense web bars the way. Sam’s blade cannot cut it. [sting], forged in Gondolin in the First Age, passes clean through."},
       {"sources": ["IV9", "IV10"], "heading": "A second exit", "body": "Outside, Frodo runs ahead towards the pass. The spider knows a shorter way through her own house. Sam has to fight off Gollum before he can go to his master, and when he reaches Frodo he cannot find a sign of life."}
     ],
     "links": ["cirith-ungol"],
