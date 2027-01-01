@@ -268,7 +268,7 @@
     "aliases": ["Undertowers", "West March"],
     "kind": "Western extension of the Shire",
     "text": [
-      {"sources": ["BA"], "body": "The King’s gift in Shire year 1452 moved the western limit of the Shire out to the Tower Hills. The country between the old boundary at the Far Downs and the new one needed a Warden. [fastred] received the office a few years later."},
+      {"sources": ["BA"], "body": "The King’s gift in Shire year 1452 moved the western limit of the Shire out to the Tower Hills. The country between the old boundary at the Far Downs and the new one needed a Warden. [fastred] received the office ten years later."},
       {"sources": ["Pro", "BA"], "heading": "At the end of Sam’s road", "body": "Fastred and [elanor/Elanor] made their home at Undertowers. As the keeper of the [red-book/Red Book] and the last of her family to see her father, Elanor became the source of the story of Sam’s final departure. Her descendants kept the family’s papers here."}
     ],
     "setting": "tower-hills",

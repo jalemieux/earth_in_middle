@@ -469,13 +469,13 @@
     "text": [
       {"sources": ["UGal", "West"], "body": "The Hoarwell and Glanduin come together above [tharbad]. Near their meeting the ground is marshy and the river broad and slow. The old name remembers shadows cast across the water by great trees. By the end of the Third Age a boat could make much of the passage in open country."},
       {"sources": ["UAld", "UGal"], "heading": "A highway for timber", "body": "Ships from [numenor/Númenor] worked from a harbour at [lond-daer] by the estuary. The river gave the shipwrights access to timber on both banks. Cutting and burning changed the country so profoundly that the river’s name became a clue to a landscape otherwise almost lost."},
-      {"sources": ["UGal", "B2"], "heading": "The battle of the Greyflood", "body": "Forces landed at the estuary caught Sauron’s army as it retreated from Lindon. The victory in 1701 of the Second Age ended the invasion of Eriador and left the influence of Númenor stronger than ever along the coasts."}
+      {"sources": ["UGal", "B2"], "heading": "The battle of the Greyflood", "body": "Forces landed at the estuary caught Sauron’s army as it retreated from Lindon. The victory of 1700 in the Second Age led to the end of the invasion of Eriador and left the influence of Númenor stronger than ever along the coasts."}
     ],
     "links": ["region-minhiriath", "region-enedwaith"],
     "facts": [
       {"label": "Headwaters", "value": "The [river-hoarwell/Hoarwell] and [river-glanduin/Glanduin] above [tharbad]", "sources": ["UGal", "West"]},
       {"label": "Estuary", "value": "The haven of [lond-daer] between Minhiriath and Enedwaith", "sources": ["UAld", "UGal"]},
-      {"label": "Battle on the river", "value": "[battle-gwathlo/Second Age 1701], in the war with Sauron", "sources": ["B2", "UGal"]}
+      {"label": "Battle on the river", "value": "[battle-gwathlo/Second Age 1700], in the war with Sauron", "sources": ["B2", "UGal"]}
     ]
   },
   {

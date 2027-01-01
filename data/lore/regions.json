@@ -58,7 +58,7 @@
     "text": [
       {"sources": ["S10", "S14", "Beleriand"], "body": "When the Grey-elves of Beleriand first met the [dwarves] coming over the mountains, each people had things to teach the other. In the east of the range were the Dwarf cities of [belegost] and [nogrod]. Their craftsmen built, armed and traded with some of the greatest houses of the Elves."},
       {"sources": ["S24", "B2", "Map"], "heading": "A gap where there was a range", "body": "Compare the map of Beleriand with the country of [region-lindon/Lindon]. The Gulf of Lhûn now cuts through the chain. Many Dwarves of the ruined cities went east and added their skills and numbers to the wealth of [moria/Khazad-dûm]."},
-      {"sources": ["AD", "H1"], "heading": "A home in exile", "body": "Centuries after Smaug took Erebor, [thrain/Thráin] and [thorin/Thorin] established new halls in these mountains. Here Thorin gathered enough of his people to make a living again. Roads east from their workshops ran straight through the Shire."}
+      {"sources": ["AD", "H1"], "heading": "A home in exile", "body": "Some decades after Smaug took Erebor, [thrain/Thráin] and [thorin/Thorin] established new halls in these mountains. Here Thorin gathered enough of his people to make a living again. Roads east from their workshops ran straight through the Shire."}
     ],
     "links": ["river-lhun", "road-great-east-road"],
     "facts": [
@@ -202,7 +202,7 @@
     "kind": "Hill country",
     "text": [
       {"sources": ["Map", "UGal", "AR"], "body": "The foothills on the western side of the southern Misty Mountains shelter a people with a long memory of dispossession. Their ancestors had lived in lands that later belonged to Gondor. They saw the Riders settle on the other side of the [river-isen/Isen] and resented the giving of land they still considered theirs."},
-      {"sources": ["AR"], "heading": "A king for one winter", "body": "An insult at court ended in the death of Freca at the hand of [helm/Helm Hammerhand]. His son [wulf] allied with enemies of Rohan and took the throne at [edoras]. The Long Winter helped him conquer the country and made it almost impossible to hold."},
+      {"sources": ["AR"], "heading": "A king for one winter", "body": "An insult at court ended in the death of Freca at the hand of [helm/Helm Hammerhand]. His son [wulf] allied with enemies of Rohan and took the throne at [edoras]. The Long Winter followed his conquest and brought great suffering to both sides."},
       {"sources": ["III7", "III8"], "heading": "What Saruman told the prisoners", "body": "After [helms-deep] the Dunlendings expect to be burned alive by their captors. Instead they help bury the dead and repair the damage. In exchange for their release they swear to return home and never again march in arms across the fords."}
     ],
     "links": ["gap-of-rohan", "dunlendings"],
@@ -633,7 +633,7 @@
     "kind": "Lands of the South",
     "text": [
       {"sources": ["Map", "A4"], "body": "From the point of view of the people of Gondor Harad means the South. The [river-harnen/Harnen] marks the nearer approach. On the coast lies the great harbour of [umbar]. Farther away the chronicles speak of many peoples and rulers who had very different histories of dealings with the North."},
-      {"sources": ["A4"], "heading": "A costly relationship", "body": "Kings of Gondor once demanded tribute and hostages from the southern kings. In later ages attacks came up the same roads in the other direction. After the loss of Umbar the threat of ships landing behind the lines kept men at home in the southern provinces of Gondor."},
+      {"sources": ["A4"], "heading": "A costly relationship", "body": "Kings of Gondor once demanded homage and hostages from the southern kings. In later ages attacks came up the same roads in the other direction. After the loss of Umbar the threat of ships landing behind the lines kept men at home in the southern provinces of Gondor."},
       {"sources": ["IV4", "V6", "VI5"], "heading": "The soldier on the road", "body": "For [sam/Sam] the South has meant a rhyme about an animal. When he actually sees a [mumakil/mûmak], he has just seen a man from that country die and wondered whether he had come willingly. After the war the new King receives embassies and makes peace with the people of Harad."}
     ],
     "links": ["haradrim", "road-harad-road"],
